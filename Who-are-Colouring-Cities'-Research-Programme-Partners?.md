@@ -1,4 +1,4 @@
-**## Research Institution collaboration**
+## **Research Institution collaboration**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing. and co-working on. Colouring Cities' open code. These are identified by use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to terms of the open licence, this is the only use of the open code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
@@ -14,7 +14,7 @@ Academic institutions have been selected as CCRP hosts for the following reasons
     Must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
     Have infrastructure designed to support research initiatives - e.g. dedicated support relating to funding, ethics, partnership development, public engagement etc.
 
-**## CCRP Members January 2022**
+## **CCRP Members January 2022**
 
 Current CCRP partners developing Colouring platforms are as follows: Links to websites as they are set up will be able to be accessed here on the the platform's Colouring Cities' Menu page
 
