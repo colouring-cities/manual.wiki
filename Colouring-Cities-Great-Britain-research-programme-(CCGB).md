@@ -6,10 +6,10 @@ Originally it was thought that Colouring Cities initiatives would need to be set
 
 ## # **Purpose of the CCGB research programme**
 A regional research institution network is being set up for Colouring Great Britain to advance the following goals:
-* a) to maximise the amount of data input, in the most efficient, cost effective way forregional partners, and ATI
-* b) to maximise the quality/accuracy of data input, in the most efficient, cost effective way for both regional partners, and ATI
-* c) to explore diverse applications for the data captured
-* d) to bring together and support researchers/departments involved in research into sustainable development relating to the stock and/or public engagement in stock quality/sustainability
+* to maximise the amount of data input, in the most efficient, cost effective way forregional partners, and ATI
+* to maximise the quality/accuracy of data input, in the most efficient, cost effective way for both regional partners, and ATI
+* to explore diverse applications for the data captured
+* to bring together and support researchers/departments involved in research into sustainable development relating to the stock and/or public engagement in stock quality/sustainability
 * e) to understand and address additional data needs of those researching into the building stocks
 
 ## **Makeup**
