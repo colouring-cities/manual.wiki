@@ -18,7 +18,7 @@ A regional research institution network is being set up for Colouring Britain to
 * to bring together and support researchers/departments in Britain involved in research into the sustainable development of the national stock and/or public engagement in stock quality/sustainability
 * to understand and address additional data needs of those researching into Britain's building stock
 
-## **Makeup/responsibilities members**
+## **Makeup/responsibilities of members**
 * The CBRP looks to develop regional and country hubs led by research institutions based in major cities of research institution collaborations
 * Turing will host 3 meetings a year for country/regional lead institutions (max 10 English regions and British countries represented)
 * Turing will provide help in kind and host 3 meetings a year for country/regional leads
