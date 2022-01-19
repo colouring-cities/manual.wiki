@@ -1,6 +1,19 @@
 
-## # **Purpose of the CCGB Regional Research Programme**
-In the UK, the national database (as well as the Colouring London prototype and the CCRP international programme) is managed by the Alan Turing Institute. The main difference with CCRP international partner is that research collaborators are not involved in running the technical or strategic programme. The UK regional research institution network is being set up 
+## **What is the CCGB research programme?**
+In Britain, the national database (as well as the Colouring London prototype and the CCRP international programme) is managed centrally, by the Alan Turing Institute (ATI). The main difference with CCRP international research institution partners is that research collaborators are not involved in running the technical side of the platform nor the strategic programme. 
+
+Originally it was thought that Colouring Cities initiatives would need to be set for individual cities. However in 2020 it was decidedto produce a national platform for Great Britain, subject to agreement of footprint release by Ordnance Survey. The UK made up of England, Scotland, Wales and Northern Ireland; Great Britain comprises just the first three. Ordnance Survey covers Great Britain only. Ordnance Survey Northern Ireland is a separate entity).
+
+## # **Purpose of the CCGB research programme**
+A regional research institution network is being set up for Colouring Great Britain to advance the following goals:
+a) to maximise the amount of data input, in the most efficient, cost effective way for both regional partners and ATI
+b) to maximise the quality/accuracy of data input, in the most efficient, cost effective way for both regional partners and ATI
+c) to explore diverse applications for the data captured
+d) to bring together and support researchers/departments involved in research into sustainable development relating to the stock and/or public engagement in stock quality/sustainability
+e) to understand and address additional data needs of those researching into the building stocks
+
+## **Makeup**
+The CCGB research programme 
 
 PROTOCOL 1. Governance Protocol: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. To access CCRP resources Justification: Academic institutions have been selected as CCRP hosts for the following reasons: They are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; tcontain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
