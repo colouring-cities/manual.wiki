@@ -1,4 +1,4 @@
-Four data capture methods are tested within the Colouring Cities programme, as well as combinations of these. Each is discussed below.
+Four data capture methods are tested within the Colouring Cities programme, as well as feedback loops between these. Each is discussed below.
 
 # **Data Capture methods**
 
