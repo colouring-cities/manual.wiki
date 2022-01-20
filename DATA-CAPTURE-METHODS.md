@@ -1,0 +1,24 @@
+Four data capture methods are tested within the Colouring Cities programme, as well as combinations of these. Each is discussed below.
+
+Data Capture methods
+
+## **Bulk third party open data uploads**
+
+Bulk third party open data uploads
+
+
+**## Crowdsourcing**
+
+Crowdsourcing
+
+
+**## Computational approaches using inference and feedback loops**
+
+Computational approaches 
+
+
+
+**## Live streaming**
+
+Live streaming
+
