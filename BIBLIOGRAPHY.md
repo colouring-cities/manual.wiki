@@ -1,37 +1,56 @@
 The following publications have been referred to in the development of the Colouring London prototype and Colouring Cities research Programme. They have been collated as part of PhD research by Polly Hudson at UCL/Turing. Works are first listed alphabetically by author. Where there are multiple works by the same author, these are listed in date order.
 
 * ‘80–84 Faraday Street: front elevations.’ 1971. LLC Photography Library. SC_PHL_01_368_71_12208. 
-Accessed: https://www.londonpicturearchive.org.uk/view-item?i=118011. 
+Accessed: https://www.londonpicturearchive.org.uk/view-item?i=118011.
+ 
 * Abramson, Daniel. Obsolescence. Chicago: Chicago Press, 2016.
+
 * Akhtar, Nadeem. ‘Causes for Accelerated Structural Deterioration of Reinforced Concrete.’ NBM&CW. Accessed February 8, 2021:
-  https://www.nbmcw.com/tech-articles/concrete/28072-causes-for-accelerated-structural-deterioration-of-reinforced-concrete.html.
+     https://www.nbmcw.com/tech-articles/concrete/28072-causes-for-accelerated-structural-deterioration-of-reinforced-concrete.html.
+
 * Aksözen, Mehmet, Magdalena Daniel, Uta Hassler, and Niklaus Kohler. ‘Building Age as an Indicator for Energy Consumption.’ Energy and Buildings 87
-  (January 1, 2015): 74–86. https://doi.org/10.1016/j.enbuild.2014.10.074.
+     (January 1, 2015): 74–86. https://doi.org/10.1016/j.enbuild.2014.10.074.
+
 * Aksözen, Mehmet, Uta Hassler, and Niklaus Kohler. ‘Reconstitution of the Dynamics of an Urban Building Stock.’ Building Research & Information 45, no.
-  3 (2016): 239–258. https://www.tandfonline.com/doi/abs/10.1080/09613218.2016.1152040?journalCode=rbri20.
+     3 (2016): 239–258. https://www.tandfonline.com/doi/abs/10.1080/09613218.2016.1152040?journalCode=rbri20.
+
 * Aksözen, Mehmet, Uta Hassler, Mathieu Rivallain, and Niklaus Kohler. ‘Mortality Analysis of an Urban Building Stock.’ Building Research & Information
-  45, no. 3 (April 3, 2017): 259–77. https://doi.org/10.1080/09613218.2016.1152531. Supplementary information animation link:
-  https://www.tandfonline.com/doi/suppl/10.1080/09613218.2016.1152531?scroll=top.
+     45, no. 3 (April 3, 2017): 259–77. https://doi.org/10.1080/09613218.2016.1152531. Supplementary information animation link:
+     https://www.tandfonline.com/doi/suppl/10.1080/09613218.2016.1152531?scroll=top.
+
 * Aldred, Oscar, and Graham Fairclough. Historic Landscape Characterization: Taking Stock of the Method. The National HLC Method Review Carried Out for
-  English Heritage by Somerset County Council. Taunton: Somerset County Council, 2003. Print.
+     English Heritage by Somerset County Council. Taunton: Somerset County Council, 2003. Print.
+
 * Alexander, Christopher. ‘A City Is Not a Tree.’ Originally published in: Architectural Forum 122, no. 1 (April, 1965): 58–62 (Part 1), and 122, no. 2
-  (May, 1965), 58–62 (Part 2). http://en.bp.ntu.edu.tw/wp-content/uploads/2011/12/06-Alexander-A-city-is-not-a-tree.pdf. 
- — A New Theory of Urban Design. New York: Oxford University Press, 1987. Print.
- — The Origins of Pattern Theory, the Future of the Theory, and the Generation of a Living World. Keynote Speech to the 1996 OOPSLA Convention. 1996.
-   Accessed February 26, 2021: http://www.patternlanguage.com/archive/ieee.html. 
+     (May, 1965), 58–62 (Part 2). http://en.bp.ntu.edu.tw/wp-content/uploads/2011/12/06-Alexander-A-city-is-not-a-tree.pdf.
+      — A New Theory of Urban Design. New York: Oxford University Press, 1987. Print.
+      — The Origins of Pattern Theory, the Future of the Theory, and the Generation of a Living World. Keynote Speech to the 1996 OOPSLA Convention. 
+        1996. Accessed February 26, 2021: http://www.patternlanguage.com/archive/ieee.html.
+ 
 * Amery, Colin, Dan Cruickshank, and Sir John Betjeman. The Rape of Britain. 1st edition. London: Paul Elek, 1975. 
-  Ashton Street, looking east. 1930. LCC Photograph Library. SC_PHL_01_287_WN1720. Accessed April 8, 2021: https://www.londonpicturearchive.org.uk/view-
-  item?i=111931. 
+      Ashton Street, looking east. 1930. LCC Photograph Library. SC_PHL_01_287_WN1720. Accessed April 8, 2021: 
+      https://www.londonpicturearchive.org.uk/view-item?i=111931. 
+
 * Auchincloss, Eve, and Nancy Lynch. Jane Jacobs: The Last Interview. London: Melville House Publishing, 2016.
+
 * Aylesbury Now. Image of proposed building within current scheme. 2020. Accessed April 8, 2021: http://www.aylesburynow.london/regeneration.
-* Banai, Reza, and Melanie A. Rapino. ‘Urban Theory since A Theory of Good City Form (1981): A Progress Review.’ Journal of Urbanism: International Research on Placemaking and Urban Sustainability 2, no. 3 (November 1, 2009): 259–276. https://doi.org/10.1080/17549170903466095.
-* Batty, Michael, and Paul Longley. Fractal Cities: A Geometry of Form and Function. London: Academic Press, 1994. https://discovery.ucl.ac.uk/id/eprint/1370661/. 
-* Batty, Michael, and Yu Xie. ‘From Cells to Cities.’ Environment and Planning B: Planning and Design 21, no. 7 (December 1, 1994): S31–48. https://doi.org/10.1068/b21S031.
-* —‘Possible Urban Automata.’ Environment and Planning B: Planning and Design 24, no. 2 (1997): 175–192. https://doi.org/10.1068/b240175.
-* Batty, Michael. Complexity, Prediction, and Planning. Presentation. AESOP 3rd Meeting of the Thematic Group on Complexity, Cardiff, May 5–6, 2006. https://www.aesop-planning.eu › file › en_GB
-* —Cities and Complexity. Cambridge, Massachusetts MIT Press, 2007. 
-* —Inventing Future Cities. Cambridge, Massachusetts MIT Press, 2018.
-* Bayliss, Dayle. An Introduction to Amenity Societies: An Introduction to Amenity Societies; Past Present and Future. May, 2010. http://www.daylebayliss.co.uk/wp-content/uploads/2012/03/Amenity-Societies-Combined-Document.pdf  
+
+* Banai, Reza, and Melanie A. Rapino. ‘Urban Theory since A Theory of Good City Form (1981): A Progress Review.’ Journal of Urbanism: International
+  Research on Placemaking and Urban Sustainability 2, no. 3 (November 1, 2009): 259–276. https://doi.org/10.1080/17549170903466095.
+
+* Batty, Michael, and Paul Longley. Fractal Cities: A Geometry of Form and Function. London: Academic Press, 1994. 
+  https://discovery.ucl.ac.uk/id/eprint/1370661/. 
+
+* Batty, Michael, and Yu Xie. ‘From Cells to Cities.’ Environment and Planning B: Planning and Design 21, no. 7 (December 1, 1994): S31–48. 
+  https://doi.org/10.1068/b21S031.
+        - ‘Possible Urban Automata.’ Environment and Planning B: Planning and Design 24, no. 2 (1997): 175–192. https://doi.org/10.1068/b240175.
+        - 'Complexity, Prediction, and Planning. Presentation'. AESOP 3rd Meeting of the Thematic Group on Complexity, Cardiff, May 5–6, 2006.
+           https://www.aesop-planning.eu › file › en_GB
+        - Cities and Complexity. Cambridge, Massachusetts MIT Press, 2007.
+        - Inventing Future Cities. Cambridge, Massachusetts MIT Press, 2018.
+
+* Bayliss, Dayle. An Introduction to Amenity Societies: An Introduction to Amenity Societies; Past Present and Future. May, 2010.
+  http://www.daylebayliss.co.uk/wp-content/uploads/2012/03/Amenity-Societies-Combined-Document.pdf  
 * Beckett, Andy. ‘The Fall and Rise of the Council Estate.’ Guardian. July 13, 2016. http://www.theguardian.com/society/2016/jul/13/aylesbury-estate-south-london-social-housing.
 * Behnisch, Martin, Robert Hecht, Hendrik Herold, and Bin Jiang. ‘Urban Big Data Analytics and Morphology.’ Environment and Planning B: Urban Analytics and City Science 46, no. 7 (2019): 1203–1205. https://journals.sagepub.
 * com/doi/full/10.1177/2399808319870016.
