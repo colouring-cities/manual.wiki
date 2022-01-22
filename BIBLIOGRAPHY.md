@@ -3,65 +3,81 @@ The following publications have been referred to in the development of the Colou
 * ‘80–84 Faraday Street: front elevations.’ 1971. LLC Photography Library. SC_PHL_01_368_71_12208. 
 Accessed: https://www.londonpicturearchive.org.uk/view-item?i=118011.
  
-* Abramson, Daniel. Obsolescence. Chicago: Chicago Press, 2016.
+* **Abramson**, Daniel. Obsolescence. Chicago: Chicago Press, 2016.
 
-* Akhtar, Nadeem. ‘Causes for Accelerated Structural Deterioration of Reinforced Concrete.’ NBM&CW. Accessed February 8, 2021:
+* **Akhtar**, Nadeem. ‘Causes for Accelerated Structural Deterioration of Reinforced Concrete.’ NBM&CW. Accessed February 8, 2021:
      https://www.nbmcw.com/tech-articles/concrete/28072-causes-for-accelerated-structural-deterioration-of-reinforced-concrete.html.
 
-* Aksözen, Mehmet, Magdalena Daniel, Uta Hassler, and Niklaus Kohler. ‘Building Age as an Indicator for Energy Consumption.’ Energy and Buildings 87
-     (January 1, 2015): 74–86. https://doi.org/10.1016/j.enbuild.2014.10.074.
+* **Aksözen**, Mehmet, Magdalena Daniel, Uta Hassler, and Niklaus Kohler. ‘Building Age as an Indicator for Energy Consumption.’ Energy and Buildings 87
+     (January 1, 2015): 74–86. 
+     https://doi.org/10.1016/j.enbuild.2014.10.074.
 
-* Aksözen, Mehmet, Uta Hassler, and Niklaus Kohler. ‘Reconstitution of the Dynamics of an Urban Building Stock.’ Building Research & Information 45, no.
-     3 (2016): 239–258. https://www.tandfonline.com/doi/abs/10.1080/09613218.2016.1152040?journalCode=rbri20.
+* **Aksözen**, Mehmet, Uta Hassler, and Niklaus Kohler. ‘Reconstitution of the Dynamics of an Urban Building Stock.’ Building Research & Information 45,
+     no.3 (2016): 239–258. 
+     https://www.tandfonline.com/doi/abs/10.1080/09613218.2016.1152040?journalCode=rbri20.
 
 * Aksözen, Mehmet, Uta Hassler, Mathieu Rivallain, and Niklaus Kohler. ‘Mortality Analysis of an Urban Building Stock.’ Building Research & Information
      45, no. 3 (April 3, 2017): 259–77. https://doi.org/10.1080/09613218.2016.1152531. Supplementary information animation link:
      https://www.tandfonline.com/doi/suppl/10.1080/09613218.2016.1152531?scroll=top.
 
-* Aldred, Oscar, and Graham Fairclough. Historic Landscape Characterization: Taking Stock of the Method. The National HLC Method Review Carried Out for
-     English Heritage by Somerset County Council. Taunton: Somerset County Council, 2003. Print.
+* **Aldred**, Oscar, and Graham **Fairclough**. Historic Landscape Characterization: Taking Stock of the Method. The National HLC Method Review Carried
+     Out for English Heritage by Somerset County Council. Taunton: Somerset County Council, 2003. Print.
 
-* Alexander, Christopher. ‘A City Is Not a Tree.’ Originally published in: Architectural Forum 122, no. 1 (April, 1965): 58–62 (Part 1), and 122, no. 2
-     (May, 1965), 58–62 (Part 2). http://en.bp.ntu.edu.tw/wp-content/uploads/2011/12/06-Alexander-A-city-is-not-a-tree.pdf.
-      — A New Theory of Urban Design. New York: Oxford University Press, 1987. Print.
-      — The Origins of Pattern Theory, the Future of the Theory, and the Generation of a Living World. Keynote Speech to the 1996 OOPSLA Convention. 
-        1996. Accessed February 26, 2021: http://www.patternlanguage.com/archive/ieee.html.
+* **Alexander**, Christopher. 
+      - ‘A City Is Not a Tree.’ Originally published in: Architectural Forum 122, no. 1 (April, 1965): 58–62 (Part 1), and 122, no. 2
+        (May, 1965), 58–62 (Part 2). 
+        http://en.bp.ntu.edu.tw/wp-content/uploads/2011/12/06-Alexander-A-city-is-not-a-tree.pdf.
+      - A New Theory of Urban Design. New York: Oxford University Press, 1987. Print.
+      - The Origins of Pattern Theory, the Future of the Theory, and the Generation of a Living World. Keynote Speech to the 1996 OOPSLA Convention. 
+        1996. Accessed February 26, 2021: 
+        http://www.patternlanguage.com/archive/ieee.html.
  
-* Amery, Colin, Dan Cruickshank, and Sir John Betjeman. The Rape of Britain. 1st edition. London: Paul Elek, 1975. 
+* **Amery**, Colin, Dan Cruickshank, and Sir John Betjeman. The Rape of Britain. 1st edition. London: Paul Elek, 1975. 
       Ashton Street, looking east. 1930. LCC Photograph Library. SC_PHL_01_287_WN1720. Accessed April 8, 2021: 
       https://www.londonpicturearchive.org.uk/view-item?i=111931. 
 
-* Auchincloss, Eve, and Nancy Lynch. Jane Jacobs: The Last Interview. London: Melville House Publishing, 2016.
+* **Auchincloss**, Eve, and Nancy **Lynch**. Jane Jacobs: The Last Interview. London: Melville House Publishing, 2016.
 
-* Aylesbury Now. Image of proposed building within current scheme. 2020. Accessed April 8, 2021: http://www.aylesburynow.london/regeneration.
+* **Aylesbury Now**. Image of proposed building within current scheme. 2020. Accessed April 8, 2021: http://www.aylesburynow.london/regeneration.
 
-* Banai, Reza, and Melanie A. Rapino. ‘Urban Theory since A Theory of Good City Form (1981): A Progress Review.’ Journal of Urbanism: International
-  Research on Placemaking and Urban Sustainability 2, no. 3 (November 1, 2009): 259–276. https://doi.org/10.1080/17549170903466095.
+* **Banai**, Reza, and Melanie A. **Rapino**. ‘Urban Theory since A Theory of Good City Form (1981): A Progress Review.’ Journal of Urbanism:
+      International Research on Placemaking and Urban Sustainability 2, no. 3 (November 1, 2009): 259–276. 
+      https://doi.org/10.1080/17549170903466095.
 
-* Batty, Michael, and Paul Longley. Fractal Cities: A Geometry of Form and Function. London: Academic Press, 1994. 
+* **Batty**, Michael, and Paul **Longley**. Fractal Cities: A Geometry of Form and Function. London: Academic Press, 1994. 
   https://discovery.ucl.ac.uk/id/eprint/1370661/. 
 
-* Batty, Michael, and Yu Xie. ‘From Cells to Cities.’ Environment and Planning B: Planning and Design 21, no. 7 (December 1, 1994): S31–48. 
+* **Batty**, Michael, and **Yu Xie**. ‘From Cells to Cities.’ Environment and Planning B: Planning and Design 21, no. 7 (December 1, 1994): S31–48. 
   https://doi.org/10.1068/b21S031.
+
+
+  * **Batty**, Michael      
         - ‘Possible Urban Automata.’ Environment and Planning B: Planning and Design 24, no. 2 (1997): 175–192. https://doi.org/10.1068/b240175.
         - 'Complexity, Prediction, and Planning. Presentation'. AESOP 3rd Meeting of the Thematic Group on Complexity, Cardiff, May 5–6, 2006.
            https://www.aesop-planning.eu › file › en_GB
         - Cities and Complexity. Cambridge, Massachusetts MIT Press, 2007.
         - Inventing Future Cities. Cambridge, Massachusetts MIT Press, 2018.
 
-* Bayliss, Dayle. An Introduction to Amenity Societies: An Introduction to Amenity Societies; Past Present and Future. May, 2010.
+* **Bayliss**, Dayle. An Introduction to Amenity Societies: An Introduction to Amenity Societies; Past Present and Future. May, 2010.
   http://www.daylebayliss.co.uk/wp-content/uploads/2012/03/Amenity-Societies-Combined-Document.pdf  
-* Beckett, Andy. ‘The Fall and Rise of the Council Estate.’ Guardian. July 13, 2016. http://www.theguardian.com/society/2016/jul/13/aylesbury-estate-south-london-social-housing.
-* Behnisch, Martin, Robert Hecht, Hendrik Herold, and Bin Jiang. ‘Urban Big Data Analytics and Morphology.’ Environment and Planning B: Urban Analytics and City Science 46, no. 7 (2019): 1203–1205. https://journals.sagepub.
-* com/doi/full/10.1177/2399808319870016.
-* Berghauser Pont, Meta, and Per Haupt. ‘The Spacemate: Density and the Typomorphology of the Urban Fabric.’ Nordic Journal of Architectural Research 4 (January 1, 2005): 55–68. http://arkitekturforskning.net/na/
-* article/view/167/130
-* Berghauser Pont, Meta, Ioanna Stavroulaki, Evgeniya Bobkova, Jorge Gil, Lars Marcus, Jesper Olsson, Kailun Sun, et al. ‘The Spatial Distribution and Frequency of Street, Plot and Building Types across Five European Cities.’ Environment and Planning B: Planning and Design 46, no. 7 (2019): 1226–1242. https://doi.org/10.1177/2399808319857450.
+
+* **Beckett**, Andy. ‘The Fall and Rise of the Council Estate.’ Guardian. July 13, 2016. http://www.theguardian.com/society/2016/jul/13/aylesbury-estate-south-london-social-housing.
+
+* **Behnisch**, Martin, Robert Hecht, Hendrik Herold, and Bin Jiang. ‘Urban Big Data Analytics and Morphology.’ Environment and Planning B: Urban Analytics and City Science 46, no. 7 (2019): 1203–1205. 
+https://journals.sagepub.com/doi/full/10.1177/2399808319870016.
+
+* **Berghauser Pont**, Meta, and Per **Haupt**. ‘The Spacemate: Density and the Typomorphology of the Urban Fabric.’ Nordic Journal of Architectural Research 4 (January 1, 2005): 55–68. 
+      http://arkitekturforskning.net/na/article/view/167/130
+
+* **Berghauser Pont**, Meta, Ioanna Stavroulaki, Evgeniya Bobkova, Jorge Gil, Lars Marcus, Jesper Olsson, Kailun Sun, et al. ‘The Spatial Distribution and Frequency of Street, Plot and Building Types across Five European Cities.’ Environment and Planning B: Planning and Design 46, no. 7 (2019): 1226–1242. https://doi.org/10.1177/2399808319857450.
+
 * Bettencourt, Luis. M. A., Jose Lobo, Dirk Helbing, Christian Kuhnert, and Geoffrey. B. West. ‘Growth, Innovation, Scaling, and the Pace of Life in Cities.’ Proceedings of the National Academy of Sciences 104, no. 17 (April 24, 2007): 7301–7306. https://doi.org/10.1073/pnas.0610172104.
-* Bibby, Peter, and John Shepherd. ‘Projecting Rates of Urbanisation in England, 1991–2016: Method, Policy Application and Results.’ Town Planning Review 68, no. 93. (1997): 93–124. https://doi.org/10.3828/tpr.68.1.
-* f662276r465724p7.
-* Bibby, Peter. ‘Land Use Change in Britain.’ Land Use Policy 26, ‘Land Use Futures’ special issue (December 1, 2009): S2–13. https://doi.org/
-* 10.1016/j.landusepol.2009.09.019.
+
+* **Bibby**, Peter, and John **Shepherd**. ‘Projecting Rates of Urbanisation in England, 1991–2016: Method, Policy Application and Results.’ Town Planning Review 68, no. 93. (1997): 93–124. 
+https://doi.org/10.3828/tpr.68.1.f662276r465724p7.
+* **Bibby**, Peter. ‘Land Use Change in Britain.’ Land Use Policy 26, ‘Land Use Futures’ special issue (December 1, 2009): S2–13. 
+   https://doi.org/
+10.1016/j.landusepol.2009.09.019.
 * Bing Maps. https://www.bing.com/maps. Accessed 2015–2017.
 * Boardman, Brenda, S. Darby, Gavin Killip, Mark Hinnells, C. N. Jardine, J. Palmer, Graham Sinden, et al. 40% House. Oxford: Environmental Change Institute, University of Oxford, 2005. https://www.researchgate.net/
 * publication/236151970_40_House.
