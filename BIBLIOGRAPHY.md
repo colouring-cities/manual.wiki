@@ -513,162 +513,253 @@ censusgeography.
 principles-for-strengthening-our-data-infrastructure/
 —‘Openness Principles for Organisations Handling Personal Data.’ August 31, 2016(b). https://theodi.org/article/openness-principles-for-organisations-handling-personal-data/.
 —‘The Data Ethics Canvas – The ODI.’ July 3 2019(a). Accessed March 31, 2021. https://theodi.org/article/data-ethics-canvas.
-* —‘Insights from Successful Collaborative Maintenance Projects.’ July 9, 2019(b). https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/.
-* —‘The ODI.’ 2021. Accessed March 31, 2021. https://theodi.org/.
+—‘Insights from Successful Collaborative Maintenance Projects.’ July 9, 2019(b). https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/.
+—‘The ODI.’ 2021. Accessed March 31, 2021. https://theodi.org/.
+
 * Open Knowledge Foundation. ‘Place Overview.’ Global Open Data Index. Accessed February 7, 2021(a): https://index.okfn.org/place/.
-* —‘Home.’ Accessed March 31, 2021(b). https://okfn.org. 
-* —‘What Is Open?’ Accessed February 24, 2021(c): https://okfn.org/opendata.
-* —‘Open Data Commons Open Database License (ODbL) — Open Data Commons: Legal Tools for Open Data.’ 2021(d). Accessed February 22, 2021: https://opendatacommons.org/licenses/odbl/.
+—‘Home.’ Accessed March 31, 2021(b). https://okfn.org. 
+—‘What Is Open?’ Accessed February 24, 2021(c): https://okfn.org/opendata.
+—‘Open Data Commons Open Database License (ODbL) — Open Data Commons: Legal Tools for Open Data.’ 2021(d). Accessed February 22, 2021: https://opendatacommons.org/licenses/odbl/.
+
 * OpenAddresses. Accessed March 19, 2021. https://openaddresses.io/.
+
 * OpenStreetMap. ‘OpenStreetMap Foundation.’ 2021(b). Accessed March 31, 2021. https://wiki.osmfoundation.org/wiki/Main_Page.
+
 * openstreetmap.org. Accessed February 5, 2021: https://www.openstreetmap.org/.
+
 * OpenStreetMap Wiki. ‘History of OpenStreetMap.’ OpenStreetMap Wiki. 2021(a). Accessed February 6, 2021: https://wiki.openstreetmap.org/wiki/History_of_OpenStreetMap.
-* —‘Land Use.’ OpenStreetMap Wiki. 2021(b). Accessed February 22, 2021: https://wiki.openstreetmap.org/wiki/Land_use.
-* —‘Key:Highway - OpenStreetMap Wiki.’ 2021(c). Accessed February 24, 2021: https://wiki.openstreetmap.org/wiki/Key:highway.
-* —‘Open Database License - OpenStreetMap Wiki.’ 2021(d). Accessed April 5, 2021. https://wiki.openstreetmap.org/wiki/Open_Database_License.
+—‘Land Use.’ OpenStreetMap Wiki. 2021(b). Accessed February 22, 2021: https://wiki.openstreetmap.org/wiki/Land_use.
+—‘Key:Highway - OpenStreetMap Wiki.’ 2021(c). Accessed February 24, 2021: https://wiki.openstreetmap.org/wiki/Key:highway.
+—‘Open Database License - OpenStreetMap Wiki.’ 2021(d). Accessed April 5, 2021. https://wiki.openstreetmap.org/wiki/Open_Database_License.
+
 * Ordnance Survey. ‘OS MasterMap.’ Accessed between 2015 and 2020. OS MasterMap Topography Layer. Web. 
-* —‘Where Are London’s High Streets?’ 2019(a). Accessed March 22, 2021. https://www.ordnancesurvey.co.uk/image-library/data-london-high-streets.jpg.
-* —OS Open Map: Local: Product Guide. May 2019(b). Accessed February 22, 2021: https://www.ordnancesurvey.co.uk/documents/product-support/user-guide/os-open-map-local-product-guide.pdf.
-* —OS OpenMap: Local. Digital download. Version date: October, 2020. https://osdatahub.os.uk/downloads/open/OpenMapLocal.
-* —‘About Us.’ 2021(a). Accessed April 2, 2021. https://www.ordnancesurvey.co.uk/about.
-* —‘OS MasterMap Topography Layer | Great Britain’s Landscape | Tools & Support.’ 2021(b). Accessed April 2, 2021. https://www.ordnancesurvey.
-* co.uk/business-government/tools-support/mastermap-topography-support.
-* —‘Public Sector Geospatial Agreement.’ ordnancesurvey.co.uk. Accessed March 19, 2021(c). https://www.ordnancesurvey.co.uk/business-government/public-sector-geospatial-agreement.
-* —‘OS Data Hub | Free Maps & API Data for Developers.’ 2021(d) Accessed April 6, 2021. https://osdatahub.os.uk/.
-* —Code-Point Open. Digital download product. Accessed March 19, 2021(e). https://www.ordnancesurvey.co.uk/business-government/products/code-point-open.
-* —‘AddressBase Premium | Addresses and Provisional Addresses in Great Britain | Tools & Support.’ 2021(f). Accessed March 1, 2021. https://www.ordnancesurvey.co.uk/business-government/products/addressbase-premium
-* —‘Open Identifiers Policy.’ ordnancesurvey.co.uk. 2021(g). Accessed February 22, 2021: https://www.ordnancesurvey.co.uk/business-government/tools-support/open-mastermap-programme/open-id-policy.
+—‘Where Are London’s High Streets?’ 2019(a). Accessed March 22, 2021. https://www.ordnancesurvey.co.uk/image-library/data-london-high-streets.jpg.
+—OS Open Map: Local: Product Guide. May 2019(b). Accessed February 22, 2021: https://www.ordnancesurvey.co.uk/documents/product-support/user-guide/os-open-map-local-product-guide.pdf.
+—OS OpenMap: Local. Digital download. Version date: October, 2020. https://osdatahub.os.uk/downloads/open/OpenMapLocal.
+—‘About Us.’ 2021(a). Accessed April 2, 2021. https://www.ordnancesurvey.co.uk/about.
+—‘OS MasterMap Topography Layer | Great Britain’s Landscape | Tools & Support.’ 2021(b). Accessed April 2, 2021. https://www.ordnancesurvey.
+co.uk/business-government/tools-support/mastermap-topography-support.
+—‘Public Sector Geospatial Agreement.’ ordnancesurvey.co.uk. Accessed March 19, 2021(c). https://www.ordnancesurvey.co.uk/business-government/public-sector-geospatial-agreement.
+—‘OS Data Hub | Free Maps & API Data for Developers.’ 2021(d) Accessed April 6, 2021. https://osdatahub.os.uk/.
+—Code-Point Open. Digital download product. Accessed March 19, 2021(e). https://www.ordnancesurvey.co.uk/business-government/products/code-point-open.
+—‘AddressBase Premium | Addresses and Provisional Addresses in Great Britain | Tools & Support.’ 2021(f). Accessed March 1, 2021. https://www.ordnancesurvey.co.uk/business-government/products/addressbase-premium
+—‘Open Identifiers Policy.’ ordnancesurvey.co.uk. 2021(g). Accessed February 22, 2021: https://www.ordnancesurvey.co.uk/business-government/tools-support/open-mastermap-programme/open-id-policy.
+
 * Orford, Scott, and J. Ratcliffe. ‘Modelling UK Residential Dwelling Types Using OS Mastermap Data: A Comparison to the 2001 Census.’ Computers, Environment and Urban Systems 30, no. 2 (2007): 206–227. Print.
+
 * Orford, Scott, Danny Dorling, Richard Mitchell, Mary Shaw, and George Davey Smith. ‘Life and Death of the People of London: A Historical GIS of Charles Booth’s Inquiry.’ Health & Place 8, no. 1, special issue Researching Applications of GIS in Health (March 1, 2002): 25–35. 
+
 * Pacheco-Torgal, F. ‘Eco-Efficient Construction and Building Materials Research under the EU Framework Programme Horizon 2020.’ Construction and Building Materials 51 (January 31, 2014): 151–162. https://doi.org/10.1016/j.conbuildmat.2013.10.058.
 * Page, Scott E. Diversity and Complexity. Princeton: Princeton University Press, 2010. Print.
+
 * Palaiologou, Falli, and Laura Vaughan. ‘The Manhattan Row House as an Exemplar of Urban Adaptability: 1874–2011.’ New Urban Configurations EAAE/ISUF International Conference, 2014.
+
 * Palmer, Justin. ‘Portland Oregon: The Age of a City.’ labratrevenge. Accessed February 7, 2021: https://labratrevenge.com/pdx/#12/45.4800/-122.6706. 
+
 * Palminos, Nicolas and Duncan Smith. Quantifying and Mapping Streetspace: A Geocomputational Method for the Citywide Analysis of Pedestrian and Vehicular Streetspace (CASA Working Paper 212). September 19, 2019. https://www.ucl.ac.uk/bartlett/casa/publications/2019/sep/casa-working-paper-212.
+
 * Parish, Yoav I. H., and Pascal Müller. ‘Procedural Modeling of Cities.’ Proceedings of the 28th Annual Conference on Computer Graphics and Interactive Techniques, 2001: 301–308. New York, NY: Association for Computing Machinery, 2001. https://doi.org/10.1145/383259.383292.
-* Perez, Joan, Giovanni Fusco, Alessandro Araldi, and Takashi Fuse. Building Typologies for Urban Fabric Classification: Osaka and Marseille Case Studies. Paper presented at International Conference on Spatial Analysis and Modeling, University of Tokyo. September, 2018. Accessed March 9, 2021: https://www.researchgate.net/publication/327792307_Building_
-* Typologies_for_Urban_Fabric_Classification_Osaka_and_Marseille_Case_Studies.
-* ‘Periodic Table.’ Royal Society of Chemistry. Accessed April 11, 2021: https://www.rsc.org/periodic-table.
+
+* Perez, Joan, Giovanni Fusco, Alessandro Araldi, and Takashi Fuse. Building Typologies for Urban Fabric Classification: Osaka and Marseille Case Studies. Paper presented at International Conference on Spatial Analysis and Modeling, University of Tokyo. September, 2018. Accessed March 9, 2021: https://www.researchgate.net/publication/327792307_Building_Typologies_for_Urban_Fabric_Classification_Osaka_and_Marseille_Case_Studies.
+
 * Pinho, Paulo, and Vítor Oliveira. ‘Different Approaches in the Study of Urban Form.’ Journal of Urbanism: International Research on Placemaking and Urban Sustainability 2, no. 2 (July 1, 2009): 103–125. https://doi.org/10.1080/17549170903083676.
+
 * Plater, Alfred George. A View of Grosvenor Buildings, Manisty Street, Seen From East on Robin Hood Lane. 1928. Reproduced courtesy of Historic England. Permission no: 7476.
+
 * Porta, Sergio, and Ombretta Romice. Plot-Based Urbanism: Towards Time-Consciousness in Place-Making: Working Papers of the Urban Design Studies Unit at University of Strathclyde, Glasgow. Glasgow: University of Strathclyde, September 2010. http://www.udsu-strath.com/5-publications/5-3-udsu-wp/working-papers-2011-plot-based-urbanism/.
-* —‘Plot-Based Urbanism: A Roadmap to Masterplanning for Change.’ Here and Now (July 27, 2015). Web. Accessed February 17, 2021: https://www.
-* academyofurbanism.org.uk/journal-plot-based-urbanism-a-roadmap-to-masterplanning-for-change/.
+—‘Plot-Based Urbanism: A Roadmap to Masterplanning for Change.’ Here and Now (July 27, 2015). Web. Accessed February 17, 2021: https://www.
+academyofurbanism.org.uk/journal-plot-based-urbanism-a-roadmap-to-masterplanning-for-change/.
+
 * Postadjiana, T., et al. ‘Investigating the potential of deep neural networks for large-scale classification of very high-resolution satellite images.’ ISPRS annals of the photogrammetry. Remote Sensing and Spatial Information Sciences IV-1/W1 (2017): 183–190. Available from: https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/IV-1-W1/183/2017/.
+
 * Power, Anne, and Bruce Katz. Lessons from a Crowded Continent: International Handbook of City Recovery. Bristol: Policy Press, 2016.
+
 * Power, Anne, and Katharine Mumford. The Slow Death of Great Cities? Urban Abandonment or Urban Renaissance. York: Joseph Rowntree Foundation, 1999. 
+
 * Power, Anne. ‘Does Demolition or Refurbishment of Old and Inefficient Homes Help to Increase Our Environmental, Social and Economic Viability?’ Energy Policy 36, no. 12 (December 2008): 4487–4501. https://doi.org/10.1016/j.enpol.2008.09.022.
-* —‘Housing and Sustainability: Demolition or Refurbishment?’ Proceedings of the Institution of Civil Engineers: Urban Design and Planning 163, no. 4 (December 2010): 205–216. https://www.icevirtuallibrary.com/doi/10.1680/
-* udap.2010.163.4.205
+ —‘Housing and Sustainability: Demolition or Refurbishment?’ Proceedings of the Institution of Civil Engineers: Urban Design and Planning 163, no. 4 (December 2010): 205–216. https://www.icevirtuallibrary.com/doi/10.1680/udap.2010.163.4.205
+
 * Prime Minister’s Office. ‘“Build Build Build”: Prime Minister Announces New Deal for Britain.’ GOV.UK. June 30, 2020. https://www.gov.uk/government/
-* news/build-build-build-prime-minister-announces-new-deal-for-britain.
+news/build-build-build-prime-minister-announces-new-deal-for-britain.
+
 * Private Eye. ‘Selling England (and Wales) by the Pound.’ 2015. Accessed February 25, 2021: https://www.private-eye.co.uk/registry.
+
 * ‘Providence Place.’ 1908. LCC Photography Library. SC_PHL_02_0848_82_984. 
+
 * Ravetz, Joe. ‘State of the Stock: What Do We Know about Existing Buildings and Their Future Prospects?’ Energy Policy 36, no. 12 (December 1, 2008): 4462–4470. https://doi.org/10.1016/j.enpol.2008.09.026.
+
 * Reimerink, L. ‘How the Netherlands Turns Transparency with Property Values into Trust with Taxpayers.’ Citiscope. 2016. Accessed November 14, 2017: http://citiscope.org/story/2016/how-netherlands-turns-transparency-property-values-trust-taxpayers.
+
 * Reyna, Janet L., and Mikhail V. Chester. ‘The Growth of Urban Building Stock: Unintended Lock-in and Embedded Environmental Effects.’ Journal of Industrial Ecology 19, no. 4 (August 1, 2015): 524–537. https://doi.org/10.1111/jiec.12211. 
+
 * Roser, Max, Hannah Ritchie, and Esteban Ortiz-Ospina. ‘World Population Growth.’ Our World in Data, May 9, 2013. https://ourworldindata.org/world-population-growth.
+
 * Rosser, Julian. F., Doreen S. Boyd, Gavin Long, Sameh Zakhary, Yong Mao, and Darren Robinson. ‘Predicting Residential Building Age from Map Data.’ Computers, Environment and Urban Systems 73 (January 1, 2019): 56–67. https://doi.org/10.1016/j.compenvurbsys.2018.08.004.
+
 * Roumpani, Flora. The Role of Procedural Cities in the Future of Planning: An Integrated Method. Doctoral dissertation. University College London. 2019.
 * Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. ‘The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock.’ The Historic Environment: Policy & Practice 9, nos. 3–4 (October 16, 2018): 328–345. https://doi.org/10.1080/17567505.2018.1517142.
+
 * Roumpani, Flora, and Polly Hudson. ‘The London Evolution Animation.’ YouTube.com. 2013. https://www.youtube.com/watch?v=NB5Oz9b84jM.
-* —‘The Evolution of London: The City’s Near-2,000 Year History Mapped.’ The Guardian. May 15, 2014. https://www.theguardian.com/cities/2014/may/15/
-* the-evolution-of-london-the-citys-near-2000-year-history-mapped .
+—‘The Evolution of London: The City’s Near-2,000 Year History Mapped.’ The Guardian. May 15, 2014. https://www.theguardian.com/cities/2014/may/15/
+the-evolution-of-london-the-citys-near-2000-year-history-mapped.
+
 * Royal Institution of Chartered Surveyors. ‘The Big Data 20.’ Accessed March 31, 2021. https://www.rics.org/uk/news-insight/future-of-surveying/data-technology/the-big-data-20/.
+
+* Royal Society of Chemistry. ‘Periodic Table.’  Accessed April 11, 2021: https://www.rsc.org/periodic-table.
+
 * Rybcznski, Witold. ‘Short Life.’ WitoldRybczynski.com. July 22, 2015. http://www.witoldrybczynski.com/architecture/short-life/.
+
 * Saint, Andrew, and Peter Guillery. ‘Recording the Fabric of Great Cities: Report of an International Meeting Organized by the Survey of London and Sponsored by English Heritage.’ London Journal 36, no. 3 (2011): 269–274. https://doi.org/10.1179/174963211X13127325480398.
+
 * Sartori, Igor, Nina Holck Sandberg, and Helge Brattebø. ‘Dynamic Building Stock Modelling: General Algorithm and Exemplification for Norway.’ Energy and Buildings 132 (November 15, 2016): 13–25. https://doi.org/10.1016/j.enbuild.2016.05.098.
+
 * Scheer, Brenda Case. The Evolution of Urban Form. Chicago: American Planning Association, 2010. 
+
 * Schlosser, Aletta Dóra, Gergely Szabó, László Bertalan, Zsolt Varga, Péter Enyedi, and Szilárd Szabó. ‘Building Extraction Using Orthophotos and Dense Point Cloud Derived from Visual Band Aerial Imagery Based on Machine Learning and Segmentation.’ Remote Sensing 12, no. 15 (January 2020): 2397. https://doi.org/10.3390/rs12152397.
-* Seamon, David. ‘Revealing Environmental and Place Wholes: Lessons from Christopher Alexander’s Theory of Wholeness & Bill Hillier’s Space Syntax.’ Environmental Philosophy 1, no. 1 (2004): 13–33. https://www.
-* pdcnet.org/envirophil/content/envirophil_2004_0001_0001_0013_0033
+
+* Seamon, David. ‘Revealing Environmental and Place Wholes: Lessons from Christopher Alexander’s Theory of Wholeness & Bill Hillier’s Space Syntax.’ Environmental Philosophy 1, no. 1 (2004): 13–33. https://www.pdcnet.org/envirophil/content/envirophil_2004_0001_0001_0013_0033
+
 * Sharma, Aashish, Abhishek Saxena, Muneesh Sethi, Venu Shree, and Varun. ‘Life Cycle Assessment of Buildings: A Review.’ Renewable and Sustainable Energy Reviews 15, no. 1 (January 1, 2011): 871–875. https://doi.org/10.1016/j.rser.2010.09.008. 
+
 * Shepard, Wade. ‘Why Hundreds of Completely New Cities Are Being Built Around the World.’ Forbes. December 12, 2017. https://www.forbes.com/
-* sites/wadeshepard/2017/12/12/why-hundreds-of-completely-new-cities-are-being-built-around-the-world/.
+sites/wadeshepard/2017/12/12/why-hundreds-of-completely-new-cities-are-being-built-around-the-world/.
+
 * Shrubsole, Guy, and Anna Powell-Smith. ‘Who Owns England?’ (Map.) Who Owns England? Accessed February 25, 2021: http://map.whoownsengland.org.
+
 * Smith, Duncan, and Andrew Crooks. From Buildings to Cities: Techniques for the Multi-Scale Analysis of Urban Form and Function (CASA Working Papers 155). July, 2010. https://discovery.ucl.ac.uk/id/eprint/20360/. 
+
 * Snider, Bruce. ‘Hall of Fame: Christopher Alexander.’ Architect. June 1, 2001. https://www.architectmagazine.com/awards/residential-architect-design-awards/hall-of-fame-christopher-alexander_o.
+
 * Stanilov, Kiril, and Michael Batty. ‘Exploring the Historical Determinants of Urban Growth Patterns through Cellular Automata.’ Transactions in GIS 15, no. 3 (July 1, 2011): 253–271. https://doi.org/10.1111/j.1467-9671.2011.01254.x.
+
 * Stanilov, Kiril. ‘Postwar Trends, Land-Cover Changes, and Patterns of Suburban Development: The Case of Greater Seattle.’ Environment and Planning B: Urban Analytics and City Science 29, no. 2 (2002): 173–195. https://journals.sagepub.com/doi/abs/10.1068/b1282.
-* —‘Planning the Growth of a Metropolis: Factors Influencing Development Patterns in West London, 1875–2005.’ Journal of Planning History 12, no. 1 (2012): 28–48. https://doi.org/10.1177/1538513212454813.
+—‘Planning the Growth of a Metropolis: Factors Influencing Development Patterns in West London, 1875–2005.’ Journal of Planning History 12, no. 1 (2012): 28–48. https://doi.org/10.1177/1538513212454813.
+
 * Steadman, Philip. Building Types and Built Forms. Kibworth Beauchamp: Matador, 2014 (a).
-* —‘Density and Built Form: Integrating “Spacemate” with the Work of Martin and March.’ Environment and Planning B: Planning and Design 41, no. 2 (2014 (b)): 341–358. https://journals.sagepub.com/doi/abs/10.1068/b39141
-* —‘Research in Architecture and Urban Studies at Cambridge in the 1960s and 1970s: What Really Happened.’ The Journal of Architecture 21, no. 2 (February 17, 2016): 291–306. https://doi.org/10.1080/13602365.2016.1165911.
+ —‘Density and Built Form: Integrating “Spacemate” with the Work of Martin and March.’ Environment and Planning B: Planning and Design 41, no. 2 (2014 (b)): 341–358. https://journals.sagepub.com/doi/abs/10.1068/b39141
+—‘Research in Architecture and Urban Studies at Cambridge in the 1960s and 1970s: What Really Happened.’ The Journal of Architecture 21, no. 2 (February 17, 2016): 291–306. https://doi.org/10.1080/13602365.2016.1165911.
+
 * Steadman, Philip, and Linda Mitchell. ‘Architectural Morphospace: Mapping Worlds of Built Forms.’ Environment and Planning B: Planning and Design 37 (2010): 197–220. https://journals.sagepub.com/doi/10.1068/b35102t
+
 * Steadman, Philip, Frank E. Brown, and Peter A. Rickaby. ‘Studies in the Morphology of the English Building Stock.’ Environment and Planning B: Planning and Design 18, no. 1 (1991): 85–98. https://doi.org/10.1068/b180085.
+
 * Steadman, Philip, Harry R. Bruhns, Senino Holtier, Bratislav Gakovic, Peter A. Rickaby, and Frank E. Brown. ‘A Classification of Built Forms.’ Environment and Planning B: Planning and Design 27, no. 1 (February 1, 2000): 73–91. https://doi.org/10.1068/bst7.
+
 * Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Domonic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings & Cities 1, no. 1 (May 20, 2020): n. pag. https://journal-buildingscities.
-* org/articles/10.5334/bc.52/print/.
+org/articles/10.5334/bc.52/print/.
+
 * Stiny, George, and James Gips. ‘Shape Grammars and the Generative Specification of Painting and Sculpture.’ IFIP Congress, 1971. https://architecture.mit.edu/publication/shape-grammars-and-generative-specification-painting-and-sculpture
+
 * Stirling, Andy. ‘A General Framework for Analysing Diversity in Science, Technology and Society.’ Journal of The Royal Society Interface 4, no. 15 (August 22, 2007): 707–719. https://doi.org/10.1098/rsif.2007.0213.
+
 * Straub, Ad. ‘Estimating the Service Lives of Building Products in Use.’ Journal of Civil Engineering and Architecture 9 (2015): 331–340. http://www.davidpublisher.org/index.php/Home/Article/index?id=3918.html.
+
 * Summerson, John. Georgian London. 1945. London: Paul Mellon Centre for Studies in British Art, 2003. Accessed February 23, 2021: https://yalebooks.yale.edu/book/9780300089882/georgian-london.
+
 * Survey of London: Histories of Whitechapel. London: Survey of London, 2021. Accessed March 31, 2021 https://surveyoflondon.org/.
-* Survey of London. Accessed at UCL.ac.uk, January 31, 2018: https://www.ucl.
-* ac.uk/bartlett/architecture/research/survey-london/survey-london-volumes.
+
+* Survey of London. Accessed at UCL.ac.uk, January 31, 2018: https://www.ucl. ac.uk/bartlett/architecture/research/survey-london/survey-london-volumes.
+
 * Survey of London. ‘Between Poplar High Street and East India Dock Road: Bazely, Wells, Woolmore, Cotton and Ashton Streets.’ 1994. Survey of London 43–44: 188–189. Accessed March 25, 2021: https://www.british-history.ac.uk/survey-london/vols43-4/pp188-199.
+
 * Survey of London. ‘Archive for the Survey of London. Colouring London.’ April 6, 2020. Accessed March 31, 2021. https://blogs.ucl.ac.uk/survey-of-london/category/survey-of-london/.
+
 * Tanikawa, Hiroki, and Seiji Hashimoto. ‘Urban Stock over Time: Spatial Material Stock Analysis Using 4d-GIS.’ Building Research & Information 37, nos. 5–6 (November 1, 2009): 483–502. https://doi.org/10.1080/09613210903169394.
+
 * Thomsen, André, and Kees van der Flier. ‘Demolition in Europe: A Research Proposal.’ ENHR 2009 Prague Conference. Accessed: https://www.
-* researchgate.net/publication/228655012_Demolition_in_Europe_a_research_proposal. N.pag.
-* —‘Understanding Obsolescence: A Conceptual Model for Buildings.’ Building Research & Information 39, no. 4 (August 1, 2011(b)): 352–362. https://doi.org/10.1080/09613218.2011.576328.
+researchgate.net/publication/228655012_Demolition_in_Europe_a_research_proposal. N.pag.
+ —‘Understanding Obsolescence: A Conceptual Model for Buildings.’ Building Research & Information 39, no. 4 (August 1, 2011(b)): 352–362. https://doi.org/10.1080/09613218.2011.576328.
+
 * Thomsen, André, Frank Schultmann, and Niklaus Kohler. ‘Deconstruction, Demolition and Destruction.’ Building Research & Information 39, no. 4 (August 1, 2011(a)): 327–332. https://doi.org/10.1080/09613218.2011.585785.
+
 * Thurley, Simon. The Five Catastrophes That Made London. Lecture, Gresham College. 2016. Accessed March 24, 2021: https://www.gresham.ac.uk/
-* lectures-and-events/the-five-catastrophes-that-made-london.
+lectures-and-events/the-five-catastrophes-that-made-london.
+
 * Tisdall, Simon. ‘Fukushima Ghost Towns Struggle to Recover Amid High Radiation Levels.’ The Guardian. January 1, 2014. http://www.the
-* guardian.com/environment/2014/jan/01/fukushima-ghost-towns-high-radiation-levels-tsunami.
+guardian.com/environment/2014/jan/01/fukushima-ghost-towns-high-radiation-levels-tsunami.
+
 * Tooke, Thoreau Rory, Nicholas C. Coops, and Jessica Webster. ‘Predicting Building Ages from LiDAR Data with Random Forests for Building Energy Modeling.’ Energy & Buildings 68, part A (January, 2014): 603–610. https://doi.org/10.1016/j.enbuild.2013.10.004.
+
 * Törma, I., Sam Griffiths, and Laura Vaughan. ‘High Street Changeability: The Relationship between Morphology and Demolition, Modification and Use Change in Two South London Suburbs.’ Urban Morphology 21, no. 1 (2017): 5–28. https://discovery.ucl.ac.uk/id/eprint/1501260/7/Vaughan_201721_5.pdf.
+
 * Twentieth Century Society ‘Robin Hood Gardens – The Twentieth Century Society.’ 3 September 2008. Accessed March 25, 2021. https://c20society.org.uk/casework/robin-hood-gardens.
+
 * UK Green Building Council. ‘Climate Change: UKGBC’s Vision For a Sustainable Built Environment Is One That Mitigates and Adapts to Climate Change.’ UKBGC.org. Accessed February 4, 2021: https://www.ukgbc.org/climate-change/.
+
 * UNESCO. Recommendation on the Historic Urban Landscape. November 10, 2011. Accessed February 5, 2021: https://whc.unesco.org/uploads/
-* activities/documents/activity-638-98.pdf.
-* —‘Broadening the Application of the Sustainability Science Approach.’ UNESCO.org. November 15, 2016. https://en.unesco.org/sustainability-science. Accessed February 8, 2021.
-* —‘UNESCO World Heritage List.’ UNESCO.org. Accessed February 8, 2021: https://whc.unesco.org/en/list/.
+activities/documents/activity-638-98.pdf.
+—‘Broadening the Application of the Sustainability Science Approach.’ UNESCO.org. November 15, 2016. https://en.unesco.org/sustainability-science. Accessed February 8, 2021.
+—‘UNESCO World Heritage List.’ UNESCO.org. Accessed February 8, 2021: https://whc.unesco.org/en/list/.
+
 * United Nations Department of Economic and Social Affairs, Division for Sustainable Development Goals. ‘The 17 Goals.’ SDGS.UN.org. 2021. Accessed February 3, 2021: https://sdgs.un.org/goals.
-* United Nations Department of Economic and Social Affairs. ‘68% of the World Population Projected to Live in Urban Areas by 2050, says UN.’ UN.org. May 16, 2018. https://www.un.org/development/desa/en/news/population/
-* 2018-revision-of-world-urbanization-prospects.html. 
+
+* United Nations Department of Economic and Social Affairs. ‘68% of the World Population Projected to Live in Urban Areas by 2050, says UN.’ UN.org. May 16, 2018. https://www.un.org/development/desa/en/news/population/2018-revision-of-world-urbanization-prospects.html. 
+
 * United Nations Framework Convention on Climate Change.  ‘About the Secretariat.’ 2021. UNFCCC.int. Accessed February 4, 2021: https://unfccc.int/about-us/about-the-secretariat.
+
 * United Nations. The New Urban Agenda. 2016. Accessed 4 March, 2021: http://habitat3.org/the-new-urban-agenda/.
+
 * Universities UK. “What We Do.” Accessed April 10, 2021. https://www.universitiesuk.ac.uk/about/Pages/what-we-do.aspx.
+
 * University College London. ‘Survey of London moves to the Bartlett.’ UCL.ac.uk. October 29, 2013. https://www.ucl.ac.uk/bartlett/news/2013/oct/
-* survey-london-moves-bartlett.  
-* —‘Lifespan and Decisions: Factsheet [Social-Housing].’ 2015?. Accessed April 4, 2021. https://www.ucl.ac.uk/engineering-exchange/sites/engineering-exchange/files/fact-sheet-lifespan-and-decisions-social-housing.pdf.
-* —‘Greater London Authority Commissions UCL to Develop London Buildings Stock Model.’ UCL.ac.uk. 2019(a). Accessed July 31, 2019: https://www.ucl.ac.uk/bartlett/energy/news/2018/may/greater-london-authority-commissions-ucl-develop-london-buildings-stock-model.
-* —‘The Bartlett on Twitter.’ Twitter. 2019(b). Accessed April 6, 2021. https://twitter.com/BartlettUCL/status/1115928964172853249.
-* —‘New Urban Agenda: New Urban Analytics.’ Bartlett Centre for Advanced Spatial Analysis. March 18, 2020.
-* ‘Villa Street.’ c. 1907. Accessed April 12, 2021: https://www.pinterest.co.uk/pin/303781937349648132/.   
-* ‘Villa Street: by Wooler Street and Hope Street.’ 1908. LLC Photography Library. SC_PHL_01_377_70_13056. Accessed April 12, 2021.
+survey-london-moves-bartlett.  
+—‘Lifespan and Decisions: Factsheet [Social-Housing].’ 2015?. Accessed April 4, 2021. https://www.ucl.ac.uk/engineering-exchange/sites/engineering-exchange/files/fact-sheet-lifespan-and-decisions-social-housing.pdf.
+—‘Greater London Authority Commissions UCL to Develop London Buildings Stock Model.’ UCL.ac.uk. 2019(a). Accessed July 31, 2019: https://www.ucl.ac.uk/bartlett/energy/news/2018/may/greater-london-authority-commissions-ucl-develop-london-buildings-stock-model.
+—‘The Bartlett on Twitter.’ Twitter. 2019(b). Accessed April 6, 2021. https://twitter.com/BartlettUCL/status/1115928964172853249.
+—‘New Urban Agenda: New Urban Analytics.’ Bartlett Centre for Advanced Spatial Analysis. March 18, 2020.
+
+*‘Villa Street.’ c. 1907. Accessed April 12, 2021: https://www.pinterest.co.uk/pin/303781937349648132/.   
+
+*‘Villa Street: by Wooler Street and Hope Street.’ 1908. LLC Photography Library. SC_PHL_01_377_70_13056. Accessed April 12, 2021.
+
 * VU.CITY. The Smart City Platform. ‘VU.CITY.’ 2021. Accessed April 5, 2021. https://vu.city.
+
 * Wainwright, Oliver. ‘The Case for ... Never Demolishing Another Building.’ The Guardian. January 13, 2020. http://www.theguardian.com/cities/2020/
-* jan/13/the-case-for-never-demolishing-another-building.
+jan/13/the-case-for-never-demolishing-another-building.
+
 * Wallis, John. Plan of the Cities of London and Westminster. 1804.
-* Walters, Angela. ‘Case Study: Gemini Principles: Colouring London.’ Centre for Digital Built Britain. January 16, 2021. https://www.cdbb.cam.ac.uk/news/
-* case-study-gemini-principles-colouring-london.
+
+* Walters, Angela. ‘Case Study: Gemini Principles: Colouring London.’ Centre for Digital Built Britain. January 16, 2021. https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london.
+
 * Ward, Laurence. The London County Council Bomb Damage Maps, 1939–1945. London: Thames & Hudson, 2015. 
+
 * Weaver, Warren. ‘Science and Complexity.’ American Scientist 36, no. 4 (1948): 536–544. https://www.jstor.org/stable/27826254.
+
 * Weisz, Helga, and Julia K. Steinberger. ‘Reducing Energy and Material Flows in Cities.’ Current Opinion in Environmental Sustainability 2, no. 3 (August 1, 2010): 185–192. https://doi.org/10.1016/j.cosust.2010.05.010.
+
 * Westminster Council. Email correspondence between author and Pete Hollis (Senior Planning Officer Research and Analysis) regarding methods of recording demolitions. February, 2015.
-* —Listed Buildings. Web. 2021. Accessed March 1, 2021: https://lbhf.maps.arcgis.com/apps/LocalPerspective/index.html?appid=d7ce08a3c0a8413e867e4d30b01e6d06.
-* White, Tim and Mel Nowicki. ‘From Concrete to Glass: The Post-War Trajectory of London’s High-Rise Housing | The Academy of Urbanism Jan 2017.’ Accessed February 25, 2021: https://www.academyofurbanism.org.uk/
-* from-concrete-to-glass-the-post-war-trajectory-of-londons-high-rise-housing/.
-* Whitehand, Jeremy W. R. ‘Development Cycles and Urban Landscapes.’ Geography 79, no. 1 (1994): 3–17. https://doi.org/10.2307/40572382.
-* —‘British Urban Morphology: The Conzenian Tradition.’ Urban Morphology 5, no. 2 (2001): 103–109. http://www.urbanform.org/online_unlimited/
-* um200102_103-109.pdf.
-* —‘Conzenian Urban Morphology and Urban Landscapes.’ Proceedings, 6th International Space Syntax Programme, Istanbul, 2007, ii: 1–9. www.space
-* syntaxistanbul.itu.edu.tr/papers/invitedpapers/Jeremy_whitehand.pdf 
+—Listed Buildings. Web. 2021. Accessed March 1, 2021: https://lbhf.maps.arcgis.com/apps/LocalPerspective/index.html?appid=d7ce08a3c0a8413e867e4d30b01e6d06.
+
+* White, Tim and Mel Nowicki. ‘From Concrete to Glass: The Post-War Trajectory of London’s High-Rise Housing | The Academy of Urbanism Jan 2017.’ Accessed February 25, 2021: https://www.academyofurbanism.org.uk/from-concrete-to-glass-the-post-war-trajectory-of-londons-high-rise-housing/.
+
+* Whitehand, Jeremy W. R. ‘Development Cycles and Urban Landscapes.’ Geography 79, no. 1 (1994): 3–17. https://doi.org/10.2307/40572382. —‘British Urban Morphology: The Conzenian Tradition.’ Urban Morphology 5, no. 2 (2001): 103–109. http://www.urbanform.org/online_unlimited/
+um200102_103-109.pdf.
+—‘Conzenian Urban Morphology and Urban Landscapes.’ Proceedings, 6th International Space Syntax Programme, Istanbul, 2007, ii: 1–9. www.space
+syntaxistanbul.itu.edu.tr/papers/invitedpapers/Jeremy_whitehand.pdf 
+
 * Wikimedia Foundation. ‘Wikimedia Foundation.’ 2021. Accessed March 31, 2021. https://wikimediafoundation.org/.
+
 * Wikipedia. ‘Creative Commons License.’ Wikipedia. February 19, 2021(a). https://en.wikipedia.org/w/index.php?title=Creative_Commons_license&oldid=1007718983.
+
 * —‘Wikipedia: Gender Bias and Editing on Wikipedia.’ Wikipedia. February 4, 2021. https://en.wikipedia.org/w/index.php?title=Wikipedia:Gender_bias_
-* and_editing_on_Wikipedia&oldid=1004883082.
+and_editing_on_Wikipedia&oldid=1004883082.
+
 * Williams, Zoe. ‘Adult Colouring-in Books: The Latest Weapon against Stress and Anxiety.’ Guardian. June 26, 2015. http://www.theguardian.com/books/2015/jun/26/adult-colouring-in-books-anxiety-stress-mindfulness.
+
 * Willsher, Kim. ‘Chernobyl 30 Years on: Former Residents Remember Life in the Ghost City of Pripyat.’ The Guardian. March 7, 2016. http://www.theguardian.com/cities/2016/mar/07/chernobyl-30-years-residents-life-ghost-city-pripyat.
+
 * Wilson, Wendy, and Cassie Barton. ‘Tackling the Under-Supply of Housing in England . Briefing Paper.’ Briefing Document. House of Commons Library, 09 2018. https://researchbriefings.files.parliament.uk/documents/CBP-7671/CBP-7671.pdf.
+
 * World Bank. ‘Data Catalog.’ 2021. Accessed April 4, 2021. https://datacatalog.worldbank.org/dataset/world-external-geospatial-platforms-population/resource/ff4d2c56-993b-4590-a340-810f80275158.
-* World Commission on Environment and Development. Report of the World Commission on Environment and Development: Our Common Future. 1987. Accessed October 20, 2019: https://sustainabledevelopment.
-* un.org/content/documents/5987our-common-future.pdf.
+
+* World Commission on Environment and Development. Report of the World Commission on Environment and Development: Our Common Future. 1987. Accessed October 20, 2019: https://sustainabledevelopment.un.org/content/documents/5987our-common-future.pdf.
+
 * Xie, Shuyi. ‘Learning from Italian Typology and Morphology-Led Planning Techniques: A Planning Framework for Yingping, Xiamen.’ Sustainability 11, no. 7 (January 2019): 1842. https://doi.org/10.3390/su11071842.
+
 * Xu, Kexi, Geoffrey Qiping Shen, Guiwen Liu, and Igor Martek. ‘Demolition of Existing Buildings in Urban Renewal Projects: A Decision Support System in the China Context.’ Sustainability 11, no. 2 (2019): 1–22. https://ideas.repec.org/a/gam/jsusta/v11y2019i2p491-d198782.html
+
 * Yang, Wei, and Niklaus Kohler. ‘Simulation of the Evolution of the Chinese Building and Infrastructure Stock.’ Building Research & Information 36, no. 1 (January 1, 2008): 1–19. https://doi.org/10.1080/09613210701702883.
+
 * Yelling, J. A. Slums and Slum Clearance in Victorian London. Routledge, First published 1986. 2007 edition. 
+
 * Zooniverse. 2021. Accessed February 6, 2021: https://www.zooniverse.org/.
