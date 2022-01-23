@@ -703,9 +703,9 @@ survey-london-moves-bartlett.
 —‘The Bartlett on Twitter.’ Twitter. 2019(b). Accessed April 6, 2021. https://twitter.com/BartlettUCL/status/1115928964172853249.
 —‘New Urban Agenda: New Urban Analytics.’ Bartlett Centre for Advanced Spatial Analysis. March 18, 2020.
 
-*‘Villa Street.’ c. 1907. Accessed April 12, 2021: https://www.pinterest.co.uk/pin/303781937349648132/.   
+* ‘Villa Street.’ c. 1907. Accessed April 12, 2021: https://www.pinterest.co.uk/pin/303781937349648132/.   
 
-*‘Villa Street: by Wooler Street and Hope Street.’ 1908. LLC Photography Library. SC_PHL_01_377_70_13056. Accessed April 12, 2021.
+* ‘Villa Street: by Wooler Street and Hope Street.’ 1908. LLC Photography Library. SC_PHL_01_377_70_13056. Accessed April 12, 2021.
 
 * VU.CITY. The Smart City Platform. ‘VU.CITY.’ 2021. Accessed April 5, 2021. https://vu.city.
 
