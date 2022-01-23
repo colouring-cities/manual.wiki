@@ -190,19 +190,16 @@ information/dudleystamp.htm.
 * Energy Saving Trust. ‘Home.’ 2021. Accessed April 4, 2021. https://energysavingtrust.org.uk/.
 
 * Environment Agency. LIDAR Composite DTM 2017: 25cm. Last updated March 19, 2020. https://data.gov.uk/dataset/3122ade0-2d0d-4ed8-bb1f-e8ce74d0a56b/lidar-composite-dtm-2017-25cm.
+—National LIDAR Programme. Last updated January 8, 2021. https://data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme.
 
-* —National LIDAR Programme. Last updated January 8, 2021. https://data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme.
 * ESRI. ‘CityEngine | Case Studies | Rome Reborn 2.0.’  September 15, 2009 https://www.youtube.com/watch?v=zx_8RbFNjes.
-
-* —‘John Snow’s Map.’ ArcGIS Online. May 1, 2014. https://www.arcgis.com/
-* apps/PublicInformation/index.html?appid=d7deb67f810d46dfacb80ff80ac224e9.
-
-* —‘ArcGIS CityEngine Highlights for ESRI User Conference 2020.’ YouTube. July 13, 2020. https://www.youtube.com/watch?v=rVBGqdRF6v0&t=83s.
+—‘John Snow’s Map.’ ArcGIS Online. May 1, 2014. https://www.arcgis.com/
+apps/PublicInformation/index.html?appid=d7deb67f810d46dfacb80ff80ac224e9.
+ —‘ArcGIS CityEngine Highlights for ESRI User Conference 2020.’ YouTube. July 13, 2020. https://www.youtube.com/watch?v=rVBGqdRF6v0&t=83s.
 * Estellés-Arolas, Enrique, Fernando González-Ladrón-de-Guevara. ‘Towards an Integrated Crowdsourcing Definition.’ Spain Journal of Information Science 38, no. 2 (2012): 189–200. https://doi.org/10.1177/0165551512437638.
 
 * European Commission. ‘Waste Framework Directive.’ 2011. Accessed March 11, 2021: https://ec.europa.eu/environment/topics/waste-and-recycling/waste-framework-directive_en.
-
-* —‘Building Stock Characteristics (Factsheets).’ Accessed February 7, 2021: https://ec.europa.eu/energy/eu-buildings-factsheets-topics-tree/building-stock-characteristics_en.
+—‘Building Stock Characteristics (Factsheets).’ Accessed February 7, 2021: https://ec.europa.eu/energy/eu-buildings-factsheets-topics-tree/building-stock-characteristics_en.
 
 * European Parliament, Council of the European Union. Directive 2007/2/EC of the European Parliament and of the Council of 14 March 2007 establishing an Infrastructure for Spatial Information in the European Community (INSPIRE). http://data.europa.eu/eli/dir/2007/2/oj.
 
@@ -227,14 +224,11 @@ co.uk/news/architects-warn-of-disastrous-consequences-as-government-allows-entir
 
 * Greater London Authority. Housing in London 2015: The Evidence Base for the Mayor’s Housing Strategy. 2015. https://www.london.gov.uk/sites/default/
 files/housing_in_london_2015.pdf
-
  —London Development Database. 2017. https://maps.london.gov.uk/map/?ldd.
  —‘London Building Stock Model.’ November 1, 2019. https://www.london.gov.uk//what-we-do/environment/energy/energy-buildings/london-building-stock-model.
  —The Planning London Datahub. October 26, 2020. https://www.london.gov.uk//what-we-do/planning/digital-planning/planning-london-datahub.
-
-* —Planning Data Map. 2021(a). Accessed February 25, 2021(a): https://maps.london.gov.uk/planning/.
-
-* —Residential Completion Dashboard (Planning London Datahub). On Tableau Public. 2021(b). Accessed March 21, 2021: https://public.tableau.com/
+—Planning Data Map. 2021(a). Accessed February 25, 2021(a): https://maps.london.gov.uk/planning/.
+—Residential Completion Dashboard (Planning London Datahub). On Tableau Public. 2021(b). Accessed March 21, 2021: https://public.tableau.com/
 profile/glaintelligence#!/vizhome/PlanningLondonDatahub-Dashboard/MainDashboard.
 
 * Greenwood, Christopher, and John Greenwood. Map of London, From an Actual Survey Made in the Years 1824, 1825 and 1826. 1827.
@@ -385,7 +379,7 @@ LandInform.
 
 * **‘National Land Use Database**: Land Use and Land Cover Classification.’  Version 4.4. Report prepared for the Office of the Deputy Prime Minister. 2006. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/11493/144275.pdf.
 
-*Larkham, Peter. Conservation and the City. London, New York: Routledge, 1996.
+* Larkham, Peter. Conservation and the City. London, New York: Routledge, 1996.
 
 * Larkham, Peter, and Michael P. Conzen. Shapers of Urban Form. Abingdon: Routledge, 2014. 
 
@@ -597,6 +591,7 @@ news/build-build-build-prime-minister-announces-new-deal-for-britain.
 * Rosser, Julian. F., Doreen S. Boyd, Gavin Long, Sameh Zakhary, Yong Mao, and Darren Robinson. ‘Predicting Residential Building Age from Map Data.’ Computers, Environment and Urban Systems 73 (January 1, 2019): 56–67. https://doi.org/10.1016/j.compenvurbsys.2018.08.004.
 
 * Roumpani, Flora. The Role of Procedural Cities in the Future of Planning: An Integrated Method. Doctoral dissertation. University College London. 2019.
+
 * Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. ‘The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock.’ The Historic Environment: Policy & Practice 9, nos. 3–4 (October 16, 2018): 328–345. https://doi.org/10.1080/17567505.2018.1517142.
 
 * Roumpani, Flora, and Polly Hudson. ‘The London Evolution Animation.’ YouTube.com. 2013. https://www.youtube.com/watch?v=NB5Oz9b84jM.
