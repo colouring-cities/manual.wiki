@@ -1,4 +1,4 @@
-The following publications have been referred to in the development of the Colouring London prototype and Colouring Cities research Programme. They have been collated as part of PhD research by Polly Hudson at UCL/Turing. Works are first listed alphabetically by author. Where there are multiple works by the same author, these are listed in date order.
+The following publications have been referred to in the development of the Colouring London prototype and Colouring Cities Research Programme as part of EPSRC funded PhD research undertaken by Polly Hudson at UCL/Turing between 2016 and 2021. Works are first listed alphabetically by author. Where there are multiple works by the same author, these are listed in date order.
 
 * ‘80–84 Faraday Street: front elevations.’ 1971. LLC Photography Library. SC_PHL_01_368_71_12208. 
 Accessed: https://www.londonpicturearchive.org.uk/view-item?i=118011.
