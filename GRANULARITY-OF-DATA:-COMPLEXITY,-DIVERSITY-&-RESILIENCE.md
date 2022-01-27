@@ -1,5 +1,5 @@
 
-This chapter describes the importance of open building attribute data, and particularly age data, gathered on stocks at building level relation to long-term stock resilience
+This chapter describes the importance of access to open building attribute data, and particularly age and demolition data,captured at building level , to analysing and promoting urban vibrancy and long-term stock resilience.
 
 ## **Stock resilience: Adaptability, diversity, and slowing the speed of change**
 Resilience is a field of research of increasing interest to many sectors and disciplines, and a core area of study within sustainability science (Hassler and Kohler, 2014). Here, fragilities in systems are assessed as is their capacity to ‘respond, adapt and evolve to different forms of pressure’ (ibid., p. 119).  Moffatt, in his work on ecological urban design and long-term energy strategies, views resilience as representing a more sophisticated, dynamic view of the future than sustainability (Moffatt, 2014. Within resilience planning, risks, uncertainty and surprises are assumed, and strategies to address these put in place. Urban resilience is described as the inherent capacity of the built environment, and is related socio-economic system, to maximise the potential of stocks to adapt and recovery from change and loss (ibid.). 
