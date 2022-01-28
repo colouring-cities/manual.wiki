@@ -2,5 +2,5 @@ Welcome to the manual wiki! This wiki is managed by the Alan Turing Institute. I
 
 The Manual is structured as follows: 
 
-A. Why is the Colouring Cities Research Programme needed? 
+A. What is the Colouring Cities Research Programme and why is it needed? 
 B....
