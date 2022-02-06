@@ -18,22 +18,26 @@ iv) to provide a centralised database collaboratively maintained  database, able
 v) facilitating a whole-of-society, inclusive approach towards urban sustainability provision allowing allowing all citizens access to contribute to, and draw from the platform, as and when required
 vi) to provide a free tool that allows for citizens to come together with professionals/experts and researchers to demonstrate and celebrate both the power of our collective knowledge and the richness, potential and diversity of our built heritage.  
 
-## **Specific goals for Colouring Britain setup**
-A regional research institution network is being set up for Colouring Britain to advance the following goals:
+## **Specific goals for Colouring Britain setup 2022**
+i) To finalise a licence agreement with OS re use of OSMM polygons at national level
+ii) To activate OSMM polygons/building footprints at national level and scale up the Colouring London platform 
+iii) to rebrand the Colouring London platform as Colouring Britain
+iii) To set up regional hubs run by public research institutions to advance the following goals:
 * to maximise the amount of data inputted, in the most efficient, cost effective way
 * to maximise the quality/accuracy of data input, in the most efficient, cost effective way
 * to explore diverse applications for the data captured
 * to bring together and support researchers/departments in Britain involved in research into the sustainable development of the national stock and/or public engagement in stock quality/sustainability
 * to understand and address additional data needs of those researching into Britain's building stock
+iv) to set up a network of relevant national bodies involved in built environment/sock data management in Britain
+v) to work with the private sector to support open data release in ways that support individual business models 
 
-## **Makeup/responsibilities of members**
-* The CBRP looks to develop regional and country hubs led by research institutions based in major cities of research institution collaborations
-* Turing will host 3 meetings a year for country/regional lead institutions (max 10 English regions and British countries represented)
-* Turing will provide help in kind and host 3 meetings a year for country/regional leads
-* Regional hubs will coordinate local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies
-* Regional hubs are responsible for coordinating regional data uploads and applications for funding where additional staff time is required. In return Turing provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids
+## **Colouring Britain research institution network (max 10 English regions and British countries represented)**
+* Turing offers hosting for 3 meetings a year for regional network members 
+* Turing provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids
+* Regional hubs commit to coordinating local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies
+* Regional hubs are responsible for fundraising to coordinate individual hubs. Turing provides support for applications for research funding to manage hubs specifically benefitting Colouring Britain, and help-in-kind in terms of advisory meeting and resources 
 
-## **CBRP Protocols** 
+## **Colouring Britain research institution protocols** 
 
 **PROTOCOL 1** Governance Protocol: CBRP Colouring Cities GB research programme partners must be publicly funded academic research institutions, regulated by UKRI see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Academic institutions are targeted for the following reasons: They are set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; 2contain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
@@ -55,4 +59,5 @@ A regional research institution network is being set up for Colouring Britain to
 
 **PROTOCOL 10** Accreditation Protocol: CBRP partners commit to full accreditation of the CBRP and the Alan Turing Institute within all presentations and publications. Open code and open data licences are dealt with separately. This is a collaborative research programme and we need to ensure accurate accreditation.
 
+## **Colouring Britain regional hub case study. Loughborough**  Falli to add
 
