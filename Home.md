@@ -2,5 +2,6 @@ Welcome to the manual wiki! This wiki is managed by the Alan Turing Institute. I
 
 The Manual is structured as follows: 
 
-A. What is the Colouring Cities Research Programme and why is it needed? 
-B....
+A. What is the Colouring Cities Research Programme (CCRP)and why is it needed? 
+B. CCRP Protocols and who's involved 
+C. 
