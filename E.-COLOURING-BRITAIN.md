@@ -62,5 +62,6 @@ Colouring Britain offers the potential:
 
 * **PROTOCOL 10** Accreditation Protocol: CBRP partners commit to full accreditation of the CBRP and the Alan Turing Institute within all presentations and publications. Open code and open data licences are dealt with separately. This is a collaborative research programme and we need to ensure accurate accreditation.
 
-## **Colouring Britain regional hub case study. Loughborough**  Falli to add
+## **Colouring Britain regional hub case study. Loughborough**  
+Falli to edit
 
