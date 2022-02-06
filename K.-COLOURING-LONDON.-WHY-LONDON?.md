@@ -1,5 +1,6 @@
 
-EDITING 
+editing in progress 
+
 In this Chapter a general introduction is given to the UK context, and problems with knowledge and data fragmentation and restriction on stocks, as well as to the choice of London for the platform prototype.
 
 ## **UK context New Urban Agenda Context**
