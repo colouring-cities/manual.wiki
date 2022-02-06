@@ -44,6 +44,7 @@ _'Datasets relating to the building stock and building sustainability are fragme
 and at the same to
     - more efficiently target retrofit?
     - provide data to improve monitoring of housing quality? 
+    - better understand the relation of physical form to the socio-cultural and economic operation and performance urban areas
     - produce a free tool offering the opportunity for an open public audit of the stock by multliple sectors
     - engage communities in the process of developing more sustainable environments?
  provide data to better understand the relationship of building form, building age and typology diversity/homogeneity, with socio-economic and environmental performance? 
