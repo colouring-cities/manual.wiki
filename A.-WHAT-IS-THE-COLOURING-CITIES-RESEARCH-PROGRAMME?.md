@@ -13,24 +13,40 @@ The programme promotes Alan Turing's belief that “_The isolated man does not d
 
 ##  **What is the hypothesis we set out to test?**
 
-# **What kinds of questions are we trying to answer?**
+_'Datasets relating to building sustainability are in many countries fragmented, incomplete and often restricted access. The development of an open, online platform employing multi-disciplinary methods of data capture, and actively engaging built environment stakeholders in its design and development has the potential to change the availability of data relating to building sustainability.  Such an online platform, once produced and trialled, has potential to be replicated on an international scale and with it enhance the availability of such data for wider use, integration, synthesis, dissemination, and analysis'._ 
 
-Examples of questions of particular interest to the CCRP include:
-* What kinds of buildings exist in cities - typology, age, use, size etc? 
-* How many of each are there and where are these located? Who built these? 
+##  **What are the main research questions are we trying to answer?**
+
+* What are the key datasets needed for to support the development of more sustainable and resilient building stocks? 
+
+* What is missing/restricted access and at what scale should this data be integrated for an open platform? 
+
+* * What methods can be used to fill in incomplete data? How do crowdsourcing methods compare to automated methods, and how can we be best collect data on stocks as dynamic systems? 
+
+* * How can a platform be designed to enable the gathering and integration of building data in a way that also engages stakeholders in the process of sustainable development? 
+
+* * What progress has the London prototype platform made in terms of integrating and disseminating open data? What are its limitations? 
+
+* * Can the platform be reproduced at scale via international deployments and collaboration at an international scale?
+
+## **Examples of specific questions/problems for which data are being captured to help answer/solve **:
+
+* What kinds of buildings exist in cities and where - typology, age, use, size etc? 
+* How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
-* How long do different types of building last and why and how can we help buildings adapt in a sustainable and resilient way? 
-* How useful can Colouring Cities platforms be in:
-    - tracking building performance?
-    - tracking developer performance?
-    - tracking building/area quality according to communities? 
-    - tracking and reducing energy and waste flows? 
-    - more efficiently targeting retrofit?
-    - improving housing quality? 
-    - analysing housing and health issues and understanding health inequalities? 
-    - engaging communities in the process of developing more sustainable environments?
-    - increasing efficiency in sectors involved in building design, construction, management and research
-* What is the relationship of building form, building age and typology diversity/homogeneity, with socio-economic and environmental performance? 
+* How long do different types of building last and why? Which should we be saving/adaptaing? All? If not why not?
+  What data do we need to collect to help support the adaptation of buildings in a sustainable and resilient way? 
+* Can Colouring Cities platforms be used to simultaeneously track:
+    - building performance?
+    - developer performance?
+    - building/area quality according to communities? 
+    - building lifespans and energy and waste flows? 
+and at the same to
+    - more efficiently target retrofit?
+    - provide data to improve monitoring of housing quality? 
+    - produce a free tool offering the opportunity for an open public audit of the stock by multliple sectors
+    - engage communities in the process of developing more sustainable environments?
+ provide data to better understand the relationship of building form, building age and typology diversity/homogeneity, with socio-economic and environmental performance? 
 * How can longitudinal data also be collected and what can this tell us about survival, risk and vulnerability in stocks? 
 * Can platforms also double up as disaster management tool and how can we support reconstruction programmes? 
 * Can common patterns be found across countries in relation to building form and deprivation, poor health and mortality? 
