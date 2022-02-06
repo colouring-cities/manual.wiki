@@ -1,16 +1,24 @@
 
-## **What is the CBRP?**
-In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities international research programme are managed centrally by the Alan Turing Institute (ATI). The main difference between the CBRP national programme and the CBRP international programme is that in the national programme for Britain, research collaborators are not involved in running the technical side of the platform nor the strategic programme. 
+## **Introduction**
+In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities international research programme are managed centrally by the Alan Turing Institute (ATI). The main difference between the national programme in Britain, and the CBRP international programme is that in the national programme, research collaborators are not involved in running the technical side of the platform or the strategic programme, though they may be contributing to it. 
 
-Originally we thought that Colouring Cities initiatives would be set up with/for individual cities. However in 2020 it was decided to produce a national platform for Great Britain, subject to agreement of OS MasterMap footprint data released to the Colouring Cities project by Ordnance Survey. (The UK is a political term referring to England, Scotland, Wales and Northern Ireland, Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales. Ordnance Survey covers Great Britain/Britain only. Ordnance Survey Northern Ireland is a separate entity). Reasons for this are as follows:
+Originally Colouring Cities initiatives were envisaged as being set up with/for/by individual cities and towns using open code developed for Colouring London. However following the initial set up of the project at the Centre of Advanced Spatial Analysis, University College London in 2016, made possible through Ordnance Survey's (Britain's part public/part privatised national mapping agency) agreement for its premium product, OS MasterMap product - consisting of the most comprehensive accurate building footprint data available in Britain, to be used within the Colouring London prototype to test new methods of building attribute data capture and visualisation, OS' has made significant steps in opening up its database. In 2020 Ordnance Survey agreed to extend this permission to include the whole of Britain. At the time of writing this agreement is currently being put in place (Feb 2022). Importantly, he Colouring London platform was engineered by Tom Russell at the outset to be able to be rapidly and easily scaled up - (on the current Colouring London prototype zooming out from London reveals all as yet unactivated GB building polygons). The reproduction of Colouring London prototype code at national level by CCRP international partners (specifically in Australia, Bahrain and as proposed in Greece) has also been  extremely significant in demonstrating the importance of access to building footprints in Britain at national level (see Chapter x for further discussion of OSMM). 
+It is worth noting here that Colouring Britain rather than Colouring UK is being set up because Ordnance Survey covers Great Britain/Britain only with Ordnance Survey Northern Ireland being a separate entity.  (The UK is a political term referring to England, Scotland, Wales and Northern Ireland. Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales). 
 
-a) a national database on the stock is needed
-b) the Colouring London platform has been engineered to be able to be rapidly scaled up (see current zoom out showing all as yet unactivated GB building polygons)
-c) it is much for efficient for Turing to deal with engineering issues rather than requiring engineers for each city
-d) coordinating hubs is complicated and time consuming
-e) we need to audit of the entire stock i.e. including all buildings between cities 
+## **What does Colouring Britain have  the potential to do?**
 
-## **Purpose of the CBRP**
+Colouring Britain offers the potential:
+
+i) to provide the first open national database on Britain's stock
+ii) to provide an open tool allowing for an ongoing, visual, public audit of the stock- i.e. what do we have here? how many? how well are they working?
+iii) to test the Colouring London prototype at national level
+iv) to drive bulk data capture, required to explore patterns using AI
+v) to maximise efficiency in terms of Turing engineers' time, and to reducing costs of engineering time needed to develop and manage public building attribute databases for British cities to O.
+iv) to provide a centralised database collaboratively maintained  database, able to be added and used by multiple sectors and disciplines maintenance, and by national bodies, involved in managing and monitoring the built environment, reducing costs and increasing data and knowledge sharing
+v) facilitating a whole-of-society, inclusive approach towards urban sustainability provision allowing allowing all citizens access to contribute to, and draw from the platform, as and when required
+vi) to provide a free tool that allows for citizens to come together with professionals/experts and researchers to demonstrate and celebrate both the power of our collective knowledge and the richness, potential and diversity of our built heritage.  
+
+## **Specific goals for Colouring Britain setup**
 A regional research institution network is being set up for Colouring Britain to advance the following goals:
 * to maximise the amount of data inputted, in the most efficient, cost effective way
 * to maximise the quality/accuracy of data input, in the most efficient, cost effective way
