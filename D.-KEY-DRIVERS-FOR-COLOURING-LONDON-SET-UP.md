@@ -1,6 +1,6 @@
 editing in progress 
 
-Key drivers for the set up of the Colouring Cities programme were as follows
+Key drivers for setting the Colouring Cities Research Programme up
 
 ## **Urgent need for data on the composition and energy performance stocks to support urban sustainability** 
  
