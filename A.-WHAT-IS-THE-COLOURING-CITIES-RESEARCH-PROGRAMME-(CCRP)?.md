@@ -29,7 +29,7 @@ _'Datasets relating to the building stock and building sustainability are fragme
 
 * * Can the platform be reproduced at scale via international deployments and collaboration at an international scale?
 
-## **Examples of specific questions/problems for which data are being captured to help answer/solve **:
+## **Examples of specific questions/problems for which data are being captured? **:
 
 * What kinds of buildings exist in cities and where - typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
