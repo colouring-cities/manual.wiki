@@ -13,7 +13,7 @@ The programme promotes Alan Turing's belief that “_The isolated man does not d
 
 ##  **What is the hypothesis we set out to test?**
 
-_'Datasets relating to building sustainability are in many countries fragmented, incomplete and often restricted access. The development of an open, online platform employing multi-disciplinary methods of data capture, and actively engaging built environment stakeholders in its design and development has the potential to change the availability of data relating to building sustainability.  Such an online platform, once produced and trialled, has potential to be replicated on an international scale and with it enhance the availability of such data for wider use, integration, synthesis, dissemination, and analysis'._ 
+_'Datasets relating to the building stock and building sustainability are fragmented, incomplete and often restricted in access in many countries. The development of an open, online platform prototype employing multi-disciplinary methods of data capture, that actively engages built environment stakeholders in its design and development, has the potential to create a step-change in the amount, accessibility and quality of building attribute data available for integration, synthesis, dissemination, and analysis. Such a prototype, once developed and trialled, could also be replicated at international scale and used to support collaborative problem solving relating to the stock not only within but also across countries. 
 
 ##  **What are the main research questions are we trying to answer?**
 
