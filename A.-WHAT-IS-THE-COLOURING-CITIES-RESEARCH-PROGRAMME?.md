@@ -11,9 +11,9 @@ The CCRP also offers a friendly, informal, creative, non-competitive and experim
 
 The programme promotes Alan Turing's belief that “_The isolated man does not develop any intellectual power. It is necessary for him to be immersed in an environment of other[s]…The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us
 
-# **What is the hypothesis we set out to test?**
+##  **What is the hypothesis we set out to test?**
 
-## **What kinds of questions are we trying to answer?**
+# **What kinds of questions are we trying to answer?**
 
 Examples of questions of particular interest to the CCRP include:
 * What kinds of buildings exist in cities - typology, age, use, size etc? 
