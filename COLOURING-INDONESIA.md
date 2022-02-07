@@ -16,6 +16,11 @@ Date
 Amount 
 Funder/s
 
+## **Open building footprint source**
+
+Description of footprint source, any restrictions, plans for updating, level of accuracy, issues arising  etc
+
+
 ## **Plan of action 2022**
 
 
