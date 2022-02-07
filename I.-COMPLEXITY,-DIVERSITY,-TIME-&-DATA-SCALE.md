@@ -1,4 +1,4 @@
-editing in progress 
+Editor polly64. editing in progress 
 
 ##  **Problems of complexity**
 In her 1961 book Death and Life of Great American Cities,  Jane Jacobs argued that urban problems were very particular kinds of problem, those of ‘_organised complexity_’ (Jacobs, 1961, p.429); these she said required a specific approach to problem-solving. The term had been first coined by Warren Weaver, in 1948, in the context of the life sciences, to describe problems ‘_which involve dealing simultaneously with a sizable number of factors which are interrelated into an organic whole_’ (Weaver, 1948, p. 539). In urban systems, as in biological systems, Jacobs argued, many variables need to be considered at once, as these will be ‘_varying simultaneously and in subtly different ways_’ (Jacobs, 1961, p. 433). Through painstaking empirical study, at street and city level, across US cities, and across time, Jacobs realised, without the aid of computers, that these variables, though appearing to operate in apparent disorder, could in fact be seen as a symptom of order and complexity. 
