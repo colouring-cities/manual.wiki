@@ -54,8 +54,10 @@ Colouring Britain offers the potential:
 * to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
 
 
-## **Colouring Britain Academic Network, management  and protocols (CBAN) **
+## **Colouring Britain Academic Network, management (CBAN)**
 CBAN is an academic network being set up by ATI to generate 11 regional hubs coordinating data upload to Colouring Britain - 9 regional hubs for England and country hubs for Scotland and Wales. Regional hubs commit to coordinating local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies. Each is responsible for maintaining hubs. ATI provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids.  ATI also provides support for applications for research funding to sustainably manage hubs and help-in-kind in terms of advisory meeting and resources. It also offers hosting for 3 meetings a year for regional network members. The programme has been specifically designed to be of relevance to academic departments already involved in collecting regional/city wide data as part of academic research programmes or linked to support for councils on Town Deals, who do not want the hassle of managing the technical side of a platform but which have knowledge, expertise and networks vital to data capture. Partnerships between regional research institutions are also strongly encouraged to maximise quality of data at local level.
+
+## **CBAN Protocols**
 
 The following protocols have been adapted from the international Colouring Cities Research programme to which CBAN members are asked to sign up to: 
 
