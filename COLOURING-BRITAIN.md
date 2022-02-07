@@ -3,10 +3,9 @@ editing in progress
 ## **Introduction**
 In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities Research Programme (CCRPP), involving international reproduction of open code, are all managed by the Alan Turing Institute (ATI), based at the British Library in London. The main difference in management of the national programme and the CCRP is that in Colouring Britain regional academic hubs are provided with a ready-to-go, managed platform to allow them to develop local partnerships to add and share the most accurate and comprehensive data possible at regional level. In the international programme, CCRP partners fund and manage their own national platforms. In both cases academic partners are encouraged test and improve data capture methods, interface features, content categories, and open code. Colouring Britain is being rolled out initially, as opposed to Colouring UK, as Ordnance Survey, Britain's national mapping agency, does not cover Northern Ireland. This is run separately by OS Northern Ireland.  The UK is a political term referring to England, Scotland, Wales and Northern Ireland. Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales. Political issues relating to the four countries mean to it also likely that some or all UK countries may wish in time to to set up their open building stock databases. Colouring Britain and any future Colouring UK database therefore need to be built to support such a process whilst maximising efficiency by collating and openly releasing as much data as possible.  
 
-Originally Colouring Cities initiatives in Britain were envisaged as being set up with/for/by individual cities and towns using open code developed for Colouring London. However changes in attitude by government to the release of national mapping data - since the set up of the Colouring London platform at Centre of Advanced Spatial Analysis, University College London in 2016 - has led to the initial unique agreement with Ordnance Survey to use its premium product, OS MasterMap product (OSMM) consisting of the most comprehensive accurate building footprint data available in Britain, to be extended, in 2021, to include the whole of Britain. At the time of writing this agreement is currently being put in place (Feb 2022). Expanding Colouring London to national level is also relatively easy techncially as the prototype was engineered from the outset by Tom Russell to be easily scaled. Unactivated GB building polygons can currently be viewed on the Colouring London prototype (Feb 2022). 
+Originally Colouring Cities initiatives in Britain were envisaged as being set up with/for/by individual cities and towns using open code developed for Colouring London. However changes in attitude by government to the release of national mapping data - since the set up of the Colouring London platform at Centre of Advanced Spatial Analysis, University College London in 2016 - has led to the agreed extension of the initial unique agreement between UCL and Ordnance Survey to use its premium product, OS MasterMap product (OSMM). OSMM consists of the most comprehensive accurate building footprint data available in Britain. At the time of writing licensing issues relating to this agreement are being put in place (Feb 2022). 
 
-Discussion with OS regarding opportunities for national rollout in Britain have also been helped by CCRP international partner rollout/proposed rollout at national level i.e. Colouring  Australia, Colouring Bahrain and Colouring Indonesia. Receipt of funding for, and activation of these national rollout programmes is also useful to test the impact of what happens to countries that fail to release/capture and analyse and simulate volume data in terms of being able to advance knoweldge exchange across sectors, disciplines and communities and to exploit advanced computational approaches to urban problem solving, compared to those that don't.
-
+Discussion with OS regarding opportunities for national rollout in Britain have also been helped by CCRP international partner rollout/proposed rollout at national level i.e. Colouring  Australia, Colouring Bahrain and Colouring Indonesia. Receipt of funding for, and activation of these national rollout programmes is also useful to test the impact of what happens to countries that fail to release/capture and analyse and simulate volume data in terms of being able to advance knoweldge exchange across sectors, disciplines and communities and to exploit advanced computational approaches to urban problem solving, compared to those that don't. Expanding Colouring London to national level is also relatively easy techncially as the prototype was engineered from the outset by Tom Russell to be easily scaled. Unactivated GB building polygons can currently be viewed on the Colouring London prototype by zoming out (Feb 2022). 
 
 
 ## **What does Colouring Britain have  the potential to do?**
@@ -18,22 +17,24 @@ Colouring Britain offers the potential:
 * to test the Colouring London prototype at national level
 * to drive bulk data capture, required to explore patterns using AI
 * to maximise efficiency in terms of Turing engineers' time, and to reducing costs of engineering time needed to develop and manage public building attribute databases for British cities to O.
-* to provide a centralised database collaboratively maintained  database, able to be added and used by multiple sectors and disciplines maintenance, and by national bodies, involved in managing and monitoring the built environment, reducing costs and increasing data and knowledge sharing
-* facilitating a whole-of-society, inclusive approach towards urban sustainability provision allowing allowing all citizens access to contribute to, and draw from the platform, as and when required
-* to provide a free tool that allows for citizens to come together with professionals/experts and researchers to demonstrate and celebrate both the power of our collective knowledge and the richness, potential and diversity of our built heritage.  
+* to provide a centralised database collaboratively maintained database, able to be added and used by multiple sectors and disciplines at national level -by academia, industry, government and the third sector- involved in creating, managing and monitoring the built environment, reduce costs of data capture and analysis for everyone, improving data availability, quality and quantity, and driving information and knowledge sharing
+* to facilitate a whole-of-society, more inclusive approach towards urban sustainability provision allowing allowing all citizens access to contribute to, and draw from the platform, as and when required
+* to provide a free tool that allows for citizens to come together with professionals/experts and researchers to demonstrate and celebrate both the power of our collective knowledge and the richness, potential and diversity of our built heritage
+* to provide a working prototype for international partners
+* to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
 
 ## **Specific goals for Colouring Britain setup 2022**
-* i) To finalise a licence agreement with OS re use of OSMM polygons at national level
-* ii) To activate OSMM polygons/building footprints at national level and scale up the Colouring London platform 
-* iii) to rebrand the Colouring London platform as Colouring Britain
-* iii) To set up regional hubs run by public research institutions to advance the following goals:
+* to finalise a licence agreement with OS re use of OSMM polygons at national level
+* to activate OSMM polygons/building footprints at national level and scale up the Colouring London platform 
+* to rebrand the Colouring London platform as Colouring Britain
+* to set up regional hubs run by public research institutions to advance the following goals:
 * * to maximise the amount of data inputted, in the most efficient, cost effective way
 * * to maximise the quality/accuracy of data input, in the most efficient, cost effective way
 * * to explore diverse applications for the data captured
 * * to bring together and support researchers/departments in Britain involved in research into the sustainable development of the national stock and/or public engagement in stock quality/sustainability
 * * to understand and address additional data needs of those researching into Britain's building stock
-* iv) to set up a network of relevant national bodies involved in built environment/sock data management in Britain
-* v) to work with the private sector to support open data release in ways that support individual business models 
+* to set up a network of relevant national bodies involved in built environment/sock data management in Britain
+* to work with the private sector to support open data release in ways that support individual business models 
 
 ## **Colouring Britain research institution network (max 10 English regions and British countries represented)**
 * Turing offers hosting for 3 meetings a year for regional network members 
