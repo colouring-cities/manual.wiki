@@ -46,7 +46,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
     - developer performance?
     - building/area quality according to communities?
     - building lifespans and energy and material waste flows?
-   *  .. and also to provide data to
+*  .. and also to provide data to
     - support retrofit targeting more efficiently?
     - support open auditing of housing stocks?
     - support energy analysis?
@@ -69,7 +69,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 
 ## **CCRP Members January 2022**
 
-CCRP partners developing Colouring platforms are as follows: _**CCRP partners please add a paragraph here on drivers for the platform and goals**_ 
+CCRP partners developing Colouring platforms are as follows. Please see dedicated Manual pages for a background and update on each: 
 
 *  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
         National de Recherche Scientifique (CNRS-Lebanon).
