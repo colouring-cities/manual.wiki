@@ -46,7 +46,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
     - developer performance?
     - building/area quality according to communities?
     - building lifespans and energy and material waste flows?
-     and also to provide data to
+   *  .. and also to provide data to
     - support retrofit targeting more efficiently?
     - support open auditing of housing stocks?
     - support energy analysis?
