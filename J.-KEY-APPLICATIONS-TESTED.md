@@ -1,4 +1,4 @@
-editing in progress 
+Editor polly64. editing in progress 
 
 Provision of high quality, open, comprehensive spatial data on the stock, at building level, for use in:
 
