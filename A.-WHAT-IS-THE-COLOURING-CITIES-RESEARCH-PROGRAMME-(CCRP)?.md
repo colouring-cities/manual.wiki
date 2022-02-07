@@ -42,17 +42,20 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 * How long do different types of building last and why? Which should we be saving/adaptaing? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
 * Can Colouring Cities platforms be used to track, simultaneously:
-    - building performance
-    - developer performance
-    - building/area quality according to communities 
-    - building lifespans and energy and waste flows
-and also to provide data
-    - to support efficiently target retrofit
-    - to support open auditing of housing stocks 
-    - to support energy analysis
-    - to better understand the relationship of physical form to the socio-cultural and economic operation and performance urban areas
-    - to engage communities in the process of identifying how well buildings and streets work?
-    - to reduce resource wastage and extend lifespans where possible
+    - building performance?
+    - developer performance?
+    - building/area quality according to communities?
+    - building lifespans and energy and material waste flows?
+     and also to provide data to
+    - support retrofit targeting more efficiently?
+    - support open auditing of housing stocks?
+    - support energy analysis?
+    - better understand the relationship of physical form to the socio-cultural and economic operation and performance urban areas
+    - engage communities in the process of identifying how well buildings and streets work?
+    - reduce resource wastage and extend lifespans where possible?
+    - celebrate our cities, their history and our collective knowledge about them? 
+
+
 * What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are considered to be its main limitations?
 
 
