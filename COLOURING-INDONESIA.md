@@ -1,3 +1,5 @@
+## **Relevant links**
+
 ## **Reason for collaboration/aims**
 vvvvv
 
@@ -12,9 +14,17 @@ vvvvv
 
 ## **Funding**
 
-Date
-Amount 
-Funder/s
+Grant 1: 
+Date (from/to)
+Amount: 
+Funder:
+Purpose:
+
+Grant 2: 
+Date (from/to)
+Amount: 
+Funder:
+Purpose:
 
 ## **Open building footprint source**
 
