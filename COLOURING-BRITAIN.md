@@ -13,9 +13,9 @@ Discussion with OS regarding opportunities for national rollout in Britain have 
 ## **Start date**
 Not yet started, planned 2022. (London prototype started 2016)
 
-## **Team**
-Managing body: The Alan Turing Institute (ATI)
-Department/Programme: Urban Analytics
+## **Management**
+Managing body: The Alan Turing Institute (ATI);
+Department/Programme: Urban Analytics;
 Current Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Falli Palaiologou (Loughborough University), Mateusz Konieczny, Maciej Ziarkowski. 
 
 ## **2022 Funding**
@@ -56,7 +56,7 @@ Colouring Britain offers the potential:
 * to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
 
 
-## **Colouring Britain Academic Network (CBAN) 
+**Colouring Britain Academic Network (CBAN) 
 CBAN is an academic network being set up to create 10 regional hubs for Britain. These relate to 
 * Turing offers hosting for 3 meetings a year for regional network members 
 * Turing provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids
