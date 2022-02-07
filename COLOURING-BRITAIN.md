@@ -9,8 +9,8 @@ edited by polly64. editing in progress
 ## **Start date**
 Not yet started. London prototype started at the Centre for Advanced Spatial Analysis 2016
 
-## **Colouring Team **
-Managing body: Teh Alan Turing Institute
+**Team**
+Managing body: The Alan Turing Institute
 Department/Programme: Urban Analytics
 Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Mateusz Konieczny, Maciej Ziarkowski, Falli Palaiologou (Loughborough University)
 
