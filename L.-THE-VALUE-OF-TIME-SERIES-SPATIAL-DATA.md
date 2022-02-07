@@ -1,4 +1,4 @@
-editing in progress 
+Editor polly64. editing in progress 
 
 ## **Problems with loss of diversity and locked in cycles of vulnerability** 
 
