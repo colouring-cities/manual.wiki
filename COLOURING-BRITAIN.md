@@ -41,9 +41,7 @@ By special agreement with Ordnance Survey (Britain's national mapping agency) fo
 * set up the 'Showcase/Application' section to show data applications and encourage industry to increase open data release 
 
 ## **What does Colouring Britain have the potential to do?**
-
 Colouring Britain offers the potential:
-
 * to provide the first open national database on Britain's stock
 * to provide an open tool allowing for an ongoing, visual, public audit of the stock- i.e. what do we have here? how many? how well are they working?
 * to test the Colouring London prototype at national level
@@ -56,16 +54,12 @@ Colouring Britain offers the potential:
 * to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
 
 
-**Colouring Britain Academic Network (CBAN) 
-CBAN is an academic network being set up to create 10 regional hubs for Britain. These relate to 
-* Turing offers hosting for 3 meetings a year for regional network members 
-* Turing provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids
-* Regional hubs commit to coordinating local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies
-* Regional hubs are responsible for fundraising to coordinate individual hubs. Turing provides support for applications for research funding to manage hubs specifically benefitting Colouring Britain, and help-in-kind in terms of advisory meeting and resources 
+## **Colouring Britain Academic Network, management  and protocols (CBAN) **
+CBAN is an academic network being set up by ATI to generate 11 regional hubs coordinating data upload to Colouring Britain - 9 regional hubs for England and country hubs for Scotland and Wales. Regional hubs commit to coordinating local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies. Each is responsible for maintaining hubs. ATI provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids.  ATI also provides support for applications for research funding to sustainably manage hubs and help-in-kind in terms of advisory meeting and resources. It also offers hosting for 3 meetings a year for regional network members. The programme has been specifically designed to be of relevance to academic departments already involved in collecting regional/city wide data as part of academic research programmes or linked to support for councils on Town Deals, who do not want the hassle of managing the technical side of a platform but which have knowledge, expertise and networks vital to data capture. Partnerships between regional research institutions are also strongly encouraged to maximise quality of data at local level.
 
-## **Colouring Britain Academic Hub (CBAN) protocols** 
+The following protocols have been adapted from the international Colouring Cities Research programme to which CBAN members are asked to sign up to: 
 
-* **PROTOCOL 1** Governance Protocol: CBRP Colouring Cities GB research programme partners must be publicly funded academic research institutions, regulated by UKRI see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Academic institutions are targeted for the following reasons: They are set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; 2contain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
+* **PROTOCOL 1** Governance Protocol: CBRP Colouring Cities GB research programme partners must be publicly funded academic research institutions, regulated by UKRI see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Academic institutions are targeted for the following reasons: They are set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; contain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
 * **PROTOCOL 2** Sustainable management and funding Protocol: Partners commit to working towards sustainable collaborative maintenance systems in which diverse sectors and local networks all benefit from contributing additions and verifications of data. 
 
