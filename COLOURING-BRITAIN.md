@@ -4,26 +4,25 @@ edited by polly64. editing in progress
 [Colouring London](https://colouringlondon.org/)
 
 ## **Reason for collaboration/aims**
-**See Page x**
+In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities Research Programme (CCRPP), involving international reproduction of open code, are all managed by the Alan Turing Institute (ATI), based at the British Library in London. The main difference in management of the national programme and the CCRP is that in Colouring Britain regional academic hubs are provided with a ready-to-go, managed platform to allow them to develop local partnerships to add and share the most accurate and comprehensive data possible at regional level. In the international programme, CCRP partners fund and manage their own national platforms. In both cases academic partners are encouraged test and improve data capture methods, interface features, content categories, and open code. Colouring Britain is being rolled out initially, as opposed to Colouring UK, as Ordnance Survey, Britain's national mapping agency, does not cover Northern Ireland. This is run separately by OS Northern Ireland.  The UK is a political term referring to England, Scotland, Wales and Northern Ireland. Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales. Political issues relating to the four countries mean to it also likely that some or all UK countries may wish in time to to set up their open building stock databases. Colouring Britain and any future Colouring UK database therefore need to be built to support such a process whilst maximising efficiency by collating and openly releasing as much data as possible.  
+
+Originally Colouring Cities initiatives in Britain were envisaged as being set up with/for/by individual cities and towns using open code developed for Colouring London. However changes in attitude by government to the release of national mapping data - since the set up of the Colouring London platform at Centre of Advanced Spatial Analysis, University College London in 2016 - has led to the agreed extension of the initial unique agreement between UCL and Ordnance Survey to use its premium product, OS MasterMap product (OSMM). OSMM consists of the most comprehensive accurate building footprint data available in Britain. At the time of writing licensing issues relating to this agreement are being put in place (Feb 2022). 
+
+Discussion with OS regarding opportunities for national rollout in Britain have also been helped by CCRP international partner rollout/proposed rollout at national level i.e. Colouring  Australia, Colouring Bahrain and Colouring Indonesia. Receipt of funding for, and activation of these national rollout programmes is also useful to test the impact of what happens to countries that fail to release/capture and analyse and simulate volume data in terms of being able to advance knoweldge exchange across sectors, disciplines and communities and to exploit advanced computational approaches to urban problem solving, compared to those that don't. Expanding Colouring London to national level is also relatively easy techncially as the prototype was engineered from the outset by Tom Russell to be easily scaled. Unactivated GB building polygons can currently be viewed on the Colouring London prototype by zoming out (Feb 2022). 
 
 ## **Start date**
-Not yet started. London prototype started at the Centre for Advanced Spatial Analysis 2016
+Not yet started, planned 2022. (London prototype started 2016)
 
 ## **Team**
-Managing body: The Alan Turing Institute
+Managing body: The Alan Turing Institute (ATI)
 Department/Programme: Urban Analytics
-Team: , Tom Russell (University of Oxford), Ed Chalstrey (ATI), Mateusz Konieczny, Maciej Ziarkowski, Falli Palaiologou (Loughborough University)
+Current Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Falli Palaiologou (Loughborough University), Mateusz Konieczny, Maciej Ziarkowski. 
 
-## **Funding**
+## **2022 Funding**
 Grant 1: Date (from/to)
-Amount: 
-Funder: 
-Purpose:
-
-Grant 2: Date (from/to) 
-Amount: 
-Funder: 
-Purpose:
+Amount: Add
+Funder: Turing
+Purpose: Core funding for Project lead and ATI REG software engineering
 
 ## **Open building footprint source**
 By special agreement with Ordnance Survey (Britain's national mapping agency) for use of OS MasterMap building polygons. Highest quality footprints available for Britain. Ongoing updating. Historical footprints also available in 20 year increments for many areas of Britain, as raster sheets. from c 1870. Vectorised footprints available from 1990s as OS Landline and then from 2004 as OS MasterMap. 
@@ -41,15 +40,7 @@ By special agreement with Ordnance Survey (Britain's national mapping agency) fo
 * set up a network of relevant national bodies involved in built environment/stock data management in Britain
 * set up the 'Showcase/Application' section to show data applications and encourage industry to increase open data release 
 
-## **Background**
-In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities Research Programme (CCRPP), involving international reproduction of open code, are all managed by the Alan Turing Institute (ATI), based at the British Library in London. The main difference in management of the national programme and the CCRP is that in Colouring Britain regional academic hubs are provided with a ready-to-go, managed platform to allow them to develop local partnerships to add and share the most accurate and comprehensive data possible at regional level. In the international programme, CCRP partners fund and manage their own national platforms. In both cases academic partners are encouraged test and improve data capture methods, interface features, content categories, and open code. Colouring Britain is being rolled out initially, as opposed to Colouring UK, as Ordnance Survey, Britain's national mapping agency, does not cover Northern Ireland. This is run separately by OS Northern Ireland.  The UK is a political term referring to England, Scotland, Wales and Northern Ireland. Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales. Political issues relating to the four countries mean to it also likely that some or all UK countries may wish in time to to set up their open building stock databases. Colouring Britain and any future Colouring UK database therefore need to be built to support such a process whilst maximising efficiency by collating and openly releasing as much data as possible.  
-
-Originally Colouring Cities initiatives in Britain were envisaged as being set up with/for/by individual cities and towns using open code developed for Colouring London. However changes in attitude by government to the release of national mapping data - since the set up of the Colouring London platform at Centre of Advanced Spatial Analysis, University College London in 2016 - has led to the agreed extension of the initial unique agreement between UCL and Ordnance Survey to use its premium product, OS MasterMap product (OSMM). OSMM consists of the most comprehensive accurate building footprint data available in Britain. At the time of writing licensing issues relating to this agreement are being put in place (Feb 2022). 
-
-Discussion with OS regarding opportunities for national rollout in Britain have also been helped by CCRP international partner rollout/proposed rollout at national level i.e. Colouring  Australia, Colouring Bahrain and Colouring Indonesia. Receipt of funding for, and activation of these national rollout programmes is also useful to test the impact of what happens to countries that fail to release/capture and analyse and simulate volume data in terms of being able to advance knoweldge exchange across sectors, disciplines and communities and to exploit advanced computational approaches to urban problem solving, compared to those that don't. Expanding Colouring London to national level is also relatively easy techncially as the prototype was engineered from the outset by Tom Russell to be easily scaled. Unactivated GB building polygons can currently be viewed on the Colouring London prototype by zoming out (Feb 2022). 
-
-
-## **What does Colouring Britain have  the potential to do?**
+## **What does Colouring Britain have the potential to do?**
 
 Colouring Britain offers the potential:
 
@@ -65,13 +56,14 @@ Colouring Britain offers the potential:
 * to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
 
 
-## **Colouring Britain research institution network (max 10 English regions and British countries represented)**
+## **Colouring Britain Academic Network (CBAN) 
+CBAN is an academic network being set up to create 10 regional hubs for Britain. These relate to 
 * Turing offers hosting for 3 meetings a year for regional network members 
 * Turing provides a free national platform infrastructure and platform management, data upload support, exclusive use of the Colouring Cities logo- with other Colouring Cities partners- and letters if support for relevant research funding bids
 * Regional hubs commit to coordinating local data upload from local networks, and bulk open data upload from local councils and other public/commercial bodies
 * Regional hubs are responsible for fundraising to coordinate individual hubs. Turing provides support for applications for research funding to manage hubs specifically benefitting Colouring Britain, and help-in-kind in terms of advisory meeting and resources 
 
-## **Colouring Britain research institution protocols** 
+## **Colouring Britain Academic Hub (CBAN) protocols** 
 
 * **PROTOCOL 1** Governance Protocol: CBRP Colouring Cities GB research programme partners must be publicly funded academic research institutions, regulated by UKRI see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Academic institutions are targeted for the following reasons: They are set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; 2contain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
