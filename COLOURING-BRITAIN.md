@@ -13,7 +13,7 @@ Discussion with OS regarding opportunities for national rollout in Britain have 
 ## **Start date**
 Not yet started, planned 2022. (London prototype started 2016)
 
-## **Management**
+## **Management (with Colouring London and CCRP)**
 Managing body: The Alan Turing Institute (ATI);
 Department/Programme: Urban Analytics;
 Current Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Falli Palaiologou (Loughborough University), Mateusz Konieczny, Maciej Ziarkowski. 
@@ -27,7 +27,7 @@ Purpose: Core funding for Project lead and ATI REG software engineering
 ## **Open building footprint source**
 By special agreement with Ordnance Survey (Britain's national mapping agency) for use of OS MasterMap building polygons. Highest quality footprints available for Britain. Ongoing updating. Historical footprints also available in 20 year increments for many areas of Britain, as raster sheets. from c 1870. Vectorised footprints available from 1990s as OS Landline and then from 2004 as OS MasterMap. 
 
-## **Plan of action 2022**
+## **Action plan 2022 (see also Colouring London)**
 * finalise a licence agreement with OS re use of OSMM polygons at national level
 * activate OSMM polygons/building footprints at national level and scale up the Colouring London platform 
 * rebrand the Colouring London platform as Colouring Britain
