@@ -34,33 +34,33 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 * How easy it to design a reproducible platform that support sustainable stock development at international scale?
 
 
+## **Examples of questions used in the design of the Colouring London prototype**
 
-## **Examples of questions used in the design of the Colouring London prototype**:
-
-* What kinds of buildings exist in cities and where - typology, age, use, size etc? 
+* What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
 * How long do different types of building last and why? Which should we be saving/adaptaing? All? If not why not?
-  What data do we need to collect to help support the adaptation of buildings in a sustainable and resilient way? 
-* Can Colouring Cities platforms be used to simultaeneously track:
-    - building performance?
-    - developer performance?
-    - building/area quality according to communities? 
-    - building lifespans and energy and waste flows? 
-and at the same to
-    - more efficiently target retrofit?
-    - provide data to improve monitoring of housing quality? 
-    - better understand the relation of physical form to the socio-cultural and economic operation and performance urban areas
-    - produce a free tool offering the opportunity for an open public audit of the stock by multliple sectors
-    - engage communities in the process of developing more sustainable environments?
- provide data to better understand the relationship of building form, building age and typology diversity/homogeneity, with socio-economic and environmental performance? 
-* How can longitudinal data also be collected and what can this tell us about survival, risk and vulnerability in stocks? 
-* Can platforms also double up as disaster management tool and how can we support reconstruction programmes? 
-* Can common patterns be found across countries in relation to building form and deprivation, poor health and mortality? 
-* How similar or different are stocks across countries and the way they behave over time? What can this tell us about the value of international cooperation on stock related problems?
-* How can we apply AI and machine learning approaches to captured data, to reveal patterns and address complex problems unable to be seen/understood before? 
+* What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
+* Can Colouring Cities platforms be used to track, simultaneously:
+    - building performance
+    - developer performance
+    - building/area quality according to communities 
+    - building lifespans and energy and waste flows
+and also to provide data
+    - to support efficiently target retrofit
+    - to support open auditing of housing stocks 
+    - to support energy analysis
+    - to better understand the relationship of physical form to the socio-cultural and economic operation and performance urban areas
+    - to engage communities in the process of identifying how well buildings and streets work?
+    - to reduce resource wastage and extend lifespans where possible
+* What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are considered to be its main limitations?
+
+
+## **Examples of additional questions of interest to the CCRP**
+* Can platforms double up as disaster management tool that also support reconstruction programmes? 
+* Can we gather sufficient amounts of data to apply AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so could these be used in new types of simulation model, for more accurate forecasting?
-* What progress has the Colouring London prototype platform made in advancing the terms of integrating and disseminating open data? What are its limitations? 
+ 
 
 ## **Which countries and research institutions is the Alan Turing Institute partnered with?**
 
