@@ -27,6 +27,7 @@ Amount:
 Funder:
 Purpose:
 
+
 ## **Open building footprint source**
 
 Description of footprint source, any restrictions, plans for updating, level of accuracy, issues arising  etc
