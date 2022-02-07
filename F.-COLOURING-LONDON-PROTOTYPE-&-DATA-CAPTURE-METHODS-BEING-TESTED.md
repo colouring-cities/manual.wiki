@@ -1,3 +1,5 @@
+Editor polly64. Editing in progress
+
 Four data capture methods are tested within the Colouring Cities programme, as well as feedback loops between these. Each is discussed below.
 
 # **Data Capture methods**
