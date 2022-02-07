@@ -1,6 +1,25 @@
 edited by polly64. editing in progress 
 
+## **Relevant links**
+[Colouring London](https://colouringlondon.org/)
 
+## **Reason for collaboration/aims**
+
+
+## **Collaboration start date**
+
+## **Colouring Team (here you can record contributions over time even if short term)**
+
+
+## **Funding**
+Grant 1: Date (from/to) Amount: Funder: Purpose:
+
+Grant 2: Date (from/to) Amount: Funder: Purpose:
+
+## **Open building footprint source**
+Description of footprint source, any restrictions, plans for updating, level of accuracy, issues arising etc
+
+## **Plan of action 2022**
 
 ## **Introduction**
 In Britain, the Colouring Cities national database, the Colouring London prototype and the Colouring Cities Research Programme (CCRPP), involving international reproduction of open code, are all managed by the Alan Turing Institute (ATI), based at the British Library in London. The main difference in management of the national programme and the CCRP is that in Colouring Britain regional academic hubs are provided with a ready-to-go, managed platform to allow them to develop local partnerships to add and share the most accurate and comprehensive data possible at regional level. In the international programme, CCRP partners fund and manage their own national platforms. In both cases academic partners are encouraged test and improve data capture methods, interface features, content categories, and open code. Colouring Britain is being rolled out initially, as opposed to Colouring UK, as Ordnance Survey, Britain's national mapping agency, does not cover Northern Ireland. This is run separately by OS Northern Ireland.  The UK is a political term referring to England, Scotland, Wales and Northern Ireland. Great Britain/Britain is a geographic term referring to the island that comprises England, Scotland and Wales. Political issues relating to the four countries mean to it also likely that some or all UK countries may wish in time to to set up their open building stock databases. Colouring Britain and any future Colouring UK database therefore need to be built to support such a process whilst maximising efficiency by collating and openly releasing as much data as possible.  
