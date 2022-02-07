@@ -15,7 +15,7 @@ https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The CCRP currently inv
 
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development of an open, online platform prototype employing multi-disciplinary methods of data capture, able to actively engage diverse built environment stakeholders, could create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. International prototype reproduction also could offer new opportunities to improve collaborative problem solving on issues of stock sustainability, across countries.' 
 
-##  **What are the main research questions are we trying to answer?**
+##  **Key research questions are we trying to answer**
 
 * What are the key datasets needed for to support the development of more sustainable and resilient building stocks? 
 
