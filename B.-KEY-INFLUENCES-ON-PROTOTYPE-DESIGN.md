@@ -28,16 +28,17 @@ Data able to support analysis and modelling of stocks as dynamic systems are now
 
 In sustainabilty science, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s win Switzerland, Germany and Japan (Kohler et al., 2009). The  importance of comprehensive granular datasets on stock has also been stressed, particularly in the context of energy analysis (Steadman et al., 2020). This has increased understanding of the need to join up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, urban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. This has been aided by journals such ask Building Research Information which have collated and published studies from diverse areas of research. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement is also beginning to assist this process. 
 
- At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown in terms of  predicting/simulating stock behaviour (Jacobs, 1961), revealing underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and identifying universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x). Opportunities now also exist to use Artificial Intelligence and machine learning approaches to identify positive and negative patterns and cycles operating stocks; for this large scale granular spatial datasets that ideally include time series data are also required. 
+At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown in terms of  predicting/simulating stock behaviour (Jacobs, 1961), revealing underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and identifying universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x). Opportunities now also exist to use Artificial Intelligence and machine learning approaches to identify positive and negative patterns and cycles operating stocks; for this large scale granular spatial datasets that ideally include time series data are also required. 
 
 
 ## **Key types of open building attribute data required** 
 
-Analysis of studies in sustainability science, urban science and the science of form , together, enable three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
+Analysis of studies in sustainability science, urban science and the science of form , together, enable four main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
 * **comprehensive microspatial data on stock composition**
 * **comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
-* **comprehensive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
+* **comprehensive microspatiotemporal data on current dynamic behaviour
+* **microspatial time series data showing stock evolution**
 
 Specific types of data identified as required through the analysis of scientific studies include the following.
 Data on:
