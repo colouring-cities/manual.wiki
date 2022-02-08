@@ -60,9 +60,11 @@ Capturing and making these types of data available offers multiple opportunities
 * provision of access to free spatial data on the stock for the first time for use in energy analysis, housing, planning, architecture, health analysis etc by academia industry and government
 * better tracking of stock performance (socio-cultural, economic and environmental)
 * support for energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
-* identification of resilience and vulnerability in urban areas, the role of diversity, and locked in negative patterns/cycles using timeseries/lifespan data
+* geolocate areas of resilience and vulnerability/risk in urban areas
+explore the role of diversity in developing resilience , and locked in negative patterns/cycles using timeseries/lifespan data
 * provision of spatiotemporal data to aid accuracy in predictive modelling
-* provision of volume data for use in exploition of AI and machine learning techniques to analyse complex underlying patterns impeding/supporting sustainability
+* provision of volume data for use in exploitation of AI and machine learning techniques to analyse complex underlying patterns impeding/supporting sustainability
+* tracking quality of developer/landowner performance over time
 * advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
 
 
@@ -76,13 +78,13 @@ In 2007 the INSPIRE directive came into force, designed to create a new infrastr
 
 ## **Common Problems with access to data on stock performance**
 
-The main metrics for stock performance used in the UK by local central government relate to domestic building habitability and energy performance. In 2015, 19% of English dwellings failed to meet Decent Homes Standards in 2015** (add ref)**. In 2021 the UK Committee for climate change was highlighting the repeated failure of the UK to meet its annual energy reduction targets. Energy performance data is increasingly being opened up in countries such as the UK. However the accuracy of this data has also been questioned. To assess performance issues such as building form, materials, retrofit/insulation, relationship with neighbouring buildings, and size will all be relevant factors. Much of this information is now recognised as being able to be inferred from building age (see below). Performance in terms of potential repairability of buildings, potential longevity, and quality according to citizens using them/passing by them is not currently tracked in the UK. 
+The main metrics for stock performance used in the UK by local central government relate to domestic building habitability and energy performance. In 2015, 19% of English dwellings failed to meet Decent Homes Standards in 2015** (add ref)**. BREEAM Certificates issues by the Building Research Establishment and other quality marks can also be used to track sustainabile performance.  In 2021 the UK Committee for climate change was highlighting the repeated failure of the UK to meet its annual energy reduction targets. Energy performance data is increasingly being opened up in countries such as the UK. However the accuracy of this data has also been questioned. To assess performance issues such as building form, materials, retrofit/insulation, relationship with neighbouring buildings, and size will all be relevant factors. Much of this information is now recognised as being able to be inferred from building age (see below). Performance in terms of potential repairability of buildings, potential longevity, and quality according to citizens using them/passing by them is not currently tracked in the UK. The performance of buildings built by specific landowners and developers over time is also not tracked.
  
 ## **Common Problems with access to data on current dynamic behaviour**
 
 New build and demolition data may be available from planning authorities but in the UK these are non-spatial, with the latter difficult to obtain. Data on adaptations other for large-scale projects are rarely collected. Data on lifespans, and typology evolution (which also require current age data) often do exist but are fragmented across locations, and generally held in a non-numeric format, in the form of text, images, maps or other types of archive document, or as unrecorded knowledge by historians and historic environment specialists. These are particularly important as ‘history matters’ in understanding underlying processes and patterns within stocks and cities, and how these can be locked in (Batty, 2006). Kohler and Yang also comment on how locked-in processes in stocks are extremely difficult to alter owing to the slow dynamic of the stock as a system, and its tendency to inertia: ‘The complex composition, the multiple interactions above all with natural capital, and the relative inertia due to high time constants, make that individual efforts have little effect (good or bad), but that systemic errors can practically not be corrected in the long-term and can severely restrict the development of a society’ (Kohler and Yang, 2007, p. 351). 
 
-
+## **Common Problems with access to timeseries data**
 
 
 
