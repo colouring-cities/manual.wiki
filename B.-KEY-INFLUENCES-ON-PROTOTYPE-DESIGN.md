@@ -48,7 +48,7 @@ Data on:
 * Energy Performance
 * Incremental adaptation
 
-Gaps in data on developer performance and on community feedback on quality of building operation were also identified.  
+Gaps in data on developer performance and on community feedback on quality of building operation were identified as part of this procress  
 
 Capturing and making these types of data available offers multiple opportunities. These include:
 
