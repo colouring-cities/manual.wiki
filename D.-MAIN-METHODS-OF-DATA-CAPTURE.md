@@ -27,6 +27,145 @@ Computational approaches
 
 Live streaming
 
+9.13 Data production methods
+9.13.1 Summary of main data production methods
+Colouring London is a collaborative maintenance project that incorporates the crowdsourcing and public editing of data as one of four methods of data capture, the other methods, as discussed in previous chapters, being bulk uploads of existing datasets, large-scale computational generation, and live streaming. This multipronged approach is considered the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain 
+Bulk upload collation, computational generation, and crowdsourcing have all  been tested in this study and commented on below Live-streaming of planning data with the GLA is proposed for the second development stage. Relevance of each to the twelve main data categories is shown in Table 9.4.
+Of all four methods, bulk upload collation is considered likely to produce the smallest amount of data for Colouring London until OSMM and VOA property tax data are released. Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
+In Table 9.4, data generation methods are summarised for each Colouring London grid category, along with target uploaders. 
+Table 9.4  Main Colouring London data upload methods for core category types
+Category	Main anticipated 
+upload method	Main anticipated data providers
+Location	Bulk uploads	OS
+Current Use 	Computational generation 	In-house (Colouring London team)
+	Crowdsourcing	Communities, schools and other 
+Type	Computational generation	In-house
+	Crowdsourcing	Historic environment sector
+Age	Computational generation	In-house 
+	Crowdsourcing	Historic environment sector and 
+construction industry
+Size 	Computational generation	In-house
+	Crowdsourcing (minor)	Construction industry (new build) and historic environment sector
+Construction	Computational generation	In-house
+	Bulk uploads	Construction industry, energy research
+	Crowdsourcing	Historic environment sector and 
+construction industry
+Streetscape	Computational generation	In-house
+	Crowdsourcing (minor)	Citizens
+Team	Crowdsourcing	Historic environment sector
+	Bulk uploads	Award bodies
+Planning	Bulk uploads 	Planning and historic environment sector
+	Crowdsourcing 
+(for demolitions)	Citizens
+	Live-streaming (proposed)	GLA
+Sustainability	Computational generation	In-house
+	Bulk uploads	UCL Energy Institute, MHCLG, BEIS 
+	Crowdsourcing (minor)	Citizens
+Dynamics	Crowdsourcing 	Historic environment sector
+Community	Crowdsourcing	Citizens
+9.13.2 Bulk upload of existing open datasets
+Bulk upload was the first data production method tested for Colouring London, with age and land-use from the Camden/Westminster sample being the first datasets to be uploaded. Other bulk uploads include open TOIDs from OS, conservation data from London local authorities, aggregated listed building data from Historic England, and BREAM data from the BRE. Tower block data has also been offered by Edinburgh University. The surprising finding was how few open bulk uploads of relevant data were available for London.
+The advantage of bulk uploads from trusted sources is that their quality is likely to have been monitored or be under ongoing monitoring, and also that they are already known to be of interest and relevance to a specific audience group. The disadvantage is that at present these uploads are limited, although of course OSMM, VOA property tax data and other national datasets may be released in the future. Bulk uploads also in some cases, such as the NHLE, require significant cleaning to be able to be integrated. A bulk upload queuing system, allowing datasets to be more easily pre-checked and uploaded in-house, is planned. Examples of existing bulk datasets gathered to date are shown in Table 9.5. These were either identified by the in-house team or recommended by partners (although not all of those listed below have yet been uploaded). 
+Table 9.5  Colouring London, examples of bulk uploads
+Category	Dataset	Source	Cleaning required
+Location	Open TOIDs	OS	No
+	Open UPRNs	OS	Some
+	OSM IDs	OSM	No
+Current use 	Land use (NLUD) group	Camden/Westminster sample	No
+Type	Type (NLUD) group	Camden/Westminster sample	No
+Age	Type (NLUD) group	Author’s Camden/Westminster sample	No
+Size 	Height	Environment Agency (prepared by UCL Energy Institute) 	Yes
+Construction	-	-	
+Streetscape	-	-	
+Team	BREAM
+awards	BRE, RIBA, etc.	
+Planning	Listed buildings (aggregated) 	Historic England	Yes
+	Conservation areas	Historic England and individual London local authorities	No
+Sustainability	DEC	MHCLG	No
+	EPCs	MHCLG
+	Yes
+Dynamics	n/a	n/a	n/a
+Community	n/a	n/a	n/a
+9.13.3 Computational generation using inference
+Most attribute data has been generated to date – and will likely be generated for Colouring London overall – using automated methods and inference. In Summer 2020, 750,000 age data points produced by Flora Roumpani  using Kiril Stanilov’s road network data and the author’s method were uploaded onto Colouring London. Algorithms for mixed-use retail data geolocation are also being worked on with Stephan Law.  Historic environment sector ecosystem links required to facilitate the development of expert checking feedback loops are being developed with Historic England. 
+Computationally generated height and adjacency data have also kindly been provided by UCL Energy Institute, coordinated by Steve Evans and Dominic Humphrey. Examples of open datasets proposed for computational generation during the second stage are starred in Table 9.6.
+Table 9.6  Colouring London, potential for computational uploads
+Category	Dataset	Generator	Derived from/using
+Location	OSM centroid coordinates	In-house	OSM/open UPRN
+Current Use 	Domestic buildings default	In-house	Made default for all buildings
+	Retail buildings*	S. Law (ATI) 
+with author 	Inferred using OSMM and historical network data
+Type	Building adjacency type	UCL Energy Institute 	UCL Energy Institute data
+Age	Construction date	In-house: F. Roumpani (FR) with PH 	Inferred from historical 
+network data
+Size 	Storeys*	In-house (FR and PH) 	To be inferred from using age data and footprint
+
+	Roof shape* 	In-house (FR and PH)	
+Construction	Construction system*	In-house (FR and PH)	
+	Main materials*	In-house (FR and PH)	
+	Secondary materials*	In-house (FR and PH)	
+Streetscape	Modal height	UCL Energy Institute 	UCL Energy Institute
+	Pavement width (average)*	N. Palominos	N.Palominos
+	Street width* 	N.Palminos	N.Palminos
+	Gardens/
+Greenery*	tbc	tbc
+	Proximity to public green spaces*	Colouring London spatial join	Use OS open greenspace data  
+	Block permeability*	tbc	tbc
+Team	n/a	n/a	n/a
+Planning	n/a	n/a	n/a
+Sustainability	Lifespan and repairability*	tbc	tbc
+Dynamics	n/a	n/a	n/a
+Community	n/a	n/a	n/a
+9.13.4 Crowdsourcing and the importance of the historic environment sector
+Crowdsourcing has been identified within this study as of considerable value in terms of checking accuracy of computationally generated building attribute data, especially in areas such as age. It has also been found to be important in the generation of types of building attribute data (that cannot be generated using automated methods) relating to dynamics or to whether communities think particular buildings operate well, or where a specific degree of precision (as in the case of age data) is required. Crowdsourcing is also necessary if a whole-of-society approach to emissions reduction and urban sustainability is to be advanced as it allows many different types of audience to easily become practically involved. 
+In terms of crowdsourced entries to Colouring London so far, age is the data type that has been most commonly uploaded. Indeed, as the Leaderboard shows, over 40,000 age data entries have been made by a single user (with spot checks finding these to have a high degree of accuracy, but that sources are not included). Colouring London age data (produced through computational generation and crowdsourcing) has also been described by UCL Energy Institute London as the age data of choice for its London Building Stock Model (Steadman et al., 2020).
+Table 9.6 highlights categories and subcategories to which crowdsourcing has been identified as of particular relevance. 
+Table 9.6  Colouring London, data categories relevant to crowdsourcing
+Category	Subcategories to which crowdsourcing is relevant	Main anticipated data sources
+Location	Building Name only	Diverse user groups 
+Land use 	All subcategories 	Diverse user groups but including schools 
+Type	Original Use;
+Date of Last Change of Use	Historic environment sector
+Age	All subcategories combined with computational generation	Historic environment sector and construction industry
+Size 	Storeys (especially attics and basements) – combined with computational generation	Historic environment sector
+Construction	Enhancement of computationally generated data	Historic environment sector and construction industry
+Streetscape	Enhancement of computationally generated data	Diverse user groups
+Team	All subcategories	Historic environment sector and construction industry (new build)
+Planning	Demolitions threats and completions, and completions of new build only	Historic environment sector, residents, commercial owners
+Sustainability	Retrofit only	Residents and commercial owners
+Dynamics	All categories	Historic environment sector 
+Community	All categories	Residents
+For crowdsourcing platforms to be successful, voluntary contributions of data must be of mutual benefit, the submitter gaining satisfaction from giving data while the platform benefits from receiving it (Estellés-Arolas and González-Ladrón-de-Guevara, 2012). This requires clear and well-thought-out mechanisms to deal not only with the management and storage of collected data but also with issues such as malicious engagement and the tailing-off of user interest (Lauriault and Mooney, 2014). Attracting and sustaining high-quality reliable editors is known to be difficult. Wikipedia records that only 0.4% of its users are also contributors and that only 0.04% of these are regular contributors (Wikipedia, 2019). The vast majority of edits on Wikipedia and OSM also made by men (Wikipedia, 2021; Gardner et al., 2019).  
+The main to harnessing the vast body of expertise held within the historic environment and community planning sector shown in Table 9.6), and to facilitating a whole-of-society approach as found in the development of the Building Exploratory, is to design an easy-to-use, attractive platform where both high-quality colour graphic design and simplicity are core components, and where editing tools are all specifically designed for non-technical audiences interested in adding data on buildings and their history. Examples of features designed in response to requests from this sector include the lifespan feature within the Dynamics section (for lifespan data), the Team and Community categories, and weblinks allowing additional historical information to be provided. (Issues of lack of building numbers and the need for better integration of images were raised but have not yet been addressed.)  
+Work has begun to develop a schools land-use data upload programme  and to engage construction industry bodies in supplying information for the Construction and Team sections. However, most effort to date has been given to linking into and working with London’s trusted historic environment and community planning network, as this network holds expert knowledge of local building stocks and their evolution and has the skills and motivation to help build and maintain a high-quality building attribute database for the city. 
+In 2016, the author highlighted opportunities for the historic environment sector to collaborate with data scientists and to radically reposition itself at the forefront of the sustainable and intelligent city debate, owing to its ‘unrivalled knowledge of the building stock and its evolution and of the impact of change’ (Historic England, 2016). Since this time, Historic England has committed strategic grants to Colouring London totalling £150,000, indicating the potential its sees the project as having in delivering conservation sector goals. As discussed in Chapter 2, questions of key interest and relevance to this sector are sustainable city development through incremental adaptation; retention of uniqueness; building reuse and lifespan extension; demolition tracking and designation. All of these are dealt with by Colouring London. The voluntary conservation movement, which has operated in London for over a century (as noted in Chapter 5), is at local level extremely well organised, well informed, practical, creative, forward-thinking, community-focused and effective. Data contributions are likely to be sustained with few prompts.  Consultations with community planning groups in Camden and Islington have shown substantial interest in using Colouring London to record and visualise data. 
+Colouring London in turn offers the historic environment community a unique 
+tool, allowing it, without any technical know-how, and through the simple, collaborative, and enjoyable process of colouring buildings, to create and manage a public database on the evolution and current composition of the stock. This database is relevant to this community’s work in monitoring and managing older buildings, in celebrating built heritage, and in promoting lifespan extension and reuse. It also allows historians, for the first time, to help scientists build more accurate models and simulations on the performance and dynamics of the stock. 
+Coleman et al. describe drivers of ‘deliberate’ (as opposed to ‘accidental’) crowdsourced uploads as including altruism; professional or personal interest; intellectual stimulation; protection or enhancement of personal investment; social reward; enhanced personal reputation; finding an outlet for creative and independent self-expression; and pride of place (which could simply mean adding detail about your street or building on the map) (Coleman et al., 2009). All of these drivers are relevant to the historic environment sector. 
+In Table 9.7, historic environment groups, and those interested in this area, are classified, following Coleman et al., as Neophyte contributors (having interest and time but no background); interested amateurs (having begun background reading); expert amateurs (knowing a lot but not earning a living from it); expert professional contributors (having studied and practiced a subject and relying on it for a living, and that can be used in relation to opinions); and expert authority contributors (having an established record, reputation and livelihood that can be lost if their credibility is even temporarily damaged). Of these, the expert amateur class, represented by local amenity societies, is considered likely to provide the most data.   
+Table 9.7 Grouped contributor classes for Colouring London relevant to the collection of building age data. 
+Relevant historic environment stakeholders and potential contributors to building-attribute data based on Coleman et al. classifications	Stakeholder classification
+Home owners/occupiers of older properties	Neophyte (with a small percent overlapping other categories)
+Primary and secondary school children involved in local history studies	
+Heritage site visitors	
+Students of architecture, architectural history, planning, or historic building conservation	Expert amateur
+Local arts, architecture and history societies/groups	
+Historic-building and Blue Badge guides	
+Neighbourhood fora	
+Local civic societies, local amenity societies and community-led planning groups	
+Historic-building and preservation trusts	
+National amenity societies	
+Architectural historians (outside academia)	Expert professional
+Independent heritage organisations (e.g. National Trust)	
+Specialist educators (university/school/freelance) 	
+Architectural journalists	
+Construction industry professionals (practising and retired)	
+Professional bodies – RIBA, RICS, Royal Institute of Engineering etc.	
+Local authority officers in planning, housing, conservation	
+University departments/research relating to building conservation; historic building surveys and architectural history; urban morphology; architecture; surveying; civil engineering	Expert authority
+Government departments and advisory bodies, including Historic England, VOA, MHCLG and BEIS	
+
+
 Experimenting with data capture using semi-automated methods and methods of collecting longitudinal data. 
 8.1 Introductory remarks
 In this chapter, sample data captured in Chapter 6, and findings from earlier chapters, are brought together to begin to explore automated methods of data generation, to allow the prototype platform to release large-scale open age datasets from the outset. Simple methods of analysing dynamic behaviour using Camden/Westminster sample data, and data generated from historical maps described below, are also tested. These illustrate the speed that insights can be made into stock composition and dynamics where microspatial data are available. Owing to time constraints, and the scale of work involved in platform set-up (including stakeholder consultation; software engineering fundraising and management; and interface design) only limited experimentation has been possible. Methods described below, of a number tested, are those considered to warrant further research. 
