@@ -67,6 +67,12 @@ explore the role of diversity in developing resilience , and locked in negative 
 * tracking quality of developer/landowner performance over time
 * advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
 
+## **Lack of centralised databases/platforms allowing for a whole-of-society approach to urban sustainability and data collection and analysis** 
+
+Issues relating to the fragmentation of knowledge have meant that in countries such as the UK, centralised, integrated, public databases/GIS platforms that test data capture methods, visualise, and openly release spatial data on a0 the form and age of the stock, b) the performance of the stock, and c) the dynamic behaviour of the stock, at city/country scale and building level, do not currently exist. This is despite their potential cost effectiveness, efficiency and relevance to multiple sectors - (private and public). government bodies academic disciplines and scholarly institutions involved in planning, architecture, housing, heritage/conservation, health, urban economics/industry and business, and energy- and the fact that such databases are as likely to be as useful in a 100 years time as they are today. 
+
+The closest to this type of database are property tax databases, released in some countries but not the UK which provide comprehensive geospatial data on current stock composition. GIS platforms maintained by local councils may also map some information on the current stock including energy performance. However these 
+
 
 ## **Data on stock composition/current building attribute data; types and problems**
  
@@ -123,16 +129,6 @@ Though the extraction and open release of footprints derived from historical map
 In the global context, extensive historical records on the evolution of stocks will not necessarily be available. In Chapter 7 the use of age, and age diversity, as a proxy for lifespan, is also explored. 
 
 
-## **7.** 
-
-    
-
-
-## **Lack of centralised databases/platforms allowing for a whole-of-society approach to urban sustainability and data collection and analysis** 
-
-Issues relating to the fragmentation of knowledge have meant that in countries such as the UK, centralised, integrated, public databases/GIS platforms that test data capture methods, visualise, and openly release spatial data on a0 the form and age of the stock, b) the performance of the stock, and c) the dynamic behaviour of the stock, at city/country scale and building level, do not currently exist. This is despite their potential cost effectiveness, efficiency and relevance to multiple sectors - (private and public). government bodies academic disciplines and scholarly institutions involved in planning, architecture, housing, heritage/conservation, health, urban economics/industry and business, and energy- and the fact that such databases are as likely to be as useful in a 100 years time as they are today. 
-
-The closest to this type of database are property tax databases, released in some countries but not the UK which provide comprehensive geospatial data on current stock composition. GIS platforms maintained by local councils may also map some information on the current stock including energy performance. However these 
 
 ## **5. Need to drive wider open release of building footprint data and property tax data**
 
