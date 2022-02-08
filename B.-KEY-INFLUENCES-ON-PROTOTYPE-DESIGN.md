@@ -36,8 +36,7 @@ Analysis of studies in sustainability science, urban science and the science of 
 * **comprehensive microspatial data stock performance (socio, cultural economic and environmental**
 * **comprehensive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
 
-Specific type of data identified as required include the following
-Building:
+Specific type of data identified as required in the analysis of studies include the following specific data types:
 * Location
 * Use
 * Typology
@@ -47,11 +46,6 @@ Building:
 * Longevity/Lifespan (Age + demolition dates
 * Energy Performance
 * Incremental adaptation 
-
-
-
-
-
 
 Capturing and making these three types of data available offers multiple opportunities. These include:
 
