@@ -81,11 +81,6 @@ In 2007 the INSPIRE directive came into force, designed to create a new infrastr
 
 ## **The need for stock dynamics data to understand energy and waste flows**
 
-
-
-Dynamics data: Data on dynamics are the most difficult to collect (Aksözen et al., 2017; Stanilov and Batty, 2011). Dynamics data can be separated out into four types. Data on new build; on demolitions; on adaptations/including alterations/partial demolitions, as well as time series/longitudinal data collected for multiple time points. The first three are also critical for updating current datasets. See also Page x
-
- 
 ## **6. Common Problems with access to current building attribute data**
 
 New build and demolition data may be available from planning authorities but in the UK these are non-spatial, with the latter difficult to obtain. Data on adaptations other for large-scale projects are rarely collected. Data on lifespans, and typology evolution (which also require current age data) often do exist but are fragmented across locations, and generally held in a non-numeric format, in the form of text, images, maps or other types of archive document, or as unrecorded knowledge by historians and historic environment specialists. These are particularly important as ‘history matters’ in understanding underlying processes and patterns within stocks and cities, and how these can be locked in (Batty, 2006). Kohler and Yang also comment on how locked-in processes in stocks are extremely difficult to alter owing to the slow dynamic of the stock as a system, and its tendency to inertia: ‘The complex composition, the multiple interactions above all with natural capital, and the relative inertia due to high time constants, make that individual efforts have little effect (good or bad), but that systemic errors can practically not be corrected in the long-term and can severely restrict the development of a society’ (Kohler and Yang, 2007, p. 351). 
@@ -93,9 +88,14 @@ New build and demolition data may be available from planning authorities but in 
 
 
 
+
+Dynamics data: Data on dynamics are the most difficult to collect (Aksözen et al., 2017; Stanilov and Batty, 2011). Dynamics data can be separated out into four types. Data on new build; on demolitions; on adaptations/including alterations/partial demolitions, as well as time series/longitudinal data collected for multiple time points. The first three are also critical for updating current datasets. See also Page x
+
+ 
+
 ## **7.** 
 
-Hassler also notes the existence of ‘patterns with very long-lasting effects in the dynamics of development’ (Hassler, 2009, p. 565). Chester highlights problems with committing infrastructure to potentially damaging future trajectories in the context of sustainability: ‘Lock-in effects (i.e. committing ourselves to a pathway of infrastructure use and environmental impacts that is difficult to diverge from) and the long-term ramifications of urban growth are poorly understood, yet cities continue to deploy infrastructure without a rigorous understanding of how these systems may affect long-term sustainability goals’ (Reyna and Chester, 2014, p. 524). While Luis Bettencourt et al. observe that ‘a quantitative, predictive theory for understanding their [cities’] dynamics and organization and estimating their future trajectory and stability remains elusive’ (Bettencourt et al., 2007, p. 7301). To understand locked in effects in stocks, and to be able to accurately model and model future scenarios, time series data long-temporal periods are therefore required. As Igor Sartori et al. note, ‘long-time series are needed when modelling systems with long lifetimes, such as building stocks’ (Sartori et al., 2016, p. 16). New methods of extracting historical/time series data are therefore now needed.    
+    
 
 
 ## **Lack of centralised databases/platforms allowing for a whole-of-society approach to urban sustainability and data collection and analysis** 
