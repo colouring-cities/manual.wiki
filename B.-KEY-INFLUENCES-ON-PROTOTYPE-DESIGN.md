@@ -32,9 +32,9 @@ In academia, significant advances in joining up large-scale building attribute d
 
 Analysis of studies in sustainability science (chapter x), urban science (chapter x) and the science of form (see Chapter x), together, have enabled a requirement for three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
-* microspatial data on stock composition
-* microspatial data stock performance (socio, cultural economic and environmental
-* microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term) 
+*** microspatial data on stock composition**
+*** microspatial data stock performance (socio, cultural economic and environmental**
+*** microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term) **
 
 Capturing and making these three types of data has been identified as critical to:
 
