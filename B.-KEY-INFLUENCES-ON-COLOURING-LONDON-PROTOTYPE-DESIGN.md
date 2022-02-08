@@ -68,7 +68,7 @@ explore the role of diversity in developing resilience , and locked in negative 
 * tracking quality of developer/landowner performance over time
 * advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
 
-## **Lack of centralised databases/platforms and exploitation of Geographic Information Systems** 
+## **Geographic Information Systems and their role in centralised databases/platforms** 
 
 Issues relating to the fragmentation of knowledge have meant that in countries such as the UK, centralised, integrated, public databases/GIS platforms that test data capture methods, visualise, and openly release spatial data on a0 the form and age of the stock, b) the performance of the stock, and c) the dynamic behaviour of the stock, at city/country scale and building level, do not currently exist. This is despite their potential cost effectiveness, efficiency and relevance to multiple sectors - (private and public). government bodies academic disciplines and scholarly institutions involved in planning, architecture, housing, heritage/conservation, health, urban economics/industry and business, and energy- and the fact that such databases are as likely to be as useful in a 100 years time as they are today. 
 
