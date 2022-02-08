@@ -36,7 +36,8 @@ Analysis of studies in sustainability science, urban science and the science of 
 * **comprehensive microspatial data stock performance (socio, cultural economic and environmental**
 * **comprehensive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
 
-Specific types of data identified as required through the analysis of scientific studies include the following:
+Specific types of data identified as required through the analysis of scientific studies include the following.
+Data on:
 * Location
 * Use
 * Typology
