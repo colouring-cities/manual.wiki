@@ -28,7 +28,7 @@ The emergence of sustainability science, has also increased the urgency of joini
 
 In academia, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s within sustainability science, particularly in Switzerland, Germany and Japan (Kohler et al., 2009). The  importance of comprehensive granular datasets on stock has also been stressed, particularly in the context of energy analysis (Steadman et al., 2020). At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown. Here the importance has been shown of access to large quantities of granular spatial data in models designed to predict/simulate stock behaviour (Jacobs, 1961) and  to reveal underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and to identify universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x)
 
-## **Key types of data needed** 
+## **Key types of open building attribute data needed** 
 
 Analysis of studies in sustainability science (chapter x), urban science (chapter x) and the science of form (see Chapter x), together, have enabled a requirement for three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
