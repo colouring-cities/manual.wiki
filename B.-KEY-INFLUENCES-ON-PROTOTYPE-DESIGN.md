@@ -26,7 +26,7 @@ Importantly, though cities are known to be complex dynamic systems systems, urba
 
 Data able to support analysis and modelling of stocks as dynamic systems are now needed at a scale and volume never required before (Steadman et al. 2020). Within the broad umbrella of sustainability science, diverse disciplines are now also being brought together to create ‘a new approach to deal with complex, long-term global issues, such as human-induced climate and ecosystem change from broad perspectives’, and ‘to promote solutions that contribute to rebuilding a sound relationship between human society and the environment’ (UNESCO, 2016). Here questions are asked about the adaptability, vulnerability, and the capacity of human-environment systems to be resilient - i.e. to respond to stresses over time (Kates, 2011., p.19450), the ‘metabolism’ of cities, and their energy and material flows; and how low carbon economies and sustainable cycles of adaptation and reuse, retrofit and repair can fast be achieved (Aksözen et al., 2017; Chavez et al, 2018; Tanikawa and Hashimoto, 2009).  
 
-In sustainabilty science, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s win Switzerland, Germany and Japan (Kohler et al., 2009). The  importance of comprehensive granular datasets on stock has also been stressed, particularly in the context of energy analysis (Steadman et al., 2020). This has increased understanding of the need to join up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, urban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. This has been aided by journals such ask Building Research Information which have collated and published studies from diverse areas of research. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement is also beginning to assist this process. 
+In sustainability science, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s win Switzerland, Germany and Japan (Kohler et al., 2009). The  importance of comprehensive granular datasets on stock has also been stressed, particularly in the context of energy analysis (Steadman et al., 2020). This has increased understanding of the need to join up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, urban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. This has been aided by journals such ask Building Research Information which have collated and published studies from diverse areas of research. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement is also beginning to assist this process. 
 
 At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown in terms of  predicting/simulating stock behaviour (Jacobs, 1961), revealing underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and identifying universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x). Opportunities now also exist to use Artificial Intelligence and machine learning approaches to identify positive and negative patterns and cycles operating stocks; for this large scale granular spatial datasets that ideally include time series data are also required. 
 
@@ -38,21 +38,22 @@ Analysis of studies in sustainability science, urban science and the science of 
 * **comprehensive microspatial data on stock composition**
 * **comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
 * **comprehensive microspatial data on current dynamic behaviour e.g nw builds, adaptation and demolitions**
-* **microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsoletion over time**
+* **microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsolescence of typologies over time**
 
-Specific types of data identified as required through the analysis of scientific studies include the following.
+Specific types of data required within relevant scientific studies or extrapolated from them were then identified as listed below:
 Data on:
-* Location
-* Use
+* Location data
+* Land use
 * Typology
 * Age/Construction date
+* Construction system/materials,  and repairand retrofit potential
 * Dimensions
 * Street context
-* Longevity/Lifespan (Construction + demolition date)
-* Energy Performance
-* Incremental adaptation
+* Longevity/Lifespan (Construction + demolition dates for demolished typologies )
+* Sustainable Performance (e.g. energy rating, quality marks, citizen feedback on quality of operation)
+* Potential for lifespan extension/incremental adaptation
 
-Gaps in data on developer performance and on community feedback on quality of building operation were identified as part of this procress  
+Significant gaps in data on developer performance and on community feedback on quality of building operation were identified as part of this process  
 
 Capturing and making these types of data available offers multiple opportunities. These include:
 
