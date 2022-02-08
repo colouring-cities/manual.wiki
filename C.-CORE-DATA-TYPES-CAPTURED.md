@@ -1,6 +1,11 @@
+The four core types of data captured in the Colouring London prototype are:
 
+* **1. comprehensive microspatial data on stock composition**
+* **2. comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
+* **3. comprehensive microspatial data on current dynamic behaviour e.g nw builds, adaptation and demolitions**
+* **4. microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsolescence of typologies over time**
 
-## **Data on stock composition/current building attribute data; types and problems**
+## **1. Data on stock composition/current building attribute data; types and problems**
  
 Data on existing buildings are commonly highly fragmented, inaccessible and/or missing. Scientific models on stock behaviour continue, in many countries, to rely on assumed rather actual data, owing to information on form, age (and lifespan) being ‘very seldom available reliably’ (Huuhka and Lahdensivu, 2014, p. 3). The ‘size, structure and the dynamics of its [the stock’s] change are not well known. In order to estimate effects of changing conditions, it is necessary to ascertain what constitutes a specific building stock and understand its dynamic change by modelling the process, based on actual data’. (Bradley and Kohler, 2007, p. 530).  
 
@@ -8,11 +13,11 @@ Problems with incompleteness, fragmentation, aggregation, inconsistency, inaccur
 
 In 2007 the INSPIRE directive came into force, designed to create a new infrastructure for spatial information for Europe, and to facilitate cross-border working, and data sharing and standardisation (European Commission, 2007). In 2009, Kohler et al. noted progress in terms of an ‘increasing recognition of the need to understand the characteristics and dynamics of national building stocks at different levels, from the building to the city scale, from local to national issues in urban and suburban situations’ (Kohler et al., 2009, p. 449). However, by 2011, lack of availability of building attribute data and the ‘urgent need’ for it, was again being raised; this time as a major concern for the analysis, regulation and monitoring of energy, by the Building Information Institute for Europe in its ambitious study into the makeup of European stocks entitled Buildings Under the Microscope (Building Performance Institute of Europe, 2011, p. 25). In the UK, 2014, Rob Kitchin commented on problems with accessing data on the built environment in general, and reliance on samples ‘generated on a non-continuous basis. Number of variables are quite small, are aggregated to a relatively coarse spatial scale, and are often limited in access’ (Kitchin, 2014, p. 3); in 2015 Crooks et al. further confirmed this difficulty (Crooks et al., 2015). Large-scale statistical datasets where these have been available, have also tended to relate to be non-spatial and relate to the housing stock only.
 
-## **Data on stock performance: types and problems**
+## **2. Data on stock performance: types and problems**
 
 The main metrics for stock performance used in the UK by local central government relate to domestic building habitability and energy performance. In 2015, 19% of English dwellings failed to meet Decent Homes Standards in 2015** (add ref)**. BREEAM Certificates issues by the Building Research Establishment and other quality marks can also be used to track sustainabile performance.  In 2021 the UK Committee for climate change was highlighting the repeated failure of the UK to meet its annual energy reduction targets. Energy performance data is increasingly being opened up in countries such as the UK. However the accuracy of this data has also been questioned. To assess performance issues such as building form, materials, retrofit/insulation, relationship with neighbouring buildings, and size will all be relevant factors. Much of this information is now recognised as being able to be inferred from building age (see below). Performance in terms of potential repairability of buildings, potential longevity, and quality according to citizens using them/passing by them is not currently tracked in the UK. The performance of buildings built by specific landowners and developers over time is also not tracked.
  
-## **Data on current dynamic behaviour; types and problems**
+## **3. Data on current dynamic behaviour; types and problems**
 
 Four types of current dynamic data were identified as being required to track current spatial change: These relate to
 
@@ -25,7 +30,7 @@ In the UK, research undertaken by Kimon Krenz since 2018 has tested the use of O
 The most complicated type of current building attribute data to collect relate small-scale additions and demolitions, and to retrofit. Minor alterations will commonly occur during a building’s lifetime, caused by incremental adaptation and maintenance. This process enables a building to remain fit for purpose and to lengthen its life. It can, however, generate considerable waste flows which Thomsen et al. observe are rarely recorded and that may, for buildings with long lifespans, exceed waste from whole-building demolition (Thomsen et al., 2011a). These types of data are however complex to collect, generate and visualise owing to the fact that individual differences between each building need to be captured at building level, for the city as a whole. Problems relating to the capture of spatial information on incremental change are further discussed in Chapter x. However, it is considered that the use of Artificial Intelligence to restructure and simplify planning data; the future introduction of certificates showing retrofit status, and the development of 3D rule-based models for cities (also discussed in Chapter 4), will all be required to address this issue.
 
 
-## **Lifespan and Timeseries data; availability and issues**
+## **4. Lifespan and Timeseries data; availability and issues**
 
 Data on lifespans, and typology evolution (which also require current age data) often do exist but are fragmented across locations, and generally held in a non-numeric format, in the form of text, images, maps or other types of archive document, or as unrecorded knowledge by historians and historic environment specialists. These are particularly important as ‘history matters’ in understanding underlying processes and patterns within stocks and cities, and how these can be locked in (Batty, 2006). Kohler and Yang also comment on how locked-in processes in stocks are extremely difficult to alter owing to the slow dynamic of the stock as a system, and its tendency to inertia: ‘The complex composition, the multiple interactions above all with natural capital, and the relative inertia due to high time constants, make that individual efforts have little effect (good or bad), but that systemic errors can practically not be corrected in the long-term and can severely restrict the development of a society’ (Kohler and Yang, 2007, p. 351). 
 
