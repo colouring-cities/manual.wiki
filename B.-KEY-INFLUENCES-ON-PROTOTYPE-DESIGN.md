@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-The Colouring Cities Research Programme was set up at The Alan Turing Institute in 2020 following four year's of research and development on the Colouring London prototype at the Centre for Advanced Spatial Analysis, University College London (see Colouring London design and setup). The research was mainly funded by the Engineering and Physical Science Research Council and Historic England. The research was initiated and led by Polly Hudson, and the technical architecture development and integration with open data and open software principles/platforms directed by Tom Russell. In this section key influences on the design of the prototype   
+The Colouring Cities Research Programme was set up at The Alan Turing Institute in 2020 following four years of research and development into the Colouring London prototype at the Centre for Advanced Spatial Analysis, University College London (see Colouring London design and setup). The research was mainly funded by the Engineering and Physical Science Research Council and Historic England. The research was initiated and led by Polly Hudson, and the technical architecture development and integration with open data and open software principles/platforms directed by Tom Russell. In this section key influences on the design of the prototype are explained.   
 
 ## **Urgent need for data on stocks to support urban sustainability** 
  
