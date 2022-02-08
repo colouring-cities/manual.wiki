@@ -61,7 +61,7 @@ Capturing and making these types of data available offers multiple opportunities
 * advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
 
 
-## **6. Common Problems with access to current building attribute data**
+## **Common Problems with access to current building attribute data**
  
 Data on buildings are commonly highly fragmented, inaccessible and/or missing. Scientific models on stock behaviour continue, in many countries, to rely on assumed rather actual data, owing to information on form, age (and lifespan) being ‘very seldom available reliably’ (Huuhka and Lahdensivu, 2014, p. 3). The ‘size, structure and the dynamics of its [the stock’s] change are not well known. In order to estimate effects of changing conditions, it is necessary to ascertain what constitutes a specific building stock and understand its dynamic change by modelling the process, based on actual data’. (Bradley and Kohler, 2007, p. 530).  
 
