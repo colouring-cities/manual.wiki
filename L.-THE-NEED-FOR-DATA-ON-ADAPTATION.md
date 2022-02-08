@@ -1,8 +1,8 @@
-
+Editor Polly64. editing in progress
 
 
  
-Chapter 5
+
 Dynamics and dynamic typologies in the urban morphology context
 5.1 Introductory remarks
 In this third and final chapter on data types the value of data describing dynamic behaviour in stocks not just at building, but also at plot and sub-building level, is explored, as is the importance of involving urban morphologists in this process.
