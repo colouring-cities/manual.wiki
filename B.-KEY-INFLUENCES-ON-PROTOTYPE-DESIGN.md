@@ -33,7 +33,7 @@ In academia, significant advances in joining up large-scale building attribute d
 Analysis of studies in sustainability science, urban science and the science of form , together, enable three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
 * **comprehensive microspatial data on stock composition**
-* **comprehensive microspatial data stock performance (socio, cultural economic and environmental**
+* **comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
 * **comprehensive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
 
 Specific types of data identified as required through the analysis of scientific studies include the following.
@@ -41,17 +41,19 @@ Data on:
 * Location
 * Use
 * Typology
-* Age
+* Age/Construction date
 * Dimensions
 * Street context
-* Longevity/Lifespan (Age + demolition dates
+* Longevity/Lifespan (Construction + demolition date)
 * Energy Performance
-* Incremental adaptation 
+* Incremental adaptation
 
-Capturing and making these three types of data available offers multiple opportunities. These include:
+Gaps in data on developer performance and on community feedback on quality of building operation were also identified.  
 
-* providing access to free spatial data on current stock for the first time for use in scientific research, industry, government the third sector and by citizens themselves
-* tracking stock performance (socio-cultural, economic and environmental) over time
+Capturing and making these types of data available offers multiple opportunities. These include:
+
+* provision of access to free spatial data on the stock for the first time for use in energy analysis, housing, planning, architecture, health analysis etc by academia industry and government
+* better tracking of stock performance (socio-cultural, economic and environmental)
 * supporting energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
 * identifying resilience and vulnerability in urban areas, the role of diversity, and locked in negative patterns/cycles using lifespan data
 * exploiting Ai and machine learning to analyse complex underlying patterns impeding/supporting sustainability through new access to volume data
