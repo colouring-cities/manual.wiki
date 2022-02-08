@@ -54,12 +54,11 @@ Capturing and making these types of data available offers multiple opportunities
 
 * provision of access to free spatial data on the stock for the first time for use in energy analysis, housing, planning, architecture, health analysis etc by academia industry and government
 * better tracking of stock performance (socio-cultural, economic and environmental)
-* supporting energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
-* identifying resilience and vulnerability in urban areas, the role of diversity, and locked in negative patterns/cycles using lifespan data
-* exploiting Ai and machine learning to analyse complex underlying patterns impeding/supporting sustainability through new access to volume data
-* increasing accuracy in predictive modelling by being able to analyse change to stocks over long period of time
-* advancing a whole-of-society approach to energy reduction and urban sustainability through open stock auditing
-* celebrating and visualising our collective knowledge on stocks and the richness and diversity in our cities
+* support for energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
+* identification of resilience and vulnerability in urban areas, the role of diversity, and locked in negative patterns/cycles using timeseries/lifespan data
+* provision of spatiotemporal data to aid accuracy in predictive modelling
+* provision of volume data for use in exploition of AI and machine learning techniques to analyse complex underlying patterns impeding/supporting sustainability
+* advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
 
 
 ## **6. Common Problems with access to current building attribute data**
