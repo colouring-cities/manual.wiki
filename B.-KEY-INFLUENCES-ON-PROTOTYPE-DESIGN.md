@@ -37,8 +37,8 @@ Analysis of studies in sustainability science, urban science and the science of 
 
 * **comprehensive microspatial data on stock composition**
 * **comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
-* **comprehensive microspatiotemporal data on current dynamic behaviour**
-* **microspatial time series data showing stock evolution**
+* **comprehensive microspatial data on current dynamic behaviour e.g nw builds, adaptation and demolitions**
+* **microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsoletion over time**
 
 Specific types of data identified as required through the analysis of scientific studies include the following.
 Data on:
