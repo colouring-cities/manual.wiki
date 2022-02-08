@@ -25,7 +25,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 
 * What methods can be used to fill in incomplete data? How for example do crowdsourcing methods compare to automated method?s
 
-* How can we best collect data on stocks as dynamicsystems, why is this so important and so difficult? 
+* How can we best collect data on stocks as dynamic systems, why is this so important and so difficult? 
 
 * How can platforms designed to maximise engagement from building environment stakeholders, including citizens, in platform design, content and the process of sustainable development? 
 
@@ -39,7 +39,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 * What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
-* How long do different types of building last and why? Which should we be saving/adaptaing? All? If not why not?
+* How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
 * Can Colouring Cities platforms be used to track, simultaneously:
     - building performance?
