@@ -36,7 +36,7 @@ Analysis of studies in sustainability science, urban science and the science of 
 ** comprehensive microspatial data stock performance (socio, cultural economic and environmental**
 ** comprehenive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
 
-Capturing and making these three types of data offers multiple opportunities. This include:
+Capturing and making these three types of data offers multiple opportunities. These include:
 
 * providing access to free spatial data on current stock for the first time for use in scientific research, industry, government the third sector and by citizens themselves
 * tracking stock performance (socio-cultural, economic and environmental) over time
