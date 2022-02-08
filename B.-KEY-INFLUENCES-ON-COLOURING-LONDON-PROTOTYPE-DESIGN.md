@@ -32,7 +32,7 @@ In sustainability science, significant advances in joining up large-scale buildi
 At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) and in the work of the urban theorists Jane Jacobs and Christopher Alexander. in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown in terms of  predicting/simulating stock behaviour (Jacobs, 1961), revealing underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and identifying universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x). Opportunities now also exist to use Artificial Intelligence and machine learning approaches to identify positive and negative patterns and cycles operating stocks; for this large scale granular spatial datasets that ideally include time series data are also required. 
 
 
-## **Key types of open building attribute data required** 
+## **Key types of open building attribute data identified as requiring capture** 
 
 Analysis of studies in sustainability science, urban science and the science of form , together, enable four main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
