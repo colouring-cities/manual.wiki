@@ -28,24 +28,24 @@ The emergence of sustainability science, has also increased the urgency of joini
 
 In academia, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s within sustainability science, particularly in Switzerland, Germany and Japan (Kohler et al., 2009). The  importance of comprehensive granular datasets on stock has also been stressed, particularly in the context of energy analysis (Steadman et al., 2020). At the same time work has been undertaken in urban science particularly in the fields of urban complexity (see chapter x) and the science of form (see chapter x) in which the value of access to large scale microspatial data on stocks, and to spatiotemporal data has also been shown. Here the importance has been shown of access to large quantities of granular spatial data in models designed to predict/simulate stock behaviour (Jacobs, 1961) and  to reveal underlying rules and codes of operation within stocks that transcend time (Batty and Stanilov, 2011) Chapter x); and to identify universal rules of form and constraints to performance in relation to these (Steadman and Brown add date) (chapter x). Opportunities now also exist to use Artificial Intelligence and machine learning approaches to identify positive and negative patterns and cycles operating stocks; for this large scale granular spatial datasets that ideally include time series data are also required. 
 
-## **Key types of open building attribute data needed** 
+## **Key types of open building attribute data required** 
 
-Analysis of studies in sustainability science (chapter x), urban science (chapter x) and the science of form (see Chapter x), together, have enabled a requirement for three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
+Analysis of studies in sustainability science, urban science and the science of form , together, enable three main types of accessible, comprehensive, accurate, granular data to be identified. These are 
 
-** microspatial data on stock composition**
-** microspatial data stock performance (socio, cultural economic and environmental**
-** microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
+** comprehensive microspatial data on stock composition**
+** comprehensive microspatial data stock performance (socio, cultural economic and environmental**
+** comprehenive microspatiotemporal data on stock evolution and dynamic behaviour (short-term and long-term)**
 
-Capturing and making these three types of data has been identified as critical to:
+Capturing and making these three types of data offers multiple opportunities. This include:
 
-* providing free data on the stock for use in research, industry, government the third sector and by citizens themselves
-* developing an open audit the stock of relevance to all built environment stakeholders
-* tracking stock performance (socio-cultural, economic and environmental)
-* increasing efficiency of retrofit programmes through typology targetting
-* identifying resilience and vulnerability in urban areas and locked in negative patterns/cycles
-* exploiting Ai and machine learning to analyse complex underlying patterns impeding/supporting sustainability
-* increasing accuracy in predictive modelling
-* advancing a whole-of-society approach to energy reduction in relation to stocks and urban sustainability
+* providing access to free spatial data on current stock for the first time for use in scientific research, industry, government the third sector and by citizens themselves
+* tracking stock performance (socio-cultural, economic and environmental) over time
+* supporting energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
+* identifying resilience and vulnerability in urban areas, the role of diversity, and locked in negative patterns/cycles using lifespan data
+* exploiting Ai and machine learning to analyse complex underlying patterns impeding/supporting sustainability through new access to volume data
+* increasing accuracy in predictive modelling by being able to analyse change to stocks over long period of time
+* advancing a whole-of-society approach to energy reduction and urban sustainability through open stock auditing
+* celebrating and visualising our collective knowledge on stocks and the richness and diversity in our cities
 
 
 
