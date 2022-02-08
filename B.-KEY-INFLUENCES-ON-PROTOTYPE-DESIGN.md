@@ -27,10 +27,12 @@ Within the broad umbrella of sustainability science, diverse disciplines are now
 
 The emergence of sustainability science, has also increased the urgency of joining up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, urban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. In academia, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s within sustainability science, particularly in Switzerland, Germany and Japan (Kohler et al., 2009). This has been aided by journals such ask Building Research Information which have collated and published studies from diverse areas of research. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement is also beginning to assist this process. 
 
+## **Key types of data needed** 
+
 Studies in sustainability science and in urban science/complexity science (see Chapter x) have identified the need for accessible, comprehensive, accurate, granular data, and particularly spatial data on
-a) stock composition
-b) stock performance (socio, cultural economic and environmental
-c) stock dynamics 
+* stock composition
+* stock performance (socio, cultural economic and environmental
+* stock dynamics 
 
 Capturing and making these three types of data has been identified as critical to:
 
