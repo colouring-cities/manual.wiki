@@ -14,11 +14,9 @@ Since the 1990s, there has been growing acceptance that cities need, as a matter
  
 In 1994, the United Nations Framework Convention on Climate Change (UNFCCC) was set up to support the global stabilisation of greenhouse gas concentrations in the atmosphere ‘at a level that would prevent dangerous anthropogenic (human induced) interference with the climate system’ (United Nations Framework Convention on Climate Change, 2021). In 2015, the UN’s 2030 Agenda for Sustainable Development was adopted by all UNFCCC member states (United Nations Department of Economic and Social Affairs, 2021). In it, 169 targets were set out to provide a shared vision for, and pathway to, sustainable development at a global scale and to the reduction of global greenhouse gas emissions. Figure 1.1 illustrates the UNFCCC’s seventeen overarching Sustainable Development Goals (SDGs) (ibid.). 
 
-ADD ![](https://www.un.org/sustainabledevelopment/blog/2015/12/sustainable-development-goals-kick-off-with-start-of-new-year/)Figure The UN’s 17 Sustainable Development Goals as set in its 2030 Agenda for Sustainable Development (United Nations, 2015) 
+**ADD ![](https://www.un.org/sustainabledevelopment/blog/2015/12/sustainable-development-goals-kick-off-with-start-of-new-year/)Figure The UN’s 17 Sustainable Development Goals as set in its 2030 Agenda for Sustainable Development (United Nations, 2015) **
 
 In 2016, the New Urban Agenda (NUA) (United Nations, 2016) was adopted by the UNFCCC’s 193 members to deliver its 11th Sustainable Development Goal – that of ‘Sustainable Cities and Communities’ 1 (ibid.). The NUA’s vision is for nations to work together to create ‘just, safe, healthy, accessible, affordable, resilient and sustainable cities and human settlements to foster prosperity and quality of life for all’ (ibid, para. 11). In the NUA, the form, quality and condition of the physical fabric is seen as intimately linked with issues of social equity and citizen well-being, and as being ‘grounded in the integrated and indivisible dimensions of sustainable development: social, economic and environmental’ (ibid., para. 24). Cities are described as the ‘source of solutions, rather than the cause of the challenges that our world is facing today. If well-planned and well-managed, urbanization can be a powerful tool for sustainable development for both developing and developed countries’ (ibid, p. iv).  
-
-
 
 ## **The science of cities, sustainability science and the need for multidisciplinary approaches**
 
@@ -27,13 +25,23 @@ The NUA states that to move towards sustainable urban models, a ‘paradigm shif
 Within the broad umbrella of sustainability science, diverse disciplines are now also being brought together to create ‘a new approach to deal with complex, long-term global issues, such as human-induced climate and ecosystem change from broad perspectives’, and ‘to promote solutions that contribute to rebuilding a sound relationship between human society and the environment’  
 (UNESCO, 2016). Here questions are asked about the adaptability, vulnerability, and the capacity of human-environment systems to be resilient - i.e. to respond to stresses over time (Kates, 2011., p.19450), the ‘metabolism’ of cities, and their energy and material flows; and how low carbon economies and sustainable cycles of adaptation and reuse, retrofit and repair can fast be achieved (Aksözen et al., 2017; Chavez et al, 2018; Tanikawa and Hashimoto, 2009).  
 
-The emergence of sustainability science, has also increased the urgency of joining up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, hurban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. In academia, significant advances have been made since the 1990s within sustainability science, particularly in Switzerland, Germany and Japan (Kohler et al., 2009), and by journals such asl Building Research Information (BRI. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement has also assisted this process. 
+The emergence of sustainability science, has also increased the urgency of joining up fragmented knowledge and data about cities and stocks from many areas of expertise. These range from architectural history, building conservation, urban morphology, engineering, mathematics, computer science, urban science and energy to the construction industry, government, the third sector and communities and building users themselves. Critically this also needs to be done within the existing global framework of the sustainability goals for cities, as clearly set out by the United Nations New Urban Agenda. In academia, significant advances in joining up large-scale building attribute datasets on urban stocks, and change to them, have been made since the 1990s within sustainability science, particularly in Switzerland, Germany and Japan (Kohler et al., 2009). This has been aided by journals such ask Building Research Information which have collated and published studies from diverse areas of research. Increased demand from funding bodies in recent years (such as UKRI) for multidisciplinary working, wider knowledge sharing and greater public engagement is also beginning to assist this process. 
 
+Studies in sustainability science and in urban science/complexity science (see Chapter x) have identified the need for accessible, comprehensive, accurate, granular data, and particularly spatial data on
+a) stock composition
+b) stock performance (socio, cultural economic and environmental
+c) stock dynamics 
 
- Cities now urgently require accessible, comprehensive, accurate data on
-* stock composition
-* stock performance (socio-economic and environmental
-* stock dynamics 
+Capturing and making these three types of data has been identified as critical to:
+
+* providing free data on the stock for use in research, industry, government the third sector and by citizens themselves
+* developing an open audit the stock of relevance to all built environment stakeholders
+* tracking stock performance (socio-cultural, economic and environmental)
+* increasing efficiency of retrofit programmes through typology targetting
+* identifying resilience and vulnerability in urban areas and locked in negative patterns/cycles
+* exploiting Ai and machine learning to analyse complex underlying patterns impeding/supporting sustainability
+* increasing accuracy in predictive modelling
+* advancing a whole-of-society approach to energy reduction in relation to stocks and urban sustainability
 
 
 
