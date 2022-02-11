@@ -190,18 +190,20 @@ Colouring Cities landing page, Leaderboard; Building footprint source descriptio
 Protocol. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
 Justification: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
 
+### **PROTOCOL 11. Intellectual independence** 
+**Protocol**: CCRP platforms commit to intellectual independence, including from government, irrespective to the scale of funding provided. CCRP partners commit to ensuring that commercial interests are not promoted. However, organisation can be encouraged to increase their profile on the platform in the following ways: their name can be included as the source of a data entry; number of edits are recorded on the Leaderboard; and all those contributing voluntary time/free resources are credited on the Who's Involved page. Platforms reserve the right to remove data provided by 3rd parties where there are ethical concerns.
 
-### **PROTOCOL 11. Accreditation**
+**Justification**: Integrity and independence are critical to the CCRP programme. It is essential that funding contributions cannot be used to influence the platform's independence. The Colouring London has (between 2016 and Feb 2022) received 7 grants since 2016 all of which come from public sources. Colouring London does not accept grants from the commercial sector, though those from charitable arms of companies for specific areas of work may be considered in future. No platform features are included unless these are seen to support the project's public remit, and have been assessed by the academic team against principles set out below.
+
+
+### **PROTOCOL 12. Accreditation**
 
 **Protocol**: CCRP partners commit to full accreditation of the CCRP and the Alan Turing Institute programme within all presentations and publications. Open code and open data licences are dealt with separately.
 
 **Justification**: This is a collaborative research programme and we need to ensure accreditation of Turing as the lead organisation as well as the contributions of partners involved in the CCRP.
 
 
-### **PROTOCOL 12. Intellectual independence** 
-**Protocol**: CCRP platforms commit to intellectual independence, including from government, irrespective to the scale of funding provided. CCRP partners commit to ensuring that commercial interests are not promoted. However, any organisation can increase their profile on the platform in the following ways: their name can be included as the source of a data entry; number of edits are recorded on the Leaderboard; and all those contributing voluntary time/free resources are credited on the Who's Involved page.
 
-**Justification**: Integrity and independence are critical to the CCRP programme. It is essential that funding contributions cannot be used to influence the platform's independence. The Colouring London/Colouring Cities programme has received 7 grants since 2016 all of which come from public sources. Colouring London does not accept grants from the commercial sector, though those from charitable arms of companies for specific areas of work may be considered in future. No platform features are included unless these are seen to support the project's public remit, and have been assessed by the academic team against principles set out below.
 
 
 
