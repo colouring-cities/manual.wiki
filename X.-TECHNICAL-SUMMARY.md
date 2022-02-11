@@ -1,1 +1,1 @@
-edited by Tom Russell and Ed Chalstrey
+Editors: Tom Russell and Ed Chalstrey. Editing in progress
