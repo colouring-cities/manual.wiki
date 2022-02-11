@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-## **Summary description**
+##**Summary description**
 
 The Colouring Cities Research Programme (CCRP) has been set up to improve the quality and sustainability of national stocks, to promote citizen well-being, in relation to buildings, in line with United Nations' New Urban Agenda goals, to improve efficiency in stock management, and to increase the sharing data across countries to better understand the stock as a dynamic system. The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and Artificial Intelligence. The Colouring London prototype, out of which the CCRP was originally developed, was set up in 2016 as part of an Engineering and Physical Science research project at The Centre for Advanced Spatial Analysis, University College London. The project moved to ATI in 2020.
 
