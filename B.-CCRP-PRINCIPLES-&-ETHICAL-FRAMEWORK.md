@@ -1,7 +1,132 @@
 Editor polly64. editing in progress 
 
-Creating a clear ethical framework for the Colouring cities programme, identifying key privacy and security issues, and implementing features to maximise, privacy, security and trust need to be are key goals. Data ethics (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/)
-for the Colouring tracking progress on Colouring Cities content, interface features, and governance, that address concerns relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility. Our aim is to maximise access to datasets necessary for the scientific analysis of cities, to support the United Nation's New Urban Agenda, and to create features which facilitate a whole-of-society approach to urban sustainability, whilst at the same time prioritising data ethics/security issues. Data capture is undertaken where considered necessary for the performance of a task relating to this aim, carried out in the public interest. Ethical issues are also discussed at https://www.pages.colouring.london/data-ethics. An introduction to location data ethics issues, by the Alan Turing Institute can be accessed here: A public dialogue on location data ethics
+Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying key privacy and security issues, and implementing features to maximise, privacy, security and trust are critical areas of work. Data capture is only undertaken only where data are able to be released into the public domain, where data collection considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context, and where potential negative impact on platform users and building owners of data collection has been considered in detail 
+
+The CCRP does not have a fixed set of principles but instead follows and endorses  a range of existing relevant principles, which will/can be added to over time. Those currently included are as follows: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Each is described below:
+
+## 1. **General Protection Data Regulation (GDPR)** 
+**Subject area**: Personal data
+Oversight: (UK) **The Information Commissioner's Office (ICO)** 
+Link: https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/principles/
+Colouring London is required to meet GDPR requirements with regard to personal data on individuals. The main data collected within the Colouring London prototype relevant to GDPR principles are user email addresses (required to reset password) and actual user names if these are chosen to be provided - though this is actively discouraged. Importantly GDPR principles of user identification are also applied to building owners which is particularly in relation to people's homes. Great care is needed when handing domestic data which making up over 92% of all properties in the UK.
+GDPR data principles relate to: 
+- Lawfulness
+- Fairness
+- Transparency
+- Purpose limitation
+- Data minimisation
+- Accuracy
+- Storage limitation
+- Integrity
+- Confidentiality (security)
+- Accountability,
+
+## 2. **The Open Data Institute's Data Principles** 
+**Subject area**: Open data and personal data
+Oversight: **The Open Data Institute** 
+Link: https://theodi.org/article/openness-principles-for-organisations-handling-personal-data/. 
+The ODI's questions relating to personal data, needing to be answered by Colouring Cities platforms using the ODI's data ethics canvas https://theodi.org/article/the-data-ethics-canvas-2021/are as follows: 
+- What are we collecting? 
+- How are we using it? 
+- How are we sharing it? 
+- How are we securing it? 
+- How are we making decisions about it? 
+- How are we accountable? 
+- How can users influence use? 
+- How can we make analysis/outputs accessible
+(Answers are publicly available on the Colouring London site on https://www.pages.colouring.london/data-ethics the Data Ethics Menu page) 
+
+## 3. **The Open Data Institute's Data Infrastructure Principles** 
+**Subject area**: Open data and data infrastructure
+Oversight: **The Open Data Institute** 
+Link: https://theodi.org/article/principles-for-strengthening-our-data-infrastructure/
+The ODI's data infrastructure principles are:
+- Design for Open
+- Build with the web
+- Respect privacy
+- Benefit everyone
+- Think big but start small
+- Design to adapt
+- Encourage open innovation
+
+## 4. **The Open Data Charter** 
+**Subject area: Open data/Open Knowledge**
+Oversight:  **The Open Data Charter** 
+Link: https://opendatacharter.net/principles/
+Principles of openness promoted by the CCRP:
+- Open by default
+- Timely and comprehensive
+- Accessible and useable
+- Comparable and Interoperable
+- For improved governance and citizen engagement
+- For inclusive development and innovation
+
+## 5. **The Open Knowledge Foundation's Open Definition 2.1**
+**Subject area**: Open Knowledge
+Oversight:  **The Open Knowledge Foundation** 
+Link:  https://opendefinition.org/od/2.1/en/
+The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
+
+## 6. **The Gemini Principles** 
+**Subject area**: Building environment information systems/data & data ethics
+Oversight: **The Centre for Digital Britain (University of Cambridge): 
+Link: https://www.cdbb.cam.ac.uk/DFTG/GeminiPrinciples. 
+The CCRP looks to advance the Gemini Principles, developed by the Centre for Digital Britain at the University of Cambridge (2019) to provide a 'conscience' for the framework for information management systems on the built environment/infrastructure, and for national digital twins, and to ensure these remain focused on the public good.
+These relate to:
+- Public good
+- Value creation
+- Insight
+- Security
+- Openness
+- Quality
+- Federation
+- Curation
+- Evolution 
+![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) 
+
+## 7. **The Locus Charter**
+**Subject area**: Geospatial data
+Oversight: ** Formed through collaboration between the Benchmark initiative (Ordnance Survey and  Omidyar Network) and the American geographical Society's EthicalGeo program'** 
+** https://ethicalgeo.org/wp-content/uploads/2021/03/Locus_Charter_March21.pdf
+
+## 8. **FAIR Guiding Principles for scientific data management and stewardship’**
+https://www.go-fair.org/how-to-go-fair/
+Findability, accessibility, Interoperability, Reuseability
+Focuses on metadata . (section currently being edited).
+
+## 8. **The New Urban Agenda**
+**Subject area: Sustainable development of Cities and Communities**
+Link: https://www.un.org/sustainabledevelopment/blog/2016/10/newurbanagenda/  and https://habitat3.org/the-new-urban-agenda/
+The NUA addresses issues relating to the 11th United Nations Sustainable Development Goal - 'Cities and Communities'.  It was produced to drive global commitment to the goal of sustainable, inclusive, healthy and resilient cities and stocks. The CCRP looks to support the United Nation's New Urban Agenda's main principles: 
+- Provide basic services for all citizens (e.g. housing, water, sanitation, food healthcare, education, culture,communication
+  technologies.
+- Ensure that all citizens have access to equal opportunities and face no discrimination
+- Promote measures that support cleaner cities (air pollution, greenspaces, renewage energy/transport)
+- Strengthen resilience in cities to reduce the risk and the impact of disasters (better urban planning, quality infrastructure 
+   and improving local responses).
+- Take action to address climate change by reducing cities' greenhouse gas emissions
+- Fully respect the rights of refugees, migrants and internally displaced persons regardless of their migration status
+- Improve connectivity and support innovative and green initiatives (including supporting cross sector partnerships)
+- Promote safe, accessible and green public spaces
+
+## 9. **The Universal Declaration of Human Rights** 
+**Subject area**: Human rights
+Oversight: **The United Nations** 
+Link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
+The CCRP look to support the following articles in particular (of 30 Articles):
+- **Article 1**: _All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood._
+- **Article 2**: _Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status. Furthermore, no distinction shall be made on the basis of the political, jurisdictional or international status of the country or territory to which a person belongs, whether it be independent, trust, non-self-governing or under any other limitation of sovereignty._
+- **Article 3**: _Everyone has the right to life, liberty and security of person._
+- **Article 12**: _No one shall be subjected to arbitrary interference with his privacy, family, home or correspondence, nor to attacks upon his honour and reputation. Everyone has the right to the protection of the law against such interference or attacks_
+- **Article 19**: _Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers._
+(Note: Such speech must also respect other UDHR Articles).
+- **Article 21**. _Everyone has the right to take part in the government of his country, directly or through freely chosen representatives. Everyone has the right of equal access to public service in his country._
+- **Article 25**: _Everyone has the right to a standard of living adequate for the health and well-being of himself and of his family, including food, clothing, housing and medical care and necessary social services, and the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control._
+- **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
+
+
+ and where it is seen to be in the public interest in relation to the improvement .Data ethics (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/)
+for the Colouring tracking progress on Colouring Cities content, interface features, and governance, that address concerns relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility.  Ethical issues are also discussed at https://www.pages.colouring.london/data-ethics. An introduction to location data ethics issues, by the Alan Turing Institute can be accessed here: A public dialogue on location data ethics
 
 A. OPENNESS OF KNOWLEDGE, CODE & DATA/SUPPORTING INNOVATION
 
@@ -164,122 +289,3 @@ Though rigorously assess each data type to protect users' and building occupiers
  ADD How will we/ will we connect with BIM models?
  Can we introduce a traffic light system for built infrastructure data in countries explaining what is and isn't available, and if not available what are the reasons? (security/privacy, commercial etc)Ethical principles/frameworks against which Colouring Cities' content and feature development are checked against: 
 
-## 1. **General Protection Data Regulation (GDPR)** 
-**Subject area**: Personal data
-Oversight: (UK) **The Information Commissioner's Office (ICO)** 
-Link: https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/principles/
-Colouring London is required to meet GDPR requirements with regard to personal data on individuals. GDPR principles are also applied to building attribute data collected, particularly in relation to people's homes. Great care is needed when handing  domestic data, with domestic properties also making up over 92% of all properties in the UK.
-GDPR data principles relate to: 
-- Lawfulness
-- Fairness
-- Transparency
-- Purpose limitation
-- Data minimisation
-- Accuracy
-- Storage limitation
-- Integrity
-- Confidentiality (security)
-- Accountability,
-
-## 2. **The Open Data Institute's Data Principles** 
-**Subject area**: Open data and personal data
-Oversight: **The Open Data Institute** 
-Link: https://theodi.org/article/openness-principles-for-organisations-handling-personal-data/. 
-The ODI's questions relating to personal data, needing to be answered by Colouring Cities platforms using the ODI's data ethics canvas https://theodi.org/article/the-data-ethics-canvas-2021/are as follows: 
-- What are we collecting? 
-- How are we using it? 
-- How are we sharing it? 
-- How are we securing it? 
-- How are we making decisions about it? 
-- How are we accountable? 
-- How can users influence use? 
-- How can we make analysis/outputs accessible
-(Answers to be made publicly available on the Data Ethics Menu page) 
-
-## 3. **The Open Data Institute's Data Data Infrastructure Principles** 
-**Subject area**: Open data and data infrastructure
-Oversight: **The Open Data Institute** 
-Link: https://theodi.org/article/principles-for-strengthening-our-data-infrastructure/
-The ODI's data infrastructure principles are:
-- Design for Open
-- Build with the web
-- Respect privacy
-- Benefit everyone
-- Think big but start small
-- Design to adapt
-- Encourage open innovation
-
-## 4. **The Open Data Charter** 
-**Subject area: Open data/Open Knowledge**
-Oversight:  **The Open Data Charter** 
-Link: https://opendatacharter.net/principles/
-Principles of openness promoted by the CCRP:
-- Open by default
-- Timely and comprehensive
-- Accessible and useable
-- Comparable and Interoperable
-- For improved governance and citizen engagement
-- For inclusive development and innovation
-
-## 5. **The Open Knowledge Foundation's Open Definition 2.1**
-**Subject area**: Open Knowledge
-Oversight:  **The Open Knowledge Foundation** 
-Link:  https://opendefinition.org/od/2.1/en/
-The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
-
-## 6. **The Gemini Principles** 
-**Subject area**: Building environment information systems/data & data ethics
-Oversight: **The Centre for Digital Britain (University of Cambridge): 
-Link: https://www.cdbb.cam.ac.uk/DFTG/GeminiPrinciples. 
-The CCRP looks to advance the Gemini Principles, developed by the Centre for Digital Britain at the University of Cambridge (2019) to provide a 'conscience' for the framework for information management systems on the built environment/infrastructure, and for national digital twins, and to ensure these remain focused on the public good.
-These relate to:
-- Public good
-- Value creation
-- Insight
-- Security
-- Openness
-- Quality
-- Federation
-- Curation
-- Evolution 
-![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) 
-
-## 7. **The Locus Charter**
-**Subject area**: Geospatial data
-Oversight: ** Formed through collaboration between the Benchmark initiative (Ordnance Survey and  Omidyar Network) and the American geographical Society's EthicalGeo program'** 
-** https://ethicalgeo.org/wp-content/uploads/2021/03/Locus_Charter_March21.pdf
-
-## 8. **FAIR Guiding Principles for scientific data management and stewardship’**
-https://www.go-fair.org/how-to-go-fair/
-Findability, accessibility, Interoperability, Reuseability
-Focuses on metadata . (section currently being edited).
-
-## 8. **The New Urban Agenda**
-**Subject area: Sustainable development of Cities and Communities**
-Link: https://www.un.org/sustainabledevelopment/blog/2016/10/newurbanagenda/  and https://habitat3.org/the-new-urban-agenda/
-The NUA addresses issues relating to the 11th United Nations Sustainable Development Goal - 'Cities and Communities'.  It was produced to drive global commitment to the goal of sustainable, inclusive, healthy and resilient cities and stocks. The CCRP looks to support the United Nation's New Urban Agenda's main principles: 
-- Provide basic services for all citizens (e.g. housing, water, sanitation, food healthcare, education, culture,communication
-  technologies.
-- Ensure that all citizens have access to equal opportunities and face no discrimination
-- Promote measures that support cleaner cities (air pollution, greenspaces, renewage energy/transport)
-- Strengthen resilience in cities to reduce the risk and the impact of disasters (better urban planning, quality infrastructure 
-   and improving local responses).
-- Take action to address climate change by reducing cities' greenhouse gas emissions
-- Fully respect the rights of refugees, migrants and internally displaced persons regardless of their migration status
-- Improve connectivity and support innovative and green initiatives (including supporting cross sector partnerships)
-- Promote safe, accessible and green public spaces
-
-## 9. **The Universal Declaration of Human Rights** 
-**Subject area**: Human rights
-Oversight: **The United Nations** 
-Link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
-The CCRP look to support the following articles in particular (of 30 Articles):
-- **Article 1**: _All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood._
-- **Article 2**: _Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status. Furthermore, no distinction shall be made on the basis of the political, jurisdictional or international status of the country or territory to which a person belongs, whether it be independent, trust, non-self-governing or under any other limitation of sovereignty._
-- **Article 3**: _Everyone has the right to life, liberty and security of person._
-- **Article 12**: _No one shall be subjected to arbitrary interference with his privacy, family, home or correspondence, nor to attacks upon his honour and reputation. Everyone has the right to the protection of the law against such interference or attacks_
-- **Article 19**: _Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers._
-(Note: Such speech must also respect other UDHR Articles).
-- **Article 21**. _Everyone has the right to take part in the government of his country, directly or through freely chosen representatives. Everyone has the right of equal access to public service in his country._
-- **Article 25**: _Everyone has the right to a standard of living adequate for the health and well-being of himself and of his family, including food, clothing, housing and medical care and necessary social services, and the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control._
-- **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
