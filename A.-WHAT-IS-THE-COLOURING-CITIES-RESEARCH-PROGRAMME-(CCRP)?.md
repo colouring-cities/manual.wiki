@@ -33,7 +33,6 @@ These are the key research questions the CCRP is trying to answer:
 * What is the most efficient way to build and manage such platforms?
 * What is the best way to test reproduction/development of high quality platforms at international scale?
 
-
 ## **Examples of questions used in the design of the Colouring London prototype**
 The Colouring London prototype provide open code for CCRP partners to tailor and co-develop. The prototype has been designed to answer the following, more specific, questions:
 * What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
@@ -42,7 +41,7 @@ The Colouring London prototype provide open code for CCRP partners to tailor and
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
 * How do we fund and run a low cost, sustainable system that allows us to test diverse methods of providing access to the greatest amount of high quality data possible on stocks whilst at the same time protecting platform and building users. 
-* Can Colouring Cities platforms be used to track, simultaneously:
+* Can Colouring Cities platforms be used to track the following, simultaneously:
     - building performance?
     - developer performance?
     - building/area quality according to communities?
@@ -56,21 +55,21 @@ The Colouring London prototype provide open code for CCRP partners to tailor and
     - reduce material resource wastage and extend building lifespans where possible?
     - celebrate our cities, their history and our collective knowledge about them? 
 
-
-* What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are considered to be its main limitations?
-
+* What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are its main current limitations and can these be addressed in future?
 
 ## **Examples of additional questions of interest to the CCRP**
 * Can platforms double up as disaster management tool that also support reconstruction programmes? 
-* Can we gather sufficient amounts of data to apply AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
-* Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so could these be used in new types of simulation model, for more accurate forecasting?
+* How can  we collate information on the platform on open data applications?
+* Can we gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
+* Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
+* How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
  
 
 ## **Which countries and research institutions is the Alan Turing Institute partnered with?**
 
 ## **CCRP Members January 2022**
 
-CCRP partners developing Colouring platforms are as follows. Please see dedicated Manual pages for a background and update on each: 
+CCRP partners/platforms involved in testing Colouring London open code are as follows. Colouirng Cities Research Programme academic partners can be identified by a) Inclusion of the CCRP logo - ADD - and b) by inclusion on ATI's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programmePlease see dedicated Manual pages for a background and update on each: 
 
 *  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
         National de Recherche Scientifique (CNRS-Lebanon).
@@ -91,6 +90,8 @@ CCRP partners developing Colouring platforms are as follows. Please see dedicate
 
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
-ADD 200531_CC research program-logo
+
+
+
 
 
