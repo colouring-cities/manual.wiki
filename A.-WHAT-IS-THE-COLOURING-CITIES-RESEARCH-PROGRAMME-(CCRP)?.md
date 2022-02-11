@@ -22,43 +22,38 @@ https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The CCRP currently inv
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, could create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
 
 ##  **Key research questions are we trying to answer**
+These are the key research questions the CCRP is trying to answer:
 
 * What are the key datasets needed for to support the development of more sustainable and resilient building stocks? 
-
-* What types of data are currently missing or restricted?
-
-* At what scale are data needed and why? 
-
+* Of these key types which are currently missing or restricted?
 * What methods can be used to fill in incomplete data? How for example do crowdsourcing methods compare to automated method?s
-
-* How can we best collect data on stocks as dynamic systems, why is this so important and so difficult? 
-
-* How can platforms designed to maximise engagement from building environment stakeholders, including citizens, in platform design, content and the process of sustainable development? 
-
+* At what scale are data needed and why? 
+* How can data on stocks as dynamic systems best be collected, and why data on dynamics so difficult to ca/ture? 
+* How can platforms be designed to maximise engagement from building environment stakeholdersin platform design, content and the process of sustainable development? 
 * What is the most efficient way to build and manage such platforms?
-
-* How easy it to design a reproducible platform that support sustainable stock development at international scale?
+* What is the best way to test reproduction/development of high quality platforms at international scale?
 
 
 ## **Examples of questions used in the design of the Colouring London prototype**
-
+The Colouring London prototype provide open code for CCRP partners to tailor and co-develop. The prototype has been designed to answer the following, more specific, questions:
 * What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
+* How do we fund and run a low cost, sustainable system that allows us to test diverse methods of providing access to the greatest amount of high quality data possible on stocks whilst at the same time protecting platform and building users. 
 * Can Colouring Cities platforms be used to track, simultaneously:
     - building performance?
     - developer performance?
     - building/area quality according to communities?
     - building lifespans and energy and material waste flows?
-*  .. and also to provide data to
+*  .. and to also to provide data to
     - support retrofit targeting more efficiently?
-    - support open auditing of housing stocks?
+    - support open auditing of the housing stock and its quality?
     - support energy analysis?
-    - better understand the relationship of physical form to the socio-cultural and economic operation and performance urban areas
+    - better understand the relationship of physical form to the socio-cultural and economic operation and performance of cities/urban areas
     - engage communities in the process of identifying how well buildings and streets work?
-    - reduce resource wastage and extend lifespans where possible?
+    - reduce material resource wastage and extend building lifespans where possible?
     - celebrate our cities, their history and our collective knowledge about them? 
 
 
