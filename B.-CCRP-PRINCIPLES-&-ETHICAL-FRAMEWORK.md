@@ -95,7 +95,7 @@ https://www.go-fair.org/how-to-go-fair/
 Findability, accessibility, Interoperability, Reuseability
 Focuses on metadata . (section currently being edited).
 
-## 8. **The New Urban Agenda**
+## 9. **The New Urban Agenda**
 **Subject area: Sustainable development of Cities and Communities**
 Link: https://www.un.org/sustainabledevelopment/blog/2016/10/newurbanagenda/  and https://habitat3.org/the-new-urban-agenda/
 The NUA addresses issues relating to the 11th United Nations Sustainable Development Goal - 'Cities and Communities'.  It was produced to drive global commitment to the goal of sustainable, inclusive, healthy and resilient cities and stocks. The CCRP looks to support the United Nation's New Urban Agenda's main principles: 
@@ -110,7 +110,7 @@ The NUA addresses issues relating to the 11th United Nations Sustainable Develop
 - Improve connectivity and support innovative and green initiatives (including supporting cross sector partnerships)
 - Promote safe, accessible and green public spaces
 
-## 9. **The Universal Declaration of Human Rights** 
+## 10. **The Universal Declaration of Human Rights** 
 **Subject area**: Human rights
 Oversight: **The United Nations** 
 Link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
