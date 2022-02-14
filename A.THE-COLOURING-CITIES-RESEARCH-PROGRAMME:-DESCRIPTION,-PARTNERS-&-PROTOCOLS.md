@@ -60,27 +60,28 @@ These issue are discussed in Chapter x on content and interface design
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 * How could the following  potential impediments to delivery of the UN’s New Urban Agenda in the UK context, identified in Morphet and Morphet's 2020 study (University College London, 2020) be addressed. These issues are also responded to briefly below:
-- The need for high-quality system architecture. Response: Colouring London and the CCRP have been located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
-- The need to accept that new approaches will take time to deliver. Response: Promoted delivery systems as working prototype, and demo how incremental development through trial and error can increase system resilience.
-- The need to address institutional fear of data collection and analysis. Response: Engage institutions from outsets and help them to capture specific data that explicitly supports their needs. 
-- The need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations. Response: Develop platforms/systems with and for local stakeholders and communities and develop features of particular interest to them.
-- The need to keep data updated. Response: Develop and test methods of data capture to identify which (individually or in combination) are most suitable for updating specific data types   
-- The need to integrate automated processes. Response: Test automated processes and compare and reinforce with other data capture methods.
-- The need to keep the system sustainable. Response: Create a highly efficient low maintenance, collaboratively developed model that becomes known as the first port of open data on the building stock. 
-- The need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful. Reponse: Undertake detailed consultation with stakeholders to understand what is required to be accessed and where overlap occurs. 
-- The need for political support and leadership and issues around this. Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
+    - The need for high-quality system architecture. Response: Colouring London and the CCRP have been located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
+    - The need to accept that new approaches will take time to deliver. Response: Promoted delivery systems as working prototype, and demo how incremental development through trial and error can increase system resilience.
+    - The need to address institutional fear of data collection and analysis. Response: Engage institutions from outsets and help them to capture specific data that explicitly supports their needs. 
+    - The need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations. Response: Develop platforms/systems with and for local stakeholders and communities and develop features of particular interest to them.
+    - The need to keep data updated. Response: Develop and test methods of data capture to identify which (individually or in combination) are most suitable for updating specific data types   
+    - The need to integrate automated processes. Response: Test automated processes and compare and reinforce with other data capture methods.
+    - The need to keep the system sustainable. Response: Create a highly efficient low maintenance, collaboratively developed model that becomes known as the first port of open data on the building stock. 
+    - The need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful. Reponse: Undertake detailed consultation with stakeholders to understand what is required to be accessed and where overlap occurs. 
+    - The need for political support and leadership and issues around this. Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
 
-## **Which countries and research institutions is the Alan Turing Institute partnered with?CCRP Members January 2022**
+## **Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing. and co-working on. Colouring Cities' open code. These are identified by use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to terms of the open licence, this is the only use of the open code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
 CCRP hosts are:
-* permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
-* understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
-* hold knowledge and expertise in buildings stocks across a number of disciplines (from housing, geography, heritage, planning and architecture to software engineering, colour and graphic design)
-* commit to working towards sustainable management and funding models
-* commit to working in a supportive, collaborative way within the CCRP and in placing data ethics as the highest priority 
-* actively promote release under open licences of all data and code generated in collaboration with the CCRP
+    - permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
+    - understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
+    - hold knowledge and expertise in buildings stocks across a number of disciplines (from housing, geography, heritage, planning and architecture to
+    software engineering, colour and graphic design)
+    - commit to working towards sustainable management and funding models
+    - commit to working in a supportive, collaborative way within the CCRP and in placing data ethics as the highest priority 
+    - actively promote release under open licences of all data and code generated in collaboration with the CCRP
 
 *  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
         National de Recherche Scientifique (CNRS-Lebanon).
