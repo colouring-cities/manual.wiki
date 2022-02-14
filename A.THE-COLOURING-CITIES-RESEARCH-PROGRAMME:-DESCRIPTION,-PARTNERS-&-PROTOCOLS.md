@@ -40,19 +40,16 @@ The Colouring London prototype provide open code for CCRP partners to tailor and
 * Which are the most energy efficient? 
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
-* Can Colouring Cities platforms be used to track the following, simultaneously:
+* Could Colouring Cities platforms be made super efficient and be used to track,simultaneously:
     - building performance?
     - developer performance?
     - building/area quality according to communities?
     - building lifespans and energy and material waste flows?
-*  .. and to also to provide data to
-    - support retrofit targeting more efficiently?
+    - to also support retrofit targeting more efficiently?
     - support open auditing of the housing stock and its quality?
     - support energy analysis?
-    - better understand the relationship of physical form to the socio-cultural and economic operation and performance of cities/urban areas
-    - engage communities in the process of identifying how well buildings and streets work?
     - reduce material resource wastage and extend building lifespans where possible?
-    - celebrate our cities, their history and our collective knowledge about them? 
+    - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
 
 * What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are its main current limitations and can these be addressed in future?
 
