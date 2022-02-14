@@ -87,18 +87,16 @@ These issue are discussed in Chapter x on content and interface design
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing. and co-working on. Colouring Cities' open code. These are identified by use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to terms of the open licence, this is the only use of the open code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
-CCRP hosts must:
-* be permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
+CCRP hosts are:
+* permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
 * understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
 * hold knowledge and expertise across a number of disciplines (from housing, geography, heritage, planning and architecture to software engineering, colour and graphic design)
 * actively promote release under open licences of all data and code generated in collaboration with the CCRP
 
 
-
-
 ## **Protocols**
 
-###  **PROTOCOL 1. Governance**
+### **PROTOCOL 1. Governance**
 
 **Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. 
 
