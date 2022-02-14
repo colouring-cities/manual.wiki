@@ -28,7 +28,7 @@ These are the key research questions the CCRP is trying to answer:
 * What methods can be used to address data gaps and improve quality? How for example do crowdsourcing methods compare to automated method?s
 * At what scale are data needed and why? 
 * How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
-* How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems?
+* How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Who should be consulted?
 * What is the most efficient way to build, manage and fund such platforms?
 * How can we ensure the highest standards of data ethics 
 * What is the best way to test reproduction the platform model at international scale?
@@ -50,16 +50,26 @@ The Colouring London prototype provide open code for CCRP partners to tailor and
     - support energy analysis?
     - reduce material resource wastage and extend building lifespans where possible?
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
+These issue are discussed in Chapter x on content and interface design
 
-* What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are its main current limitations and can these be addressed in future?
+* The question of What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are its main current limitations and can these be addressed in future, are discussed in 'Limitations and challenges' in Chapter x
 
-## **Examples of additional questions of interest to the CCRP**
-* Can platforms double up as disaster management tool that also support reconstruction programmes? 
-* How can  we collate information on the platform on open data applications?
-* Can we gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
+## **Examples of additional questions of interest include**
+* Could platforms double up as disaster management tool that also support reconstruction programmes? 
+* Could be gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
- 
+
+A brief description of ways in which the following issues, identified as potential impediments to delivery of the UN’s New Urban Agenda are addressed (Morphet, J and Morphet, R. University College London, 2020) is provided below:
+1. The need for high-quality system architecture? Response: Collaborate with software engineering experts at Turing working at the highest level
+2  The need to accommodate the fact that new approaches will take time to deliver. Response: Colouring London continues to be promoted as a working prototype though launched in 2016, normalising experimentation and slow delivery. Incremental development through trial and error also flagged as critical to the development of resilience within the system.
+3 The need to address institutional fear of data collection and analysis. Response: Engage institutions from outsets and help them capture data that supports their aims/objectives. 
+4 The need to make upload of data relevant to sustainable development of cities and communities part of day-to-day operations. Response: Develop platform with and for, and include specific features of relevance to local stakeholders and communities 
+5 The need to keep data updated. Response: Develop and test methods of data capture to identify which (individually or in combination) are most suitable for updating specific data types   
+6 The need to integrate automated processes. Response: Test automated processes and compare and reinforce with other data capture methods.
+7 The need to keep the system sustainable. Response: Create a highly efficient low maintenance, collaboratively developed model that becomes known as the first port of open data on the building stock. 
+8 The need to understand bare minimum of activity in data collection and analysis needed for it to be successful. Reponse: Undertake detailed consultation with stakeholders to understand where overlap occurs. Compare data types of interest with international programmes
+9 The need for political support and leadership and issues around this? Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
 
 ## **Which countries and research institutions is the Alan Turing Institute partnered with?**
 
