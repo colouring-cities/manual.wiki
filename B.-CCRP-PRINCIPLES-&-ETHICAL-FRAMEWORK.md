@@ -1,5 +1,6 @@
 Editor polly64. editing in progress 
 
+## 1. **Introduction**
 Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy, and develop platform user trust,  are critical areas of work. Data capture is only undertaken only where data are able to be released into the public domain, where data collection considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context, and where potential negative impact on platform users and building owners of data collection has been considered in detail 
 
 The CCRP does not have a fixed set of principles but instead follows and endorses  a range of existing relevant principles, which will/can be added to over time. Those currently included are as follows: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Each is described below:
