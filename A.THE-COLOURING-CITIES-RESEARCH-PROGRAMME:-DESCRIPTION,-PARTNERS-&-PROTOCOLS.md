@@ -29,17 +29,17 @@ These are the key research questions the CCRP is trying to answer:
 * At what scale are data needed and why? 
 * How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
 * How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems?
-* What is the most efficient way to build and manage such platforms?
+* What is the most efficient way to build, manage and fund such platforms?
+* How can we ensure the highest standards of data ethics 
 * What is the best way to test reproduction the platform model at international scale?
 
-## **Examples of questions used in the design of the Colouring London prototype**
+## **Examples of questions built into Colouring London prototype design**
 The Colouring London prototype provide open code for CCRP partners to tailor and co-develop. The prototype has been designed to answer the following, more specific, questions:
 * What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * What data do we need to collect to track the adaptation of buildings and their impact on urban resilience? 
-* How do we fund and run a low cost, sustainable system that allows us to test diverse methods of providing access to the greatest amount of high quality data possible on stocks whilst at the same time protecting platform and building users. 
 * Can Colouring Cities platforms be used to track the following, simultaneously:
     - building performance?
     - developer performance?
