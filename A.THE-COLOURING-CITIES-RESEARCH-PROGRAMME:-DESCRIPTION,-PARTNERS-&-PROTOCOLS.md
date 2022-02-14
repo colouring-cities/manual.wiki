@@ -23,14 +23,14 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 ##  **Key research questions**
 These are the key research questions the CCRP is trying to answer:
 
-* What are the key datasets needed for to support the development of more sustainable and resilient building stocks? 
-* Of these key types which are currently missing or restricted?
-* What methods can be used to fill in incomplete data? How for example do crowdsourcing methods compare to automated method?s
+* What are the key datasets needed to support the development of more sustainable and resilient building stocks? 
+* Of these which are currently missing or restricted?
+* What methods can be used to address data gaps and improve quality? How for example do crowdsourcing methods compare to automated method?s
 * At what scale are data needed and why? 
-* How can data on stocks as dynamic systems best be collected, and why data on dynamics so difficult to ca/ture? 
-* How can platforms be designed to maximise engagement from building environment stakeholdersin platform design, content and the process of sustainable development? 
+* How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
+* How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems?
 * What is the most efficient way to build and manage such platforms?
-* What is the best way to test reproduction/development of high quality platforms at international scale?
+* What is the best way to test reproduction the platform model at international scale?
 
 ## **Examples of questions used in the design of the Colouring London prototype**
 The Colouring London prototype provide open code for CCRP partners to tailor and co-develop. The prototype has been designed to answer the following, more specific, questions:
