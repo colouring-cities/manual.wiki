@@ -35,8 +35,7 @@ The ODI's questions relating to personal data, needing to be answered by Colouri
 - How are we accountable? 
 - How can users influence use? 
 - How can we make analysis/outputs accessible
-
-(Answers are publicly available on the Colouring London site on https://www.pages.colouring.london/data-ethics the Data Ethics Menu page) 
+(Answers are made publicly available on the Colouring London Data Ethics page at https://www.pages.colouring.london/data-ethics) 
 
 ## 3. **The Open Data Institute's Data Infrastructure Principles** 
 **Subject area**: Open data and data infrastructure
