@@ -72,6 +72,16 @@ These issue are discussed in Chapter x on content and interface design
 
 ## **Which countries and research institutions is the Alan Turing Institute partnered with?CCRP Members January 2022**
 
+Colouring Cities Research Programme partners are publicly funded academic institutions testing. and co-working on. Colouring Cities' open code. These are identified by use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to terms of the open licence, this is the only use of the open code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
+
+CCRP hosts are:
+* permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
+* understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
+* hold knowledge and expertise in buildings stocks across a number of disciplines (from housing, geography, heritage, planning and architecture to software engineering, colour and graphic design)
+* commit to working towards sustainable management and funding models
+* commit to working in a supportive, collaborative way within the CCRP and in placing data ethics as the highest priority 
+* actively promote release under open licences of all data and code generated in collaboration with the CCRP
+
 *  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
         National de Recherche Scientifique (CNRS-Lebanon).
 * Colouring Bahrain: The University of Bahrain's Urban and Housing Lab
@@ -85,16 +95,8 @@ These issue are discussed in Chapter x on content and interface design
 * The Colour Research Institute, China Academy of Art
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
-Colouring Cities Research Programme partners are publicly funded academic institutions testing. and co-working on. Colouring Cities' open code. These are identified by use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to terms of the open licence, this is the only use of the open code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
-CCRP hosts are:
-* permanent, trusted and impartial academic institutions, with extensive supporting infrastructure, set up to advance public knowledge , which adhere to ethical standards whose interest is to plan for the long-term
-* understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
-* hold knowledge and expertise across a number of disciplines (from housing, geography, heritage, planning and architecture to software engineering, colour and graphic design)
-* actively promote release under open licences of all data and code generated in collaboration with the CCRP
-
-
-## **Protocols**
+## **CCRP Protocol description and justification**
 
 ### **PROTOCOL 1. Governance**
 
