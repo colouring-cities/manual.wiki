@@ -1,9 +1,19 @@
 Editor polly64. editing in progress 
 
 ## 1. **Introduction**
-Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy, and develop platform user trust,  are critical areas of work. Data capture is only undertaken only where data are able to be released into the public domain, where data collection considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context, and where potential negative impact on platform users and building owners of data collection has been considered in detail 
+Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy, and develop platform user trust, are critical areas of work. Data capture is only undertaken only where data are able to be considered to be able to be safely released into the public domain and where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection is considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context.
 
-The CCRP does not have a fixed set of principles but instead follows and endorses  a range of existing relevant principles, which will/can be added to over time. Those currently included are as follows: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Each is described below:
+During the development of Colouring London since 2016 questions have been developed against which platform features and data are checked:
+1. Are users discouraged from providing personal data wherever possible and is essential data required for user interaction being managed safely in line with GDPR and Turing data protection requirements?
+2. Are data management and protection policies made explicit enough on the site?
+3. Is the collection of each data types justifiable in terms of its value for research into the improvement of the quality and sustainability of the building stock as a whole?
+4. Has the divide between public and private space in buildings been properly respected? 
+5. Have all data types been assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
+6. Have all interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
+7. Have considerations been given to how data in the longer term could potentially be combined with other data with negative consequences? 
+
+## **Ethical frameworks and principles endorsed**
+The CCRP does not follow fixed set of principles but instead endorses and checks its operations against specific ethical codes and frameworks as listed  below. Those currently include: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Each is described below:
 
 ## 1. **General Protection Data Regulation (GDPR)** 
 **Subject area**: Personal data
