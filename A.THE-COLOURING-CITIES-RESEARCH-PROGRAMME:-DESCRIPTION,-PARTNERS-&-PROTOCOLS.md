@@ -13,27 +13,27 @@ Colouring Cities platforms are designed to integrate four types of data at build
 4.  Microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
 Each of these data types is discussed further in Chapter x. see also https://www.pages.colouring.london/
 
-In addition, the CCRP offers a friendly, informal, creative, non-competitive and experimental space for researchers and research teams interested in multidisciplinary working on complex problems relating to the building stock and its sustainability, and/or on open building attribute data and built environment data ethics. The programme is designed to be as welcoming as possible to all researchers and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power. It is necessary for the individual to be immersed in an environment of other[s] "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  It involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of eight programmes are led by women. International programmes are each at very different stage of development. 
+The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers and research teams interested in co-working on complex problems relating to the building stock and its sustainability, on the capture and dissemination of open building attribute data, and in maintaining the highest standards in data ethics. The programme is designed to be as welcoming as possible to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The CCRP currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight CCRP programmes are led by women. (International programmes are each at very different stages of development). 
 
 ##  **What is the hypothesis is being tested?**
 
-The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, could create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
+The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, has the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
 
 ##  **Key research questions**
-These are the key research questions the CCRP is trying to answer:
+The key research questions the CCRP is trying to answer are as follows:
 
-* What are the key datasets needed to support the development of more sustainable and resilient building stocks? 
+* What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted?
-* What methods can be used to address data gaps and improve quality? How for example do crowdsourcing methods compare to automated method?s
+* What methods can be used to address these data gaps and improve existing data quality and coverage? How do crowdsourcing methods compare to automated method?
 * At what scale are data needed and why? 
 * How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
-* How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Who should be consulted?
-* What is the most efficient way to build, manage and fund such platforms?
+* What is the most efficient way to build, manage and fund platforms?
+* How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Why is this critical for project sustainability and who should be consulted?
 * How can we ensure the highest standards of data ethics 
-* What is the best way to test reproduction the platform model at international scale?
+* What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
 
 ## **Examples of questions built into Colouring London prototype design**
-The Colouring London prototype provide open code for CCRP partners to tailor and co-develop. The prototype has been designed to answer the following, more specific, questions:
+The Colouring London prototype provides open source code to support platform reproduction. The prototype has been designed to answer the following specific questions:
 * What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
