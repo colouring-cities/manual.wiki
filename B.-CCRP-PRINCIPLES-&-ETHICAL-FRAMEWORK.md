@@ -4,7 +4,7 @@ Editor polly64. editing in progress
 Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility, and to develop platform user trust, are critical areas of work. Data capture is only undertaken only where data are able to be considered to be able to be safely released into the public domain and where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection is considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context. Specific ethical issues relating to location data are also relevant. 
 
 ## **Ethical frameworks and principles endorsed**
-The Colouring London prototype does not follow fixed set of principles but instead endorses and checks its operations against specific existing ethical codes and frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Each is described below:
+The Colouring London prototype does not follow fixed set of principles but instead endorses and checks its operations against specific existing ethical codes and frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Of these the New Urban Agenda and the Gemini Principles most closely represent the project's goals. Each is described below:
 
 ### 1. **General Protection Data Regulation (GDPR)** 
 **Subject area**: Personal data
@@ -127,23 +127,28 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 - **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
 
 
-## **Colouring London specific ethics policies** 
+## **Colouring London: specific ethics policies** 
 
 During the development of Colouring London (2016-) ethical concerns and questions have arisen from which specific policies have evolved. Platform features and data release are checked against these policies relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility which are set out below. These supplement statutory requirements regarding data protection. 
 Questions/policies:
 
-* **Policy 1**: Discourage users from providing personal data wherever possible? 
+* **Policy 1**: Discourage users from providing personal data wherever possible. 
 Justification: Email addresses only are required for password reset. We feel strongly that the platform should be able to be used as an example of a highly efficient working model that does not reply on personal data.
 
 * **Policy 2**. Building occupants must to be treated equally to platform users with regard to data privacy and security concerns
 Justification: Personal data are also contained in relation to homes. The utmost care must be taken to ensure that building owners and occupiers are protected from privacy and security breaches. 
 
-* **Policy 3**. The collection of each data type must be justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole
-Justification: Per
+* **Policy 3**. The collection of each data type must be justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole and its context, for the good of society as a whole.
+Justification: The CCRP has been set up to support and advance New Urban Agenda Goals 
 
-4. Has the divide between public and private space in buildings been properly respected? has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
-5. Have all data types been assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
-6. Have all interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
+* **Policy 4**. The divide between public and private space in buildings must be properly respected.
+Justification: has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
+
+* **Policy 5**. All data types must be assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
+Justification:
+
+* **Policy 6**. 
+All interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
 7. Have considerations been given to how data in the longer term could potentially be combined with other data with negative consequences? 
 
 The main area  and where it is seen to be in the public interest in relation to the improvement .Data ethics (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/)
