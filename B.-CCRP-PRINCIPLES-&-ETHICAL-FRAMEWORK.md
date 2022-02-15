@@ -7,7 +7,7 @@ During the development of Colouring London (2016-) ethical concerns and question
 1. Are users discouraged from providing personal data wherever possible and is essential data required for user interaction being managed safely in line with GDPR and Turing data protection requirements? 
 2. Are data management and protection policies made explicit enough on the site and are specified feedback routes sufficient?
 3. Is the collection of each data type justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole?
-4. Has the divide between public and private space in buildings been properly respected? 
+4. Has the divide between public and private space in buildings been properly respected? has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
 5. Have all data types been assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
 6. Have all interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
 7. Have considerations been given to how data in the longer term could potentially be combined with other data with negative consequences? 
