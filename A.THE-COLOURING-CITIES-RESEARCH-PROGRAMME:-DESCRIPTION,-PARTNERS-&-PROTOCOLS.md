@@ -25,6 +25,7 @@ The key research questions the CCRP is trying to answer are as follows:
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted?
 * What methods can be used to address these data gaps and improve existing data quality and coverage? How do crowdsourcing methods compare to automated method?
+* Why are spatial data so important?
 * At what scale are data needed and why? 
 * How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
 * What is the most efficient way to build, manage and fund platforms?
@@ -34,7 +35,7 @@ The key research questions the CCRP is trying to answer are as follows:
 
 ## **Examples of questions built into Colouring London prototype design**
 The Colouring London prototype provides open source code to support platform reproduction. The prototype has been designed to answer the following specific questions:
-* What kinds of buildings exist in the city and where are they? - e.g typology, age, use, size etc? 
+* What kinds of buildings exist in the city and where are they are what are their specific characteristics? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? 
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
