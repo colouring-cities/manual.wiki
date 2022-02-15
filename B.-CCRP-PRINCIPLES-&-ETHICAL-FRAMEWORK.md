@@ -126,13 +126,17 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 - **Article 25**: _Everyone has the right to a standard of living adequate for the health and well-being of himself and of his family, including food, clothing, housing and medical care and necessary social services, and the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control._
 - **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
 
-These are discussed at https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1042092/Public_dialogue_on_location_data_ethics_Engagement_report_Appendices_.pdfEthical issues are also discussed at https://www.pages.colouring.london/data-ethics though this section of the website needs to be expanded. The Centre for Digital Built Britain's summary of ethical issues (with which the CCRP was involved) is useful in highlighting areas of general concern in relation to the capture and use of built environment data https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/.
 
-## **Colouring London specific ethical policies** 
-During the development of Colouring London (2016-) ethical concerns and questions have arisen from which specific policies have evolved, and against which platform features and data are checked. These supplement statutory requirements regarding data protection. Questions/policies are as follows:
-1. Are users discouraged from providing personal data wherever possible and is essential data required for user interaction being managed safely in line with GDPR and Turing data protection requirements? 
-2. Are data management and protection policies made explicit enough on the site and are specified feedback routes sufficient?
-3. Are platform users and building occupants being treated equally with regard to privacy and security concerns?
+## **Colouring London specific ethics policies** 
+
+During the development of Colouring London (2016-) ethical concerns and questions have arisen from which specific policies have evolved. Platform features and data release are checked against these policies relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility which are set out below. These supplement statutory requirements regarding data protection. 
+Questions/policies:
+
+* Policy 1: Discourage users from providing personal data wherever possible? 
+Justification: Email addresses only are required for password reset. We feel strongly that the platform should be able to be used as an example of a highly efficient working model that does not reply on personal data.
+
+* Policy 2. Platform users and building occupants need to be treated equally with regard to privacy and security concerns?
+
 3. Is the collection of each data type justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole?
 4. Has the divide between public and private space in buildings been properly respected? has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
 5. Have all data types been assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
@@ -303,3 +307,4 @@ Though rigorously assess each data type to protect users' and building occupiers
  ADD How will we/ will we connect with BIM models?
  Can we introduce a traffic light system for built infrastructure data in countries explaining what is and isn't available, and if not available what are the reasons? (security/privacy, commercial etc)Ethical principles/frameworks against which Colouring Cities' content and feature development are checked against: 
 
+These are discussed at https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1042092/Public_dialogue_on_location_data_ethics_Engagement_report_Appendices_.pdfEthical issues are also discussed at https://www.pages.colouring.london/data-ethics though this section of the website needs to be expanded. The Centre for Digital Built Britain's summary of ethical issues (with which the CCRP was involved) is useful in highlighting areas of general concern in relation to the capture and use of built environment data https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/.
