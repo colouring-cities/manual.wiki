@@ -132,7 +132,9 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 During the development of Colouring London (2016-) ethical concerns and questions have arisen from which specific policies have evolved. Platform features and data release are checked against these policies relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility which are set out below. These supplement statutory requirements regarding data protection. 
 Questions/policies:
 
-* **Policy 1**: Discourage users from providing personal data wherever possible. 
+* **Policy 1**: Make the site as open and trustworthy as possible 
+
+Policy 2. Discourage users from providing personal data wherever possible. 
 Justification: Email addresses only are required for password reset. We feel strongly that the platform should be able to be used as an example of a highly efficient working model that does not reply on personal data.
 
 * **Policy 2**. Building occupants must to be treated equally to platform users with regard to data privacy and security concerns
