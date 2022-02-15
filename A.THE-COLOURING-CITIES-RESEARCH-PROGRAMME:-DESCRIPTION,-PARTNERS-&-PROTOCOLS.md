@@ -52,7 +52,7 @@ The Colouring London prototype provides open source code to support platform rep
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
 These issue are discussed in Chapter x on content and interface design
 
-* Challenges and limitations identified in Colouring London prototype set up are discussed in 'Limitations and challenges' in Chapter x
+* What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
 
 ## **Examples of additional questions of interest to be addressed at a second stage**
 * Could platforms double up as free disaster management tools able to support reconstruction programmes? 
@@ -91,7 +91,6 @@ CCRP hosts are:
 * Colouring Bahrain: The University of Bahrain's Urban and Housing Lab
 * Colouring Dresden/Colouring Saxony: The Leibniz Institute of Ecological Urban and Regional Development (IOER), Germany
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
-
 * Colouring Athens: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA), in collaboration with Geochoros
        Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development
        and Destination Management Agency.
@@ -99,17 +98,14 @@ CCRP hosts are:
 * The Colour Research Institute, China Academy of Art
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
-
 ## **CCRP Protocol description and justification**
 
 ### **PROTOCOL 1. Governance**
-
 **Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. 
 
 **Justification**: Academic institutions have been selected as CCRP hosts for the following reasons: They are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; tcontain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
 ### **PROTOCOL 2. Sustainable management and funding**
-
 **Protocol**: CCRP partners commit to working towards sustainable models of governance and funding for Colouring Cities platforms, and to viewing platforms as long-term resources, managed collaboratively. They also commit to being transparent regarding platform funding.
 
 **Justification**: Colouring Cities programmes are designed to test a specific governance model designed to maximise quality and longevity, and minimise development and management costs through maximising stakeholder engagement and through integrating and testing a variety of methods to support data capture and verification and dissemination. Though the size of CCRP partner teams in each country will vary, in the UK a specific type of low-cost sustainable management/funding model is being tested.
@@ -120,65 +116,56 @@ Research collaborations. Researchers within or outside the academic dept/faculty
 Collaborative maintenance partners (voluntarily adding, checking and applying data, and promoting public engagement at no cost to the platform): These include
 i) National government/local authority partners- Government benefits from free visualisation and integration and checking of local/regional/national datasets, provision of public resource disseminating information at minimal cost. CC platforms benefit from contribution of data, and from access to large-scale datasets.
 ii) National Institutions & 3rd sector - as above
-iii) Commercial sector - The commercial sector benefit from a free resource collating information relevance to the construction industry and to companies analysing and managing buildings in cities. CC platforms may be able to benefit from release of commercial data (held for example by mortgage, insurance and property data companies) as the sector realises that pooling at least some data on stocks, at the same time as other providers, will provide greater commercial opprtunities than not.
+iii) Commercial sector - The commercial sector benefit from a free resource collating information relevance to the construction industry and to companies analysing and managing buildings in cities. CC platforms may be able to benefit from release of commercial data (held for example by mortgage, insurance and property data companies) as the sector realises that pooling at least some data on stocks, at the same time as other providers, will provide greater commercial opportunities than not.
 iv) Community support networks. Communities (including residents, community groups and schools) can benefit from improve local areas, to challenge poor quality design, to better understand the local area in the context of the city and feel more empowered to support its sustainable development. CC platforms benefit from contribution of data, in expert knowledge of how well buildings work/quality, and from support in managing, verifying and updating specific datasets.
 v) The press.
 
-
 ### **PROTOCOL 3. Sustainability**
-
 **Protocol**: CCRP partners commit to setting up platforms with a view to very long-term use; to the capture and retention of knowledge; to the development of agile systems; and to adaptation of existing system to exploit technical advances over time. Partners also commit to minimising energy and waste produced as part of this process, to maximising knowledge sharing, and minimising platform costs through collaborative maintenance of databases across user groups, and through co-work and skills sharing as part of the CCRP.
 
 **Justification**: Building attribute data will always be necessary in the analysis of cities and in housing, planning, energy and heritage policy, practice and research. It is inefficient to reinvent the wheel rather than to use
 
-
 ### **PROTOCOL 4. Ethical framework**
 and ethical framework **
-
 **Protocol**: CCRP partners commit to high ethical standards and to advancing open knowledge in the field of urban sustainability and to the promotion of specific sets of principles/goals as set out (and further described at the end of this comment) in relation to: The United Nations' New Urban Agenda; the Gemini Principles for built environment information; The Open Data Charter; the Open Data Institute's principles for personal data and for data infrastructure; Personal data principles as set out by the GDPR and specific Articles from The Universal Declaration of Human Rights. CCRP partners are expected to publicise responses to the ODI's data Ethics canvas, as in Colouring London, on their Data Ethics Menu page. - CCRP partners also commit to discussion in relation to the Alan Turing Institute's DataSafeHaven model https://figshare.com/articles/poster/Data_Safe_Havens_in_the_Cloud/11815224, on how information on both open and restricted datasets on the built environment can be managed so as to assess and ensure appropriate levels of privacy and security for specific data types and to be transparent about why specific levels have been chosen.
 
 **Justification**: A common agreement is required between CCRP partners relating to the purpose of the programme, that being the facilitation of knowledge and data sharing on stocks across cities and countries. The ethical framework within which the programme operations also needs to be clearly defined in relation to a) urban sustainability goals, b) open data, c) built environment data, d) relevant human rights (as defined by the Declaration of Human Rights). This allows CCRP platform hosts, and platform users, to clearly understand, and explain, the purpose of platforms, and terms under which data are collected and released. A broader discussion of data of the classification and structuring of built environment data, whether open or not, is also required to maximise knowledge sharing and transparency whilst ensuring security and privacy of platform users and citizens.
 
 ### **PROTOCOL 5. Openness**
-
 **Protocol**: CCRP partners commit to releasing all data and code developed within the Colouring Cities programme under specified open licences which include for 3rd party use, and to follow agreed open data protocols. On no account may data be charged for or released to specific audiences only. CCRP partners commit to release their data under an ODBL licence; to release platform code under a GNU licence, and to follow open data protocols. CCRP partners also commit to openness/transparency within the group regarding their activities in relation to Colouring Cities programmes, and their funding once secured.
 
 **Justification**: CCRP is an open data research project which has been set up specifically to test tools that increase access to, and encourage sharing of free data and knowledge on building stocks. Open access with third party use is essential to ensure fairness of access, and to broaden audiences, applications and drive innovation.
 
 
 ### **PROTOCOL 6. Building Stock Expertise**
-
 **Protocol**: CCRP partners commit to running their platforms within academic faculties/departments with expertise in, and an ongoing research focus on at least one area of the following areas - housing, planning, heritage/building history, architecture/building design and construction, building retrofit, urban metabolism, building related energy use and/or sustainable cities. The department must also be committed to multidisciplinary research and to engaging stakeholders from all the above areas, as well as citizens themselves
 
 **Justification**: Expert knowledge of the stock, and its physical form, is essential within the research programme. Computer science/engineering departments, for example, are extremely important collaborators, but not suitable as departmental hosts. Interest must be not be just in collecting data but also using/testing it as well within current and future research programmes. (Colouring London was previously based at the Centre for Advance Spatial Analysis within the Bartlett at UCL, and is now part of Turing's Urban Analytics Programme). Colouring Cities differs from other collaborative maintenance platforms such as Wikipedia and OpenStreetMap in this way.
 
 
 ### **PROTOCOL 7. Multidisciplinary Teams**
-
 **Protocol**: Colouring Cities' academic teams commit to being multidisciplinary, led by those with experience or a deep interest in knowledge exchange across sectors and disciplines, across the science, the humanities and the arts. Recognition of expert knowledge held by citizens and the independent voluntary sector (including in historic environment and community planning organisations where building reuse, repair, resource conservation and lifespan extension have long been advocated), as well as by experts in the construction industry, government and academia is also critical.
 
 **Justification**: The research programme is designed to test the value of multidisciplinary tools in sustainable stocks research, and of knowledge exchange across subjects, sectors and fields. Multidisciplinary team leaders are also needed to prevent focus being placed on the interests of a single sector/group, and to advance a whole-of-society approach to data capture, enrichment, release and analysis.
 
 
 ### **PROTOCOL 8. Conduct and inclusivity**
-
 **Protocol**: CCRP partners commit to working in a collaborative, respectful manner and to adhering to our code of contact https://colouringlondon.org/code-of-conduct.html. All viewpoints and ideas are treated with respect. The programme is specifically designed to support academics working in urban sustainability that also wish to work on open data initiatives that promote whole-of-society knowledge exchange. It is also designed to support individual academics' where their research is also designed to benefit CCRP research programmes as a whole, and to encourage greater diversity and representation within data science.
 
 **Justification**: Central to all CCRP work is a recognition of the importance of thoughtful and considerate treatment of others, of their ideas and comments, of their data contributions, and their homes/buildings (about which data are collected), and an understanding that many types of expert knowledge are needed to understand and describe the composition stocks and their dynamic behaviour, and to measure their socio-economic and environmental performance.
 
 ### **PROTOCOL 9. Platform reproduction and testing**
-
 **Protocol**: CCRP partners commit to collaborating with The Alan Turing Institute to reproduce and test Colouring Cities code at city, regional and/or national level and sharing results in order to make recommendations/collaborating on code and content improvement. CCRP partners commit to testing open data capture, generation, collation, verification, visualisation and dissemination and to producing data at the most granular level possible, at city scale. Four integrated approaches to data provision are being explored: collation of existing open datasets, computational generation of data through inference, crowdsourcing, and live-streaming. Our collective aim is to stimulate a rapid increase in the volume, variety, accuracy, precision and quality of open spatial data available on stocks, at building level. This is necessary to understand stock composition, performance and dynamic behaviour, to support research and policy making.It is fully accepted that platforms will need to differ to suit local audiences. Open code, written to suit national variations is openly shared. All recommendations to the group for new data categories or interface and backend improvements will be moderated by The Alan Turing Institute. Optional and essential features to be agreed by majority decision of CCRP partners.
 Essential (to be discussed)
 
-Colouring Cities logo
-Menu pages (tailored to suit cities/countries) including Sign up page; Code of Conduct; Data Accuracy agreement; Privacy agreement; About page; Data Categories; Data ethics page; Who's Involved and governance page; Colouring Cities Research Programme page; Discussion forum; Contact details
-12 x main category grid
-Specific Interface features e,g, edit history etc designed to indicate data reliability
-Translation tools if required to support dialogue across countries
-to be refined following CCRP partner discussion
-Optional (to be discussed)
-Colouring Cities landing page, Leaderboard; Building footprint source description; to be refined.
+* Colouring Cities logo
+* Menu pages (tailored to suit cities/countries) including Sign up page; Code of Conduct; Data Accuracy agreement; Privacy agreement; About page; Data Categories; Data ethics page; Who's Involved and governance page; Colouring Cities Research Programme page; Discussion forum; Contact details
+* 12 x main category grid
+* Specific Interface features e,g, edit history etc designed to indicate data reliability
+* Translation tools if required to support dialogue across countries
+* to be refined following CCRP partner discussion
+* Optional (to be discussed)
+* Colouring Cities landing page, Leaderboard; Building footprint source description; to be refined.
 
 **Justification**: Colouring Cities has been set up on GitHub to allow any individual, or organisation, including any academic institutions, to fork Colouring London's open code and reproduce the platform under the terms of the GNP licence. This simply requires them to allow others to use the code and to credit originators properly. The CCRP has been set up to, through a dedicated, branded branded academic research programme, to test the prototype for research purposes, and to promote public engagement in the urban sustainability agenda. The Colouring London prototype has been developed over a six year period and has involved thousands of hours of research, consultation and testing and in put for many organisations and individuals.
 
@@ -192,12 +179,12 @@ Justification: Colouring Cities branding is tightly controlled to maintain progr
 
 **Justification**: Integrity and independence are critical to the CCRP programme. It is essential that funding contributions cannot be used to influence the platform's independence. The Colouring London has (between 2016 and Feb 2022) received 7 grants since 2016 all of which come from public sources. Colouring London does not accept grants from the commercial sector, though those from charitable arms of companies for specific areas of work may be considered in future. No platform features are included unless these are seen to support the project's public remit, and have been assessed by the academic team against principles set out below.
 
-
 ### **PROTOCOL 12. Accreditation**
-
 **Protocol**: CCRP partners commit to full accreditation of the CCRP and the Alan Turing Institute programme within all presentations and publications. Open code and open data licences are dealt with separately.
 
 **Justification**: This is a collaborative research programme and we need to ensure accreditation of Turing as the lead organisation as well as the contributions of partners involved in the CCRP.
+
+Please see individual Colouring Cities pages for progress in specific countries.
 
 
 
