@@ -132,12 +132,15 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 During the development of Colouring London (2016-) ethical concerns and questions have arisen from which specific policies have evolved. Platform features and data release are checked against these policies relating to privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility which are set out below. These supplement statutory requirements regarding data protection. 
 Questions/policies:
 
-* Policy 1: Discourage users from providing personal data wherever possible? 
+* **Policy 1**: Discourage users from providing personal data wherever possible? 
 Justification: Email addresses only are required for password reset. We feel strongly that the platform should be able to be used as an example of a highly efficient working model that does not reply on personal data.
 
-* Policy 2. Platform users and building occupants need to be treated equally with regard to privacy and security concerns?
+* **Policy 2**. Building occupants must to be treated equally to platform users with regard to data privacy and security concerns
+Justification: Personal data are also contained in relation to homes. The utmost care must be taken to ensure that building owners and occupiers are protected from privacy and security breaches. 
 
-3. Is the collection of each data type justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole?
+* **Policy 3**. The collection of each data type must be justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole
+Justification: Per
+
 4. Has the divide between public and private space in buildings been properly respected? has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
 5. Have all data types been assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
 6. Have all interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
