@@ -52,13 +52,16 @@ The Colouring London prototype provides open source code to support platform rep
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
 These issue are discussed in Chapter x on content and interface design
 
-* The question of What have been the most significant challenges in Colouring London prototype set up? How have these impacted the project, and what are its main current limitations and can these be addressed in future, are discussed in 'Limitations and challenges' in Chapter x
+* Challenges and limitations identified in Colouring London prototype set up are discussed in 'Limitations and challenges' in Chapter x
 
-## **Examples of additional questions of interest**
-* Could platforms double up as disaster management tool that also support reconstruction programmes? 
+## **Examples of additional questions of interest to be addressed at a second stage**
+* Could platforms double up as free disaster management tools able to support reconstruction programmes? 
 * Could be gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
+
+## **Examples of questions raised in relation to delivery of the United Nation's New Urban Agenda and summary responses to these**
+
 * How could the following  potential impediments to delivery of the UN’s New Urban Agenda in the UK context, identified in Morphet and Morphet's 2020 study (University College London, 2020) be addressed. These issues are also responded to briefly below:
     - The need for high-quality system architecture. Response: Colouring London and the CCRP have been located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
     - The need to accept that new approaches will take time to deliver. Response: Promoted delivery systems as working prototype, and demo how incremental development through trial and error can increase system resilience.
