@@ -133,20 +133,21 @@ During the development of Colouring London (2016-) ethical concerns and question
 Questions/policies:
 
 * **Policy 1**: Make the site as open and trustworthy as possible 
+Justification: 
 
 Policy 2. Discourage users from providing personal data wherever possible. 
 Justification: Email addresses only are required for password reset. We feel strongly that the platform should be able to be used as an example of a highly efficient working model that does not reply on personal data.
 
-* **Policy 2**. Building occupants must to be treated equally to platform users with regard to data privacy and security concerns
-Justification: Personal data are also contained in relation to homes. The utmost care must be taken to ensure that building owners and occupiers are protected from privacy and security breaches. 
+* **Policy 2**. Treat building occupants/owners' building attribute data with equal care to personal data. 
+Justification: Personal data are also contained in relation to homes. The utmost care must be taken to ensure that building owners and occupiers are protected from privacy and security breaches. Free text boxes can for example open opportunities for malicious/bullying behaviour.
 
 * **Policy 3**. The collection of each data type must be justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole and its context, for the good of society as a whole.
-Justification: The CCRP has been set up to support and advance New Urban Agenda Goals 
+Justification: Trust is required from users that their efforts to add data will be used to benefit the stated task, for the public good. The CCRP has been set up in large part to support and advance New Urban Agenda Goals. 
 
 * **Policy 4**. The divide between public and private space in buildings must be properly respected.
 Justification: has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
 
-* **Policy 5**. All data types must be assessed for potential privacy and security issues in relation to building occupants and the connection of data to building address?
+* **Policy 5**. Assess each collected building types assessed for current and potential privacy and security issues in relation to building occupants and the connection of data to building address?
 Justification:
 
 * **Policy 6**. 
