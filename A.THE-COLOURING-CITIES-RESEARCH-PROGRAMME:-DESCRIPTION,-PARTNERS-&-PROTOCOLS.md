@@ -7,10 +7,11 @@ The Colouring Cities Research Programme (CCRP) has been set up to improve the qu
 The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and Artificial Intelligence, and was set up at Turing in 2020. It builds on the development and testing of the Colouring London prototype, funded in large part part by the Engineering and Physical Sciences Research Council and Historic England, undertaken at The Centre for Advanced Spatial Analysis, University College London between 2016 and 2020. The CCRP supports an international network of public research institutions interested in developing and managing open source databases/platforms on building stocks, using Colouring London's open code. CCRP platforms are designed to provide over fifty types comprehensive open spatial dataset at building or sub-building level. Datasets captured have been selected based on current demand from sustainability science and urban science studies, and from consultation with those designing and building, managing and monitoring, conserving, retrofitting, researching into, and using buildings.
 
 Colouring Cities platforms are designed to integrate four types of data at building level and cityscale:
-*  microspatial data on current stock composition
-*  microspatial data on stock performance (environmental & socioeconomic)
-*  microspatial data on short-term dynamic behaviour (demolition, new building, adaptation)
-*  microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
+1.  Microspatial data on current stock composition
+2.  Microspatial data on stock performance (environmental & socioeconomic)
+3.  Microspatial data on short-term dynamic behaviour (demolition, new building, adaptation)
+4.  Microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
+Each of these data types is discussed further in Chapter x)
 
 CCRP partners use Colouring Cities open code, freely available on GitHub, in platform set up and then tailor this to suit national/local requirements. Over 50 types of spatial data are collected. FAQ's on the Colouring London prototype content and set-up can be found here https://www.pages.colouring.london/. also ADD info here
 
