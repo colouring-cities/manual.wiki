@@ -23,7 +23,7 @@ GDPR data principles relate to:
 - Confidentiality (security)
 - Accountability,
 
-## 2. **The Open Data Institute's Data Principles** 
+### 2. **The Open Data Institute's Data Principles** 
 **Subject area**: Open data and personal data
 Oversight: **The Open Data Institute** 
 Link: https://theodi.org/article/openness-principles-for-organisations-handling-personal-data/. 
@@ -38,7 +38,7 @@ The ODI's questions relating to personal data, needing to be answered by Colouri
 - How can we make analysis/outputs accessible
 (Answers are made publicly available on the Colouring London Data Ethics page at https://www.pages.colouring.london/data-ethics) 
 
-## 3. **The Open Data Institute's Data Infrastructure Principles** 
+### 3. **The Open Data Institute's Data Infrastructure Principles** 
 **Subject area**: Open data and data infrastructure
 Oversight: **The Open Data Institute** 
 Link: https://theodi.org/article/principles-for-strengthening-our-data-infrastructure/
@@ -51,7 +51,7 @@ The ODI's data infrastructure principles are:
 - Design to adapt
 - Encourage open innovation
 
-## 4. **The Open Data Charter** 
+### 4. **The Open Data Charter** 
 **Subject area: Open data/Open Knowledge**
 Oversight:  **The Open Data Charter** 
 Link: https://opendatacharter.net/principles/
@@ -63,13 +63,13 @@ Principles of openness promoted by the CCRP:
 - For improved governance and citizen engagement
 - For inclusive development and innovation
 
-## 5. **The Open Knowledge Foundation's Open Definition 2.1**
+### 5. **The Open Knowledge Foundation's Open Definition 2.1**
 **Subject area**: Open Knowledge
 Oversight:  **The Open Knowledge Foundation** 
 Link:  https://opendefinition.org/od/2.1/en/
 The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
 
-## 6. **The Gemini Principles** 
+### 6. **The Gemini Principles** 
 **Subject area**: Building environment information systems/data & data ethics
 Oversight: **The Centre for Digital Britain (University of Cambridge): 
 Link: https://www.cdbb.cam.ac.uk/DFTG/GeminiPrinciples. 
@@ -86,17 +86,17 @@ These relate to:
 - Evolution 
 ![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) 
 
-## 7. **The Locus Charter**
+### 7. **The Locus Charter**
 **Subject area**: Geospatial data
 Oversight: ** Formed through collaboration between the Benchmark initiative (Ordnance Survey and  Omidyar Network) and the American geographical Society's EthicalGeo program'** 
 ** https://ethicalgeo.org/wp-content/uploads/2021/03/Locus_Charter_March21.pdf
 
-## 8. **FAIR Guiding Principles for scientific data management and stewardship’**
+### 8. **FAIR Guiding Principles for scientific data management and stewardship’**
 https://www.go-fair.org/how-to-go-fair/
 Findability, accessibility, Interoperability, Reuseability
 Focuses on metadata . (section currently being edited).
 
-## 9. **The New Urban Agenda**
+### 9. **The New Urban Agenda**
 **Subject area: Sustainable development of Cities and Communities**
 Link: https://www.un.org/sustainabledevelopment/blog/2016/10/newurbanagenda/  and https://habitat3.org/the-new-urban-agenda/
 The NUA addresses issues relating to the 11th United Nations Sustainable Development Goal - 'Cities and Communities'.  It was produced to drive global commitment to the goal of sustainable, inclusive, healthy and resilient cities and stocks. The CCRP looks to support the United Nation's New Urban Agenda's main principles: 
@@ -111,7 +111,7 @@ The NUA addresses issues relating to the 11th United Nations Sustainable Develop
 - Improve connectivity and support innovative and green initiatives (including supporting cross sector partnerships)
 - Promote safe, accessible and green public spaces
 
-## 10. **The Universal Declaration of Human Rights** 
+### 10. **The Universal Declaration of Human Rights** 
 **Subject area**: Human rights
 Oversight: **The United Nations** 
 Link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
