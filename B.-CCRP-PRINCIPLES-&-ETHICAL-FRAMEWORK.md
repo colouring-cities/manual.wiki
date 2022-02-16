@@ -140,14 +140,16 @@ Justification: The CCRP is part of the open data/open knowledge movement which b
 * **Policy 2**: Discourage users from providing personal data wherever possible. 
 Justification: Stakeholder engagement in the CCRP model -necessary for its sustainability - relies on trust that both platform users and building occupiers' privacy and security and placed centre stage. Explicitly stating on signup that users should only enter essential information and username pseudonyms, and clearly signposting on the platform how data are stored and used sends a clear message to users that their well being is of the highest priority. It also demonstrates that efficient working platforms supporting the public in relation to the built environment do not require personal data other than email addresses for password reset.
 
-* **Policy 2**. Treat building occupants/owners' building attribute data with equal care to personal data. 
-Justification: Personal data are also contained in relation to homes. The utmost care must be taken to ensure that building owners and occupiers are protected from privacy and security breaches. Free text boxes can for example open opportunities for malicious/bullying behaviour.
+* **Policy 2**. Treat building occupants/owners' building attribute data with equal care to personal data
+Justification: Personal data are also contained in relation to building attribute data on people's homes - which they either own or occupy. These  comprise the vast majority of buildings in national building stocks (93% of taxable properties in the UK are  residential). The utmost care must be therefore taken to ensure that building owners and occupiers are protected from privacy and security breaches and that there is consensus on data that is justifiably collected in relation to sustainability for the public good, and on datasets that are considered invasive. This will vary from country to country. In the UK there is general acceptance of Google's images of building facades, and aerial images of gardens, and of property sites' such as Rightmove and Zoopla's store of interior images. However it is considered ta . Free text boxes can for example open opportunities for malicious/bullying behaviour.
+
+* **Policy 4**.  The divide between public and private space in buildings must be properly respected. 
+Justification: has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
 
 * **Policy 3**. The collection of each data type must be justifiable in terms of its specific value for research into the improvement of the quality and sustainability of the building stock as a whole and its context, for the good of society as a whole.
 Justification: Trust is required from users that their efforts to add data will be used to benefit the stated task, for the public good. The CCRP has been set up in large part to support and advance New Urban Agenda Goals. 
 
-* **Policy 4**. The divide between public and private space in buildings must be properly respected.
-Justification: has thee issue been assessed for all datasets whether or not they are already widely accepted as being in the public domain (e.g. via Google or property websites)
+
 
 * **Policy 5**. Assess each collected building types assessed for current and potential privacy and security issues in relation to building occupants and the connection of data to building address?
 Justification:
