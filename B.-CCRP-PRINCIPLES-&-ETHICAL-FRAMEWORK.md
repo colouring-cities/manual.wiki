@@ -1,10 +1,10 @@
 Editor polly64. editing in progress 
 
 ## 1. **Introduction**
-Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility, and to develop platform user trust, are critical areas of work. Data capture is only undertaken only where data are able to be considered to be able to be safely released into the public domain and where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection is considered to be in the public interest in relation to the improvement the quality and sustainability of the building stock and built or natural context. Specific ethical issues relating to location data are also relevant. 
+Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility, and to develop platform user trust, are critical areas of work. Data capture is only undertaken only where data are considered to be able to be safely released into the public domain, where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection can be clearly justified as being necessary to support the sustainability of the building stock. Specific ethical issues relating to location data are also relevant. 
 
 ## **Ethical frameworks and principles endorsed**
-The Colouring London prototype does not follow fixed set of principles but instead endorses and checks its operations against specific existing ethical codes and frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Of these the New Urban Agenda and the Gemini Principles most closely represent the project's goals. Each is described below:
+The Colouring London prototype does not follow a fixed set of principles, though specific policies are set out below, but instead endorses and checks its operations against existing ethical codes and frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Of these the New Urban Agenda and the Gemini Principles most closely represent the project's goals. Each is described below:
 
 ### 1. **General Protection Data Regulation (GDPR)** 
 **Subject area**: Personal data
@@ -21,7 +21,7 @@ GDPR data principles relate to:
 - Storage limitation
 - Integrity
 - Confidentiality (security)
-- Accountability,
+- Accountability
 
 ### 2. **The Open Data Institute's Data Principles** 
 **Subject area**: Open data and personal data
