@@ -174,15 +174,10 @@ The most important findings with regarding to potential security breaches in rel
 * **Policy 8. Address issues of deletion of of users' data**
 During the development of the platform issues of how to best limit and monitor accidental or malicious deletion of editable contributions by others arose. Specific methods implemented involved restricting copying and pasting of data to building level only, and restricting deletions unless replaced with new edits. 
 
+* **Policy 9. Encourage constructive behaviour on the platform**
 To encourage constructive behaviour on the platform, contributors must, on sign-up,  agree to follow a Code of Conduct.  This Code of Conduct was selected and adapted by Russell from the Contributor Covenant, version 1.4, written by Coraline Ada Ehmke (Ehmke, 2021). It clearly sets out how personal data will be used, that accounts may be suspended or deleted if malicious behaviour is suspected, and that only data from open sources can be accepted.  Accreditation of data contributors is provided in visible edit histories and leader boards and, for those providing other types of support, on Colouring London’s ‘Who’s involved?’ page. 
-Users are also actively discouraged from providing personal information when signing up to edit (such as email addresses, unless an option to reset passwords is desired),  with privacy and security issues clearly set out for users at the sign-up stage. 
 
-* **Policy 5**. Assess each collected building types assessed for current and potential privacy and security issues in relation to building occupants and the connection of data to building address?
-Justification:
 
-* **Policy 6**. 
-All interface features (e.g. free text boxes) been checked for potential security risks regarding linking of personal data with building location?
-7. Have considerations been given to how data in the longer term could potentially be combined with other data with negative consequences? 
 
 The main area  and where it is seen to be in the public interest in relation to the improvement .Data ethics (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/)
 for the Colouring tracking progress on Colouring Cities content, interface features, and governance, that address concerns relating to .   An introduction to location data ethics issues, by the Alan Turing Institute can be accessed here: A public dialogue on location data ethics
