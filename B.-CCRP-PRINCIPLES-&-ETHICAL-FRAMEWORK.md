@@ -9,7 +9,7 @@ Understanding the fundamental need for public trust in Colouring Cities' platfor
 
 Below ethical frameworks and principles endorsed by Colouring London are first described. These issues are also publicly discussed on Colouring London's data ethics page which uses as its template the ODI’s Data Ethics Canvas, https://www.pages.colouring.london/data-ethics. 
 
-## **Ethical frameworks and principles endorsed**
+## **Ethical frameworks and principles against which Colouring London is assessed against**
 Colouring London does not follow a fixed set of principles, though specific policies are set out below, but instead endorses and checks its operations against a number of existing ethical frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Of these the New Urban Agenda and the Gemini Principles relate specifically to project's sustainability goals. Each set of principles is described below:
 
 ### 1. **General Protection Data Regulation (GDPR)** 
