@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-## 1. **Introduction**
+## **Introduction**
 Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security issues, and implementing features to maximise, privacy privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility, and to develop platform user trust, are all key areas of CCRP work. Data capture is only undertaken only where data are considered to be able to be safely released into the public domain, where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection can be clearly justified as being necessary to support the sustainability of the building stock. Specific ethical issues relating to location data are particularly relevant. 
 
 the Colouring London prototype promotes the Open Data Institute’s argument that ‘to maximise value from data we need data infrastructure to be as open and accessible as possible while respecting privacy…. Good infrastructure is simply there when we need it but, at the moment, too much of our data infrastructure is unreliable, inaccessible or only available if you can pay for access (ODI, 2016a). It endorses, through its design, the ODI's finding that data infrastructure needs to be built on strong ethical foundations in order to develop trust, and that open data stemming from this trust can reduce costs and increase data quality because more people are likely to engage (.e. that data benefits from network effects and creates more value as more people use, contribute to and maintain it). It has also been developed in line with the ODI recommendations that open data platforms should be built in tandem with developments in the web, respect privacy, benefit everyone, think big but starting small, and be designed to adapt, and encouraging open innovation (ibid.). In 2019 Colouring was described by the ODI as a successful open data collaborative maintenance platform alongside Wikipedia and OpenStreetMap (add ref).
@@ -28,7 +28,6 @@ GDPR data principles relate to:
 - Integrity
 - Confidentiality (security)
 - Accountability
-
  
 ### 2. **The Open Data Institute's Data 
 **Subject area**: Open data and personal data
