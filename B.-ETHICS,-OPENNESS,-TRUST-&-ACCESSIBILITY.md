@@ -190,7 +190,6 @@ We cannot ensure accuracy of data on the platform. We can only indicate reliabil
 - Proposed moderation of categories by expert bodies
 - Proposed use of international standards 
 
-
 * **Policy 9. Address issues of accidental or purposeful deletion of users' data during the Colouring process or large-scale editing**
 During the development of the platform issues of how to best limit and monitor accidental or malicious deletion of editable contributions by others arose. Specific methods implemented involved restricting copying and pasting of data at building level only, and restricting deletions unless replaced with new edits. All bulk uploads are moderated by the software engineering team.
 
@@ -199,6 +198,8 @@ Colouring London is designed as an inclusive project accessible to everyone. To 
 
 * **Policy 11. Include a disclaimer to protect academic hosts**
 Add a Host accountability disclaimer as follows to protect academic hosts and show users that responsibility lies with users regarding ethical principles regarding the application of data.   Include a disclaimer to protect host organisations on data accuracy Include a disclaimer to protect host organisations on misuse of date.- [ ] @tomalrussell please can you add steps used to deal with potential/actual malicious users
+
+* **Policy 12. Create space to talk abut negative uses of data **
 
 
 
@@ -215,7 +216,7 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
 [ ] Create a Colouring Cities Research Programme GitHub site so that CCRP international outputs/code and visualisations can be easily accessed.
  Add a variety of feedback mechanisms but in a way that takes into account small size of team/need for project sustainability- .e.g filtering out noise to ensure important issues are highlighted first.
  Make edit histories clearly visible.
-VALUE CREATION/PUBLIC GOOD currently being edited
+
 
  Platform set up to provide a unique model for open databases on stocks able to support the UN New Urban Agenda
  Looks to collate and improve relevant open existing datasets on stocks to make more accessible, to add missing/new data of to create large-scale high quality granular datasets at city scale relevant to academia (multiple discipline), the construction industry, local government & central government (esp. planning, housing, energy, heritage), the third sector and citizens
