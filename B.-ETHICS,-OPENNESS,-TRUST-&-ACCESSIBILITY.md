@@ -221,6 +221,9 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
  Create an emoji or other to thanking for edits where building does not change colour
  Thank those on our leaderboard
 
+* **Be explicit that we cannot quality control data**
+ Instead we provided tools to allow users to assess themselves whether they consider data suitably reliable for a specific purpose - e.g. school project, government policy, scientific paper
+
 
 
 **## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
@@ -314,7 +317,6 @@ CURATION AND EVOLUTION// PLATFORM REPRODUCTION/SUSTAINABLE MANAGEMENT MODEL
 QUALITY CONTROL, DATA ACCURACY
 
 
- Be explicit that we cannot quality control data. Instead we provided tools to allow users to assess themselves whether they consider data suitably reliable for a specific purpose - e.g. school project, government policy, scientific paper
  
 
 
