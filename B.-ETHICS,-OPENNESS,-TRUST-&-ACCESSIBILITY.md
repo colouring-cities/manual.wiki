@@ -29,7 +29,7 @@ GDPR data principles relate to:
 - Confidentiality (security)
 - Accountability
  
-### 2. **The Open Data Institute's Data 
+### 2. **The Open Data Institute's Data** 
 **Subject area**: Open data and personal data
 Oversight: **The Open Data Institute** 
 Link: https://theodi.org/article/openness-principles-for-organisations-handling-personal-data/. 
