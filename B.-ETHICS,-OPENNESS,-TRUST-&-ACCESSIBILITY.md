@@ -9,7 +9,7 @@ Understanding the fundamental need for public trust in Colouring Cities' platfor
 
 Below, ethical frameworks and principles endorsed by Colouring London are first described. These issues are also publicly discussed on Colouring London's data ethics page which uses as its template the ODI’s Data Ethics Canvas, https://www.pages.colouring.london/data-ethics. 
 
-## **Ethical frameworks and principles against which Colouring London is assessed against**
+* ## **Ethical frameworks and principles against which Colouring London is assessed against**
 Colouring London does not follow a fixed set of principles, though specific policies are set out below, but instead endorses and checks its operations against a number of existing ethical frameworks. These are: The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further ones may be added in future if applicable. Of these the New Urban Agenda and the Gemini Principles relate specifically to project's sustainability goals. Each set of principles is described below:
 
 ### 1. **General Protection Data Regulation (GDPR)** 
@@ -146,11 +146,11 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 - **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
 
 
-## **Colouring London: specific ethics policies** 
+* ## **Colouring London: specific ethics policies** 
 
 As well as checking platform features and data release against the above sets of principles, specific policies have been developed for Colouring London, in relation to privacy, security, transparency, inclusivity, data quality, interoperability, and data and code accessibility, in response to findings during the platform's first development phase (2016-22). These are as follows:
 
-* **Policy 1. Use academic hosts for platform rollout**
+### **Policy 1. Use academic hosts for platform rollout**
 Quality control platforms using trusted academic hosts. Academic institutions have been identified as ideal hosts for open building attribute data platforms owing to their exceptionally high trusted status compared to other types of organisations (Universities UK, 2021). Universities and other publicly funded research institutions, such as Turing  are not-for-profit, politically neutral bodies which are also repositories of expert knowledge; are run to support the advancement of knowledge for the public good; have rigorous built-in procedures relating to data ethics and data use; are commonly required to to find ways of engaging the public in research (ibid.) and have long time-horizons. These are all necessary to help facilitate partnerships required to create long-term, complex collaborative maintenance systems in which different diverse sectors and disciplines contribute, update and monitor building attribute data within their areas of expertise. Though Wikipedia and OpenStreetMap use foundation models (Wikimedia, 2021; OpenStreetMap Foundation, 2021b) which were considered as platform management options. However it was seen important that the platform were research-led, to maximise usefulness of data in sustainability research, and therefore academic institution-led programmes (with their in built ethical frameworks) were identified as the most efficient choice. 
 
 * **Policy 2. The collection of each data type must be justified, and data assessed for privacy and security issues**
