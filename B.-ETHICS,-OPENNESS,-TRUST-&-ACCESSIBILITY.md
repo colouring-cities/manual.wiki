@@ -203,7 +203,6 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
 * **Policy 12. Create space to talk about negative uses of data**
 
 * **Policy 13. Maximise interoperability**
-
  Release data under an ODBl open licence, specifically designed to promote data interoperability
  Work with CCRP partners to maximise interoperability across countries
  Set up partnerships with government departments and national agencies and institutions to discuss interoperability
@@ -211,7 +210,17 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
  Set up a relationship with the International Organisation for Standardisation (ISO)
  Provide raw data at building level
  Provide the OpenStreetMap ID for each building location so that Colouring Cities data can be easily integrated into OSM
-INCLUSIVITY, USER RESPECT, PUBLIC ENGAGEMENT, FAIRNESS
+
+* **Policy 13. User acknowledgements, thanks**
+ See OPENNESS above re open code and open data licences and use of GitHub
+ Make explicit reference at the top of the 'About' Menu page that platform is designed for everyone and that we want to engage as many audiences as possible, and to the power of our collective knowledge, and to the value of constructive contributions
+ Specifically design platform code to support inclusivity and to encourage a whole-of-society approach - includes schools, local communities, research institutions, the construction industry, government bodies and the 3rd sector.
+ Use colour, clear graphics, non-technical language, crowdsourcing, easy-to -fill-in main categories such as 'Community', and visual methods of thanking users , to help make everyone to feel that they can become involved and contribute data to help make their city/country more sustainable, and that their constructive contribution however big or small is valued.
+ Thank contributors in the 'About' Menu page
+ Enable instantaneous colouring of footprints each time data are added, (and through richness of colour) or, for verification, through a confetti burst
+ Create an emoji or other to thanking for edits where building does not change colour
+ Thank those on our leaderboard
+
 
 
 **## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
@@ -293,14 +302,7 @@ These are discussed at https://assets.publishing.service.gov.uk/government/uploa
  Show how data can be used for public good on 'Showcase' - what do we do about talking about/ identifying negative uses of data?
 
 
- See OPENNESS above re open code and open data licences and use of GitHub
- Make explicit reference at the top of the 'About' Menu page that platform is designed for everyone and that we want to engage as many audiences as possible, and to the power of our collective knowledge, and to the value of constructive contributions
- Specifically design platform code to support inclusivity and to encourage a whole-of-society approach - includes schools, local communities, research institutions, the construction industry, government bodies and the 3rd sector.
- Use colour, clear graphics, non-technical language, crowdsourcing, easy-to -fill-in main categories such as 'Community', and visual methods of thanking users , to help make everyone to feel that they can become involved and contribute data to help make their city/country more sustainable, and that their constructive contribution however big or small is valued.
- Thank contributors in the 'About' Menu page
- Enable instantaneous colouring of footprints each time data are added, (and through richness of colour) or, for verification, through a confetti burst
- Create an emoji or other to thanking for edits where building does not change colour
- Thank those on our leaderboard
+
 
 CURATION AND EVOLUTION// PLATFORM REPRODUCTION/SUSTAINABLE MANAGEMENT MODEL
 
