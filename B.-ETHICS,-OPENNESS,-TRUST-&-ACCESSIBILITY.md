@@ -221,9 +221,15 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
  Create an emoji or other to thanking for edits where building does not change colour
  Thank those on our leaderboard
 
-* **Be explicit that we cannot quality control data**
+* **Policy 14: Be explicit that we cannot quality control data**
  Instead we provided tools to allow users to assess themselves whether they consider data suitably reliable for a specific purpose - e.g. school project, government policy, scientific paper
 
+** Policy 15: Think big but start small.** 
+Make explicit reference in the 'About section to our sustainable management model, which allows us to retain small core team, but to expand links with self-funded research partners and voluntary contributor networks.
+ Make explicit reference in the 'About' Menu section that we are developing a collaboratively built and maintained live prototype intended to be improved and refined on an ongoing basis, over future years in collaboration with users.
+
+ Look to link to and provide data for open rule-based 3D and 4D simulation models
+ Accommodate expansion to also include animations, historical data, other infrastructure data, and an emergency data response feature (for rapid collection of data on building sate in extreme situations- floods, fire, earthquakes, political conflict and other)
 
 
 **## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
@@ -307,14 +313,8 @@ These are discussed at https://assets.publishing.service.gov.uk/government/uploa
 
 
 
-CURATION AND EVOLUTION// PLATFORM REPRODUCTION/SUSTAINABLE MANAGEMENT MODEL
 
- Think big but start small. Make explicit reference in the 'About section to our sustainable management model, which allows us to retain small core team, but to expand links with self-funded research partners and voluntary contributor networks.
- Make explicit reference in the 'About' Menu section that we are developing a collaboratively built and maintained live prototype intended to be improved and refined on an ongoing basis, over future years in collaboration with users.
 
- Look to link to and provide data for open rule-based 3D and 4D simulation models
- Accommodate expansion to also include animations, historical data, other infrastructure data, and an emergency data response feature (for rapid collection of data on building sate in extreme situations- floods, fire, earthquakes, political conflict and other)
-QUALITY CONTROL, DATA ACCURACY
 
 
  
