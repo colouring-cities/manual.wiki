@@ -157,7 +157,7 @@ Quality control platforms using trusted academic hosts. Academic institutions ha
 The CCRP has been set up to support activities that improve the sustainability and quality of the building stocks for the good of society as a whole, and to advance the goals of the United Nations New Urban Agenda. Recording why the capture of each data type is justified, and any potential ethical concerns  is seen as important in explaining the platform;'s purpose, and in promoting sustainable development goals as well as developing trust (see Chapter x). 
 Data are assessed on a scale of 1-4 depending on level of concern re privacy and security issues. Level 4 data requires detailed monitoring and may be removed. (see Chapter x). (2009 Google map privacy issues discussed at https://www.theguardian.com/technology/2009/apr/12/google-street-view-privacy. 2021 https://policies.google.com/privacy).Ensure feedback mechanisms for data concern are clear. Encourage discussion on how a balance should be struck regarding what is needs to be released for the collective good, what is already in  the public domain, what is desirable but not essential.  Debate issues around 'Construction' data in cities/countries where inclusion could pose a security/privacy risk to occupiers i.e. in areas of political conflict from missile targeting, or where maps could be used to target/fine vulnerable occupiers.
  Discuss aggregation of utilities data for security reasons (See 'Land use' category):
- Focus on ownership data for public/community held buildings only. Aggregate all types of ownership into a single 'private' ownership dropdown option to respect owner privacy (See 'Community' data category).  Do not include data on private space other than data that us a) publicly available e.g. planning data or other datasets such as Energy Performance Certificates released by government b) necessary to support global sustainability goals. Assess each dataset of this kind individually. (To protect occupier privacy).  Make explicit our aim is not to limit applications of collected data, but to also make every effort to encourage/maximise the potential of its use for constructive rather than negative purposes
+ Focus on ownership data for public/community held buildings only. Aggregate all types of ownership into a single 'private' ownership dropdown option to respect owner privacy (See 'Community' data category).  Do not include data on private space other than data that us a) publicly available e.g. planning data or other datasets such as Energy Performance Certificates released by government b) necessary to support global sustainability goals. Assess each dataset of this kind individually. (To protect occupier privacy).  Make explicit our aim is not to limit applications of collected data, but to also make every effort to encourage/maximise the potential of its use for constructive rather than negative purposes.  Enable main data categories to be able to be adjusted, and potentially nested to allow other types of data to be included. (We collect data from the outset at the most detailed scale possible, i.e. property and building level to allow for maximum flexibility. Over 50 types of data are currently collected but this can be easily extended).
 
 * **Policy 3. Make data on the stock as open as possible, once security and privacy assessments have been made**
  The project is designed so as to be as open and accessible as possible. The platform's maps may be viewed without sign up (only needed to edit). Whole-of-society access and engagement is actively encouraged through the use of colour, crowdsourcing, and bespoke features projects designed for specific/hard to reach audiences/groups. Platform code are available through an OKF GNU (General public licence) (https://en.wikipedia.org/wiki/GNU_General_Public_License)to guarantee end users the freedom to run, study, share, and modify Colouring Cities/Colour London software. Open code are released via GitHub's open source community platform (https://github.com/) with voluntary contributions from software developers, and input from international engineering teams working on the CCRP strongly encouraged. Data are made open under an Open Data Commons Open database Licence (ODBl) which also allows for third party use to support innovation (https://opendatacommons.org/licenses/odbl/) (overseen by the OKF) (https://okfn.org/). (NB: In the UK building footprint/plan geometry release is restricted by Ordnance Survey and cannot be released as open data). A moderated 'Showcase' section is being designed to provide examples of applications.
@@ -198,7 +198,18 @@ Colouring London is designed as an inclusive project accessible to everyone. To 
 * **Policy 11. Include a disclaimer to protect academic hosts**
 Add a Host accountability disclaimer as follows to protect academic hosts and show users that responsibility lies with users regarding ethical principles regarding the application of data.   Include a disclaimer to protect host organisations on data accuracy Include a disclaimer to protect host organisations on misuse of date.- [ ] @tomalrussell please can you add steps used to deal with potential/actual malicious users
 
-* **Policy 12. Create space to talk about negative uses of data **
+* **Policy 12. Create space to talk about negative uses of data**
+
+* **Policy 13. Maximise interoperability**
+
+ Release data under an ODBl open licence, specifically designed to promote data interoperability
+ Work with CCRP partners to maximise interoperability across countries
+ Set up partnerships with government departments and national agencies and institutions to discuss interoperability
+ Work with UK agencies to maximise interoperability across UK systems.
+ Set up a relationship with the International Organisation for Standardisation (ISO)
+ Provide raw data at building level
+ Provide the OpenStreetMap ID for each building location so that Colouring Cities data can be easily integrated into OSM
+INCLUSIVITY, USER RESPECT, PUBLIC ENGAGEMENT, FAIRNESS
 
 
 **## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
@@ -278,16 +289,7 @@ These are discussed at https://assets.publishing.service.gov.uk/government/uploa
  Mechanisms are required to allow for data visualisation to spot missing data, and mechanisms to be in place to allow these to be filled
  First platform to captures spatial statistics allowing long-term site dynamics to me modelled
  Show how data can be used for public good on 'Showcase' - what do we do about talking about/ identifying negative uses of data?
-INTEROPERABILITY
 
- Release data under an ODBl open licence, specifically designed to promote data interoperability
- Work with CCRP partners to maximise interoperability across countries
- Set up partnerships with government departments and national agencies and institutions to discuss interoperability
- Work with UK agencies to maximise interoperability across UK systems.
- Set up a relationship with the International Organisation for Standardisation (ISO)
- Provide raw data at building level
- Provide the OpenStreetMap ID for each building location so that Colouring Cities data can be easily integrated into OSM
-INCLUSIVITY, USER RESPECT, PUBLIC ENGAGEMENT, FAIRNESS
 
  See OPENNESS above re open code and open data licences and use of GitHub
  Make explicit reference at the top of the 'About' Menu page that platform is designed for everyone and that we want to engage as many audiences as possible, and to the power of our collective knowledge, and to the value of constructive contributions
@@ -304,7 +306,7 @@ CURATION AND EVOLUTION// PLATFORM REPRODUCTION/SUSTAINABLE MANAGEMENT MODEL
 
  Think big but start small. Make explicit reference in the 'About section to our sustainable management model, which allows us to retain small core team, but to expand links with self-funded research partners and voluntary contributor networks.
  Make explicit reference in the 'About' Menu section that we are developing a collaboratively built and maintained live prototype intended to be improved and refined on an ongoing basis, over future years in collaboration with users.
- Enable main data categories to be able to be adjusted, and potentially nested to allow other types of data to be included. (We collect data from the outset at the most detailed scale possible, i.e. property and building level to allow for maximum flexibility. Over 50 types of data are currently collected but this can be easily extended).
+
  Look to link to and provide data for open rule-based 3D and 4D simulation models
  Accommodate expansion to also include animations, historical data, other infrastructure data, and an emergency data response feature (for rapid collection of data on building sate in extreme situations- floods, fire, earthquakes, political conflict and other)
 QUALITY CONTROL, DATA ACCURACY
