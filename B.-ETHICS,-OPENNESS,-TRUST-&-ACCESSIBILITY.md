@@ -232,7 +232,7 @@ Make explicit reference in the 'About section to our sustainable management mode
  Accommodate expansion to also include animations, historical data, other infrastructure data, and an emergency data response feature (for rapid collection of data on building sate in extreme situations- floods, fire, earthquakes, political conflict and other)
 
 
-**## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
+**## Public information on Colouring London ethics and privacy/security policies as provided on the platform  at https://www.pages.colouring.london/data-ethics****
 
 **1. Data accuracy** 
 _Colouring London data are provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, accuracy, fitness for a particular purpose and non-infringement. In no event shall the Alan Turing Institute be liable for any reliance that you place on or how you use the data nor any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the data or the use or other dealings in the data
@@ -280,7 +280,7 @@ _Though rigorously assess each data type to protect users' and building occupier
 **10. See also data ethics canvas assessment add link **
 
  11. Can we introduce a traffic light system for built infrastructure data in countries explaining what is and isn't available, and if not available what are the reasons? (security/privacy, commercial etc)Ethical principles/frameworks against which Colouring Cities' content and feature development are checked against: 
- Ethical issues are also discussed at https://www.pages.colouring.london/data-ethics though this section of the website needs to be expanded. The Centre for Digital Built Britain's summary of ethical issues (with which the CCRP was involved) is useful in highlighting areas of general concern in relation to the capture and use of built environment data https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/.
+ Ethical issues are also discussed at though this section of the website needs to be expanded. The Centre for Digital Built Britain's summary of ethical issues (with which the CCRP was involved) is useful in highlighting areas of general concern in relation to the capture and use of built environment data https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/.
  Make explicit reference to all items in the 'PRIVACY/SECURITY' section discussed above on both the 'About' and 'Data ethics' Menu pages, and update on this GitHub issue and on the Data ethics page, as new issues arise
  Also make explicit reference on the 'Sign up' page and associated agreements to: a) Reasons for anonymity being encouraged, b) need for constructive contributions, c) treatment of data on interior of homes as private data, d) how emails are secured, e) security methods e.g. blocks on free text boxes,
  State in the contributor agreement that when you make a contribution to Colouring London, you are creating a permanent, public record of all data added, removed, or changed by you; that the database records the username and ID of the user making the edit, along with the time and date of the change, and that this information is also made publicly available through the website and through bulk downloads of the edit history.
