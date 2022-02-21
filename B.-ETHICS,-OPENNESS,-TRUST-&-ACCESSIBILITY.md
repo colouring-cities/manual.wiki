@@ -201,9 +201,6 @@ Add a Host accountability disclaimer as follows to protect academic hosts and sh
 * **Policy 12. Create space to talk abut negative uses of data **
 
 
-
-
-
 **## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
 
 **1. Data accuracy** 
@@ -228,26 +225,28 @@ to take responsibility for assessment of the reliability of Colouring London dat
 to provide feedback on ethical concerns including actual or potential privacy and security issues.
 Notes for contributors
 
-**Openness of data and open licences**
+**3. Openness of data and open licences**
 Colouring London is an open data project which contributions are open data, licensed under the Open Data Commons Open Database License (ADD LINK https://opendatacommons.org/licenses/odbl/) by Colouring London contributors. 'UNDER THIS LICENCE' You are free to copy, distribute, transmit and adapt our data, as long as you credit Colouring London and our contributors. If you alter or build upon our data, you may distribute the result only under the same licence.
 
-**What you are contributing to**
+**4. What you are contributing to**
 _Colouring London is a free knowledge exchange platform and public open database designed for the public good, to support a whole-of-society approach to the development of sustainable, resilient and inclusive cities. The platform is guided by the United Nations New Urban Agenda, the Open Data Charter, The Gemini Principles, and by personal data and data infrastructure principles relating to open data initiatives as set out by the Open Data Institute. More information is available on other Menu pages including 'About' and 'Data Ethics' pages, as well as on our GitHib data ethics action page at https://github.com/colouring-london/colouring-london/issues/. We focus on the capture of spatial statistics for public use, including for public visualisation and academic research, and do not (currently) collect text or images. All types of spatial data we collect can be viewed by clicking on our data category on our coloured grid (below) , and on our 'Building data categories' page ADD link. We are also planning a 'Showcase section' to allow applications of the data to be easily uploaded and viewed_.
 
-**Diversity and inclusivity**
+**5. Diversity and inclusivity**
 _We are very grateful for all constructive contributions that our contributors are able to give. We respect and actively seek diversity of contributors and audiences, and celebrate diversity of knowledge. Our platform is designed for everyone and we are working to make it as inclusive, welcoming and accessible as possible. We explicitly encourage community engagement, and use colour, crowdsourcing, and non-technical language to reduce barriers to the contribution of spatial statistics and to make the process rewarding and interesting. We also look, through this process to encourage communities to become more engaged in informing and improving urban governance, and to support a whole-of society approach to improving urban sustainability. Diversity of contributors and audiences, and of user ages, genders, skills and abilities, and cultural backgrounds is also essential to allow us, as communities, to make our cities and towns more inclusive, equitable, sustainable and resilient places, in line with UN New urban Agenda goals. To do this we need to collect information not only composition of our stocks, their energy performance, and their dynamic behaviour, but also on building quality and how well specific types actually work, to help improve them and to inform what we should reuse, demolish or build anew, and what we should build in future_.
 
-**Copyright and data accuracy and quality**
+**6. Copyright and data accuracy and quality**
 _We are unable to accept any data derived from copyrighted or restricted sources, other than those covered by fair use, or from illegal sources and therefore it is important to check data sources against these criteria. We are also unable to take responsibility for the quality of datasets as it is not feasible to check each data entry, and as users will require different degrees of accuracy depending on what they are using the data for (e.g. school project or scientific paper). However data our aim is to make our data as useful and reliable as possible. The best way to do this is to include sources(PH to aks M Should we require source first?) We therefore ask you to add sources wherever possible - this may range from an assessment of building features from the street, to information in book, map or another open database. We also ask you to verify other data entries wherever if you can by clicking ou verification button. This means that anyone using our data can make a more informed judgement on whether the data are suitable (in terms of accuracy/quality) for their specific purpose_.
 
-**Privacy/security issues and data dissemination**
+**7. Privacy/security issues and data dissemination**
 _Please note when you make a contribution to Colouring London, you are creating a permanent, public record of all data added, removed, or changed by you.The database records the username and ID of the user making the edit, along with the time and date of the change. SPACE All of this information is also made publicly available through the website and through bulk downloads of the edit history. User names of contributors providing the highest number of edits are also included on our Leaderboards. The privacy and security of both platform users, and of building occupiers, are of key importance. To help protect your privacy as a user we recommend the use of pseudonyms and that you give us as little data about yourself as possible. Please note that when you contribute to Colouring London, you make your contributions available as open data for anyone to copy, distribute, transmit and adapt in line with the licence, and that data you are adding will be made open and may be used by anyone in any way. Data ethics page uses the Open Data Institute's data ethics canvas to address key questions on how we use and manage and protect data_.
 
-**Contributing as an organisation**
+**8. Contributing as an organisation**
 _If you are associated with an organisation e.g a school, professional institution, community group, local authority etc, and you would like the number of entries contributed by members of that organisation to to grouped on our Leaderboard, you can use the organisation' name, followed by an underscore sign, plus your initials/chosen name e.g. TheVictorianSociety_AD or TheLondonBoroughofHackney_Joey_.
 
-Informing users of any privacy and security concerns/Feedback mechanism
+**9. Informing users of any privacy and security concerns/Feedback mechanism**
 _Though rigorously assess each data type to protect users' and building occupiers' privacy and security we welcome any ideas for improvements. If you have any concerns, or recommendations for improvement regarding privacy or security relating to our platform, and/or datasets please contact us at........ We also welcome constructive recommendations for improvements to the site as a whole. Behind-the-scenes progress on proposed platform features can be tracked on our Github site https://github.com/colouring-london/colouring-london/issues/_
+
+**10. See also data ethics canvas assessment add link **
 
 
 
