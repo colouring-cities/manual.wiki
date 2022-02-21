@@ -267,18 +267,16 @@ ACCOUNTABILITY Currently editing
 
 
 
-DATA ACCURACY AGREEMENT
+**## Public information on Colouring London ethics and privacy/security policies as provided on the platform****
 
-
+**1. Data accuracy** 
 _Colouring London data are provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, accuracy, fitness for a particular purpose and non-infringement. In no event shall the Alan Turing Institute be liable for any reliance that you place on or how you use the data nor any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the data or the use or other dealings in the data
 
 Colouring London data are crowdsourced from multiple sources and may contain errors. Though we cannot comment on the accuracy of data, we are continue to design features to help users assess the reliability of datasets, and their suitability for specific types of use (be this a school project or scientific paper. Access to information on sources is very important and contributors are asked to add these to support other users and make the database as useful as possible. We also ask contributors to verify existing data entries, by clicking 'verify' buttons wherever appropriate.
 
 If you have suggestions for additional ways to improve data accuracy features please contact us at ADD NEW LINK_
 
-CONTRIBUTOR AGREEMENT @tomalrussell @mz8i @matkoniecz to discuss
-
-_Contributor responsibilities
+**2. Contributor responsibilities**
 We ask all our contributors:
 
 to contribute to the platform in a constructive, positive and respectful manner
@@ -293,7 +291,7 @@ to take responsibility for assessment of the reliability of Colouring London dat
 to provide feedback on ethical concerns including actual or potential privacy and security issues.
 Notes for contributors
 
-Open data
+**Openness of data and open licences**
 Colouring London is an open data project which contributions are open data, licensed under the Open Data Commons Open Database License (ADD LINK https://opendatacommons.org/licenses/odbl/) by Colouring London contributors. 'UNDER THIS LICENCE' You are free to copy, distribute, transmit and adapt our data, as long as you credit Colouring London and our contributors. If you alter or build upon our data, you may distribute the result only under the same licence.
 
 What you are contributing to
