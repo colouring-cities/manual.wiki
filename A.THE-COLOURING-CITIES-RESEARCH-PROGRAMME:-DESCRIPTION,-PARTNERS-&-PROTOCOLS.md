@@ -30,6 +30,7 @@ CCRP platform code are open and platforms are designed to be as easy as possible
 
 
 
+
 ## **Summary description of data collected**
 
 Colouring Cities platforms test the integration of integrate four types of data at building level and either specific city or national scale. These are: 
