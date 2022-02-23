@@ -29,13 +29,14 @@ Data collected are spatial, granular (building level), comprehensive (e.g city/n
 CCRP platform code are open and platforms are designed to be as easy as possible to reproduce. CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs. 
 
 
+
 ## **Summary description of data collected**
 
 Colouring Cities platforms test the integration of integrate four types of data at building level and either specific city or national scale. These are: 
 1.  Microspatial data on current stock composition
 2.  Microspatial data on current stock performance (environmental & socioeconomic)
 3.  Microspatial data on short-term dynamic behaviour (demolition, new building, adaptation)
-4.  Microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
+4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
 Each of these data types is discussed further in Chapter x. see also https://www.pages.colouring.london/
 
 
