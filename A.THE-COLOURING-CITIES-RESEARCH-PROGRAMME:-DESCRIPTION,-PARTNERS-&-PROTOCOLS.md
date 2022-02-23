@@ -98,8 +98,8 @@ These issue are discussed in Chapter x on content and interface design.
 
 ## **Examples of questions raised in relation to delivery of the United Nation's New Urban Agenda and summary responses to these**
 
-* How could the following  potential impediments to delivery of the UN’s New Urban Agenda in the UK context, identified in Morphet and Morphet's 2020 study (University College London, 2020) be addressed. These issues are also responded to briefly below:
-    - The need for high-quality system architecture. Response: Colouring London and the CCRP have been located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
+* How could the following  potential impediments to delivery of the UN’s New Urban Agenda in the UK context be addressed, identified in Morphet and Morphet's 2020 study (University College London, 2020). These issues are also responded to briefly below:
+    - The need for high-quality system architecture. Response: Colouring London and the CCRP are located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
     - The need to accept that new approaches will take time to deliver. Response: Promoted delivery systems as working prototype, and demo how incremental development through trial and error can increase system resilience.
     - The need to address institutional fear of data collection and analysis. Response: Engage institutions from outsets and help them to capture specific data that explicitly supports their needs. 
     - The need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations. Response: Develop platforms/systems with and for local stakeholders and communities and develop features of particular interest to them.
