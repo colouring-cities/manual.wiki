@@ -134,16 +134,12 @@ CCRP partners are asked to sign up to the following protocols:
 
 **Justification**: Academic institutions have been selected as CCRP hosts for the following reasons: They are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; tcontain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
+
 ### **PROTOCOL 2. Sustainable management and funding**
-**Protocol**: CCRP partners commit to working towards sustainable models of governance and funding for Colouring Cities platforms, and to viewing platforms as long-term resources, managed collaboratively. They also commit to being transparency regarding platform funding.
+**Protocol**: CCRP partners commit to working towards sustainable models of governance and funding for Colouring Cities platforms, and to viewing platforms as long-term resources, managed collaboratively. They also commit to being transparency regarding platform funding. CRP partners commit to setting up platforms with a view to very long-term use; to the capture and retention of knowledge; to the development of agile systems; and to adaptation of existing system to exploit technical advances over time. Partners also commit to minimising energy and waste produced as part of this process, to maximising knowledge sharing, and minimising platform costs through collaborative maintenance of databases across user groups, and through co-work and skills sharing as part of the CCRP.
 
-**Justification**: Colouring Cities programmes are designed to test a specific governance model designed to maximise quality and longevity, and minimise development and management costs through maximising stakeholder engagement and through integrating and testing a variety of methods to support data capture and verification and dissemination. Though the size of CCRP partner teams in each country will vary, in the UK a very low-cost management/funding model is being tested (see Colouring Britain).
+**Justification**: Building attribute data will always be necessary in the analysis of cities and in housing, planning, energy and heritage policy, practice and research. Colouring Cities programmes are designed to test a specific governance model designed to maximise quality and longevity, and minimise development and management costs through maximising stakeholder engagement and through integrating and testing a variety of methods to support data capture and verification and dissemination. Though the size of CCRP partner teams in each country will vary, in the UK a very low-cost management/funding model is being tested (see Colouring Britain).
 
-
-### **PROTOCOL 3. Sustainability**
-**Protocol**: CCRP partners commit to setting up platforms with a view to very long-term use; to the capture and retention of knowledge; to the development of agile systems; and to adaptation of existing system to exploit technical advances over time. Partners also commit to minimising energy and waste produced as part of this process, to maximising knowledge sharing, and minimising platform costs through collaborative maintenance of databases across user groups, and through co-work and skills sharing as part of the CCRP.
-
-**Justification**: Building attribute data will always be necessary in the analysis of cities and in housing, planning, energy and heritage policy, practice and research. It is inefficient to reinvent the wheel rather than to use
 
 ### **PROTOCOL 4. Ethical framework**
 and ethical framework **
