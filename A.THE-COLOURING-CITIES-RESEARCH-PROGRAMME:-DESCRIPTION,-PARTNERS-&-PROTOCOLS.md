@@ -28,6 +28,7 @@ Data collected are spatial, granular (building level), comprehensive (e.g city/n
 
 CCRP platform code are open and platforms are designed to be as easy as possible to reproduce. CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs. 
 
+
 ## **Summary description of data collected**
 
 Colouring Cities platforms test the integration of integrate four types of data at building level and either specific city or national scale. These are: 
@@ -37,13 +38,16 @@ Colouring Cities platforms test the integration of integrate four types of data 
 4.  Microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
 Each of these data types is discussed further in Chapter x. see also https://www.pages.colouring.london/
 
+
 ## **Constructive, collaborative, multidisciplinary working**
 
 The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The CCRP currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight CCRP programmes are led by women. (International programmes are each at very different stages of development). 
 
+
 ##  **What is the hypothesis is being tested?**
 
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, has the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
+
 
 ##  **Key research questions**
 The key research questions the CCRP is trying to answer are as follows:
@@ -76,15 +80,17 @@ The Colouring London prototype provides open source code to support platform rep
     - support energy analysis?
     - reduce material resource wastage and extend building lifespans where possible?
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
-These issue are discussed in Chapter x on content and interface design
+These issue are discussed in Chapter x on content and interface design.
 
 * What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
+
 
 ## **Examples of additional questions of interest to be addressed at a second stage**
 * Could platforms double up as free disaster management tools able to support reconstruction programmes? 
 * Could be gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
+
 
 ## **Examples of questions raised in relation to delivery of the United Nation's New Urban Agenda and summary responses to these**
 
@@ -98,6 +104,7 @@ These issue are discussed in Chapter x on content and interface design
     - The need to keep the system sustainable. Response: Create a highly efficient low maintenance, collaboratively developed model that becomes known as the first port of open data on the building stock. 
     - The need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful. Reponse: Undertake detailed consultation with stakeholders to understand what is required to be accessed and where overlap occurs. 
     - The need for political support and leadership and issues around this. Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
+
 
 ## **Which countries and research institutions belong to the CCRP?**
 
@@ -125,6 +132,7 @@ Academic collaborators are as follows:
 * The Colour Research Institute, China Academy of Art
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
+
 ## **CCRP Protocols, and protocol justification**
 CCRP partners are asked to sign up to the following protocols:
 
@@ -147,7 +155,7 @@ CCRP partners are asked to sign up to the following protocols:
 ### **PROTOCOL 4. Openness**
 **Protocol**: CCRP partners commit to releasing all data and code developed within the Colouring Cities programme under specified open licences which include for 3rd party use, and to follow agreed open data protocols. On no account may data be charged for or released to specific audiences only. CCRP partners commit to release their data under an ODBL licence; to release platform code under a GNU licence, and to follow open data protocols. CCRP partners also commit to openness/transparency within the group regarding their activities in relation to Colouring Cities programmes, and their funding once secured.
 
-**Justification**: CCRP is an open data research project which has been set up specifically to test tools that increase access to, and encourage sharing of free data and knowledge on building stocks. Open access with third party use is essential to ensure fairness of access, and to broaden audiences, applications and drive innovation.
+**Justification**: CCRP is an open data research project which has been set up specifically to test tools that increase access to, and encourage sharing of fopen data and knowledge on building stocks. Open access with third party use is essential to ensure fairness of access, and to broaden audiences, applications and drive innovation.
 
 
 ### **PROTOCOL 5. Building Stock Expertise and multidisciplinary work**
