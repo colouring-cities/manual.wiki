@@ -14,7 +14,7 @@ CCRP platforms are accessible platforms which promote the ethical collection and
 
 ### **2. Sustainable, collaborative development and trusted governance**
 
-Platforms are designed to have sustainable models of governance, management and funding that envisage platform operation in terms of 100 years +. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in understanding their operation.  The CCRP tests a model for low cost, permanent open platforms, providing data on national stocks, able to be adapted and improved over time, and maintained by trusted stakeholders as collaborative maintenance projects. Large scale funding for short periods and unnecessarily large teams is not seen as efficient or sustainable. A model is tested that explores the minimum sized team and funding required to manage such a system safely, efficiently and effectively.  (see also Chapter x)
+Platforms are designed to have sustainable models of governance and funding, as as permanent resources. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in understanding their operation.  The CCRP tests a low cost, low maintenance model for low cost, permanent open platforms, providing data on national stocks, able to be adapted and improved over time, and maintained by trusted stakeholders as a collaborative maintenance project. (see also Chapter x)
 
 ### **3. Capture of data types relevance to sustainability research and complex urban problem solving**
 
