@@ -1,15 +1,13 @@
 ## **The Colouring London open data platform model, summary description**
 
-The Colouring London prototype has been tested as a low cost, sustainable, collaborative maintenance model built to maximise efficiency in the transfer and application of knowledge on building stocks and to drive a whole-of-society approach to complex urban problem solving. 
-
-This data capture model, also tested across countries within the Colouring Cities Research Programme, explores the value of low-cost, national open data platforms, run by research institutions, which facilitate the capture and collation of data of the highest quality possible at local level in collaboration with communities and multisector stakeholders across science, humanities and the arts. 
-
+The Colouring London prototype tested within the Colouring Cities Research Programme, explores the value of national open data platforms, run by research institutions, which facilitate the capture and collation of data on stocks of the highest quality possible. The prototype tests a low cost, sustainable, collaborative maintenance model, involving multiple stakeholders across science, humanities and the arts and multiple data capture approaches. It is built to maximise efficiency in the transfer and application of knowledge on building stocks and to drive a whole-of-society approach to complex urban problem solving. 
 
 
 ## **Main datatypes collected**
 The four core types of data captured in the Colouring London prototype are:
 
-* **1. comprehensive microspatial data on stock composition**
+* **1. comprehensive microspatial data on current stock composition**
+Includes information on building location, use, age, typology, dimensions, street context, and development team
 * **2. comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
 * **3. comprehensive microspatial data on current dynamic behaviour e.g nw builds, adaptation and demolitions**
 * **4. microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsolescence of typologies over time**
