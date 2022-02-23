@@ -4,15 +4,15 @@ The Colouring London prototype tested within the Colouring Cities Research Progr
 
 
 ## **Main datatypes collected**
-The four core types of data captured in the Colouring London prototype are:
+The four core types of data captured in the Colouring London prototype and listed below have been identified as part of an extensive literature review on research into stock sustainability, and within stakeholder consultation (see Chaper x-x). They are:
 
 * ** Comprehensive microspatial data on current stock composition**
 Includes information on building location, use, age, typology, dimensions, street context, and development team
-* ** Comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
+* ** Comprehensive microspatial data on stock performance (socio-cultural, economic and environmental**
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 * ** Comprehensive microspatial data on current dynamic behaviour**
 Includes information on location of new build, demolition, adaptation (proposed), and on constraints to speed of change e.g. designation
-* ** Microspatial time series data showing stock evolution**
+* ** Microspatial time series data over 100 years +**
 Includes information on historical constructions, demolitions, change of use, typology obsolescence
 
 ## **1. Data on stock composition/current building attribute data; types and problems**
