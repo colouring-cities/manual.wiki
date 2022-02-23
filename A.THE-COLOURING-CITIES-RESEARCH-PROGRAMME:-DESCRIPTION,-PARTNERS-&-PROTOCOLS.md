@@ -26,8 +26,8 @@ Data are collected that are spatial granular (building level), comprehensive (e.
 
 **5.Reproducibility** 
 
-CCRP platform code are open and platforms are designed to be as easy as possible to reproduce. CCRP partners co-work on code to maximise knowle
-dge sharing, to increase efficiency and lower costs. 
+CCRP platform code are open and platforms are designed to be as easy as possible to reproduce. CCRP partners co-work on code to maximise knowledge
+sharing, to increase efficiency and lower costs. 
 
 ## **Summary description of data collected**
 
@@ -38,7 +38,7 @@ Colouring Cities platforms test the integration of integrate four types of data 
 4.  Microspatialtemporal data on long-term dynamic behaviour (lifespans, cohort survival rates)
 Each of these data types is discussed further in Chapter x. see also https://www.pages.colouring.london/
 
-## **Constructive, collaborative working**
+## **Constructive, collaborative, multidsiciplinary working**
 
 The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The CCRP currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight CCRP programmes are led by women. (International programmes are each at very different stages of development). 
 
