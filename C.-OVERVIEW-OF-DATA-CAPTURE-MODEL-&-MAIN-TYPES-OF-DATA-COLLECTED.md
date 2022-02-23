@@ -1,6 +1,6 @@
-## **The Colouring London open data platform model, summary description**
+## **Summary description**
 
-The Colouring London prototype tested within the Colouring Cities Research Programme, explores the value of national open data platforms, run by research institutions, which facilitate the capture and collation of data on stocks of the highest quality possible. The prototype tests a low cost, sustainable, collaborative maintenance model, involving multiple stakeholders across science, humanities and the arts and multiple data capture approaches. It is built to maximise efficiency in the transfer and application of knowledge on building stocks and to drive a whole-of-society approach to complex urban problem solving. 
+The Colouring London prototype tested within the Colouring Cities Research Programme, explores the value of public databases/data capture platforms, run by research institutions, which facilitate the collection and collation of data on stocks of the highest quality possible. The prototype tests a low cost, sustainable, collaborative maintenance model, involving multiple stakeholders across science, humanities and the arts and multiple data capture approaches. It is built to maximise efficiency in the transfer and application of knowledge on building stocks and to drive a whole-of-society approach to complex urban problem solving. 
 
 
 ## **Main datatypes collected**
