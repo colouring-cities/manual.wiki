@@ -22,25 +22,25 @@ CCRP platforms capture relevant to supporting improvement in the sustainability,
 
 ### **4. Data scale and accuracy and platform quality**
 
-CCRP platforms spatial at building level. Comprehensive data (e.g city/national scale) of the highest quality are sought. Visualisation and analysis of microspatial data for urban areas is seen as essential to understand and solve complex urban problems. Time series data is also captured to understand recurring or locked in patterns. To maximise data quality, relevance and accuracy methods of engaging diverse expert stakeholders are developed, and a variety of data capture methods tested. Though computational approaches using inference may accelerate data capture, manual additions and enrichment, verification and updating data have been found to be essential in maximising reliability and providing high quality training data. Of particular importance has been found to be input from the historic environment sector (see Chapter x). Platforms are designed to enable stakeholders to expend minimal resources and time to collectively produce and maintain, the highest quality database possible. As clear incentives for this are needed, platforms include specific features tailored to these specific stakeholder needs, and also try to maximise the potential for inclusivity, and of diversity of audiences, by using clear graphics and colour.  For this detailed consultation with stakeholders is required. 
+CCRP platforms capture spatial data at building level. Comprehensive data (e.g city/national scale) of the highest quality are sought. Visualisation and analysis of microspatial data for urban areas is seen as essential to understand and solve complex urban problems. Time series data is also captured to understand recurring or locked in patterns. To maximise data quality, relevance and accuracy methods of engaging diverse expert stakeholders are developed, and a variety of data capture methods tested. Though computational approaches using inference may accelerate data capture, manual additions and enrichment, verification and updating data have been found to be essential in maximising reliability and providing high quality training data. Of particular importance has been found to be input from the historic environment sector (see Chapter x). Platforms are designed to enable stakeholders to expend minimal resources and time to collectively produce and maintain, the highest quality database possible. As clear incentives for this are needed, platforms include specific features tailored to these specific stakeholder needs, and also try to maximise the potential for inclusivity, and of diversity of audiences, by using clear graphics and colour.  For this detailed consultation with stakeholders is required. 
 
 ### **5. Reproducibility** 
 
-CCRP platform code are open and platforms are designed to be as easy as possible to reproduce both in terms of content and interface relevance, and in terms of open software. CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs. 
-
+CCRP platform code are open and platforms are designed to be as easy as possible to reproduce both in terms of content and interface relevance, and in terms of open software. CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs. (A technical description of the project is provided in Chapter x) 
 
 
 
 ## **Summary description of data collected and data capture methods**
 
-Colouring Cities platforms test the integration of integrate four types of data at building level and either specific city or national scale. These are: 
+Colouring Cities platforms tests integration of four types of data. These are: 
+
 1.  Microspatial data on current stock composition
-2.  Microspatial data on current stock performance (environmental & socioeconomic)
+2.  Microspatial data on current stock performance (environmental & socio-economic)
 3.  Microspatial data on short-term dynamic behaviour (demolition, new building, adaptation)
 4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates).
-Each of these data types is discussed further in Chapter x. see also https://www.pages.colouring.london/
+Each of these data types is discussed further in Chapter x. 
 
-Four data capture methods, as well as combination of methods are tested: existing open data bulk upload, crowdsourcing (building level, computational generation using inference, and live streaming.
+Four data capture methods are tested, as well as combination of these: existing open data bulk upload, crowdsourcing (building level), computational generation using inference, and live streaming.
 
 
 ## **Constructive, collaborative, multidisciplinary working**
