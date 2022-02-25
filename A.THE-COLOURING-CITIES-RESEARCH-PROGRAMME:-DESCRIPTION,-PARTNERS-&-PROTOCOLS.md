@@ -16,15 +16,15 @@ CCRP platforms are accessible platforms which promote the ethical collection and
 
 CCRP platforms are designed to have sustainable models of governance and funding, as built as permanent public resources. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP tests a low cost, low maintenance model for open platforms, able to be adapted and improved over time,run as a collaborative maintenance project but which also acts as a test bed for experimentation with cutting edge computational approaches. (see also Chapter x)
 
-### **3. Data relevance**
+### **3. Data relevance and data capture justification**
 
 CCRP platforms capture data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems.They collect primarily spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, and stakeholder identification and consultation. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers (see ethics issues below).
 
-### **4. Data scale and accuracy and platform quality**
+### **4. Data scale, accuracy and database quality**
 
 CCRP platforms capture spatial building atttribute data at building level and city or national scale and aims to, _over time_, provide datasets of the highest quality. Visualisation and analysis of these data is seen as essential to understand and solve complex urban problems. Time series data is also captured to understand recurring/ locked in patterns. To maximise data quality and accuracy features to engage diverse expert stakeholders are developed, and a variety of data capture methods tested. Though computational approaches using inference may accelerate data capture, manual additions and enrichment, verification and updating data have been found to be essential in maximising reliability and providing high quality training data. Of particular importance is input from the historic environment sector (see Chapter x). Platforms are designed to enable stakeholders to expend minimal resources and time to collectively produce and maintain, the highest quality database possible. As clear incentives for this are needed, platforms include specific features tailored to specific stakeholder needs. This includes clear graphics, and extensive use of colour to facilitate diverse audience engagement.  For this detailed consultation with key contributor groups is required as well as areas to capture ideas for suggestions and improvements. 
 
-### **5. Reproducibility** 
+### **5. Platform reproducibility** 
 
 CCRP platform code are open and platforms are designed to be as easy as possible to reproduce technically.(A technical summary of the project is provided in Chapter x). The Colouring London prototype is also designed to be able to be managed at low cost, run by an academic host for research and public information purposes, and funded directly or indirectly through research related grants, driven and  managed by partner academic institutions at national and international level (For information on this model see Chapter x: Colouring Britain). The model also looks at how CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs, including on transferability of content and interface features across countries (see chapter x).  
 
