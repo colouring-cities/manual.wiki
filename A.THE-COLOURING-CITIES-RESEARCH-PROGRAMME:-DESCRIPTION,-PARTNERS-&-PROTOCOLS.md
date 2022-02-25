@@ -89,25 +89,24 @@ These issue are discussed in Chapter x on content and interface design.
 * What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
 
 
-## **Examples of additional questions of interest to be addressed at a second stage**
+## **Examples of additional questions of interest to be addressed 2022-23**
 * Could platforms double up as free disaster management tools able to support reconstruction programmes? 
-* Could be gather sufficient amounts of data to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
+* Can sufficient amounts of data be collected as training data to rapidly accelerate data availability across Britain? 
+* can these datasets be used to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
 
-## **Examples of questions raised in relation to delivery of the United Nation's New Urban Agenda and summary responses to these**
-
-* How could the following  potential impediments to delivery of the UN’s New Urban Agenda in the UK context be addressed, identified in Morphet and Morphet's 2020 study (University College London, 2020). These issues are also responded to briefly below:
-    - The need for high-quality system architecture. Response: Colouring London and the CCRP are located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. This ensures access to software engineering expertise at the highest level.
-    - The need to accept that new approaches will take time to deliver. Response: Promoted delivery systems as working prototype, and demo how incremental development through trial and error can increase system resilience.
-    - The need to address institutional fear of data collection and analysis. Response: Engage institutions from outsets and help them to capture specific data that explicitly supports their needs. 
-    - The need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations. Response: Develop platforms/systems with and for local stakeholders and communities and develop features of particular interest to them.
-    - The need to keep data updated. Response: Develop and test methods of data capture to identify which (individually or in combination) are most suitable for updating specific data types   
-    - The need to integrate automated processes. Response: Test automated processes and compare and reinforce with other data capture methods.
-    - The need to keep the system sustainable. Response: Create a highly efficient low maintenance, collaboratively developed model that becomes known as the first port of open data on the building stock. 
-    - The need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful. Reponse: Undertake detailed consultation with stakeholders to understand what is required to be accessed and where overlap occurs. 
-    - The need for political support and leadership and issues around this. Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
+## **Can questions regarding potential impediments to delivery of the UN’s New Urban Agenda in the UK, designed to support sustainable city development context be addressed (as identified in Morphet and Morphet's 2020 study (University College London, 2020). 
+    - Q1: How is the need for high-quality system architecture dealt with? Response: The CCRP is located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. The platform's technical architecture is also being designed in collaboration with Tom Russell, University of Oxford, part funded by a Software Sustainability Institute Fellowship https://www.software.ac.uk/about/fellows.  Content and interface features have been developed as part of an live action research project involving consulation with, and engagement of, multliple stakeholders. 
+    - Q2: How is the need to accept that new approaches will take time to deliver dealt with? Response: The prototype has been built over seven years and has demonstrated that incremental development through trial and error can increase system resilience.
+    - Q3: How is the need to address institutional fear of data collection and analysis dealt with? Response: Stakeholders are engaged from the outset and tailored help provided to support the release and capture  of data in a way that meets their specific needs. 
+    - Q4: How is the need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations dealt with? Response: As above. the platform/system is developed with and for and for stakeholders at international, national, regional and local level.
+    - Q5: How is the need to keep data updated dealt with?  Response: A variety of methods of data capture are tested (individually and in combination and involving feedback loops). These are existing open bulk upload, crowdsourcing at building level, computational generation using inference, and live streaming. Specific methods employed also depend on data type.    
+    - Q6: How is the need to integrate automated processes. Response: Automated processes and tested and compared and reinforce with other data capture methods.
+    - Q7: How is the need to keep the system sustainable being dealt with? Response:A highly efficient low maintenance, collaboratively developed model designed to become the first port of open data on the building stock is being tested. 
+    - Q8: How is the need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful being dealt with? Reponse: Detailed consultation with stakeholders to understand what is required to be accessed and where overlap occurs. 
+    - Q9: How is the need for political support and leadership and issues around this being dealt with?  Response. Maintain autonomy by delivery via trusted academic institutions. Focus on bigger long-term aims and objectives for the stock that are unlikely to change (e.g. increasing efficiency, reducing energy emissions, improving housing quality etc.) rather than short term political goals. 
 
 
 ## **Which countries and research institutions belong to the CCRP?**
