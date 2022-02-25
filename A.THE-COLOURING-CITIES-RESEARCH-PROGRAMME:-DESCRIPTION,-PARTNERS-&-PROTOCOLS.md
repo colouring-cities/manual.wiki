@@ -39,7 +39,11 @@ Colouring Cities platforms tests integration of four types of data. These are:
 4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates).
 Each of these data types is discussed further in Chapter x. 
 
-Four data capture methods are tested, as well as combination of these: existing open data bulk upload, crowdsourcing (building level), computational generation using inference, and live streaming.
+Four data capture methods are tested, as well as combination of these. They are: 
+1.  Eexisting open data bulk upload
+2.  Crowdsourcing (building level)
+3.  Computational generation using inference
+4.  Live streaming.
 
 
 ## **Constructive, collaborative, multidisciplinary working**
