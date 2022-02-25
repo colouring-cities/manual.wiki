@@ -219,8 +219,7 @@ A host accountability disclaimer is added on CCRP platforms to protect academic 
  Specifically design platform code to support inclusivity and to encourage a whole-of-society approach - includes schools, local communities, research institutions, the construction industry, government bodies and the 3rd sector.
  Use colour, clear graphics, non-technical language, crowdsourcing, easy-to -fill-in main categories such as 'Community', and visual methods of thanking users , to help make everyone to feel that they can become involved and contribute data to help make their city/country more sustainable, and that their constructive contribution however big or small is valued.
  Thank contributors in the 'About' Menu page
- Enable instantaneous colouring of footprints each time data are added, (and through richness of colour) or, for verification, through a confetti burst
- Create an emoji or other to thanking for edits where building does not change colour
+ Enable instantaneous colouring of footprints each time data are added, (and through richness of colour) or, for verification, through a confetti burst. Create an emoji or other to thanking for edits where building does not change colour
  Thank those on our leaderboard
 
 ### **Policy 14: Be explicit that we cannot quality control data**
@@ -234,7 +233,7 @@ Make explicit reference in the 'About section to our sustainable management mode
  Accommodate expansion to also include animations, historical data, other infrastructure data, and an emergency data response feature (for rapid collection of data on building sate in extreme situations- floods, fire, earthquakes, political conflict and other)
 
 
-##** Public information on Colouring London ethics and privacy/security policies as provided on the platform  at https://www.pages.colouring.london/data-ethics**
+## **Public information on Colouring London ethics and privacy/security policies as provided on the platform  at https://www.pages.colouring.london/data-ethics**
 
 ### **1. Data accuracy** 
 _Colouring London data are provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, accuracy, fitness for a particular purpose and non-infringement. In no event shall the Alan Turing Institute be liable for any reliance that you place on or how you use the data nor any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the data or the use or other dealings in the data
