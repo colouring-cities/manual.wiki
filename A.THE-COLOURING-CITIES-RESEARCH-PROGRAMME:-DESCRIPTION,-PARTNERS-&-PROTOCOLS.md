@@ -58,10 +58,11 @@ The key research questions the CCRP is trying to answer are as follows:
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted?
 * What methods can be used to address these data gaps and improve existing data quality and coverage? How do crowdsourcing methods compare to automated method?
+* How can datasets best be maintained?
 * Why are spatial data so important?
 * At what scale are data needed and why? 
 * How can data on stocks as dynamic systems best be collected, and why are these so difficult to capture? 
-* What is the most efficient way to build, manage and maintain and fund platforms?
+* What is the most efficient way to build, manage and fund platforms?
 * How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Why is this critical for project sustainability and who should be consulted?
 * How can we ensure the highest standards of data ethics 
 * What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
