@@ -201,9 +201,8 @@ Colouring London is designed as an inclusive project accessible to everyone. To 
 ### **Policy 11. Include a disclaimer to protect academic hosts**
 A host accountability disclaimer is added on CCRP platforms to protect academic hosts and show users that responsibility lies with users regarding ethical applications of data collected, and that no responsibility can be taken for inaccurate data. in the planning section it is specified that data for planning applications should always be verified against other sources
 
+edit remainder
 ### **Policy 12. Create space to talk about negative uses of data and platform failures**
-
-
 ### **Policy 13. Maximising interoperability**
  Release data under an ODBl open licence, specifically designed to promote data interoperability
  Work with CCRP partners to maximise interoperability across countries
@@ -212,8 +211,7 @@ A host accountability disclaimer is added on CCRP platforms to protect academic 
  Set up a relationship with the International Organisation for Standardisation (ISO)
  Provide raw data at building level
  Provide the OpenStreetMap ID for each building location so that Colouring Cities data can be easily integrated into OSM
-
-### **Policy 13. User acknowledgements, thanks**
+### **Policy 14. User acknowledgements, thanks**
  See OPENNESS above re open code and open data licences and use of GitHub
  Make explicit reference at the top of the 'About' Menu page that platform is designed for everyone and that we want to engage as many audiences as possible, and to the power of our collective knowledge, and to the value of constructive contributions
  Specifically design platform code to support inclusivity and to encourage a whole-of-society approach - includes schools, local communities, research institutions, the construction industry, government bodies and the 3rd sector.
