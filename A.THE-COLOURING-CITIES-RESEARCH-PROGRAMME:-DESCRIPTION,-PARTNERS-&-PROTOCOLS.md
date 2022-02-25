@@ -8,7 +8,7 @@ The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute 
 
 Research since 2016 into Colouring London has focused on the following areas:
 
-### **1. Ethics, openness, trust and accessibility**
+### **1. Openness, trustworthiness and ethical management**
 
 CCRP platforms are accessible platforms which promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and seen as critical to project success. For this reason considerable work is undertaken in these areas. CCRP international platforms are run by public academic research institutions as these trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (add ref). Owing to the importance of developing trust, branding for the Colouring Cities Research Programme platforms is rigorously controlled to clearly differentiate the CCRP/ATI research model, and other applications of Colouring London's open code. (see also Chapter 2)
 
