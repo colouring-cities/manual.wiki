@@ -26,8 +26,7 @@ CCRP platforms capture spatial building atttribute data at building level and ci
 
 ### **5. Reproducibility** 
 
-CCRP platform code are open and platforms are designed to be as easy as possible to reproduce both in terms of content and interface relevance, and in terms of open software. CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs. (A technical description of the project is provided in Chapter x) 
-
+CCRP platform code are open and platforms are designed to be as easy as possible to reproduce technically.(A technical summary of the project is provided in Chapter x). The Colouring London prototype is also designed to be able to be managed at low cost, run by an academic host for research and public information purposes, and funded directly or indirectly through research related grants, driven and  managed by partner academic institutions at national and international level (For information on this model see Chapter x: Colouring Britain). The model also looks at how CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs, including on transferability of content and interface features across countries (see chapter x).  
 
 
 ## **Summary description of data collected and data capture methods**
