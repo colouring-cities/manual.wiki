@@ -103,7 +103,8 @@ These issue are discussed in Chapter x on content and interface design.
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
 
-* ## **How can questions regarding potential impediments to delivery of the UN’s New Urban Agenda in the UK, designed to support sustainable city development be addressed (as identified in Morphet and Morphet's 2020 study, University College London, 2020). 
+* ## **How can questions regarding potential impediments to delivery of the UN’s New Urban Agenda in the UK, designed to support sustainable city development be addressed (as identified in Morphet and Morphet's 2020 study, University College London, 2020)**. 
+
     - Q1: How is the need for high-quality system architecture dealt with? Response: The CCRP is located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. The platform's technical architecture is also being designed in collaboration with Tom Russell, University of Oxford, part funded by a Software Sustainability Institute Fellowship https://www.software.ac.uk/about/fellows.  Content and interface features have been developed as part of an live action research project involving consultation with, and engagement of, multliple stakeholders since 2016 and building on research findings relating to the development of sustainable systems for delivery of public information on the building stock designed by Polly Hudson between 1996 and 2001. 
     - Q2: How is the need to accept that new approaches will take time to deliver dealt with? Response: The prototype has been built over seven years and has demonstrated that incremental development through trial and error can increase system resilience.
     - Q3: How is the need to address institutional fear of data collection and analysis dealt with? Response: Stakeholders are engaged from the outset and tailored help provided to support the release and capture  of data in a way that meets their specific needs. 
@@ -145,7 +146,7 @@ Academic collaborators are as follows:
 CCRP partners are asked to sign up to the following protocols:
 
 ### **PROTOCOL 1. Governance**
-**Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. 
+**Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Research institution emails are required access ATI resources.
 
 **Justification**: Academic institutions have been selected as CCRP hosts as they are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; hold expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
