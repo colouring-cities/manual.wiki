@@ -20,7 +20,7 @@ CCRP platforms are designed to have sustainable models of governance and funding
 
 ### **3. Ensuring data relevance and justifying data capture in open building attribute data platforms**
 
-CCRP platforms capture data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems.They collect primarily spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, stakeholder identification and consultation, and diverse research colaborations. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers (see ethics issues below).
+CCRP platforms capture data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems.They collect primarily spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, stakeholder identification and consultation, and diverse research collaborations in which data capture methods and applications of data are tested. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers (see ethics issues below).
 
 ### **4. Identifying data scale, and maximising accuracy and database quality**
 
