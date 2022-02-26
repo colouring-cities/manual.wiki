@@ -10,11 +10,11 @@ The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute 
 
 Research since 2016 into Colouring London has focused on the following areas:
 
-### **1. Openness, trustworthiness and ethical management in building attribute data platforms**
+### **1. Developing openness and trustworthiness in building attribute data platforms**
 
 CCRP platforms are accessible platforms which promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and seen as critical to project success. For this reason considerable work is undertaken in these areas. CCRP international platforms are run by public academic research institutions as these trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (add ref). Owing to the importance of developing trust, branding for the Colouring Cities Research Programme platforms is rigorously controlled to clearly differentiate the CCRP/ATI research model, and other applications of Colouring London's open code. (see also Chapter 2)
 
-### **2. Sustainable, collaborative development and trusted governance of open building attribute data platforms**
+### **2. Developing sustainable, collaborative,  open building attribute data platforms, managed by trusted/trustworthy hosts**
 
 CCRP platforms are designed to have sustainable models of governance and funding, as built as permanent public resources. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP tests a low cost, low maintenance model for open platforms, able to be adapted and improved over time,run as a collaborative maintenance project but which also acts as a test bed for experimentation with cutting edge computational approaches. (see also Chapter x)
 
