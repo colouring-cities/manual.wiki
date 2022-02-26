@@ -6,25 +6,27 @@ The Colouring Cities Research Programme (CCRP) has been set up to improve the qu
 
 The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and AI, and was set up at the ATI in 2020. It builds on the development and testing of the Colouring London prototype at The Centre for Advanced Spatial Analysis, University College London between 2016 and 2020. The project is currently funded by the ATI, was has been developed with initial grants from the Engineering and Physical Sciences Research Council (EPSRC)and Historic England and subsequent support from UCL Innovation and Innovate UK. The CCRP supports an international network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. CCRP platforms are designed to provide comprehensive open spatial datasets at building or sub-building level for cities/or countries as a whole. Data types are selected based on demand from sustainability science and urban science research, and from consultation with those designing and building, managing and monitoring, conserving, retrofitting, researching into, and using buildings.
 
+## **Key research areas**
+
 Research since 2016 into Colouring London has focused on the following areas:
 
-### **1. Openness, trustworthiness and ethical management**
+### **1. Openness, trustworthiness and ethical management in building attribute data platforms**
 
 CCRP platforms are accessible platforms which promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and seen as critical to project success. For this reason considerable work is undertaken in these areas. CCRP international platforms are run by public academic research institutions as these trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (add ref). Owing to the importance of developing trust, branding for the Colouring Cities Research Programme platforms is rigorously controlled to clearly differentiate the CCRP/ATI research model, and other applications of Colouring London's open code. (see also Chapter 2)
 
-### **2. Sustainable, collaborative development and trusted governance**
+### **2. Sustainable, collaborative development and trusted governance of open building attribute data platforms**
 
 CCRP platforms are designed to have sustainable models of governance and funding, as built as permanent public resources. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP tests a low cost, low maintenance model for open platforms, able to be adapted and improved over time,run as a collaborative maintenance project but which also acts as a test bed for experimentation with cutting edge computational approaches. (see also Chapter x)
 
-### **3. Data relevance and data capture justification**
+### **3. Ensuring data relevance and justifying data capture in open building attribute data platforms**
 
 CCRP platforms capture data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems.They collect primarily spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, and stakeholder identification and consultation. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers (see ethics issues below).
 
-### **4. Data scale, accuracy and database quality**
+### **4. Identifying data scale, and maximising accuracy and database quality**
 
 CCRP platforms capture spatial building atttribute data at building level and city or national scale and aims to, _over time_, provide datasets of the highest quality. Visualisation and analysis of these data is seen as essential to understand and solve complex urban problems. Time series data is also captured to understand recurring/ locked in patterns. To maximise data quality and accuracy features to engage diverse expert stakeholders are developed, and a variety of data capture methods tested. Though computational approaches using inference may accelerate data capture, manual additions and enrichment, verification and updating data have been found to be essential in maximising reliability and providing high quality training data. Of particular importance is input from the historic environment sector (see Chapter x). Platforms are designed to enable stakeholders to expend minimal resources and time to collectively produce and maintain, the highest quality database possible. As clear incentives for this are needed, platforms include specific features tailored to specific stakeholder needs. This includes clear graphics, and extensive use of colour to facilitate diverse audience engagement.  For this detailed consultation with key contributor groups is required as well as areas to capture ideas for suggestions and improvements. 
 
-### **5. Platform reproducibility** 
+### **5. Ensuring platform/concept reproducibility** 
 
 CCRP platform code are open and platforms are designed to be as easy as possible to reproduce technically.(A technical summary of the project is provided in Chapter x). The Colouring London prototype is also designed to be able to be managed at low cost, run by an academic host for research and public information purposes, and funded directly or indirectly through research related grants, driven and  managed by partner academic institutions at national and international level (For information on this model see Chapter x: Colouring Britain). The model also looks at how CCRP partners co-work on code and interface features to maximise knowledge sharing, to increase efficiency and lower costs, including on transferability of content and interface features across countries (see chapter x).  
 
