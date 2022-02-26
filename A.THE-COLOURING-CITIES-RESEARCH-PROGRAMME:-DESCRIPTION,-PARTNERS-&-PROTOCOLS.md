@@ -115,7 +115,7 @@ These issue are discussed in Chapter x on content and interface design.
     - Q9: How is the need for political support and leadership and issues around this being dealt with?  Response: It is important for the project to maintain autonomy and is delivered only via trusted academic institutions. the platform also focus on big long-term questions on the stockthat are unlikely to change (e.g. how can we increase efficiency, meet housing demand, reduce energy emissions, improving building quality etc.) rather than short term political goals. 
 
 
-## **Which countries and research institutions belong to the CCRP?**
+* ## **Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
@@ -141,7 +141,7 @@ Academic collaborators are as follows:
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
 
-## **CCRP Protocols, and protocol justification**
+* ## **CCRP Protocols, and protocol justification**
 CCRP partners are asked to sign up to the following protocols:
 
 ### **PROTOCOL 1. Governance**
