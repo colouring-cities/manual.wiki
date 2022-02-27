@@ -34,7 +34,7 @@ CCRP platform code are open and platforms are designed to be as easy as possible
 
 * ## **Summary description of data collected and data capture methods**
 
-Colouring Cities platforms tests integration of four types of data. These are: 
+Colouring Cities platforms currents tests integration of four types of data: 
 
 1.  Microspatial data on current stock composition
 2.  Microspatial data on current stock performance (environmental & socio-economic)
@@ -42,7 +42,8 @@ Colouring Cities platforms tests integration of four types of data. These are:
 4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates).
 Each of these data types is discussed further in Chapter x. 
 
-Four data capture methods are tested, as well as combination of these. They are: 
+Four data capture methods are also  tested, along with combination of these: 
+
 1.  Existing open data bulk upload
 2.  Crowdsourcing (building level)
 3.  Computational generation using inference
