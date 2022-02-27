@@ -12,7 +12,7 @@ Research since 2016 into Colouring London has focused on the following areas:
 
 ### **1. Developing sustainable, collaborative, publicly accessible building attribute data platforms**
 
-CCRP platforms are designed to have sustainable models of governance and funding, as built as permanent public resources. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP tests a low cost, low maintenance model for open platforms, run across countries by academic hosts, able to be adapted and improved over time,run as a collaborative maintenance project but which also acts as a test bed for experimentation with cutting edge computational approaches. (see also Chapter x)
+CCRP platforms are designed and tested as permanent public resources with sustainable models of governance and funding. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP tests a low cost, low maintenance model for open platforms, run across countries by academic hosts, able to be adapted and improved over time, run as collaborative maintenance projects, and act as test beds for experimentation with cutting edge approaches to data capture, synthesis, analysis and dissemination. (see also Chapter x)
 
 ### **2. Developing openness and trustworthiness in building attribute data platforms**
 
