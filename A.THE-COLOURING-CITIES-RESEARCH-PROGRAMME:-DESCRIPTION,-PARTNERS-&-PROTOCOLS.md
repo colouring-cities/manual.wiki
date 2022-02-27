@@ -105,7 +105,7 @@ These issue are discussed in Chapter x on content and interface design.
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
 
-* ## **How can questions regarding potential impediments to delivery of the UN’s New Urban Agenda in the UK, designed to support sustainable city development be addressed (as identified in Morphet and Morphet's 2020 study, University College London, 2020)**. 
+* ## **Examples of questions raised re delivery of the UN’s New Urban Agenda in the UK (as identified by Morphet and Morphet, University College London, 2020).** 
 
     - Q1: How is the need for high-quality system architecture dealt with? Response: The CCRP is located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. The platform's technical architecture is also being designed in collaboration with Tom Russell, University of Oxford, part funded by a Software Sustainability Institute Fellowship https://www.software.ac.uk/about/fellows.  Content and interface features have been developed as part of an live action research project involving consultation with, and engagement of, multliple stakeholders since 2016 and building on research findings relating to the development of sustainable systems for delivery of public information on the building stock designed by Polly Hudson between 1996 and 2001. 
     - Q2: How is the need to accept that new approaches will take time to deliver dealt with? Response: The prototype has been built over seven years and has demonstrated that incremental development through trial and error can increase system resilience.
