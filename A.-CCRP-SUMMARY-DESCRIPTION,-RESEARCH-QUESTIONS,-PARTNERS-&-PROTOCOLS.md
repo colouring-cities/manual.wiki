@@ -2,9 +2,9 @@ Editor polly64. editing in progress
 
 * ## **Introduction**
 
-The Colouring Cities Research Programme (CCRP) has been set up to improve the quality, efficiency and sustainability of national building stocks and to test methods of better sharing building attribute data within and across countries to support collaborative problem solving. The CCRP also looks to advance understanding of the stock as a dynamic system, and of the relationship between the physical form of cities and their socio-economic and environmental performance. Our work involves the collation, capture and cleaning, visualisation and release of over 50 large-scale high quality building attribute datasets relating to stock composition, performance/operation and dynamics. These datasets are designed to be accessible to everyone, from communities requiring free tools to help save or record local buildings which contribute to local areas, to academic or government research programmes requiring large-scale datasets to test the potential of Artificial Intelligence (AI) to identify sustainable, and unsustainable, development trajectories.
+The Colouring Cities Research Programme (CCRP) has been set up to improve the quality, efficiency and sustainability of national building stocks and to test methods of better sharing comprehensive building attribute data within, and across countries, to support collaborative problem solving. The CCRP also looks to advance understanding of the stock as a dynamic system, and of the relationship between the physical form of cities and their socio-economic and environmental performance. Our work involves the collation, capture and cleaning, visualisation and release of over 50 large-scale high quality building attribute datasets relating to stock composition, performance/operation and dynamics, for us in public education, practical applications, analysis and predictive modelling. Datasets are designed to be accessible to everyone, from communities requiring free tools to help save or record local buildings which contribute to local areas, to academic or government research programmes requiring large-scale datasets to test the potential of Artificial Intelligence (AI) to identify sustainable, and unsustainable, development trajectories.
 
-The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and AI, and was set up at the ATI in 2020. It builds on the development and testing of the Colouring London prototype at The Centre for Advanced Spatial Analysis, University College London between 2016 and 2020. The project is currently funded by the ATI, was has been developed with initial grants from the Engineering and Physical Sciences Research Council (EPSRC)and Historic England and subsequent support from UCL Innovation and Innovate UK. The CCRP supports an international network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. CCRP platforms are designed to provide comprehensive open spatial datasets at building or sub-building level for cities/or countries as a whole. Data types are selected based on demand from sustainability science and urban science research, and from consultation with those designing and building, managing and monitoring, conserving, retrofitting, researching into, and using buildings.
+The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and AI, and was set up at the ATI in 2020. It builds on research undertaken on the Colouring London prototype at The Centre for Advanced Spatial Analysis, University College London between 2016 and 2020. The project is currently funded by the ATI, has received UK grants from the Engineering and Physical Sciences Research Council (EPSRC), Historic England, UCL Innovation and Innovate UK. The CCRP supports an international network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code  to provide comprehensive open spatial datasets at building or sub-building level for cities/or countries as a whole. These platforms are funded and managed by participating countries and follow CCRP protocols. Types of building attribute data are selected based on demand from sustainability science and urban science research, and from consultation with those designing and building, managing and monitoring, conserving, retrofitting, researching into, and using buildings.
 
 * ## **Key research areas**
 
@@ -74,6 +74,7 @@ The key research questions the CCRP is trying to answer are as follows:
 * How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Why is this critical for project sustainability and who should be consulted?
 * How can we ensure the highest standards of data ethics 
 * What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
+* What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
 
 * ## **Examples of questions built into Colouring London prototype design**
 The Colouring London prototype provides open source code to support platform reproduction. The prototype has been designed to answer the following specific questions:
@@ -92,9 +93,7 @@ The Colouring London prototype provides open source code to support platform rep
     - support energy analysis?
     - reduce material resource wastage and extend building lifespans where possible?
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
-These issue are discussed in Chapter x on content and interface design.
-
-* What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
+These issue are further discussed in Chapter x
 
 
 * ## **Examples of additional questions of interest to be addressed 2022-23**
