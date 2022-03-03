@@ -29,14 +29,14 @@ CCRP platforms experiment with the capture of data relevant to supporting sustai
 
 CCRP platforms experiment with the capture of spatial building attribute data at building level and city or national scale and aims to, _over time_, provide datasets of the highest quality. Visualisation and analysis of these data is seen as essential to understand and solve complex urban problems. Methods of time series data collection are also experimented with to understand recurring/ locked in patterns. To maximise data quality and accuracy features to engage diverse expert stakeholders are developed, and a variety of data capture methods tested. Though computational approaches using inference may accelerate data capture, manual additions and enrichment, verification and updating data have been found to be essential in maximising reliability and providing high quality training data. Of particular importance is input from the historic environment sector (see Chapter x). Platforms are designed to enable stakeholders to expend minimal resources and time to collectively produce and maintain, the highest quality database possible. As clear incentives for this are needed, platforms include specific features tailored to specific stakeholder needs. This includes clear graphics, and extensive use of colour to facilitate diverse audience engagement.  For this detailed consultation with key contributor groups is required as well as areas to capture ideas for suggestions and improvements. 
 
-### **5. Maximising reproducibility of the Colouring London prototype, and developing methods to maintain and maximise quality** 
+### **5. Maximising reproducibility of the Colouring London prototype, and developing methods to support ongoing improvement of data quality** 
 
-All platform code are open and available on GitHub and methods of maximising ease of code and concept reproducibility are explored by CCRP partners. The Colouring London prototype has been specifically designed to be able to be reproduced and managed at low cost by academic partners to enable it to useful and accessible to many countries and cities as possible. Though anyone may reproduce platform code only platforms run by our academic partners are promoted by the CCRP. No other applications of Colouring Cities open code are endorsed by ATI. The CCRP also looks at how our international research group can best co-work on code and interface features to maximise knowledge sharing, to increase platform efficiency and lower costs, and to explore transferability of features and content across diverse international settings.
+All platform code are open and available on GitHub and methods of maximising ease of code and concept reproducibility are explored by CCRP partners. The Colouring London prototype has been specifically designed to be able to be reproduced and managed at low cost by academic partners to enable it to useful and accessible to many countries and cities as possible. Though anyone may reproduce platform code only platforms run by our academic partners are promoted by the CCRP. No other applications of Colouring Cities open code are endorsed by ATI. The CCRP also looks at how our international research group can best co-work on code and interface features to maximise knowledge sharing, to increase platform efficiency and lower costs, and to explore transferability of features and content across diverse international settings and methods of improving data relevance and quality.
 
 
 * ## **Summary description of data collected and data capture methods**
 
-Colouring Cities platforms currents tests integration of four types of data: 
+Colouring Cities platforms explores methods of capturing and generating four types of data: 
 
 1.  Microspatial data on current stock composition
 2.  Microspatial data on current stock performance (environmental & socio-economic)
@@ -44,12 +44,13 @@ Colouring Cities platforms currents tests integration of four types of data:
 4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates).
 Each of these data types is discussed further in Chapter x. 
 
-Four data capture methods are also  tested, along with combination of these: 
+Data capture/generation methods tested focus on: 
 
-1.  Existing open data bulk upload
-2.  Crowdsourcing (building level)
+1.  Curated existing open data bulk upload
+2.  Crowdsourcing (building level) from stakeholders, particularly the historic environment sector 
 3.  Computational generation using inference
-4.  Live streaming.
+4.  Live streaming
+5.  Combinations of these and feedback loops.
 
 
 * ## **Constructive, collaborative, multidisciplinary working**
