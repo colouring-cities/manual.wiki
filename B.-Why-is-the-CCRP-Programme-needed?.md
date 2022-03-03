@@ -1,6 +1,6 @@
 Currently being edited
 
-## **Improving efficiency in stocks- cities' most significant physical assets **
+## **Improving efficiency in stocks- cities' most significant physical assets**
 
 Buildings and built infrastructure in fact comprise 70 to 80% of total capital in industrialised countries (Hassler, 2009). They are a city’s most significant physical objects (Shlosser et al., 2020) and represent ’_the largest physical, economical and cultural capital of a society_’ (Bradley and Kohler, 2007, p. 530). They are also where citizens spend most of their money and most of their time (Building Performance Institute of Europe, 2011).  Owing to the scale of natural, social and financial capital held in building stocks these also function as essential physical, economic and socio-cultural reserves to be drawn from in future (Thomsen et al., 2011a). 
 
