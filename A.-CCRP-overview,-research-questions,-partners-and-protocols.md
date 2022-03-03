@@ -33,6 +33,10 @@ CCRP platforms experiment with the capture of spatial building attribute data at
 
 All platform code are open and available on GitHub and methods of maximising ease of code and concept reproducibility are explored by CCRP partners. The Colouring London prototype has been specifically designed to be able to be reproduced and managed at low cost by academic partners to enable it to useful and accessible to many countries and cities as possible. Though anyone may reproduce platform code only platforms run by our academic partners are promoted by the CCRP. No other applications of Colouring Cities open code are endorsed by ATI. The CCRP also looks at how our international research group can best co-work on code and interface features to maximise knowledge sharing, to increase platform efficiency and lower costs, and to explore transferability of features and content across diverse international settings and methods of improving data relevance and quality.
 
+* ## **Constructive, collaborative, multidisciplinary working**
+
+The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight current CCRP programmes are led by women. (International programmes are each at very different stages of development - see individual international Colouring Cities platforms pages).
+
 
 * ## **Summary description of data collected and data capture methods**
 
@@ -51,11 +55,6 @@ Data capture/generation methods tested focus on:
 3.  Computational generation using inference
 4.  Live streaming
 5.  Combinations of these and feedback loops.
-
-
-* ## **Constructive, collaborative, multidisciplinary working**
-
-The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight current CCRP programmes are led by women. (International programmes are each at very different stages of development - see individual international Colouring Cities platforms pages). 
 
 
 * ##  **What is the hypothesis is being tested?**
