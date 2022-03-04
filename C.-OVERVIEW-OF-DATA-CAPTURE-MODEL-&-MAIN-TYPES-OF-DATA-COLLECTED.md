@@ -376,3 +376,40 @@ From these cursory assessments, it was observed that rebuilding and infilling, i
 The test concluded that relatively reliable, baseline volume age data for ‘static’ residential tissue for London, could be generated using the semi-automated method extremely quickly. Roumpani estimates that it took around half a day to fully process data for each age interval, ready for upload to Colouring London. However it was concluded that to develop the most accurate datasets possible, all data may have to be checked to pick up later small infill and rebuilding. This process was found to be extremely time consuming, requiring expert knowledge, with the correcting of the Birkbeck Road sample alone taking around half a day, i.e. the same time it took Roumpani to auto-generate approximate data for an entire age interval. Finding methods of encouraging historians and building specialists to collaboratively check data at local level, for the city as a whole, was therefore confirmed as critical. Once auto-generated data have been checked by a network of historic environment specialists working at the local level, open age data of unprecedented accuracy and quality will be able to be, relatively quickly, produced for London. Furthermore open training data, able to be used in computational methods designed to reduce reliance on expert checking of age in other UK cities, will also be made available. Provided that Krenz’ method of spatially tracking demolition, or alternative approaches to demolition tracking can be applied, the age dataset’s shelf life will be unlimited, with historians also able to fine tune entries as-and-when new information becomes available. 
 Three future areas of work arose. The first, in relation to tapping into the historic environment ecosystem, to encourage checking of age entries at the earliest date; the second, to assess auto-generated data against the Camden/Westminster sample, for which the age of buildings has already been checked manually; the third, to explore ways in which feedback loops between historians, and data scientists could be supported and extended to include algorithm design. As Flora Roumpani has suggested, algorithms able to identify and classify buildings in the ‘static’ tissue, based on footprint shape and position, which do not match their neighbours would be very useful. However, though algorithms could potentially limit inaccuracies and narrow down the number of buildings needing to be manually verified, expert checking and enrichment of data categories, and the adding of links to sources of age information, will still be required. 
 
+## **Key types of open building attribute data identified as requiring capture** 
+
+Analysis of studies in sustainability science, urban science and the science of form , together, enable four main types of accessible, comprehensive, accurate, granular data to be identified. These are 
+
+* **comprehensive microspatial data on stock composition**
+* **comprehensive microspatial data stock performance (socio-cultural, economic and environmental**
+* **comprehensive microspatial data on current dynamic behaviour e.g nw builds, adaptation and demolitions**
+* **microspatial time series data showing stock evolution e.g construction, demolitions, change of use, typology obsolescence of typologies over time**
+
+Specific types of data required within relevant scientific studies or extrapolated from them were then identified as listed below:
+Data on:
+* Location data
+* Land use
+* Typology
+* Age/Construction date
+* Construction system/materials,  and repairand retrofit potential
+* Dimensions
+* Street context
+* Longevity/Lifespan (Construction + demolition dates for demolished typologies )
+* Sustainable Performance (e.g. energy rating, quality marks, citizen feedback on quality of operation)
+* Potential for lifespan extension/incremental adaptation
+
+Significant gaps in data on developer performance, and on community feedback on quality of building operation were identified as part of this process  
+
+Capturing and making these types of data available offers multiple opportunities. These include:
+
+* provision of access to free spatial data on the stock for the first time for use in energy analysis, housing, planning, architecture, health analysis etc by academia industry and government
+* better tracking of stock performance (socio-cultural, economic and environmental)
+* support for energy analysis particularly through age data provision, and increasing efficiency of retrofit programmes through release of typology data
+* geolocate areas of resilience and vulnerability/risk in urban areas
+explore the role of diversity in developing resilience , and locked in negative patterns/cycles using timeseries/lifespan data
+* provision of spatiotemporal data to aid accuracy in predictive modelling
+* provision of volume data for use in exploitation of AI and machine learning techniques to analyse complex underlying patterns impeding/supporting sustainability
+* tracking quality of developer/landowner performance over time
+* advancement and celebration of a whole-of-society approach to urban sustainability through collaborative maintenance of data and visualisation of richness and diversity in our cities
+
+
