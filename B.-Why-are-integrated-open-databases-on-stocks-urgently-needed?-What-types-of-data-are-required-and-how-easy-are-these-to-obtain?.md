@@ -1,6 +1,6 @@
 Editor polly64. editing in progress
 
-Why are integrated open data bases on stocks needed?
+# Why are integrated open data bases on stocks needed?
 
 ## **1. Improving efficiency in stocks; the stock as a city's most significant physical asset**
 
