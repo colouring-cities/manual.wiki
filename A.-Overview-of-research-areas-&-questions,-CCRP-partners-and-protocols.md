@@ -61,7 +61,6 @@ Data capture/generation methods tested focus on:
 
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, has the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
 
-
 * ##  **Key research questions**
 The key research questions the CCRP is trying to answer are as follows:
 
@@ -126,6 +125,25 @@ These issue are further discussed in Chapter x
 
     - Q9: How is the need for political support and leadership and issues around this being dealt with?  Response: It is important for the project to maintain autonomy and is delivered only via trusted academic institutions. the platform also focus on big long-term questions on the stock that are unlikely to change (e.g. how can we increase efficiency, meet housing demand, reduce energy emissions, improving building quality etc.) rather than short term political goals.
 Add chapter refs 
+
+* ##  **Examples of current prototype applications  being tested with research partners**
+
+* Digital housing platform support tool (Colouring Australia)
+* Heritage recording, promotion and tracking tool (Colouring Bahrain)
+* Energy analysis and monitoring (Colouring Sweden (confirm) 
+* Emergency tool to support assessment of physical state, and resilience of the physical infrastructure (Colouring Lebanon)
+* Too to support analysis of persistence/adaptability of form & Mortality/Survival Analysis (Colouring Dresden/Saxony)
+* Stimulating public engagement in data contribution to widen knowledge pool and interest in sustainability issues
+* Multisector engagement in data contribution and maintenance to increase efficiency
+* Provide data on physical form of stock for analysis against health conditions/mortality
+* Open public audit of stock for use in housing and planning (Colouring Britain national partners)
+* Tool to increase transparency and public engagement in the planning systems (Loughborough university)
+* Database and public able to support the development of 3D procedural models of stock (UK- Liverpool University)
+* Predictive modelling using age data (Alan Turing Institute)
+* Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
+
+* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
+
 
 
 * ## **Which countries and research institutions belong to the CCRP?**
