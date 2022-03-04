@@ -1,6 +1,6 @@
 Currently being edited
 
-The Colouring Cities Programme is being designed to address the following need for integrated open databases on national stocks: 
+The Colouring Cities Programme is being designed to address the need for low-cost, integrated open databases containing information on composition, operation & performance, and dynamics of national stocks: 
 
 ## **Improving efficiency in stocks; the stock as a city's most significant physical asset**
 
