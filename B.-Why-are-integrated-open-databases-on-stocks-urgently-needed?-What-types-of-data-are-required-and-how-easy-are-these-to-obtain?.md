@@ -29,7 +29,7 @@ This more scientific approach to cities also requires access to large volumes of
 
 ## **4. Need to capture multistakeholder expertise: Building on advances made in open crowdsourcing platforms** 
 
-Opportunities now exists for new types of database able to integrate and visualise data diverse types of data needed to support the analysis and modelling of stocks as dynamic systems. This requires testing new methods of data capture, verification, integration,  management and release to to maximise its relevance and value, and also to increase efficiency by making data accessible in a way that all stakeholders can use. This process requires a number of steps: building on huge growth in interest in public engagement in data and knoweldge collection, with Citizen Science projects such as Zooniverse, and open collaborative maintenance platforms such as Wikipedia and OpenStreetMap (add ref) Se
+Opportunities now exists for new types of database able to integrate and visualise data diverse types of data needed to support the analysis and modelling of stocks as dynamic systems. This requires testing new methods of data capture, verification, integration,  management and release to to maximise its relevance and value, and also to increase efficiency by making data accessible in a way that all stakeholders can use. This process requires a number of steps: building on huge growth in interest in public engagement in data and knoweldge collection, with Citizen Science projects such as Zooniverse, and open collaborative maintenance platforms such as Wikipedia and OpenStreetMap (add ref). 
 
 
 ## **5. Need for volume data to exploit computational approaches to accelerate geographic coverage and use AI to explore underlying patterns** 
