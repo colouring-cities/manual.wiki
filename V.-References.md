@@ -1,3 +1,5 @@
+**Edited by Polly Hudson. Editing complete**
+
 The following publications were referred to in the development of the Colouring London prototype, undertaken at the Centre for Advanced Spatial Analysis, University College London undertaken between 2016 and 2021 as part of Polly Hudson's EPSRC PhD funded research. Works are first listed alphabetically by author. Where there are multiple works by the same author, these are listed in date order.
 
 * ‘80–84 Faraday Street: front elevations.’ 1971. LLC Photography Library. SC_PHL_01_368_71_12208. 
