@@ -1,11 +1,17 @@
 Editor polly64. editing in progress 
 
-
+**# Main data types collected**
 Data types were selected based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3). Through this process four main categories of data were identified as being essential to:
-* advance urban sustainability and resilience research
-* to monitor and promote the sustainable development of the stock by stakeholders
-* to engage stakeholder engagement in this process. 
-These categories relate to: 1) stock composition/current building attributes; 2) performance and quality; 3) short-term dynamic behaviour; 4)long-term dynamic behaviour, lifespans and survival rates
+
+* **advance scientific research into the urban environment to support stock sustainability and resilience**
+* **to monitor the development of the stock and improve quality and performance and reduce energy and waste flows **
+* **to engage stakeholders in this process**. 
+
+The four categories relate to: 
+1) **Stock composition/current building attributes**; 
+2) **Performance and quality**; 
+3) **Short-term dynamic behaviour & adaptability**; 
+4) **Long-term dynamic behaviour, lifespans and survival rates**
 
 ## **1. Data on Stock Composition**
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these? Of these location is essential to map buildings and spatially visualise data; land use is essential to understand patterns of use, and to track future change; typology and age data are essential to help geolocate buildings of a similar 3D form to aid energy analysis and retrofit, solar energy targeting. Age data are also used in dynamics data collection (below). Sources are also sought for each as are links to further information, and uncertainty features included as discussed in Chapter x.
