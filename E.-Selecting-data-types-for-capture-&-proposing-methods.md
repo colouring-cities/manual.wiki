@@ -23,11 +23,14 @@ Key types of dataset required, and proposed methods of capture:
 * **v)   Size**:
     Height, floor area, volume 
 * **vi)  Materials and Construction systems**:
-    Current datasets sought: Primary materials, secondary materials, roof materials, construction system type
+    Primary materials, secondary materials, roof materials, construction system type
 * **vii) Streetscape/Urban Context**:
-    Current datasets sought: Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
+    Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
 
 ## **2. Operation Performance**
+
+
+
 
 
 ## **3. Short term Dynamics**
