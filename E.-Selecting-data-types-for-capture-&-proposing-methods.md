@@ -1,20 +1,20 @@
 Editor polly64. editing in progress 
 
-# **Main data types collected**
-Data types were selected based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3). Through this process four main categories of data were identified as being essential to:
-
+# **Main data of types collected**
+Types of data collected were mainly based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Through this process four main categories were identified as being essential to collect in order to:
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**. 
 
-The four categories relate to: 
+These four categories relate to: 
 1) **Stock composition/current building attributes**; 
 2) **Performance and quality**; 
 3) **Short-term dynamic behaviour & adaptability**; 
 4) **Long-term dynamic behaviour, lifespans and survival rates**
+Subcategories of data identifying as requiring capture in each are discussed in more detail below
 
 ## **1. Data on Stock Composition**
-Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these? Of these location is essential to map buildings and spatially visualise data; land use is essential to understand patterns of use, and to track future change; typology and age data are essential to help geolocate buildings of a similar 3D form to aid energy analysis and retrofit, solar energy targeting. Age data are also used in dynamics data collection (below). Sources are also sought for each as are links to further information, and uncertainty features included as discussed in Chapter x.
+Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x).
 
 Key types of dataset required, and proposed methods of capture:
 * **i)   Location**:
