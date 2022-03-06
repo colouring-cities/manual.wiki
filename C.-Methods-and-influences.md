@@ -1,17 +1,17 @@
 
-**## Introduction**
 
-# **methods of data type selection**
+
+# **1. Methods of data type selection**
 
 Data types were selected form the literature review (see Chapter 2) and through the consultation programme below:
 
 
-# **Data types identified as required **
+# **Data types required and proposed methods of capture**
 
 ## **1. Composition**
 
 Key data types identified as required, and proposed methods of capture are as follows
-* **Location data**:
+* ** i) Location data**:
     To include Footprint, address, coordinates, OpenStreeMap ID (for open platform integration)
 
 
