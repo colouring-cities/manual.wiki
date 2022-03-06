@@ -7,7 +7,6 @@ Data types were selected form the literature review (see Chapter 2) and through 
 # **Data types required and proposed methods of capture**
 The following data types were identified during the literature review, and London/UK consultation as being essential to support sustainable urban development practice, and related  sustainability and resilience analysis and research. These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
 
-
 ## **1. Data on Stock Composition**
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these?. Age data collected are also collected to support dynamics analysis (below). Sources are also sought as are links to further information, and uncertainty features included (see Chapter x).
 
