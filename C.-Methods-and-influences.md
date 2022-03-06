@@ -1,14 +1,33 @@
 
 **## Introduction**
 
-Data type selection
+# **methods of data type selection**
 
-data types were selected form the literature review (see Chapter 2) and through the consultation programme below:
-
-
+Data types were selected form the literature review (see Chapter 2) and through the consultation programme below:
 
 
-1. Capturing dynamic data 
+# **Data types identified as required **
+
+## **1. Composition**
+
+Key data types identified as required, and proposed methods of capture are as follows
+* **Location data**:
+    To include Footprint, address, coordinates, OpenStreeMap ID (for open platform integration)
+
+
+
+
+
+## **2. Operation Performance**
+
+## **3. Short term Dynamics**
+
+## **4. Long term Dynamics** 
+
+
+
+
+apturing dynamic data 
 
 To generate data to help predict the long-term dynamic behaviour of stocks and identifiy vulnerabilities and resilience the following methods for collecting data on typologies are used. 
 
