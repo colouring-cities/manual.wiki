@@ -2,12 +2,13 @@ Editor polly64. editing in progress
 
 # **1. Methods of data type selection**
 
-Data types were selected form the literature review (see Chapter 2) and through the consultation programme below:
-
+Data types were selected form the literature review (see Chapter 2) and through the consultation programme...........
 
 # **Data types required and proposed methods of capture**
+The following data types were identified during the literature review, and London/UK consultaion as being essential to support sustainable urban development practice, and related  sustainability and resilience analysis and research: 
 
-## **1. Composition**
+
+## **1. Data on Stock Composition**
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these?. Age data collected are also collected to support dynamics analysis (below). Sources are also sought as are links to further information, and uncertainty features included (see Chapter x).
 
 Key types of dataset required, and proposed methods of capture:
@@ -27,19 +28,19 @@ Key types of dataset required, and proposed methods of capture:
 * **vi)  Ownership (recorded under 'Community)**:
     Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
-## **2. Operation/ Performance**
+## **2. Data on Stock Operation and Performance**
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
     Adaptability rating, repairability rating, ease of retrofit rating, potential typology lifespan, energy performance rating
 * **iii)   Community**:
          Community assessment of value/usefulness of building and building typology (includes info on history of community use/ownership here) 
 
-## **3. Short-term Dynamics/Constraints to change/adaptation**
+## **3. Data on Short-term Dynamics/Constraints to change/adaptation in the stock**
 * **i)   Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
 * **ii) Streetscape/Urban Context**:
          Plot dimensions, urban tissue type, distance to pavement, distance to street centreline
 
-## **4. Long term Dynamics- lifespans/survival rates** 
+## **4. Data on Long term Dynamics- lifespans/survival rates** 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
 
 
