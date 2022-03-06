@@ -7,16 +7,16 @@ Types of data collected were mainly based on the literature review (see Chapter 
 * **to engage stakeholders in this process**. 
 
 These four categories relate to: 
-* **Stock composition/current building attributes**; 
-* **Performance and quality**; 
-* **Short-term dynamic behaviour & adaptability**; 
-* **Long-term dynamic behaviour, lifespans and survival rates**
+* **Stock composition/current building attributes** 
+* **Performance and quality** 
+* **Short-term dynamic behaviour & adaptability** 
+* **Long-term dynamic behaviour, lifespans and survival rates.**
 
 Subcategories of data identifying as requiring capture in each are discussed in more detail below. These comprise:
-* **quantitative data**on size, e.g. building height, storeys, road width, footprint area and lifespan; 
-* **categorical (nominal) data**, e.g. subcategory titles such as building name, development team, and types of source, and subcategory dropdown menus options such as land-use type, building type, source type, roof type and construction type; 
-* **ordinal data (though rarer)**, e.g. for the earliest and latest dates the building could have been built. 
-* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works
+* **quantitative data** e.g. building height, storeys, road width, footprint area and lifespan 
+* **categorical (nominal) data**, e.g. subcategory titles such as building name, development team, and types of source, and subcategory dropdown menus options for land-use type, building type, roof type etc. 
+* **ordinal data (though rarer)**, e.g. for the earliest and latest dates the building could have been built 
+* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 
 
 ## **1. Data on Stock Composition**
