@@ -60,8 +60,6 @@ The fourth type of data relates to long-term stock dynamics and captures data ne
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information.
 
 
-
-
 # **Suitability of specific data capture methods for specific data types**
 
 Four types of method of data capture were identified during the literature review and public consultation process. These are:
@@ -74,9 +72,11 @@ Potential for combining these methods to improve the quality of data was also id
 
 This multipronged approach to building attribute capture and dissemination has not be found to have been tested before but, has during testing been identified as the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain.
  
-Bulk upload collation, computational generation, and crowdsourcing have all been tested so far. A grant application to test live-streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022. 
+Bulk upload collation, computational generation, and crowdsourcing methods were tested between 2016 and and 2019 both pre and post platform development. Live-streaming has not yet been tested, however live streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022. 
 
-Of the three methods tested, open bulk upload was found to produce the smallest amount of data for the prototype (see Appendix 1 for an assessment of open availability of all data types for London)  Colouring London until OSMM and VOA property tax data are released. Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
+## **Volume and accuracy of data produced using different methods** 
+
+Of the three methods tested, open bulk upload was found to have most limited potential, in the current UK data climate (see Chapter x) in which both footprint and property tax data remain heavily restricted. However significant potential is considered to exist Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
 In Table 9.4, data generation methods are summarised for each Colouring London grid category, along with target uploaders. 
 Table 9.4  Main Colouring London data upload methods for core category types
 Category	Main anticipated 
