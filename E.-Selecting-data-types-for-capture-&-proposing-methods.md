@@ -2,7 +2,7 @@ Editor polly64. editing in progress
 
 # **1. Methods of core data type selection**
 
-Data types were selected form the literature review (see Chapter 2) and through the consultation programme........... These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
+Data types were selected form the literature review (see Chapter 2) and through the consultation programme ADD here ........... These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
 
 # **Data types required and proposed methods of capture**
 The following data types were identified during the literature review, and London/UK consultation as being essential to support sustainable urban development practice, and sustainability and resilience analysis and research. 
