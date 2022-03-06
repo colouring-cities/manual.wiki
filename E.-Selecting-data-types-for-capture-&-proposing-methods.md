@@ -1,11 +1,7 @@
 Editor polly64. editing in progress 
 
-# **1. Methods of core data type selection**
 
-Data types were selected form the literature review (see Chapter 2) and through the consultation programme ADD here ........... These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
-
-# **Data types required and proposed methods of capture**
-The following data types were identified during the literature review, and London/UK consultation as being essential to support sustainable urban development practice, and sustainability and resilience analysis and research. 
+Data types were selected based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3). From this process four main types of data categories of data were identified as essential to advance urban sustainability and resilience research, to support the sustainable development of the stock, and to engage stakeholder engagement in this process. These are data on: Stock composition, on building operation and performance, on short-term dynamic behaviour, on long-term dynamic behaviour and survival rates.
 
 ## **1. Data on Stock Composition**
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these? Of these location is essential to map buildings and spatially visualise data; land use is essential to understand patterns of use, and to track future change; typology and age data are essential to help geolocate buildings of a similar 3D form to aid energy analysis and retrofit, solar energy targeting. Age data are also used in dynamics data collection (below). Sources are also sought for each as are links to further information, and uncertainty features included as discussed in Chapter x.
