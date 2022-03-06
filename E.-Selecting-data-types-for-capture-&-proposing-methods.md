@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-**# Main data types collected**
+# **Main data types collected**
 Data types were selected based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3). Through this process four main categories of data were identified as being essential to:
 
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
