@@ -51,10 +51,18 @@ The third type of data collected looks specifically at tracking current rates of
     Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
 ## **4. Data on Long term Dynamics- lifespans/survival rates** 
-The fourth type of data relates to long-term stock dynamics and captures data necessary to analyse survival rates for typologies and age cohorts, and to 
+The fourth type of data relates to long-term stock dynamics and captures data necessary to analyse survival rates for typologies and age cohorts. 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
 
 
+
+# **Suitability of specific data capture methods for specific data types**
+
+Four types of method of data capture were identified during the literature review and public consultation process. these were:
+* **Bulk upload of existing open datasets**
+* **Crowdsourcing**
+* **Computational generation using inference**
+* **Live Streaming**
 
 
 
