@@ -13,10 +13,11 @@ These four categories relate to:
 * **Long-term dynamic behaviour, lifespans and survival rates**
 
 Subcategories of data identifying as requiring capture in each are discussed in more detail below. These comprise:
-* **quantitative data **on size, e.g. building height, storeys, road width, footprint area and lifespan; 
+* **quantitative data**on size, e.g. building height, storeys, road width, footprint area and lifespan; 
 * **categorical (nominal) data**, e.g. subcategory titles such as building name, development team, and types of source, and subcategory dropdown menus options such as land-use type, building type, source type, roof type and construction type; 
 * **ordinal data (though rarer)**, e.g. for the earliest and latest dates the building could have been built. 
-I
+* **qualitative data (non-narrative/statistical only)** specifically relating to how well people thinks a building or typology works**
+
 
 ## **1. Data on Stock Composition**
 Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
