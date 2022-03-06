@@ -23,16 +23,16 @@ Subcategories of data identifying as requiring capture in each are discussed in 
 Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
 
 * **i)   Location**:
-    Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
+    Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration), UK national mapping TOID & UPRN
 * **ii)  Land use**:
     Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
 * **iii) Typology data**:
-    Adjacency (e.g. semi-detached/detached), architectural type, roof type 
+    Adjacency (e.g. semi-detached/detached), architectural type, roof type, original building use and date of change of use 
 * **iv)  Age**:
     Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
     date 
 * **v)   Size**:
-    Height, floor area, volume 
+    Height (to apex & eaves), floor area, volume, storeys (including basement and attic), frontage width, FAR ratio 
 * **vi)  Materials and Construction systems**:
     Primary materials, secondary materials, roof materials, construction system type
 
@@ -57,7 +57,7 @@ The third type of data collected looks specifically at tracking current rates of
 
 ## **4. Data on Long term Dynamics- lifespans/survival rates** 
 The fourth type of data relates to long-term stock dynamics and captures data necessary to analyse survival rates for typologies and age cohorts. 
-* **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
+* **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information.
 
 
 
@@ -72,222 +72,11 @@ Four types of method of data capture were identified during the literature revie
 * **Live Streaming**
 Potential for combining these methods to improve the quality of data was also identified and is discussed further below,
 
-9.12 Data subcategories
-Table 9.3 summarises data subcategories included, or proposed for inclusion, within the data category grid. Data for each subcategory are collected at building level. Links to relevant GitHub technical issue numbers and Colouring London information pages are also provided. Subcategory selection has been largely based on findings recorded in earlier chapters and fine-tuned through consultation. Common types of statistical data collected relate to:
-n the future, ‘indicators’ may also be included in the Sustainability category, as noted above. Further discussion on formatting of data with partners with expert knowledge of specific data types is also required. Work to understand the relevance of Colouring London subcategories to international partners is currently being undertaken.
-Table 9.3  Colouring London subcategories with main GitHub Issue and ‘Info’ page links
-	Category title and link with dropdown options	Subcategory titles (excluding dropdown options)	GitHub Issue design main link	Information 
-page link
-1	Location 
-https://colouring
-london.org/view/
-location
-	- Building Name
-- Building Number
-- Street Name 
-- Town
-- Postcode
-- OS TOID
-- UPRN
-- OSM ID
-- Latitude
-- Longitude	https://github.com/
-colouring-london/
-colouring-london/
-issues/565
-	https://www.pages.
-colouring.london/
-location
+This multipronged approach to building attribute capture and dissemination has not be found to have been tested before but, has during testing been identified as the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain.
+ 
+Bulk upload collation, computational generation, and crowdsourcing have all been tested so far. A grant application to test live-streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022. 
 
-2	Current Use
-https://colouring
-london.org/view/
-use
-- Current Use (group)
-- Current Use (autogenerated)	https://github.com/
-colouring-london/
-colouring-london/
-issues/606
-https://www.pages.
-colouring.london/
-use 
-
-3	Type
-https://colouring
-london.org/view/
-type
-- Original Building Use (NLUD description)
-- Date of Change 
-- Adjacency	https://github.com/
-colouring-london/
-colouring-london/
-issues/610
-https://www.pages.
-colouring.london/
-buildingtypology
-
-4	Age
-https://colouring
-london.org/view/
-age
-	- Year Built
-- Latest Possible 
-Start Date
-- Earliest Start Date
-- Facade Year
-- Source of Info
-- Source Details
-- Website Links	https://github.com/
-colouring-london/
-colouring-london/
-issues/607
-	https://www.pages.
-colouring.london/
-age
-
-5	Size
-	- Storeys (Core; Attic; Basement)
-- Height (to Apex; to Eaves)
-- Floor Area (Ground Floor; Total)
-- Frontage Width
-- Plot Area
-- FAR Ratio
-- Adjacency
-- Roof Shape 
-- Number of Bedrooms	https://github.com/
-colouring-london/
-colouring-london/
-issues/584
-	https://www.pages.
-colouring.london/
-shapeandsize
-
-6	Construction 
-https://colouring
-london.org/view/
-construction
-- Core Material
-- Secondary Material
-- Main Roof Covering
-- Construction System	https://github.com/
-colouring-london/
-colouring-london/
-issues/605
-https://www.pages.
-colouring.london/
-construction
-
-7	Streetscape
-https://colouring
-london.org/view/
-streetscape
-	- Pavement Width (Average)
-- Street Width (Average)
-- Gardens
-- Proximity to Green Spaces and Trees
-- Modal Building Height
-- Block Permeability	https://github.com/
-colouring-london/
-colouring-london/
-issues/609
-	https://www.pages.
-colouring.london/
-greenery
-
-8	Team
-https://colouring
-london.org/view/
-team
-	Where applicable:
-- Builder/Developer - Client/Developer
-- Landowner
-- Architect/Design - 
-- Builder (Not Developer)
-- Engineer
-- Surveyor
-- Other Relevant Contractors
-- Awards	https://github.com/
-colouring-london/
-colouring-london/
-issues/406
-	https://www.pages.
-colouring.london/
-team
-
-9	Planning
-https://colouring
-london.org/
-view/planning
-	- Planning Portal Link
-- Planning Application Status
-- Demolition Proposals If Any
-- Conservation Area Status
-- Listed Building Status/Grade
-- World Heritage Site Status
-- Heritage at Risk Status
-- Historic Environment Record Link
-- Architectural Priority Area
-- Local List Link	https://github.com/
-colouring-london/
-colouring-london/
-issues/538
-	https://www.pages.
-colouring.london/
-planning
-
-10	Sustainability 
-https://colouring
-london.org/view/
-sustainability
-	- BREAM Rating
-- DEC Rating
-- EPC Rating
-- Green Walls/Solar Panels
-- Last Significant Retrofit Date
-- Expected Typology Lifespan
-- Repairability Rating	https://github.com/
-colouring-london/
-colouring-london/
-issues/435
-	https://www.pages.
-colouring.london/
-sustainability
-
-11	Dynamics 
-https://colouring
-london.org/view/
-dynamics
-	- Pairs of Dates for Years of Construction and Demolition of All Buildings Ever Built on Site
-- Lifespans Derived from Pairs
-- Original Use for All Pairs
-- Text and Image Links	https://github.com/
-colouring-london/
-colouring-london/
-issues/545
-	https://colouring
-london.org/view/
-dynamics
-
-12	Community 
-https://colouring
-london.org/view/
-community
-	- Do You Think This Building Contributes to Local Area/City?
-- Do You Think This Type of Building Is Generally Worth Keeping?
-- Is/Has This Building Been Used For Community Activities?
-- Is the Building Publicly Owned?	https://github.com/
-colouring-london/
-colouring-london/
-issues/602
-	https://colouring
-london.org/view/
-community
-
-9.13 Data production methods
-9.13.1 Summary of main data production methods
-Colouring London is a collaborative maintenance project that incorporates the crowdsourcing and public editing of data as one of four methods of data capture, the other methods, as discussed in previous chapters, being bulk uploads of existing datasets, large-scale computational generation, and live streaming. This multipronged approach is considered the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain 
-Bulk upload collation, computational generation, and crowdsourcing have all  been tested in this study and commented on below Live-streaming of planning data with the GLA is proposed for the second development stage. Relevance of each to the twelve main data categories is shown in Table 9.4.
-Of all four methods, bulk upload collation is considered likely to produce the smallest amount of data for Colouring London until OSMM and VOA property tax data are released. Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
+Of the three methods tested, open bulk upload was found to produce the smallest amount of data for the prototype (see Appendix 1 for an assessment of open availability of all data types for London)  Colouring London until OSMM and VOA property tax data are released. Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
 In Table 9.4, data generation methods are summarised for each Colouring London grid category, along with target uploaders. 
 Table 9.4  Main Colouring London data upload methods for core category types
 Category	Main anticipated 
