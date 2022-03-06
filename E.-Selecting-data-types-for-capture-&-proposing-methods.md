@@ -8,18 +8,23 @@ Data types were selected form the literature review (see Chapter 2) and through 
 # **Data types required and proposed methods of capture**
 
 ## **1. Composition**
-All necessary to understand exactly how many buildings of what size, type, age, use exist where? at the current moment. Age data are necessary to support dynamics analysis.
+Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these?. Age data collected are also collected to support dynamics analysis (below). Sources are also sought as are links to further information, and uncertainty features included (see Chapter x).
 
 Key types of dataset required, and proposed methods of capture are as follows
-* **a) Category: Location data**:
+* **i) Category: Location data**:
     Datasets sought: Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
-* **a) Category: Land use**:
-    Datasets sought: Foot
-* **b) Category: Typology data**:
-    Current datasets sought: Adjacency, architectural type 
-
-
-
+* **ii) Category: Land use**:
+    Datasets sought: Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
+* **iii) Category: Typology data**:
+    Current datasets sought: Adjacency, architectural type, roof type 
+* **v) Category: Age data**:
+    Current datasets sought: Construction dateAdjacency, architectural type, roof type 
+* **d) Category: Typology data**:
+    Current datasets sought: Adjacency, architectural type, roof type 
+* **e) Category: Typology data**:
+    Current datasets sought: Adjacency, architectural type, roof type 
+* **) Category: Typology data**:
+    Current datasets sought: Adjacency, architectural type, roof type 
 
 ## **2. Operation Performance**
 
