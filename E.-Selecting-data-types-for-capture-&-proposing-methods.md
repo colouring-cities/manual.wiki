@@ -40,27 +40,8 @@ Key types of dataset required, and proposed methods of capture:
          Plot dimensions, urban tissue type, distance to pavement, distance to street centreline
 
 ## **4. Long term Dynamics- lifespans/survival rates** 
-* **i)   Planning**: C
+* **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
 
-
-
-
-
-apturing dynamic data 
-
-To generate data to help predict the long-term dynamic behaviour of stocks and identifiy vulnerabilities and resilience the following methods for collecting data on typologies are used. 
-
-**1. Current demolition and construction rate**
-Purpose:
-Requirement: This requires a system able to capture and geolocate the principle date of construction of all buildings in the observed stock; to track all demolitions; to replace demolished buildings with new footprints as they appear; to store demolished building data relating to each site
-Methods proposed tested: 
-
-2. Number of historical demolitions and constructions on sites (100 years plus)
-This requires a system that combines historical maps with other types of historical information to 
-
-* release of data on current rate of adaptation of typologies
-* release of data on potential of typologies for adaptation longitudinal data on demolitions and constructions (100 years plus)
-* release of data on dynamic tissue types
 
 
 
