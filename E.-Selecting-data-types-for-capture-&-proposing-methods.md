@@ -7,10 +7,10 @@ Types of data collected were mainly based on the literature review (see Chapter 
 * **to engage stakeholders in this process**. 
 
 These four categories relate to: 
-1) **Stock composition/current building attributes**; 
-2) **Performance and quality**; 
-3) **Short-term dynamic behaviour & adaptability**; 
-4) **Long-term dynamic behaviour, lifespans and survival rates**
+* **Stock composition/current building attributes**; 
+* **Performance and quality**; 
+* **Short-term dynamic behaviour & adaptability**; 
+* **Long-term dynamic behaviour, lifespans and survival rates**
 Subcategories of data identifying as requiring capture in each are discussed in more detail below
 
 ## **1. Data on Stock Composition**
