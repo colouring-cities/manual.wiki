@@ -16,7 +16,7 @@ Subcategories of data identifying as requiring capture in each are discussed in 
 * **quantitative data**on size, e.g. building height, storeys, road width, footprint area and lifespan; 
 * **categorical (nominal) data**, e.g. subcategory titles such as building name, development team, and types of source, and subcategory dropdown menus options such as land-use type, building type, source type, roof type and construction type; 
 * **ordinal data (though rarer)**, e.g. for the earliest and latest dates the building could have been built. 
-* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works**
+* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works
 
 
 ## **1. Data on Stock Composition**
