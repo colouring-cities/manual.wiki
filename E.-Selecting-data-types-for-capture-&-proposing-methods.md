@@ -24,8 +24,6 @@ Key types of dataset required, and proposed methods of capture:
     Height, floor area, volume 
 * **vi)  Materials and Construction systems**:
     Primary materials, secondary materials, roof materials, construction system type
-* **vi)  Ownership (recorded under 'Community)**:
-    Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
 ## **2. Data on Stock Operation and Performance**
 * **i)   Team**: Name of developer/architect
@@ -38,6 +36,11 @@ Key types of dataset required, and proposed methods of capture:
 * **i)   Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
 * **ii) Streetscape/Urban Context**:
          Plot dimensions, urban tissue type, distance to pavement, distance to street centreline
+* **iii)  Ownership (recorded under 'Community)**:
+    Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
+
+
+
 
 ## **4. Data on Long term Dynamics- lifespans/survival rates** 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
