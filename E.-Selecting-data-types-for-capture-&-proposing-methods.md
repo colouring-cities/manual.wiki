@@ -5,7 +5,7 @@ Editor polly64. editing in progress
 Data types were selected form the literature review (see Chapter 2) and through the consultation programme...........
 
 # **Data types required and proposed methods of capture**
-The following data types were identified during the literature review, and London/UK consultaion as being essential to support sustainable urban development practice, and related  sustainability and resilience analysis and research: 
+The following data types were identified during the literature review, and London/UK consultation as being essential to support sustainable urban development practice, and related  sustainability and resilience analysis and research. These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
 
 
 ## **1. Data on Stock Composition**
