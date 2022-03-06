@@ -11,18 +11,18 @@ Data types were selected form the literature review (see Chapter 2) and through 
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these?. Age data collected are also collected to support dynamics analysis (below). Sources are also sought as are links to further information, and uncertainty features included (see Chapter x).
 
 Key types of dataset required, and proposed methods of capture:
-* **i) Category: Location data**:
+* **i)   Location data**:
     Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
-* **ii) Category: Land use**:
+* **ii)  Land use**:
     Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
-* **iii) Category: Typology data**:
+* **iii) Typology data**:
     Adjacency (e.g. semi-detached/detached), architectural type, roof type 
-* **iv) Category: Age data**:
+* **iv)  Age data**:
     Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
     date 
-* **v) Category: Size**:
+* **v)   Size**:
     Height, floor area, volume 
-* **vi) Category: Materials and Construction systems**:
+* **vi)  Materials and Construction systems**:
     Current datasets sought: Primary materials, secondary materials, roof materials, construction system type
 * **vii) Streetscape/Urban Context**:
     Current datasets sought: Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
