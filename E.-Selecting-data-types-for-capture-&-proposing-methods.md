@@ -11,6 +11,7 @@ These four categories relate to:
 * **Performance and quality**; 
 * **Short-term dynamic behaviour & adaptability**; 
 * **Long-term dynamic behaviour, lifespans and survival rates**
+
 Subcategories of data identifying as requiring capture in each are discussed in more detail below
 
 ## **1. Data on Stock Composition**
