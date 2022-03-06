@@ -32,7 +32,9 @@ Data in this category looks to answer the question: What kind of buildings exist
     Primary materials, secondary materials, roof materials, construction system type
 
 ## **2. Data on Stock Performance and Quality**
-The second type of data collected relates to how well the current stock performs. It ranges from energy performance certificates, allowing energy performance to be visualised. Information on developers/architects has been included to see if Colouring platforms - by allowing the relationship between performance and those buildings to be tracked and analysed for the first time - could also be used to incentivise developers to build to higher. Spatial statistics are also collected on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. During the development of this category it was also relaised that the ptential existed to as sustainaband on how well stakeholders think buildings and typologies work. category also offers significant potential in future to introduce new types of datasets- generated using other datasets available within the platform- to inform demolition, reuse policies by increasing understanding of buildings that work well and that don't, and to inform design and build policy for the future. relevant data categories, and sub categories are as follows:  
+The second type of data collected relates to how well the current stock performs. It ranges from energy performance certificates, allowing energy performance to be visualised. Information on developers/architects has been included to see if Colouring platforms - by allowing the relationship between performance and those buildings to be tracked and analysed for the first time - could also be used to incentivise developers to build to higher. Spatial statistics are also collected on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. 
+
+During the development of this category it was also realised that the potential existed to make available new types of datasets (inferred from other data collected within the platform) to inform demolition, reuse policies, and future design and construction policies,  by increasing understanding of buildings that work well and that don't. Relevant data categories, and sub categories are as follows:  
 
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
@@ -49,7 +51,7 @@ The third type of data collected looks specifically at tracking current rates of
     Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
 ## **4. Data on Long term Dynamics- lifespans/survival rates** 
-The fourth type of data relates to long-term stock dynamics and captures data necesssary to analyse survival rates for typologies and age cohorts, and to 
+The fourth type of data relates to long-term stock dynamics and captures data necessary to analyse survival rates for typologies and age cohorts, and to 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
 
 
