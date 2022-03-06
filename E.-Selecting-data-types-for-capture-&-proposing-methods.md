@@ -10,22 +10,22 @@ Data types were selected form the literature review (see Chapter 2) and through 
 ## **1. Composition**
 Based on the literature review and consultation the following datasets were identified to be necessary to answer the question: What kind of buildings exist in the city/country, and where are these?. Age data collected are also collected to support dynamics analysis (below). Sources are also sought as are links to further information, and uncertainty features included (see Chapter x).
 
-Key types of dataset required, and proposed methods of capture are as follows
+Key types of dataset required, and proposed methods of capture:
 * **i) Category: Location data**:
-    Datasets sought: Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
+    Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
 * **ii) Category: Land use**:
-    Datasets sought: Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
+    Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
 * **iii) Category: Typology data**:
-    Current datasets sought: Adjacency, architectural type, roof type 
+    Adjacency (e.g. semi-detached/detached), architectural type, roof type 
 * **iv) Category: Age data**:
-    Current datasets sought:  Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
+    Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
     date 
 * **v) Category: Size**:
-    Current datasets sought: Height, floor area, volume 
+    Height, floor area, volume 
 * **vi) Category: Materials and Construction systems**:
     Current datasets sought: Primary materials, secondary materials, roof materials, construction system type
-* **vii) Category: Streetscape**:
-    Current datasets sought: Plot dimensions, green context, distance to pavement, distance to street centreline 
+* **vii) Streetscape/Urban Context**:
+    Current datasets sought: Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
 
 ## **2. Operation Performance**
 
