@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-# **1. Methods of data type selection**
+# **1. Methods of core data type selection**
 
 Data types were selected form the literature review (see Chapter 2) and through the consultation programme........... These fall under four categories: Composition, Operation/performance, Short-term dynamics & Long-term dynamics: 
 
@@ -26,23 +26,23 @@ Key types of dataset required, and proposed methods of capture:
     Primary materials, secondary materials, roof materials, construction system type
 
 ## **2. Data on Stock Operation and Performance**
+The second type of data collected relate to how well the current stock operates. It includes information enabling performance to be tracked - e.g  energy performance certificates, and information on developers/architects, and on how well stakeholders think buildings and typologies work. category also offers significant potential in future to introduce new types of datasets- generated using other datasets available within the platform- to inform demolition, reuse policies by increasing understanding of buildings that work well and that don't, and to inform design and build policy for the future: 
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
-    Adaptability rating, repairability rating, ease of retrofit rating, potential typology lifespan, energy performance rating
+    Adaptability rating, repairability rating, ease of retrofit rating, potential typology lifespan, economic performance rating, energy performance rating
 * **iii)   Community**:
          Community assessment of value/usefulness of building and building typology (includes info on history of community use/ownership here) 
 
 ## **3. Data on Short-term Dynamics/Constraints to change/adaptation in the stock**
-* **i)   Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
+The third type of data collected looks specifically at tracking current rates of churn in the stock and ensuring citizens and communities (also local built environment quality experts) are able to engage as fully as possible in decisions on change and loss in their areas. It also provides data on constraints to development e.g protected building or site status. Ownership data (captured under community) is also collected to enable potential aids or impediments to adaptation to be factored in. Information on the type of urban tissue to which the building belongs, and the dynamic characteristics associated with this tissue type, has also been identified as important in predicting dynamic behaviour.  
+* **i)  Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
 * **ii) Streetscape/Urban Context**:
-         Plot dimensions, urban tissue type, distance to pavement, distance to street centreline
+        Plot and land parcel locations and dimensions, urban tissue typology, distance to pavement, distance to street centreline
 * **iii)  Ownership (recorded under 'Community)**:
     Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
-
-
-
 ## **4. Data on Long term Dynamics- lifespans/survival rates** 
+The fourth type of data relates to long-term stock dynamics and captures data necesssary to analyse survival rates for typologies and age cohorts, and to 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information
 
 
