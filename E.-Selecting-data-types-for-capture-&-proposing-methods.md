@@ -17,16 +17,18 @@ Key types of dataset required, and proposed methods of capture are as follows
     Datasets sought: Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
 * **iii) Category: Typology data**:
     Current datasets sought: Adjacency, architectural type, roof type 
-* **v) Category: Age data**:
-    Current datasets sought: Construction dateAdjacency, architectural type, roof type 
-* **d) Category: Typology data**:
-    Current datasets sought: Adjacency, architectural type, roof type 
-* **e) Category: Typology data**:
-    Current datasets sought: Adjacency, architectural type, roof type 
-* **) Category: Typology data**:
-    Current datasets sought: Adjacency, architectural type, roof type 
+* **iv) Category: Age data**:
+    Current datasets sought:  Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
+    date 
+* **v) Category: Size**:
+    Current datasets sought: Height, floor area, volume 
+* **vi) Category: Materials and Construction systems**:
+    Current datasets sought: Primary materials, secondary materials, roof materials, construction system type
+* **vii) Category: Streetscape**:
+    Current datasets sought: Plot dimensions, green context, distance to pavement, distance to street centreline 
 
 ## **2. Operation Performance**
+
 
 ## **3. Short term Dynamics**
 
