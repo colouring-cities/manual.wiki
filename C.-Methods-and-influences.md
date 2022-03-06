@@ -3,7 +3,7 @@
 
 Data type selection
 
-data types were seleceted form the literature reveiew (see Chapter 2) and through the consultation programme below:
+data types were selected form the literature review (see Chapter 2) and through the consultation programme below:
 
 
 
