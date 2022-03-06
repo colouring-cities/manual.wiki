@@ -8,11 +8,15 @@ Data types were selected form the literature review (see Chapter 2) and through 
 # **Data types required and proposed methods of capture**
 
 ## **1. Composition**
+All necessary to understand exactly how many buildings of what size, type, age, use exist where? at the current moment. Age data are necessary to support dynamics analysis.
 
-Key data types identified as required, and proposed methods of capture are as follows
-* ** i) Location data**:
-    To include Footprint, address, coordinates, OpenStreeMap ID (for open platform integration)
-
+Key types of dataset required, and proposed methods of capture are as follows
+* **a) Category: Location data**:
+    Datasets sought: Footprint geometry, address, coordinates, OpenStreeMap ID (for open platform integration)
+* **a) Category: Land use**:
+    Datasets sought: Foot
+* **b) Category: Typology data**:
+    Current datasets sought: Adjacency, architectural type 
 
 
 
