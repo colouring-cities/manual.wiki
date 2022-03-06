@@ -24,18 +24,26 @@ Key types of dataset required, and proposed methods of capture:
     Height, floor area, volume 
 * **vi)  Materials and Construction systems**:
     Primary materials, secondary materials, roof materials, construction system type
-* **vii) Streetscape/Urban Context**:
-    Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
+* **vi)  Ownership (recorded under 'Community)**:
+    Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
-## **2. Operation Performance**
-
+## **2. Operation/ Performance**
+* **i)   Team**:
+    A
+* **i)   Sustainability/Resilience**:
+    Adaptability rating, repairability rating, ease of retrofit rating, potential typology lifespan, energy performance rating
+* **ii)   Community**:
+         Community assessment of value/usefulness of building and building typology (includes info on history of community use/ownership here) 
 
 
 
 
 ## **3. Short term Dynamics**
 
-## **4. Long term Dynamics** 
+## **4. Long term Dynamics/potential for adaptation** 
+
+* **vii) Streetscape/Urban Context**:
+    Plot dimensions, distance to green features, distance to pavement, distance to street centreline, urban tissue type 
 
 
 
