@@ -56,13 +56,16 @@ The fourth type of data relates to long-term stock dynamics and captures data ne
 
 
 
+
 # **Suitability of specific data capture methods for specific data types**
 
-Four types of method of data capture were identified during the literature review and public consultation process. these were:
+Four types of method of data capture were identified during the literature review and public consultation process. These are:
+
 * **Bulk upload of existing open datasets**
 * **Crowdsourcing**
 * **Computational generation using inference**
 * **Live Streaming**
+Potential for combining these methods to improve the quality of data was also identified and is discussed further below,
 
 
 
