@@ -25,9 +25,14 @@ The New Urban Agenda states that to move towards sustainable urban models, a ‘
 
 This more scientific approach to cities also requires access to large volumes of high quality data, and has been key driving home the urgency of work in this area. Sustainability science and particularly energy analysis has also been extremely important in advancing the capture and release of data on building operation. most specifically with regard to monitoring energy performance. It has also, along with those working in urban complexity, urban morphology and the science of form, begun to ask questions re how data can be captured to help model and analyse stocks as complex dynamic systems, where many variables also operate simultaneously and need comprehensive, building level data to enable them to be studied at both macro and microspatial scales. 
 
-## **4. Need to understand stock as dynamic system and potential long-term vulnerabilities and strengths**
+## **4. Need to understand sthe role of pysical diversity in stocks to imrpove long term resilience**
 
-## **4. Need to understand stock dynamics and cycles to identify long-term potential vulnerabilities and strengths**
+
+
+
+
+
+## **5. Need to understand stock dynamics and cycles to identify long-term potential vulnerabilities and strengths**
 
 Mike Batty notes how scientific analysis of cities has, to date, been largely a ‘_timeless science_’ where ‘_the notion of temporal dynamics is almost entirely absent_’ (Batty, 2007, p. 3), despite that the construction, demolition and adaptation of buildings, each represent core  dynamic processes (Aksözen et al., 2017). These operate concurrently and continuously at a range of rates and scales, from rapid, large-scale development and destruction across multiple blocks to minor removals and additions within plots and buildings themselves (Medhurst and Parry, 1969). Each generates a constantly changing amount of form and space, of varying quality, available for society to use for different types of activity.  Understanding the rate of change, and number, quality, physical form, use and location of buildings built, adapted and demolished over a specific period of time is critical to understanding the capacity of cities both to flourish in socio-cultural and economic terms, and to moderate their ‘urban metabolism’ in terms of their material waste and energy flows, and related greenhouse gas emissions over time (Chávez et al., 2018; Reyna and Chester, 2015; Tanikawa and Hashimoto, 2009).  
 
