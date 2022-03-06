@@ -4,7 +4,7 @@ Editor polly64. editing in progress
 Data types were selected based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3). Through this process four main categories of data were identified as being essential to:
 
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
-* **to monitor the development of the stock and improve quality and performance and reduce energy and waste flows **
+* **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**. 
 
 The four categories relate to: 
