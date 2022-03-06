@@ -12,7 +12,7 @@ All necessary to understand exactly how many buildings of what size, type, age, 
 
 Key types of dataset required, and proposed methods of capture are as follows
 * **a) Category: Location data**:
-    Datasets sought: Footprint geometry, address, coordinates, OpenStreeMap ID (for open platform integration)
+    Datasets sought: Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
 * **a) Category: Land use**:
     Datasets sought: Foot
 * **b) Category: Typology data**:
