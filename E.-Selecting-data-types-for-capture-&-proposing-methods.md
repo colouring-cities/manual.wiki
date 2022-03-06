@@ -14,9 +14,8 @@ These four categories relate to:
 Subcategories of data identifying as requiring capture in each are discussed in more detail below
 
 ## **1. Data on Stock Composition**
-Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x).
+Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
 
-Key types of dataset required, and proposed methods of capture:
 * **i)   Location**:
     Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration)
 * **ii)  Land use**:
@@ -32,7 +31,8 @@ Key types of dataset required, and proposed methods of capture:
     Primary materials, secondary materials, roof materials, construction system type
 
 ## **2. Data on Stock Performance and quality**
-The second type of data collected relate to how well the current stock operates. It includes information enabling performance to be tracked - e.g  energy performance certificates, and information on developers/architects, and on how well stakeholders think buildings and typologies work. category also offers significant potential in future to introduce new types of datasets- generated using other datasets available within the platform- to inform demolition, reuse policies by increasing understanding of buildings that work well and that don't, and to inform design and build policy for the future: 
+The second type of data collected relate to how well the current stock operates. It includes information enabling performance to be tracked - e.g  energy performance certificates, and information on developers/architects, and on how well stakeholders think buildings and typologies work. category also offers significant potential in future to introduce new types of datasets- generated using other datasets available within the platform- to inform demolition, reuse policies by increasing understanding of buildings that work well and that don't, and to inform design and build policy for the future. relevant data categories, and sub categories are as follows:  
+
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
     Adaptability rating, repairability rating, ease of retrofit rating, potential typology lifespan, economic performance rating, energy performance rating
