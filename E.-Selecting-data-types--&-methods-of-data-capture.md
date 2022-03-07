@@ -34,7 +34,12 @@ Main categories include:
 
 # **Data selection method**
 
-Both data classes, categories and subcategories, have been selected based on the literature review (Chapter 2) and London/UK consultation programme first phase ( Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also been influenced by the iterative process of action research, and experimention with data collection pre and post Colouring London's release (see also Appendices). As part of his process new subcategories were introduced, and categories removed or temporarily reintroduced with a slightly different focus. This iterative process of alterations to subcategory falls into four main areas. 
+Both data classes, categories and subcategories, have been selected based on the literature review (Chapter 2) and London/UK consultation programme first phase ( Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also been influenced by the iterative process of action research, and experimention with data collection pre and post Colouring London's release (see also Appendices). The limited number of main data categories has also been influenced by two platform needs. Firstly the need to create a simple to understand interface accessible to all built environment stakeholders; for this the use of a limited number of categories and a clear graphic has been important. The second the desire to test the hypothesis that the same fixed number of main data categories are required across all countries to support sustainable urban development, and related research, and that if these categories of data can be identified and ordered in a specific way (and then populated with data), then, as in the Periodic table, then underlying relationships between specific building characteristics and constraints to sustainable trajectories may be better understood. 
+
+
+
+
+As part of his process new subcategories were introduced, and categories removed or temporarily reintroduced with a slightly different focus. This iterative process of alterations to subcategory falls into four main areas. 
 
 * **Subcategory change caused by shifts to open data policy/new data availability**: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
 
@@ -44,11 +49,11 @@ Both data classes, categories and subcategories, have been selected based on the
 
 * **Awareness of the opportunity to release new types of data in future**, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
 
+* 1. **Changes to choice of categories**: Of key importance to this iterative process of data selection within the prototypeis an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
 
-* # **Known imitations of current data and issues arising**
 
-Changes to choice of categories: Of key importance to this iterative process is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
-
+* 2. Limited number of main data categories selected. To meet requirements to enagage diverse stakeholders accessibility of platform design is key. It was decided at the outset that a clear graphic indicating data categories being captured was required. Howeevr 
+ 
 
 
 
