@@ -21,7 +21,7 @@ CCRP platforms are designed and tested as permanent public resources with sustai
 CCRP platforms are tested as accessible platforms able to promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and seen as critical to project success. For this reason considerable work is undertaken in these areas. CCRP international platforms are run by public academic research institutions as these trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (add ref). Owing to the importance of developing trust, branding for the Colouring Cities Research Programme platforms is rigorously controlled to clearly differentiate the CCRP/ATI research model, and other applications of Colouring London's open code. (see also Chapter 2)
 
 
-### **3. Selecting data types, ensuring data relevance, and justifying data capture in open building attribute data platforms**
+### **3. Selecting data types, ensuring data relevance, and identifying appropriate data capture methods**
 
 CCRP platforms experiment with the capture of data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems.They collect primarily spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, stakeholder identification and consultation, and diverse research collaborations in which data capture methods and applications of data are tested. For the development of the Colouring London prototype over 60 international, national, regional and local organisations were consulted between 2016 and 2022. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers (see ethics issues below).
 
@@ -40,12 +40,11 @@ The CCRP also offers a friendly, informal, creative, non-competitive and experim
 
 * ## **Summary description of data collected and data capture methods**
 
-Colouring Cities platforms explores methods of capturing and generating four types of data: 
+Colouring Cities platforms explores methods of capturing and generating four types of microspatial data, at building or sub building level relating to: 
 
-1.  Microspatial data on current stock composition
-2.  Microspatial data on current stock performance (environmental & socio-economic)
-3.  Microspatial data on short-term dynamic behaviour (demolition, new building, adaptation)
-4.  Microspatiotemporal data on long-term dynamic behaviour (lifespans, cohort survival rates).
+1.  Current stock composition
+2.  Current stock performance (environmental, socio-cultural & economic)
+3.  Dynamic behaviour - short-term (current demolition, new building, adaptation) & long-term (historical lifespans, cohort survival rates).
 Each of these data types is discussed further in Chapter x. 
 
 Data capture/generation methods tested focus on: 
