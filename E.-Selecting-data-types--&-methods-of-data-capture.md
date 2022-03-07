@@ -1,35 +1,49 @@
 Editor polly64. editing in progress 
 
-# **Main data of types collected**
-Types of data collected were mainly based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. 
-Through this process four main categories were identified as being essential to collect in order to:
+# **Main classes of data collected**
+Three main classes of data were identified as critical to collect with Open data platforms on the building stock to:
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**. 
 
-Selection of data types formed part of an iterative process undertaken mainly over three years of development,  but which is also ongoing. During this process  categories were introduced, and sometimes removed and then reintroduced with a slightly different focus with new subcategories also added. This iterative process of subcategory improvement/change has falls into four main categories. 
+These relate to: 
+* **Stock composition/current building attributes** 
+* **Performance and quality** 
+* **Dynamic behaviour (1) : Short-term dynamic behaviour & adaptability** (2) Long-term dynamic behaviour including lifespan and survival rates.**
+
+These classes are split into the following 12 data categories which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories on the keypad is explained further in Chapter x/Interface design)
+1.  Location
+2.  Use
+3.  Type
+4.  Age
+5.  Size
+6.  Construction & Materials
+7.  Streetscape
+8.  Team
+8.  Planning
+9.  Sustainability
+11. Dynamics
+12. Community
+
+
+They include:
+* **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
+* **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus)
+                & (ordinal) (though rarer)**, e.g. under 'Age' (earliest and latest dates a building could have been built) 
+* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
+
+Both classes of data and main categories have been based largely on the literature review (see Chapter 2) and on the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also be affected by  the ongoing iterative process of experimenting with categories within platform design - mainly over three years of developmentDuring this process  new categories were introduced, and categories removed or temporarily reintroduced with a slightly different focus with new subcategories also added. This iterative process of subcategory improvement/change has falls into four main categories. 
 
 * Firstly, changes caused by changes to policy/law or to new data availability: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
 
-Secondly, change resulting from detailed consultation with experts in relevant sectors: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
+* Secondly, change resulting from detailed consultation with experts in relevant sectors: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
 
-Thirdly, change required as a result of ongoing consideration regarding ethical issues relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
+* Thirdly, change required as a result of ongoing consideration regarding ethical issues relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
 
-Fourthly, as a result of awareness of the opportunity to create new types of dataset in future, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
+* Fourthly, as a result of awareness of the opportunity to create new types of dataset in future, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
 
+A key issue to note with this iterative process however is that though datacategories 
 
-
-These four categories relate to: 
-* **Stock composition/current building attributes** 
-* **Performance and quality** 
-* **Short-term dynamic behaviour & adaptability** 
-* **Long-term dynamic behaviour, lifespans and survival rates.**
-
-Subcategories of data identifying as requiring capture in each are discussed in more detail below. These comprise:
-* **quantitative data** e.g. building height, storeys, road width, footprint area and lifespan 
-* **categorical (nominal) data**, e.g. subcategory titles such as building name, development team, and types of source, and subcategory dropdown menus options for land-use type, building type, roof type etc. 
-* **ordinal data (though rarer)**, e.g. for the earliest and latest dates the building could have been built 
-* **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 
 
 ## **1. Data on Stock Composition**
