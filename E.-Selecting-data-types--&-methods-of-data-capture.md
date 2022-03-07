@@ -9,9 +9,9 @@ Three main classes of data were identified as critical to collect with Open data
 These relate to: 
 * **Stock composition/current building attributes** 
 * **Performance and quality** 
-* **Dynamic behaviour (1) : Short-term dynamic behaviour & adaptability** (2) Long-term dynamic behaviour including lifespan and survival rates.**
+* **Dynamic behaviour** - comprising **Short-term dynamic behaviour & adaptability** & **Long-term dynamic behaviour including lifespan and survival rates.**
 
-These classes are split into the following 12 data categories which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories on the keypad is explained further in Chapter x/Interface design)
+These classes are split into the following 12 data categories - which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories is explained further in Chapter x (Interface design)
 1.  **Location**
 2.  **Use**
 3.  **Type**
@@ -25,14 +25,13 @@ These classes are split into the following 12 data categories which form the CCR
 11. **Dynamics**
 12. **Community**
 
-
-They include:
+Main categories include:
 * **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
 * **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus)
                 & (ordinal) (though rarer)**, e.g. under 'Age' (earliest and latest dates a building could have been built) 
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 
-Both classes of data and main categories have been based largely on the literature review (see Chapter 2) and on the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also be affected by  the ongoing iterative process of experimenting with categories within platform design - mainly over three years of developmentDuring this process  new categories were introduced, and categories removed or temporarily reintroduced with a slightly different focus with new subcategories also added. This iterative process of subcategory improvement/change has falls into four main categories. 
+Both data classes, and categories, have selected based on the literature review (Chapter 2) and on the London/UK consultation programme first phase ( Chapter 3). These were undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also be influenced by the iterative process of action research, and experimention with categories and subcategories pre and post Colouring London's release. As part of his process new subcategories were introduced, and categories removed or temporarily reintroduced with a slightly different focus. This iterative process of subcategory improvement/change has falls into four main categories. 
 
 * Firstly, changes caused by changes to policy/law or to new data availability: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
 
@@ -42,12 +41,11 @@ Both classes of data and main categories have been based largely on the literatu
 
 * Fourthly, as a result of awareness of the opportunity to create new types of dataset in future, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
 
-A key issue to note with this iterative process however is that though datacategories 
-
+Of key importance to this iterative process is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
 
 
 ## **1. Data on Stock Composition**
-Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be available in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
+Data on stock composition category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be available in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
 
 * **i)   Location**:
     Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration), UK national mapping TOID & UPRN
@@ -64,9 +62,8 @@ Data in this category looks to answer the question: What kind of buildings exist
     Primary materials, secondary materials, roof materials, construction system type
 
 ## **2. Data on Stock Performance and Quality**
-The second type of data collected relates to how well the current stock performs. It ranges from energy performance certificates, allowing energy performance to be visualised. Information on developers/architects has been included to see if Colouring platforms - by allowing the relationship between performance and those buildings to be tracked and analysed for the first time - could also be used to incentivise developers to build to higher. Spatial statistics are also collected on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. 
-
-During the development of this category it was also realised that the potential existed to make available new types of datasets (inferred from other data collected within the platform) to inform demolition, reuse policies, and future design and construction policies,  by increasing understanding of buildings that work well and that don't. Relevant data categories, and sub categories are as follows:  
+Data on Stock Performance and Quality looks to improve understanding of how well individual buildings and areas perform. Subcategories include energy performance certificates - which allowing energy performance  across cities to be visualised; Information on developers/architects which allow the relationship between performance and developer, and on awards won by developers,  to be tracked and analysed (designed to incentivise developers to construct better performing/longer lasting building; and spatial statistics on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. 
+During the development of this category it was also realised that the potential existed to make available new types of datasets (inferred from other data collected within the platform) to inform demolition, reuse policies, and future design and construction policies,  by increasing understanding of buildings that work well and that don't. Relevant categories/subcategories are as follows:  
 
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
