@@ -1,10 +1,23 @@
 Editor polly64. editing in progress 
 
 # **Main data of types collected**
-Types of data collected were mainly based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Through this process four main categories were identified as being essential to collect in order to:
+Types of data collected were mainly based on the literature review (see Chapter 2) and and the London/UK consultation programme (see Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. 
+Through this process four main categories were identified as being essential to collect in order to:
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**. 
+
+Selection of data types formed part of an iterative process undertaken mainly over three years of development,  but which is also ongoing. During this process  categories were introduced, and sometimes removed and then reintroduced with a slightly different focus with new subcategories also added. This iterative process of subcategory improvement/change has falls into four main categories. 
+
+* Firstly, changes caused by changes to policy/law or to new data availability: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
+
+Secondly, change resulting from detailed consultation with experts in relevant sectors: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
+
+Thirdly, change required as a result of ongoing consideration regarding ethical issues relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
+
+Fourthly, as a result of awareness of the opportunity to create new types of dataset in future, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
+
+
 
 These four categories relate to: 
 * **Stock composition/current building attributes** 
@@ -20,7 +33,7 @@ Subcategories of data identifying as requiring capture in each are discussed in 
 
 
 ## **1. Data on Stock Composition**
-Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be avalaible in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
+Data in this category looks to answer the question: What kind of buildings exist in the city/country, and where are these? Location data are the most basic kind of data collected and are required to map buildings and to collate spatially visualise data. Land use data is needed to understand the amount and location of buildings currently available, and likely to be available in future to provide specific services, and to meet specific socio-economic and cultural needs. Typology and age data are used to geolocate buildings of a similar 3D form and are crucial in the development of detailed 3D rule based models able to support simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Relevant data categories and subcategories are as follows:
 
 * **i)   Location**:
     Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration), UK national mapping TOID & UPRN
