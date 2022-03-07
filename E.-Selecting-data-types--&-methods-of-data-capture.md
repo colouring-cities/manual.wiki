@@ -32,7 +32,7 @@ Main categories include:
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 
 
-# ** Data selection method**
+# **Data selection method**
 
 Both data classes, categories and subcategories, have been selected based on the literature review (Chapter 2) and London/UK consultation programme first phase ( Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also been influenced by the iterative process of action research, and experimention with data collection pre and post Colouring London's release (see also Appendices). As part of his process new subcategories were introduced, and categories removed or temporarily reintroduced with a slightly different focus. This iterative process of alterations to subcategory falls into four main areas. 
 
