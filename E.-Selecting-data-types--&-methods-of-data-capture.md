@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-# **Summary of data classes and categories collected**
+* # **Summary of data classes and categories collected**
 Three main classes of data have been identified as critical to open data platforms on the building stock in order to:
 * **advance scientific research into the urban environment to support stock sustainability and resilience**
 * **monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
@@ -48,7 +48,7 @@ As part of the iterative process of design, main categories were repeatedly rena
 
 Of key importance to this iterative process of data selection within the prototype is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
 
-# **Relationship of data classes to categories and subcategories, and to research questions**
+* # **Relationship of data classes to categories and subcategories, and to research questions**
  
 ## **1. Data on Stock Composition**
 Data on stock composition category looks to answer the question: What kind of buildings exist in the city/country, how many? and where? What are the used for? How old are they? What shape and size are they? What are they made of? and what type of urban context have they been built in? Can up to date information on these produce a live, free, public audit of the stock? Location data for example is a foundational data category with building footprints and centroid coordinates required to capture, visualise and disseminate all spatial data. Land use data helps answer what type of space, where, is available to provide specific services, and is likely to be able to be drawn on in future to meet specific socio-economic and cultural needs? Typology and age data answer how can we rapidly geolocate buildings of a similar 3D form to sud open 3D rule-based city models able to support planning simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Other data categories and subcategories relating to current stock composition are listed below:
@@ -91,7 +91,7 @@ The fourth type of data relates to long-term stock dynamics and captures data ne
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information.
 
 
-# **Suitability of specific data capture methods for specific data types**
+* # **Suitability of specific data capture methods for specific data types**
 
 Four types of method of data capture were identified during the literature review and public consultation process. These are:
 
@@ -99,25 +99,22 @@ Four types of method of data capture were identified during the literature revie
 * **Crowdsourcing**
 * **Computational generation using inference**
 * **Live Streaming**
+
 Potential for combining these methods to improve the quality of data was also identified and is discussed further below,
+This multi-pronged approach to building attribute capture and dissemination has not been found to have been tested before but, has during testing been identified as the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain. Bulk upload collation, computational generation, and crowdsourcing methods were tested between 2016 and and 2019 both pre and post platform development. Live-streaming has not yet been tested, however live streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022.  
 
-This multi-pronged approach to building attribute capture and dissemination has not be found to have been tested before but, has during testing been identified as the most effective way to produce the highest-quality data possible, at the fastest speed, for the city as a whole, as well as to update and maintain.
- 
-Bulk upload collation, computational generation, and crowdsourcing methods were tested between 2016 and and 2019 both pre and post platform development. Live-streaming has not yet been tested, however live streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022. 
-
-# **benefits and drawbacks of different data capture methods** 
-
-## **Bulk uploads**
+## **Bulk uploads, benefits and drawbacks**
 
 The advantage of bulk uploads from trusted sources is that their quality has been checked and is the responsibility of, or of interest to, the contributing organisation. This is for example the case with UK open datasets released by government agencies/departments tested on Colouring London which included such protected building data (Historic England), and Energy Performance Certificates (Department for Levelling Up, Housing and Communities). It was also true of data donated by academic departments such as adjacency data, and cleaned LiDAR/height data (provided by UCL Energy Institute and accessed original from The Environment Agency). An additional advantage is that these datasets are already known to be of interest and relevance to a specific audience groups. 
 
 Open data availability however varies considerably across countries, an area of particular interest in CCRP research  The disadvantage of bulk uploads in countries such as the UK is these are very limited at the availability of these open bulk uploads varies considerably across countries (see Appendix 2). This is most evident with regard to current building attribute data. In nations where property tax databases are accessible, existing bulk uploads are highly significant as these appear to be the richest source of data on stock composition for many countries. They are open in the US, Netherlands, Slovenia, Netherlands and Iceland for example but heavily restricted, even to academia and government departments, in Britain. In Britain's property tax database for example contains building level records for multiple attributes for around 27 million taxable buildings (i.e. virtually the entire stock) offering well over 100 million data points. These data must also be updated and maintained to a sufficiently high standard to withstand legal challenges to taxation decisions. Colouring Cities platforms able to access to property tax data will therefore be able to advance Stock composition categories and subcategories far faster those that do not. For these alternative methods of data capture are required. 
-A further issue is that significant cleaning or reformatting of datasets may also be required. Work with Historic England, in collaboration with the CCRP, to use address data to disaggregate protected asset data in fact had to be abandones as it was agreed that greater accuracy could be achieved using crowdsourcing and verification methods (see below). 
 
-The conclusion A bulk upload queuing system, allowing datasets to be more easily pre-checked and uploaded in-house, is planned. Examples of existing bulk datasets gathered to date are shown in Table 9.5. These were either identified by the in-house team or recommended by partners (although not all of those listed below have yet been uploaded). 
+Bulk upload development with national and regional partners has also been found to offers opportunities to work closely with national bodies on data quality issues. This is illustrated by a collaboration on the Colouring London prototype Historic England on the disaggregation and cleaning of data on protected assets (listed buildings). The work was undertaken owing to the need to allow data to be mapped on the Colouring platform at building level. The work originally used an automated approach involving address matching. However it was concluded that accuracy levels would be insufficient and was agreed that in this specific case the most efficient way to produce the dataset of the quality required  was through crowdsourcing from local crowdsourcing specialists using existing point data possibly as a guide, plus crowdsourced verificationof all entries (see below). 
+
+Moderation of bulk uploads by CCRP was concluded to be essential. A queuing system, allowing datasets to be submitted for checking and uploaded in-house, is planned. Examples of existing bulk datasets gathered to date are shown in Table 9.5. These were either identified by the in-house team or recommended by partners (although not all of those listed below have yet been uploaded). 
 
 
-  However if significant potential is considered to exist Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
+However if significant potential is considered to exist Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
 In Table 9.4, data generation methods are summarised for each Colouring London grid category, along with target uploaders. 
 Table 9.4  Main Colouring London data upload methods for core category types
 Category	Main anticipated 
