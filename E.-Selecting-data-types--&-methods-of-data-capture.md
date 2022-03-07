@@ -12,18 +12,18 @@ These relate to:
 * **Dynamic behaviour (1) : Short-term dynamic behaviour & adaptability** (2) Long-term dynamic behaviour including lifespan and survival rates.**
 
 These classes are split into the following 12 data categories which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories on the keypad is explained further in Chapter x/Interface design)
-1.  Location
-2.  Use
-3.  Type
-4.  Age
-5.  Size
-6.  Construction & Materials
-7.  Streetscape
-8.  Team
-8.  Planning
-9.  Sustainability
-11. Dynamics
-12. Community
+1.  **Location**
+2.  **Use**
+3.  **Type**
+4.  **Age**
+5.  **Size**
+6.  **Construction & Materials**
+7.  **Streetscape**
+8.  **Team**
+8.  **Planning**
+9.  **Sustainability**
+11. **Dynamics**
+12. **Community**
 
 
 They include:
