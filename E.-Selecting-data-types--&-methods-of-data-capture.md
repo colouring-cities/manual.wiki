@@ -76,7 +76,7 @@ Data on Stock Performance and Quality looks to to answer the question of how wel
 * **iii)   Community**:
          Community assessment of value/usefulness of building and building typology (includes info on history of community use/ownership here) 
 
-## **3. Data Dynamics
+## **3. Data on Dynamics**
 
 3a. **Short-term dynamics - Churn/Current constraints to change/current adaptation**
 The third type of data collected looks specifically at tracking current rates of churn in the stock and ensuring citizens and communities (also local built environment quality experts) are able to engage as fully as possible in decisions on change and loss in their areas. It also provides data on constraints to development e.g protected building or site status. Ownership data (captured under community) is also collected to enable potential aids or impediments to adaptation to be factored in. Information on the type of urban tissue to which the building belongs, and the dynamic characteristics associated with this tissue type, has also been identified as important in predicting dynamic behaviour.  
@@ -105,11 +105,17 @@ This multi-pronged approach to building attribute capture and dissemination has 
  
 Bulk upload collation, computational generation, and crowdsourcing methods were tested between 2016 and and 2019 both pre and post platform development. Live-streaming has not yet been tested, however live streaming and visualisation of planning data (providing information on short-term dynamics) within the Colouring London prototype has been has been submitted to Loughborough university and if successful will be undertaken in 2022. 
 
-## **benefits and drawbacks of different data capture methods** 
+# **benefits and drawbacks of different data capture methods** 
 
-Of the three methods tested, though open bulk upload was found to have the most limited potential in the UK, it was found to be  highly significant  in all countries in which property tax databases have been opened up. These have been identified as richest source available on Stock composition/current building attributes.    . In Appendix 1 the extremely limited range of datasets available for London at building or property level is illustrated, as well as the main sources for all required data types. However where in the context of 'Stock Composition' data,  countries have open up national property tax or cadastral databases which contain the richest source of current building attribute data identified. 
+## **Bulk uploads**
 
-however varies considerably across countries, with countries such as the US, Netherlands, Slovenia, Netherlands and Iceland releasing most types data collected under 'Stock Composition' as part of open property tax data. 
+The advantage of bulk uploads from trusted sources was mainly in the fact that that their quality had been checked and was the responsibility of or of interest to a specific organisation. This was the case for example with open datasets released by government agencies/departments tested on Colouring London which included such protected building data (Historic England), and Energy Performance Certificates (Department for Levelling Up, Housing and Communities). It was also true of data donated by academic departments such as adjacency data, and cleaned LiDAR/height data (provided by UCL Energy Institute and accessed original from The Environment Agency). An additional advantage is that these datasets are already known to be of interest and relevance to a specific audience groups. 
+
+The disadvantage in countries such as the UK is that the availability of these open bulk uploads varies considerably across countries (see Appendix 2). This is most evident with regard to current building attribute data. In nations where property tax databases are accessible, existing bulk uploads are highly significant as these appear to be the richest source of data on stock composition for many countries. They are open in the US, Netherlands, Slovenia, Netherlands and Iceland for example but heavily restricted, even to academia and government departments, in Britain. In Britain's property tax database for example contains building level records for multiple attributes for around 27 million taxable buildings (i.e. virtually the entire stock) offering well over 100 million data points. These data must also be updated and maintained to a sufficiently high standard to withstand legal challenges to taxation decisions. Colouring Cities platforms able to access to property tax data will therefore be able to advance Stock composition categories and subcategories far faster those that do not. For these alternative methods of data capture are required. 
+A further issue is that significant cleaning or reformatting of datasets may also be required. Work with Historic England, in collaboration with the CCRP, to use address data to disaggregate protected asset data in fact had to be abandones as it was agreed that greater accuracy could be achieved using crowdsourcing and verification methods (see below). 
+
+The conclusion A bulk upload queuing system, allowing datasets to be more easily pre-checked and uploaded in-house, is planned. Examples of existing bulk datasets gathered to date are shown in Table 9.5. These were either identified by the in-house team or recommended by partners (although not all of those listed below have yet been uploaded). 
+
 
   However if significant potential is considered to exist Computational generation is considered relevant to most data categories and is likely to become the main data production and updating method for most data types. Since 2018, 4.7 million edits to Colouring London have been made, of which all but 200,000 have been generated using computational approaches. Expert checking through crowdsourced feedback loops is, as previously discussed, also essential, in order to maximise quality and accuracy.  Crowdsourcing is also necessary to capture historical data that cannot be extracted using automated processes. 
 In Table 9.4, data generation methods are summarised for each Colouring London grid category, along with target uploaders. 
@@ -144,8 +150,7 @@ Sustainability	Computational generation	In-house
 Dynamics	Crowdsourcing 	Historic environment sector
 Community	Crowdsourcing	Citizens
 9.13.2 Bulk upload of existing open datasets
-Bulk upload was the first data production method tested for Colouring London, with age and land-use from the Camden/Westminster sample being the first datasets to be uploaded. Other bulk uploads include open TOIDs from OS, conservation data from London local authorities, aggregated listed building data from Historic England, and BREAM data from the BRE. Tower block data has also been offered by Edinburgh University. The surprising finding was how few open bulk uploads of relevant data were available for London.
-The advantage of bulk uploads from trusted sources is that their quality is likely to have been monitored or be under ongoing monitoring, and also that they are already known to be of interest and relevance to a specific audience group. The disadvantage is that at present these uploads are limited, although of course OSMM, VOA property tax data and other national datasets may be released in the future. Bulk uploads also in some cases, such as the NHLE, require significant cleaning to be able to be integrated. A bulk upload queuing system, allowing datasets to be more easily pre-checked and uploaded in-house, is planned. Examples of existing bulk datasets gathered to date are shown in Table 9.5. These were either identified by the in-house team or recommended by partners (although not all of those listed below have yet been uploaded). 
+
 Table 9.5  Colouring London, examples of bulk uploads
 Category	Dataset	Source	Cleaning required
 Location	Open TOIDs	OS	No
