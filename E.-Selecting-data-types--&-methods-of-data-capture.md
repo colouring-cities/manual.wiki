@@ -51,7 +51,7 @@ Of key importance to this iterative process of data selection within the prototy
 # **Relationship of data classes to categories and subcategories, and to research questions**
  
 ## **1. Data on Stock Composition**
-Data on stock composition category looks to answer the question: What kind of buildings exist in the city/country, and where are these? and can we produce a public audit of every building in the national stock? Location data for example is a foundational data category without which the platform could not operate, with building footprints and centroid coordinates required to capture, visualise and disseminate all spatial data. Land use data help answer what type of space, where, is available to provide specific services, and is likely to be able to be drawn on in future to meet specific socio-economic and cultural needs? Typology and age data are needed to geolocate buildings of a similar 3D form and are crucial in the development of detailed open 3D rule-based city models able to support planning simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Other data categories and subcategories relating to current stock composition are listed below:
+Data on stock composition category looks to answer the question: What kind of buildings exist in the city/country, how many? and where? What are the used for? How old are they? What shape and size are they? What are they made of? and what type of urban context have they been built in? Can up to date information on these produce a live, free, public audit of the stock? Location data for example is a foundational data category with building footprints and centroid coordinates required to capture, visualise and disseminate all spatial data. Land use data helps answer what type of space, where, is available to provide specific services, and is likely to be able to be drawn on in future to meet specific socio-economic and cultural needs? Typology and age data answer how can we rapidly geolocate buildings of a similar 3D form to sud open 3D rule-based city models able to support planning simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Other data categories and subcategories relating to current stock composition are listed below:
 
 * **i)   Location**:
     Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration), UK national mapping TOID & UPRN
@@ -68,8 +68,7 @@ Data on stock composition category looks to answer the question: What kind of bu
     Primary materials, secondary materials, roof materials, construction system type
 
 ## **2. Data on Stock Performance and Quality**
-Data on Stock Performance and Quality looks to improve understanding of how well individual buildings and areas perform. Subcategories include energy performance certificates - which allowing energy performance  across cities to be visualised; Information on developers/architects which allow the relationship between performance and developer, and on awards won by developers,  to be tracked and analysed (designed to incentivise developers to construct better performing/longer lasting building; and spatial statistics on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. 
-During the development of this category it was also realised that the potential existed to make available new types of datasets (inferred from other data collected within the platform) to inform demolition, reuse policies, and future design and construction policies,  by increasing understanding of buildings that work well and that don't. Relevant categories/subcategories are as follows:  
+Data on Stock Performance and Quality looks to to answer the question of how well individual buildings, and typologies, and urban tissues perform in socio, economic, cultural and environmental terms? Subcategories include energy performance certificates - which allowing energy performance  across cities to be visualised; Information on developers/architects which allow the relationship between performance and developer, and on awards won by developers,  to be tracked and analysed (designed to incentivise developers to construct better performing/longer lasting building; and spatial statistics on how well those using and living next to buildings think individual buildings, and specific typologies work, and to give a voice to, and capture local knowledge from, citizens themselves. During the development of this category it was also realised that the potential existed to make available new types of datasets (inferred from other data collected within the platform) to inform demolition, reuse policies, and future design and construction policies,  by increasing understanding of buildings that work well and that don't. Relevant categories/subcategories are as follows:  
 
 * **i)   Team**: Name of developer/architect
 * **ii)   Sustainability/Resilience**:
@@ -77,7 +76,9 @@ During the development of this category it was also realised that the potential 
 * **iii)   Community**:
          Community assessment of value/usefulness of building and building typology (includes info on history of community use/ownership here) 
 
-## **3. Data on Short-term Dynamics/Constraints to change/adaptation in the stock**
+## **3. Data Dynamics
+
+3a. **Short-term dynamics - Churn/Current constraints to change/current adaptation**
 The third type of data collected looks specifically at tracking current rates of churn in the stock and ensuring citizens and communities (also local built environment quality experts) are able to engage as fully as possible in decisions on change and loss in their areas. It also provides data on constraints to development e.g protected building or site status. Ownership data (captured under community) is also collected to enable potential aids or impediments to adaptation to be factored in. Information on the type of urban tissue to which the building belongs, and the dynamic characteristics associated with this tissue type, has also been identified as important in predicting dynamic behaviour.  
 * **i)  Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
 * **ii) Streetscape/Urban Context**:
@@ -85,7 +86,7 @@ The third type of data collected looks specifically at tracking current rates of
 * **iii)  Ownership (recorded under 'Community)**:
     Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
 
-## **4. Data on Long term Dynamics-lifespans/survival rates** 
+**4. Long term Dynamics-lifespans/survival rates** 
 The fourth type of data relates to long-term stock dynamics and captures data necessary to analyse survival rates for typologies and age cohorts. 
 * **i)   Dynamics**: Constructions and demolition dates for all buildings ever built on the site, links to additional historical information.
 
