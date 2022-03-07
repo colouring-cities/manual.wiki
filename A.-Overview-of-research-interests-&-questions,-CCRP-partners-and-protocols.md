@@ -64,7 +64,7 @@ The CCRP programme tests the following hypothesis: 'Building attribute data are 
 The key research questions the CCRP is trying to answer are as follows:
 
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
-* Of these which are currently missing or restricted?
+* Of these which are currently missing or restricted? How does this differ across countries?
 * What methods can be used to address these data gaps and improve existing data quality and coverage? How do crowdsourcing methods compare to automated method?
 * How can datasets best be maintained?
 * Why are spatial data so important?
