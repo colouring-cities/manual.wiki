@@ -1,6 +1,6 @@
 Editor polly64. editing in progress 
 
-## **Introduction**
+## **1. Introduction**
 
 The Colouring Cities Research Programme (CCRP) has been set up to improve the quality, efficiency and sustainability of national building stocks and to test methods of better sharing comprehensive building attribute data within, and across countries, to support collaborative problem solving. The CCRP also looks to advance understanding of the stock as a dynamic system, and of the relationship between the physical form of cities and their socio-economic and environmental performance. Our work involves the development of visual platforms that provide collaboratively maintained open databases on the stock, and that are also designed to support a whole-of-society approach to sustainable development, and to engage and incentivise stakeholders in participate in this process. Our platform prototype, Colouring London tests the collation, capture, generation, cleaning, visualisation and release of over 50 large-scale open building attribute datasets, relating to stock composition, performance/operation and dynamics. These are selected based on demand from sustainability science and urban science research, and following consultation with those designing and building, managing and monitoring, conserving, retrofitting, analysing, and using buildings. Four methods of data capture are currently being experimented with. These are: bulk open upload, crowdsoucing, computational generation using inference, and live streaming.
 
@@ -8,7 +8,7 @@ Our aim, over time, is to produce the highest quality, most comprehensive datase
 
 The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and AI, and was set up at ATI in 2020. It builds on research undertaken on the Colouring London prototype between 2016 and 2020,  at The Centre for Advanced Spatial Analysis, University College London. The project is currently funded as part of Turing's AI for science and government (ASG) grant programme. Previous funders include the Engineering and Physical Sciences Research Council (DTG training grant), Historic England, UCL Innovation and Enterprise, and Innovate UK, and the national programme has involved consultation with over sixty stakeholder organisations. The CCRP's international programme is developing a global network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. These platforms are funded and managed by academic institutions following CCRP protocols. They are currently being built and tested in Australia, Bahrain, Germany, Greece, Indonesia, and Lebanon, with discussions also taking place with research groups in Switzerland, Sweden and China. 
 
-## **Key research areas**
+## **2. Key research areas**
 
 Research since 2016 into Colouring London has focused on the following areas:
 
@@ -38,7 +38,7 @@ All platform code are open and available on GitHub and methods of maximising eas
 The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight current CCRP programmes are led by women. (International programmes are each at very different stages of development - see individual international Colouring Cities platforms pages).
 
 
-## **Summary description of data collected and data capture methods**
+## **3. Summary description of data collected and data capture methods**
 
 Colouring Cities platforms explores methods of capturing and generating four types of microspatial data, at building or sub building level relating to: 
 
@@ -104,23 +104,8 @@ These issue are further discussed in Chapter x
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
-# **Examples of current prototype applications being tested with research partners**
 
-* Digital housing platform support tool (Colouring Australia)
-* Heritage recording, promotion and tracking tool (Colouring Bahrain)
-* Energy analysis and monitoring (Colouring Sweden (confirm) 
-* Emergency tool to support assessment of physical state, and resilience of the physical infrastructure (Colouring Lebanon)
-* Tools to support analysis of persistence/adaptability of form & Mortality/Survival Analysis (Colouring Dresden/Saxony)
-* Open public audit of stock for use in housing and planning (Colouring Britain national partners)
-* Tool to increase transparency and public engagement in the planning systems (Loughborough university)
-* Database and public able to support the development of 3D procedural models of stock (UK- Liverpool University)
-* Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
-* Relation between stock form and health conditions/mortality (Alan Turing Institute)
-* Use of Computer vision to extract historical footprints and plot data (Alan Turing Institute Computer Vision & Digital Heritage SIG)
-* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
-
-
-# **Which countries and research institutions belong to the CCRP?**
+# **4. Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
@@ -146,6 +131,23 @@ Academic collaborators are as follows:
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
+
+
+# **5. Examples of current prototype applications being tested with research partners**
+
+* Digital housing platform support tool (Colouring Australia)
+* Heritage recording, promotion and tracking tool (Colouring Bahrain)
+* Energy analysis and monitoring (Colouring Sweden (confirm) 
+* Emergency tool to support assessment of physical state, and resilience of the physical infrastructure (Colouring Lebanon)
+* Tools to support analysis of persistence/adaptability of form & Mortality/Survival Analysis (Colouring Dresden/Saxony)
+* Open public audit of stock for use in housing and planning (Colouring Britain national partners)
+* Tool to increase transparency and public engagement in the planning systems (Loughborough university)
+* Database and public able to support the development of 3D procedural models of stock (UK- Liverpool University)
+* Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
+* Relation between stock form and health conditions/mortality (Alan Turing Institute)
+* Use of Computer vision to extract historical footprints and plot data (Alan Turing Institute Computer Vision & Digital Heritage SIG)
+* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
+
 
 
 
