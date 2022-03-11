@@ -33,7 +33,7 @@ CCRP platforms experiment with the capture of spatial building attribute data at
 
 All platform code are open and available on GitHub and methods of maximising ease of code and concept reproducibility are explored by CCRP partners. The Colouring London prototype has been specifically designed to be able to be reproduced and managed at low cost by academic partners to enable it to useful and accessible to many countries and cities as possible. Though anyone may reproduce platform code only platforms run by our academic partners are promoted by the CCRP. No other applications of Colouring Cities open code are endorsed by ATI. The CCRP also looks at how our international research group can best co-work on code and interface features to maximise knowledge sharing, to increase platform efficiency and lower costs, and to explore transferability of features and content across diverse international settings and methods of improving data relevance and quality.
 
-* ## **Constructive, collaborative, multidisciplinary working**
+## **6. Promoting constructive, inclusive, collaborative, multidisciplinary working**
 
 The CCRP also offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments from eight countries (see below), bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the eight current CCRP programmes are led by women. (International programmes are each at very different stages of development - see individual international Colouring Cities platforms pages).
 
@@ -55,6 +55,8 @@ Data capture/generation methods tested focus on:
 4.  Live streaming
 5.  Combinations of these and feedback loops.
 
+
+* # **Hypothesis and Research questions**
 
 * ##  **What is the hypothesis is being tested?**
 
@@ -95,7 +97,6 @@ The Colouring London prototype provides open source code to support platform rep
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
 These issue are further discussed in Chapter x
 
-
 * ## **Examples of additional questions of interest to be addressed 2022-23**
 * Could platforms double up as free disaster management tools able to support reconstruction programmes? 
 * Can sufficient amounts of data be collected as training data to rapidly accelerate data availability across Britain? 
@@ -103,29 +104,7 @@ These issue are further discussed in Chapter x
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
-
-* ## **Examples of questions in relation to delivery of the UK's  UN’s New Urban Agenda (as identified by Morphet and Morphet, University College London, 2020) & summary responses.** (Move to later chapter)
-
-    - Q1: How is the need for high-quality system architecture dealt with? Response: 1) The CCRP is located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. The platform's technical architecture continues to be co-developed with Tom Russell, (University of Oxford, Software Sustainability Institute Fellow, with input from other engineering team members expert in open data platform design.  2) Content and interface features have been developed as part of an live action research project involving consultation with, and engagement of, multiple stakeholders since 2016 and building on the design and testing of sustainable interactive tools at the Building Exploratory, London (digital and physical) for capture and delivery of public information on local building stocks, between 1996 and 2001 (see chapter x). 
-
-    - Q2: How is the need to accept that new approaches will take time to deliver dealt with? Response: The prototype has been built over seven years and has demonstrated that incremental development through trial and error can increase system resilience.
-
-    - Q3: How is the need to address institutional fear of data collection and analysis dealt with? Response: Stakeholders are engaged from the outset and tailored help provided to support the release and capture  of data in a way that meets their specific needs. 
-
-    - Q4: How is the need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations dealt with? Response: As above. the platform/system is developed with and for and for stakeholders at international, national, regional and local level.
-
-    - Q5: How is the need to keep data updated dealt with?  Response: A variety of methods of data capture are tested (individually and in combination and involving feedback loops) as described above. Specific methods employed also depend on data type.    
-
-    - Q6: How is the need to integrate automated processes dealt with?. Response: Automated processes of data capture are tested and compared in collaboration with a number of research programmes run at ATI. These are needed for rapid generation of large volumes of data at national scale. Methods of verifying these data, and producing high quality training data, through crowdsourcing feedback loops are also tested.
-
-    - Q7: How is the need to keep the system sustainable being dealt with? Response: The platform prototype is being developed, with mutliple stakeholders as a highly efficient low maintenance, collaboratively developed model and as the main port of call for open data on the building stock. It is also able to be easily reproduced at international scale. 
-
-    - Q8: How is the need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful being dealt with? Response: Detailed consultation with stakeholders and research groups to understand what is required to be accessed and where overlap occurs continues to take place. 
-
-    - Q9: How is the need for political support and leadership and issues around this being dealt with?  Response: It is important for the project to maintain autonomy and is delivered only via trusted academic institutions. the platform also focus on big long-term questions on the stock that are unlikely to change (e.g. how can we increase efficiency, meet housing demand, reduce energy emissions, improving building quality etc.) rather than short term political goals.
-Add chapter refs 
-
-* ##  **Examples of current prototype applications  being tested with research partners**
+* #  **Examples of current prototype applications being tested with research partners**
 
 * Digital housing platform support tool (Colouring Australia)
 * Heritage recording, promotion and tracking tool (Colouring Bahrain)
@@ -138,12 +117,10 @@ Add chapter refs
 * Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
 * Relation between stock form and health conditions/mortality (Alan Turing Institute)
 * Use of Computer vision to extract historical footprints and plot data (Alan Turing Institute Computer Vision & Digital Heritage SIG)
-
 * Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
 
 
-
-* ## **Which countries and research institutions belong to the CCRP?**
+* # **Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
@@ -170,7 +147,35 @@ Academic collaborators are as follows:
 
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
 
-See CCRP Protocols
+
+
+
+
+
+**Additional notes - move:** 
+
+
+* ## **Examples of questions in relation to delivery of the UK's  UN’s New Urban Agenda (as identified by Morphet and Morphet, University College London, 2020) & summary responses.** (Move to later chapter)
+
+    - Q1: How is the need for high-quality system architecture dealt with? Response: 1) The CCRP is located at The Alan Turing Institute, the UK's National Institute for data science and artificial intelligence. The platform's technical architecture continues to be co-developed with Tom Russell, (University of Oxford, Software Sustainability Institute Fellow, with input from other engineering team members expert in open data platform design.  2) Content and interface features have been developed as part of an live action research project involving consultation with, and engagement of, multiple stakeholders since 2016 and building on the design and testing of sustainable interactive tools at the Building Exploratory, London (digital and physical) for capture and delivery of public information on local building stocks, between 1996 and 2001 (see chapter x). 
+
+    - Q2: How is the need to accept that new approaches will take time to deliver dealt with? Response: The prototype has been built over seven years and has demonstrated that incremental development through trial and error can increase system resilience.
+
+    - Q3: How is the need to address institutional fear of data collection and analysis dealt with? Response: Stakeholders are engaged from the outset and tailored help provided to support the release and capture  of data in a way that meets their specific needs. 
+
+    - Q4: How is the need to make upload of data, relevant to sustainable development of cities and communities, part of day-to-day operations dealt with? Response: As above. the platform/system is developed with and for and for stakeholders at international, national, regional and local level.
+
+    - Q5: How is the need to keep data updated dealt with?  Response: A variety of methods of data capture are tested (individually and in combination and involving feedback loops) as described above. Specific methods employed also depend on data type.    
+
+    - Q6: How is the need to integrate automated processes dealt with?. Response: Automated processes of data capture are tested and compared in collaboration with a number of research programmes run at ATI. These are needed for rapid generation of large volumes of data at national scale. Methods of verifying these data, and producing high quality training data, through crowdsourcing feedback loops are also tested.
+
+    - Q7: How is the need to keep the system sustainable being dealt with? Response: The platform prototype is being developed, with mutliple stakeholders as a highly efficient low maintenance, collaboratively developed model and as the main port of call for open data on the building stock. It is also able to be easily reproduced at international scale. 
+
+    - Q8: How is the need to identify the bare minimum of activity in data collection and analysis needed for the system to be successful being dealt with? Response: Detailed consultation with stakeholders and research groups to understand what is required to be accessed and where overlap occurs continues to take place. 
+
+    - Q9: How is the need for political support and leadership and issues around this being dealt with?  Response: It is important for the project to maintain autonomy and is delivered only via trusted academic institutions. the platform also focus on big long-term questions on the stock that are unlikely to change (e.g. how can we increase efficiency, meet housing demand, reduce energy emissions, improving building quality etc.) rather than short term political goals.
+Add chapter refs 
+
 
 
 
