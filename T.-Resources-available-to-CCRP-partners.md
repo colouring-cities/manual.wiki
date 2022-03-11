@@ -1,6 +1,6 @@
-The following section describes resources available to academic partners from the Turing Institute available to Colouring Research Programme, once agreement of CCRP protocols has been confirmed (see Section x). 
+The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed (see Section x). 
 
-1.   Open source code https://github.com/colouring-cities/colouring-london (open to everyone under a GNU license) 
+1.   Access to open source code https://github.com/colouring-cities/colouring-london (open to everyone under a GNU license) 
 
 2.   Exclusive use of the Colouring Cities Research Programme logo
 
