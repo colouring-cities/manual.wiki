@@ -17,6 +17,14 @@ The following section describes resources available to academic partners from th
 
 7.   Advice in gaining access to software engineering support for first stage platform development - CCRP partners are encouraged to collaborate with internal engineering research department at an early a stage as possible. However in some cases CCRP support may be able to be bought in at the initial stage, in discussion with Turing, in order to get a national/city demo model up and running to lever interest and support.
 
+8.  Open manual
+
+10. Dedicated manual pages allowing CCRP partners to collectively document progress and outcomes
+
+11. Opportunities to co-work on code and platform design in a constructive, non-competitive environment
+
+12. Future potential, between CCRP partners, of joint research projects, joint papers and joint funding applications.
+
  
 
   
