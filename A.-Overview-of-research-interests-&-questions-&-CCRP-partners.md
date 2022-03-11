@@ -56,13 +56,13 @@ Data capture/generation methods tested focus on:
 5.  Combinations of these and feedback loops.
 
 
-# **Hypothesis and Research questions**
+## **Hypothesis and Research questions**
 
-##  **What is the hypothesis is being tested?**
+###  **What is the hypothesis is being tested?**
 
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, has the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability, across countries.' 
 
-##  **Key research questions**
+###  **Key research questions**
 The key research questions the CCRP is trying to answer are as follows:
 
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
@@ -78,7 +78,7 @@ The key research questions the CCRP is trying to answer are as follows:
 * What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
 * What challenges and limitations have been identified during the set up of the Colouring London prototype (see Chapter x)
 
-* ## **Examples of questions built into Colouring London prototype design**
+### **Examples of questions built into Colouring London prototype design**
 The Colouring London prototype provides open source code to support platform reproduction. The prototype has been designed to answer the following specific questions:
 * What kinds of buildings exist in the city and where are they are what are their specific characteristics? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
@@ -97,7 +97,7 @@ The Colouring London prototype provides open source code to support platform rep
     - support stakeholder engagement by creating features that allow us to celebrate our cities, their history and our collective knowledge about them? 
 These issue are further discussed in Chapter x
 
-## **Examples of additional questions of interest to be addressed 2022-23**
+### **Examples of additional questions of interest to be addressed 2022-23**
 * Could platforms double up as free disaster management tools able to support reconstruction programmes? 
 * Can sufficient amounts of data be collected as training data to rapidly accelerate data availability across Britain? 
 * can these datasets be used to test AI and machine learning approaches to reveal patterns and address complex problems unable to be seen/understood before? 
@@ -105,7 +105,7 @@ These issue are further discussed in Chapter x
 * How could data be used to support the construction of open 3D and 4D rule based models and simulations of the building stock (provide FR link)?
 
 
-# **4. Which countries and research institutions belong to the CCRP?**
+## **4. Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
@@ -133,7 +133,7 @@ Academic collaborators are as follows:
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
 
 
-# **5. Examples of current prototype applications being tested with research partners**
+##  **5. Examples of current prototype applications being tested with research partners**
 
 * Digital housing platform support tool (Colouring Australia)
 * Heritage recording, promotion and tracking tool (Colouring Bahrain)
