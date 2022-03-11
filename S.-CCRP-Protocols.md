@@ -2,7 +2,7 @@
 CCRP partners are asked to sign up to the following protocols:
 
 ### **PROTOCOL 1. Governance**
-**Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Research institution emails are required access ATI resources.
+**Protocol**: Colouring Cities Research Programme (CCRP) partners must be publicly funded academic research institutions, regulated by a country's national body for higher education. (e.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Research institution emails are required to access ATI resources (see Section x).
 
 **Justification**: Academic institutions have been selected as CCRP hosts as they are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; hold expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
 
