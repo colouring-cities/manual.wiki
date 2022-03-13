@@ -84,7 +84,7 @@ Street network centrelines and widths, and pavement widths, were identified in C
 Figure 6.7  Street network area highlighted using OSMM (Data courtesy OS, 2020. 
 Image author)
 
-# **9. PLANNING: Open data for London on planning and short-term dynamics**
+## **9. PLANNING: Open data for London on planning and short-term dynamics**
 Data sub-categories for new build, demolitions, designation are grouped in Table 2.1 under ‘Planning’, as, in the UK planning system, at least some information for each of these areas will be held within planning applications. 
 6.11.1 Open data for London on new-build
 Owing to development in London being constrained, new construction can only be generated in one of three ways: as whole new buildings on greenfield sites remaining within the Green Belt boundary; as whole new buildings on brownfield sites, normally involving demolition of older stock, (which may also involve the merging of or splitting of, land parcels); or as accretions to existing buildings. ‘New build’ generally refers to the first two types of development. Spatial records for these are captured within the UK Planning Portal (MHCLG and Terraquest Ltd, 2021a), where they can be viewed and downloaded. New build data post-1999 are also available, annually, for London from the Land Registry’s price paid registry (HM Land Registry, 2021b). Data on accretions, and incremental development in plots will only be picked up by planning authorities where planning permission is required, or where these are captured as (unpublished) records by building control departments. An indication of the scale of incremental development currently occurring in London is provided in Chapter 7. 
