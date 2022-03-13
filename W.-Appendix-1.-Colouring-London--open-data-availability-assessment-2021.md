@@ -154,21 +154,7 @@ In 2019 the author, Hecht and Herold joined an international group set up by the
 ADD
 
 
-6.14 Summary
-From this assessment of open building attribute availability for London, the following conclusions were made in relation to open platform design: 
-•	Separate data categories are required to capture data on building location, land use, type, age, size, construction and materials, streets/plots, planning, sustainability and dynamics/lifespans. Additional categories may be required to attract involvement from historians, construction experts and schools. 
-•	Few open building attribute datasets exist for any required categories and that new methods of capture will need to be developed and tested.
-•	London is a good choice of city to develop a prototype platform for, owing to its national relevance and to international interest in it.
-•	The prototype cannot be built without special agreement with OS to access OSMM footprints.
-•	Opportunities exist in London to test new transdisciplinary approaches in which historians provide lifespan data and check age data for use in sustainability science.
-•	Although significant advances in opening up building attribute data are being made by the UK government, it is unclear what will be released and when. Any prototype platform therefore needs to be designed to be highly responsive and flexible, particularly in relation to VOA property tax and OS footprint data release.
-•	Live streaming of planning data should be integrated to enable change to be measured in real-time, and to keep current attribute datasets up to date. 
-•	Detailed consultation is required with as many stakeholders as possible to assess their data needs, identify further datasets that might be available, encourage individuals and organisations to get involved, and support a multidisciplinary, cross-sector, whole-of-society approach.
-•	Understanding what constitutes ‘derived’ data is important, particularly in computational approaches to data generation where attributes are inferred. 
-•	A difficulty worth noting is the speed with which changes to open data policy have been made since the outset of the project. This has meant that the project has had to be designed to be able to constantly update its approach and quickly respond to the release of datasets on a month by month basis. 
-•	
-It was also identified that the platform needed to be developed in stages. The first (within the scope of the thesis) is to undertake consultation; test core upload methods where possible; begin to develop historic environment, construction industry and schools networks; and fundraise for, set-up and test the core platform (with software engineering assistance). Beyond the thesis period, key tasks were identified as enriching the database; experimenting with computational data generation based on inference; vectorisation of historical maps using computer vision and integration of raster and vector data; live streaming of planning data; integration of open procedural models and simulations; and reproduction of open platform code in other cities and countries. 
-In Table 6.4, the suitability of the four approaches to data provision are assessed for each data type recorded in Table 6.1, based on this chapter’s findings. As can be seen, opportunities for collating existing open datasets are concluded to be limited. The majority of data types are, however, considered suitable for computational generation. Crowdsourcing is found to be important mainly in terms of expert checking (by building experts and historians) of computationally generated data, and for the input of new data relating to age, historical constructions and demolitions, basements and attics, original land use, land ownership, proposed demolition, and current completions. Live streaming is concluded to be most useful in relation to new build planning applications, demolition permit issue and, possibly, retrofit completion. 
+
 
 	
  
