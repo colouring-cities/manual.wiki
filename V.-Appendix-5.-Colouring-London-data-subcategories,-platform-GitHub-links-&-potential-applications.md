@@ -1,15 +1,17 @@
 	Category title and link with dropdown options	Subcategory titles (excluding dropdown options)	GitHub Issue design main link	Information 
 page link
 	
-## **1. Location** 
-- Building Name
-- Building Number
-- Street Name 
-- Town
-- Postcode
-- OS TOID
-- UPRN
-- OSM ID
+## **1. LOCATION** 
+*** Address** - Building Name
+              - Building Number
+              - Street Name 
+              - Town
+              - Postcode
+Value: Geolocates all data types; allows for more accurate matching of data; building number particularly important in crowdsourcing to help users colour correct building 
+- Ordnance TOID (UK national mapping agency polygon ref)
+Facilitates data integration in systems using Ordnance Enable data linked to capture or application of data elating to using these polygons to be easily integrated 
+- Unique property reference number (UPRN) (unique UK government property ref)
+- OpenStreetmap ID
 - Latitude
 - Longitude
 
@@ -148,9 +150,8 @@ https://colouringlondon.org/view/community
 https://github.com/colouring-london/colouring-london/issues/602
 https://colouringlondon.org/view/community
 
-Main data category title 	Sub-category	Examples of relevance
-Location	Centroid 
-coordinates	•	Geolocates all data types
+Centroid 
+coordinates	•	
 	Address data	•	Allows attribute data to be linked to specific address
 	Building footprint geometry (OSMM)	Provides:
 •	Ground floor outline plan
