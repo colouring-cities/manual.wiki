@@ -2,8 +2,29 @@
 
 The Colouring London/Colouring Britain prototype tested within the Colouring Cities Research Programme, explores the value of public databases/data capture platforms, run as academic research initiatives, that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, and collates and visualises data supplied by diverse stakeholders across science, humanities, and assesses a number of data capture methods. It also explores whether open, visual, platforms can also be designed in such a way as to help drive up building quality, increase accuracy of predictive models of stocks, improve efficiency in resource reuse, and support a whole-of-society approach to complex urban problem solving. 
 
-## **Main datatypes collected**
-The four core types of data captured in the Colouring London prototype and listed below have been identified as part of an extensive literature review on research into stock sustainability, and within stakeholder consultation (see Chaper x-x). They are:
+Three types of microspatial data are collected. These relate to: 
+* **Current stock composition/building characteristics** 
+* **Building performance and quality** 
+* **Dynamic behaviour of typologies and sites** - both **Short-term dynamic behaviour & adaptability** & **Long-term dynamic behaviour including lifespan and survival rates.**
+
+Classes are split into the following 12 data categories - which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories is explained further in Chapter x (Interface design)
+1.  **Location**
+2.  **Use**
+3.  **Type**
+4.  **Age**
+5.  **Size**
+6.  **Construction & Materials**
+7.  **Streetscape**
+8.  **Team**
+8.  **Planning**
+9.  **Sustainability**
+11. **Dynamics**
+12. **Community**
+
+## **Data type selection methos**
+The four core types of data captured in the Colouring London prototype and listed below have been selected based on 
+i) data types incorporated into the Building Exploratory's public GIS platform design 
+ii) an extensive literature review of research on data required in the analysis of building stocks, with specific reference to sustainability sience, urban sciencerelating to stock sustainability and complexity in the stock, and discussed in Section B, and within stakeholder consultation (see Chaper x-x). They are:
 
 * ** Comprehensive microspatial data on current stock composition**
 Includes information on building location, use, age, typology, dimensions, street context, and development team
@@ -23,24 +44,7 @@ Three main classes of data have been identified as critical to open data platfor
 * **monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **engage stakeholders in this process**. 
 
-These relate to data on: 
-* **Stock composition/current building attributes** 
-* **Performance and quality** 
-* **Dynamic behaviour** - both **Short-term dynamic behaviour & adaptability** & **Long-term dynamic behaviour including lifespan and survival rates.**
 
-Classes are split into the following 12 data categories - which form the CCRP logo and the platform's interactive keypad. (add image). The ordering of these categories is explained further in Chapter x (Interface design)
-1.  **Location**
-2.  **Use**
-3.  **Type**
-4.  **Age**
-5.  **Size**
-6.  **Construction & Materials**
-7.  **Streetscape**
-8.  **Team**
-8.  **Planning**
-9.  **Sustainability**
-11. **Dynamics**
-12. **Community**
 
 Main categories include:
 * **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
