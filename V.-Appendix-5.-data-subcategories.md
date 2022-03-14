@@ -1,7 +1,7 @@
 	Category title and link with dropdown options	Subcategory titles (excluding dropdown options)	GitHub Issue design main link	Information 
 page link
 	
-**## 1. Location https://colouringlondon.org/view/location**
+## **1. Location https://colouringlondon.org/view/location**
 - Building Name
 - Building Number
 - Street Name 
@@ -119,7 +119,7 @@ https://colouringlondon.org/view/sustainability
 https://github.com/colouring-london/colouring-london/issues/435
 https://www.pages.colouring.london/sustainability
 
-**## 11. Dynamics **
+## **11. Dynamics **
 https://colouringlondon.org/view/dynamics
 - Pairs of Dates for Years of Construction and Demolition of All Buildings Ever Built on Site
 - Lifespans Derived from Pairs
@@ -128,7 +128,7 @@ https://colouringlondon.org/view/dynamics
 https://github.com/colouring-london/colouring-london/issues/545
 https://colouringlondon.org/view/dynamics
 
-**## 12. Community** 
+## **12. Community** 
 https://colouringlondon.org/view/community
 - Do You Think This Building Contributes to Local Area/City?
 - Do You Think This Type of Building Is Generally Worth Keeping?
