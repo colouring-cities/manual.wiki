@@ -12,7 +12,8 @@ https://colouringlondon.org/view/location
 - UPRN
 - OSM ID
 - Latitude
-- Longitude	
+- Longitude
+	
 https://github.com/colouring-london/colouring-london/issues/565
 https://www.pages.colouring.london/location
 
