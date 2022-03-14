@@ -5,15 +5,15 @@ Editor polly64.
 
 ## **Summary description**
 
-The Colouring London/Colouring Britain prototype tested within the Colouring Cities Research Programme, explores the value of public databases/data capture platforms, run as academic research initiatives, that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, and collates and visualises data supplied by diverse stakeholders across science, humanities, and assesses a number of data capture methods. It also explores whether open, visual, platforms can also be designed in such a way as to help drive up building quality, increase accuracy of predictive models of stocks, improve efficiency in resource reuse, and support a whole-of-society approach to complex urban problem solving. 
+The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme, explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, run as an academic research initiative, that collates, visualises and releases open data supplied by diverse stakeholders across science, humanities. The prototype also experiments with a number of data capture methods and explores whether such platforms can also be used to drive up building quality and resource reuse, improve efficiency resource, and support a whole-of-society approach to complex urban problem solving. 
 
-The purpose of capturing specific datasets can be summarised as follows:
+The purpose of data capture can be summarised as follows:
 * **to advance scientific research into the urban environment to support stock sustainability and resilience**
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**.
 
-## **Types of data collected and main data categories**
-Three types of microspatial data are collected. These relate to: 
+## **Kinds of data collected and main data categories**
+Three kinds of microspatial data are collected. These relate to: 
 
 1. **Current stock composition** and building characteristics at building level. 
 Includes information on building location, use, age, typology, dimensions, street context, and development team
@@ -21,10 +21,11 @@ Includes information on building location, use, age, typology, dimensions, stree
 2. **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-3. **Dynamic behaviour** of buildings and of typologies within plots**.
+3. **Dynamic behaviour of buildings and typologies**.
 Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles illustrating patterns, cycles and underlying rules). 
 
-Classes are split into the following 12 data categories. These are also integrated into the CCRP logo and the platform's interactive keypad. (add image). The naming and ordering of these categories is flexible and adaptable and is explained further below.
+These are split into the following 12 data categories which are in turn integrated into the CCRP logo and the platform's interactive keypad. (add image).
+
 1.  **Location**
 2.  **Use**
 3.  **Type**
@@ -37,25 +38,24 @@ Classes are split into the following 12 data categories. These are also integrat
 9.  **Sustainability**
 11. **Dynamics (long-term)**
 12. **Community**
-
-## **Data selection methods**
-The four methods of selecting core types of data captured in the Colouring London prototype were used: 
-
-1.   Selection based on the Building Exploratory's prototype for public GIS platforms on building stocks (at building level)- 1990s.
- 
-2.   Selection based on literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
-
-3.   Adjustments and additions as a result of first stage stakeholder consultation. 
-
- 
-
-
-
-Main categories include:
+This includes:
 * **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
 * **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus)
                 & (ordinal) (though rarer)**, e.g. under 'Age' (earliest and latest dates a building could have been built) 
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
+The naming and ordering of these categories is flexible and is further discussed further below.
+
+## **Data selection methods**
+The four methods of selecting core types of data captured in the Colouring London prototype were used: 
+
+1.   Selection based on the Building Exploratory's prototype for public GIS platforms on building stocks (microspatial level)- 1990s.
+ 
+2.   Selection expanded based on literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
+
+3.   Adjustments and additions made as a result of first stage stakeholder consultation. 
+
+ 
+
 
 
 # **Data selection method**
