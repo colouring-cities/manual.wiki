@@ -7,13 +7,13 @@ The Colouring London/Colouring Britain prototype tested within the Colouring Cit
 ## **Types of data collected and main data categories**
 Three types of microspatial data are collected. These relate to: 
 
-* **Current stock composition** and building characteristics at building level. 
+1. **Current stock composition** and building characteristics at building level. 
 Includes information on building location, use, age, typology, dimensions, street context, and development team
 
-* **Building performance and quality** (socio-cultural, economic and environmental).
+2. **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-* **Dynamic behaviour** of typologies and sites both short-term.
+3. **Dynamic behaviour** of typologies and sites both short-term.
 Includes planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles) illustrating patterns, cycles and underlying rules. 
 
 Classes are split into the following 12 data categories. These are also integrated into the CCRP logo and the platform's interactive keypad. (add image). The naming and ordering of these categories is flexible and adaptable and is explained further below.
@@ -32,9 +32,12 @@ Classes are split into the following 12 data categories. These are also integrat
 
 ## **Data selection methods**
 The four core types of data captured in the Colouring London prototype and listed below have been selected based on: 
-i)   Work into public GIS platforms on building stocks (at building level) undertaken by the Building Exploratory charitable trust in the 1990s 
-ii)  A literature review of data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
-iii) Stakeholder identification and consultation (see below 
+
+1.   Work into public GIS platforms on building stocks (at building level) undertaken by the Building Exploratory charitable trust in the 1990s.
+ 
+2.  A literature review of data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
+
+3. Stakeholder identification and consultation (see below 
 
 
 
