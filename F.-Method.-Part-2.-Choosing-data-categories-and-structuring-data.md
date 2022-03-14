@@ -7,20 +7,13 @@ The Colouring London/Colouring Britain prototype tested within the Colouring Cit
 ## **Types of data collected and main data categories**
 Three types of microspatial data are collected. These relate to: 
 
-
-* ** Comprehensive microspatial data on stock performance (socio-cultural, economic and environmental**
-
-* ** Comprehensive microspatial data on current dynamic behaviour**
-Includes information on location of new build, demolition, adaptation (proposed), and on constraints to speed of change e.g. designation
-* ** Microspatial time series data over 100 years +**
-
-* **Current stock composition** and building characteristics at building level 
+* **Current stock composition** and building characteristics at building level. 
 Includes information on building location, use, age, typology, dimensions, street context, and development team
 
-* **Building performance and quality** (socio-cultural, economic and environmental)
+* **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-* **Dynamic behaviour** of typologies and sites both short-term
+* **Dynamic behaviour** of typologies and sites both short-term.
 Includes planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles) illustrating patterns, cycles and underlying rules. 
 
 Classes are split into the following 12 data categories. These are also integrated into the CCRP logo and the platform's interactive keypad. (add image). The naming and ordering of these categories is flexible and adaptable and is explained further below.
