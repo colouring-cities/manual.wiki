@@ -16,8 +16,8 @@ Includes information on building location, use, age, typology, dimensions, stree
 2. **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-3. **Dynamic behaviour** of typologies and sites both short-term.
-Includes planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles) illustrating patterns, cycles and underlying rules. 
+3. **Dynamic behaviour** of buildings and of typologies within plots**.
+Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles illustrating patterns, cycles and underlying rules). 
 
 Classes are split into the following 12 data categories. These are also integrated into the CCRP logo and the platform's interactive keypad. (add image). The naming and ordering of these categories is flexible and adaptable and is explained further below.
 1.  **Location**
