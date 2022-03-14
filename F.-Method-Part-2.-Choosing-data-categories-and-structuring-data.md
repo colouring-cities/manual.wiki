@@ -46,8 +46,8 @@ This includes:
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 The naming and ordering of these categories is flexible and is further discussed further below.
 
-## **Data selection methods**
-Three methods of selecting core types of data captured in the Colouring London prototype were used:
+## **Incremental development of data categories and data capture approaches**
+Four methods of selecting core types of data captured in the Colouring London prototype were used:
 Selection based on:  
 
 * **Drawing from an existing framework: The Building Exploratory**: Reference to Polly Hudson's work at The Building Exploratory on a prototype public GIS platform for microspatial data on building stocks (microspatial level)- 1990s, and on the mapping of age data. 
@@ -56,7 +56,7 @@ Selection based on:
 
 * **Adjusting the framework following consultation to meet stakeholder needs.**
 
-* **Creating, expanding and adjusting subcategories by testing data capture methods**. 
+* **testing subcategories categories and creating, expanding and adjusting**. 
 
 
 **1. Drawing from an existing framework: The Building Exploratory (1998-9)** 
@@ -67,7 +67,9 @@ Borough scale datasets visualised were as follows: aerial imagery; OS Landline b
 The content framework also drew from Hudson's 2010 work, supported by The London Borough of Camden into the extraction of age data from historical maps to geolocate typologies, for more rapid and accurate targeting of retrofit (see V. Appendix 3) 
 
 **Tailoring the framework to support the sustainability and resilience agenda**
-Between 2014 and 2017 doctoral training funding from the UK's Engineering and Physical Science Research Council (EPSRC) allowed for the basic content design for a prototype data platform on the stock to built on through an extensive review of literature relating to the use of data in the analysis of resilience and sustainability in the stock 
+Between 2014 and 2017 doctoral training funding from the UK's Engineering and Physical Science Research Council (EPSRC) allowed for the basic content design for a prototype data platform on the stock to be built on through an extensive review of literature relating to the use of data in the analysis of resilience and sustainability in the stock. Findings from the review are recorded in Section B. The most important new 
+
+
 
 Crowdsourcing features were not included information required to build the BuldiData classes, categories and subcategories, have been selected based on the literature review (Chapter 2) and London/UK consultation programme first phase ( Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also been influenced by the iterative process of action research, and experimention with data collection pre and post Colouring London's release (see also Appendices). The limited number of main data categories has also been influenced by two platform needs. Firstly the need to create a simple to understand interface accessible to all built environment stakeholders; for this the use of a limited number of categories and a clear graphic has been important. The second the desire to test the hypothesis that the same fixed number of main data categories are required across all countries to support sustainable urban development, and related research, and that if these categories of data can be identified and ordered in a specific way (and then populated with data), then, as in the Periodic table, then underlying relationships between specific building characteristics and constraints to sustainable trajectories may be better understood (see also work by Steadman and Berghauser Pont on use of 2D graphics to infer building form and refs). 
 
