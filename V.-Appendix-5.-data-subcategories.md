@@ -1,7 +1,8 @@
 	Category title and link with dropdown options	Subcategory titles (excluding dropdown options)	GitHub Issue design main link	Information 
 page link
 	
-## **1. Location https://colouringlondon.org/view/location**
+## **1. Location** 
+https://colouringlondon.org/view/location
 - Building Name
 - Building Number
 - Street Name 
