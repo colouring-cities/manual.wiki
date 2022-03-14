@@ -7,6 +7,11 @@ Editor polly64.
 
 The Colouring London/Colouring Britain prototype tested within the Colouring Cities Research Programme, explores the value of public databases/data capture platforms, run as academic research initiatives, that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, and collates and visualises data supplied by diverse stakeholders across science, humanities, and assesses a number of data capture methods. It also explores whether open, visual, platforms can also be designed in such a way as to help drive up building quality, increase accuracy of predictive models of stocks, improve efficiency in resource reuse, and support a whole-of-society approach to complex urban problem solving. 
 
+The purpose of capturing specific datasets can be summarised as follows:
+* **to advance scientific research into the urban environment to support stock sustainability and resilience**
+* **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
+* **to engage stakeholders in this process**.
+
 ## **Types of data collected and main data categories**
 Three types of microspatial data are collected. These relate to: 
 
@@ -34,20 +39,15 @@ Classes are split into the following 12 data categories. These are also integrat
 12. **Community**
 
 ## **Data selection methods**
-The four core types of data captured in the Colouring London prototype and listed below have been selected based on: 
+The four methods of selecting core types of data captured in the Colouring London prototype were used: 
 
-1.   Work into public GIS platforms on building stocks (at building level) undertaken by the Building Exploratory charitable trust in the 1990s.
+1.   Selection based on the Building Exploratory's prototype for public GIS platforms on building stocks (at building level)- 1990s.
  
-2.  A literature review of data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
+2.   Selection based on literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
 
-3. Stakeholder identification and consultation (see below 
+3.   Adjustments and additions as a result of first stage stakeholder consultation. 
 
-
-* # **Summary of data classes and categories collected**
-Three main classes of data have been identified as critical to open data platforms on the building stock in order to:
-* **advance scientific research into the urban environment to support stock sustainability and resilience**
-* **monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
-* **engage stakeholders in this process**. 
+ 
 
 
 
