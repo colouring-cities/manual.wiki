@@ -6,9 +6,22 @@ The Colouring London/Colouring Britain prototype tested within the Colouring Cit
 
 ## **Types of data collected and main data categories**
 Three types of microspatial data are collected. These relate to: 
+
+
+* ** Comprehensive microspatial data on stock performance (socio-cultural, economic and environmental**
+
+* ** Comprehensive microspatial data on current dynamic behaviour**
+Includes information on location of new build, demolition, adaptation (proposed), and on constraints to speed of change e.g. designation
+* ** Microspatial time series data over 100 years +**
+
 * **Current stock composition** and building characteristics at building level 
+Includes information on building location, use, age, typology, dimensions, street context, and development team
+
 * **Building performance and quality** (socio-cultural, economic and environmental)
-* **Dynamic behaviour** of typologies and sites both short-term (Planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles) illustrating patterns, cycles and underlying rules.
+Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
+
+* **Dynamic behaviour** of typologies and sites both short-term
+Includes planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles) illustrating patterns, cycles and underlying rules. 
 
 Classes are split into the following 12 data categories. These are also integrated into the CCRP logo and the platform's interactive keypad. (add image). The naming and ordering of these categories is flexible and adaptable and is explained further below.
 1.  **Location**
@@ -24,19 +37,12 @@ Classes are split into the following 12 data categories. These are also integrat
 11. **Dynamics (long-term)**
 12. **Community**
 
-## **Data type selection methods**
-The four core types of data captured in the Colouring London prototype and listed below have been selected based on 
-i) data types incorporated into the Building Exploratory's public GIS platform design 
-ii) an extensive literature review of research on data required in the analysis of building stocks, with specific reference to sustainability sience, urban sciencerelating to stock sustainability and complexity in the stock, and discussed in Section B, and within stakeholder consultation (see Chaper x-x). They are:
+## **Data selection methods**
+The four core types of data captured in the Colouring London prototype and listed below have been selected based on: 
+i)   Work into public GIS platforms on building stocks (at building level) undertaken by the Building Exploratory charitable trust in the 1990s 
+ii)  A literature review of data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
+iii) Stakeholder identification and consultation (see below 
 
-* ** Comprehensive microspatial data on current stock composition**
-Includes information on building location, use, age, typology, dimensions, street context, and development team
-* ** Comprehensive microspatial data on stock performance (socio-cultural, economic and environmental**
-Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
-* ** Comprehensive microspatial data on current dynamic behaviour**
-Includes information on location of new build, demolition, adaptation (proposed), and on constraints to speed of change e.g. designation
-* ** Microspatial time series data over 100 years +**
-Includes information on historical constructions, demolitions, change of use, typology obsolescence
 
 
 Editor polly64. editing in progress 
