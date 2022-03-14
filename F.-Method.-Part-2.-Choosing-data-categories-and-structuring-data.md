@@ -1,4 +1,7 @@
-Currently being edited
+Currently being edited 
+
+Editor polly64. 
+
 
 ## **Summary description**
 
@@ -39,9 +42,6 @@ The four core types of data captured in the Colouring London prototype and liste
 
 3. Stakeholder identification and consultation (see below 
 
-
-
-Editor polly64. editing in progress 
 
 * # **Summary of data classes and categories collected**
 Three main classes of data have been identified as critical to open data platforms on the building stock in order to:
