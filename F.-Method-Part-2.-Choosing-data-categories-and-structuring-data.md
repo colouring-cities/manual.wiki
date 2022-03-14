@@ -38,6 +38,7 @@ These are split into the following 12 data categories which are in turn integrat
 9.  **Sustainability**
 11. **Dynamics (long-term)**
 12. **Community**
+
 This includes:
 * **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
 * **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus)
@@ -53,12 +54,6 @@ The four methods of selecting core types of data captured in the Colouring Londo
 2.   Selection expanded based on literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B).
 
 3.   Adjustments and additions made as a result of first stage stakeholder consultation. 
-
- 
-
-
-
-# **Data selection method**
 
 Both data classes, categories and subcategories, have been selected based on the literature review (Chapter 2) and London/UK consultation programme first phase ( Chapter 3) undertaken at The Centre for Advanced Spatial Analysis UCL between 2016 and 2019. Categories and subcategories have also been influenced by the iterative process of action research, and experimention with data collection pre and post Colouring London's release (see also Appendices). The limited number of main data categories has also been influenced by two platform needs. Firstly the need to create a simple to understand interface accessible to all built environment stakeholders; for this the use of a limited number of categories and a clear graphic has been important. The second the desire to test the hypothesis that the same fixed number of main data categories are required across all countries to support sustainable urban development, and related research, and that if these categories of data can be identified and ordered in a specific way (and then populated with data), then, as in the Periodic table, then underlying relationships between specific building characteristics and constraints to sustainable trajectories may be better understood (see also work by Steadman and Berghauser Pont on use of 2D graphics to infer building form and refs). 
 
