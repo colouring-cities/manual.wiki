@@ -15,14 +15,13 @@ The purpose of data capture can be summarised as follows:
 ## **Kinds of data collected and main data categories**
 Three kinds of microspatial data are collected. These relate to: 
 
-1. **Current stock composition** and building characteristics at building level. 
-Includes information on building location, use, age, typology, dimensions, street context, and development team
+1. **the current composition of the stock** e.g building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
 
 2. **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
 3. **Dynamic behaviour of buildings and typologies**.
-Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term (lifespan data, survival data, cycles illustrating patterns, cycles and underlying rules). 
+Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the exsiting stock, and construction and demolition dates for all demolished buildings ever built). 
 
 These are split into the following 12 data categories which are in turn integrated into the CCRP logo and the platform's interactive keypad. (add image).
 
@@ -46,19 +45,20 @@ This includes:
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 The naming and ordering of these categories is flexible and is further discussed further below.
 
+
 ## **Action research approach to development of data categories**
 Four methods of selecting core types of data captured in the Colouring London prototype were used:
 Selection based on:  
 
-* **Drawing from an existing framework: The Building Exploratory**: Reference to Polly Hudson's work at The Building Exploratory on a prototype public GIS platform for microspatial data on building stocks (microspatial level)- 1990s, and on the mapping of age data. (developed 1998-2010) 
+* **Drawing from Polly Hudson's work at The Building Exploratory on a prototype public GIS platform layering microspatial data at building level on building stocks (1998-9), and on the development of building age maps to geolocate typologies/target retrofit (1996, 2010). 
 
 * **Tailoring the framework to support the sustainability and resilience agenda**: The literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B) (2014-2017).
 
-* **Consultation: Adjusting the framework following consultation to meet stakeholder needs (2016-2018).**
+* **Consultation: Adjusting to the framework following consultation to meet stakeholder needs (2016-2018).**
 
-* **Post platform set-up: testing and adjusting subcategories to meet data user and data platform needs (2019-2022)**.
+* **Post platform set-up: testing and adjusting subcategories by development team to meet data user and data platform needs (2019-2022)**.
  
-* **Post platform set-up: Meeting user feedback requirement - currently underway**.
+* **Post platform set-up: Adressing platform user feedback - currently underway**.
 
 **1. Drawing from an existing framework: The Building Exploratory (1998-9)** 
 Draft data categories for the Colouring London prototype were first selected based on the public GIS system interface visualising microspatial data on the building stock built, tested for the London Borough of Hackney, and designed by Polly Hudson for The Building Exploratory London, in 1998 and built by The London Borough of Hackney (see Section 2). Here building level information was collated, visualised and made accessible for viewing using Ordnance Survey building polygons (the precursor to OS Mastermap) on the Council's intranet only, via its OS licence.   Users were able to type in their address and zoom down fly onto vectorised footprint/polygon for a specific building, home or otherwise. The could then click on layers of colour coded vectorised data, or raster images. Building footprints and attribute data were not permitted for release or for visualisation on the internet. Specific interactive polygons, each providing streetview images were also integrated.  The only method for data capture tested was the upload of data available from the local authority, selected by Hudson. Data collection focused on current composition and dynamics data, not performance. 
@@ -66,6 +66,8 @@ Draft data categories for the Colouring London prototype were first selected bas
 Borough scale datasets visualised were as follows: aerial imagery; OS Landline building footprint data (1998); OS Historical mapping data (building level) - purchased by LBH for contamination mapping -; LBH housing stock, New Islington and Hackney Housing association stock; designated assets; background mapping information; colour-coded bomb damage maps from the 1940s were added later. (The platform was accompanied, in the Building Exploratory's space,  with aggregated data visualisations for London developed in collaboration with the Centre for Advanced Spatial Analysis, UCL). Critically the way in which types of data were presented and linked, and the use of colour,  was strongly influenced by the need to engage diverse non-technical audiences in the spatial mapping of building attribute data, and in expert sharing knowledge between buildings users, industry, government, academia and the third sector (here outside the platform but through the development of the Exploratory's community led-exhibition on buildings) also strongly influenced was also to Exploratory was also influential in the design of the interface to promote inclusivity. 
 
 The content framework also drew from Hudson's 2010 work, supported by The London Borough of Camden into the extraction of age data from historical maps to geolocate typologies, for more rapid and accurate targeting of retrofit (see V. Appendix 3) 
+
+
 
 **Tailoring the framework to support the urban sustainability and resilience agenda**
 Between 2014 and 2017 doctoral training funding from the UK's Engineering and Physical Science Research Council (EPSRC) allowed for the basic content design for a prototype data platform on the stock to be built on through an extensive review of literature exploring types of data need to analyse and forecast resilience and sustainability in the stock. Findings from the review are recorded in Section B. The most important findings at this stage were that b) more detailed current attribute data was needed for all buildings in the stock, b) that data on performance the following types of data were also needed: a) additional current building characteristics,  b) construction and demolition data/lifespan data for demolished typologies, data on how buildings have an are changing and adapting in plots at the sub-building level. Relevance of specific data categories for specific applications are recorded in V. Appendix 4. At this stage the 12 data categories were identified 
