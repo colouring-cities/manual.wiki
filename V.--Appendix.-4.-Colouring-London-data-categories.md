@@ -26,7 +26,9 @@ The CCRP's collaboration with Ordnance Survey has allowed us to demonstrate how 
 
 ### **GitHub issue, website info page, and map page links**
 https://colouringlondon.org/view/location
+
 https://github.com/colouring-london/colouring-london/issues/565
+
 https://www.pages.colouring.london/location	
 
 ### **Examples of location data uses**
