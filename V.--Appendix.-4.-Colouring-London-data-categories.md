@@ -2,7 +2,7 @@
 ## **Introduction**
 This section provides details of data categories and includes information on subcategories, related information pages, Github links containing discussions on subcategory development, and reasons for data collection.
 	
-## **1. BUILDING LOCATION DATA** 
+## **1. LOCATION: Building location data** 
 
 The basic building blocks for CCRP platforms that collect, collate, clearly visualise and disseminate building level spatial data on buildings stocks are comprehensive building footprint geometries and location data (e.g. address data and building coordinates). These are also essential for any detailed spatial analysis and spatial modelling of the building stock. In the UK, footprints for the entire country are contained within the OS MasterMap Topography Layer product (OSMM), overseen by The Department for Business, Energy and Industrial Strategy (BEIS) and managed by Ordnance Survey, the UK’s national mapping agency (Ordnance Survey, 2021a). These provide information on spatial location, building geometry, area, perimeter, and number and size and shape of walls, and can act as mini filing cabinets, within Geographic Information Systems (GIS), within which attribute data can be visualised and stored. Building footprints also support inference of other characteristics, such as age, height and 3D form (as discussed in Chapters 4, 5 and 7). Extrusions from footprints can also be used to generate simple 3D models. 
 
