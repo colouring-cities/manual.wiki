@@ -1,43 +1,35 @@
-This section provides details of data categories, subcategories, weblinks to interactive maps, web information pages, Github links - and discussions on category development, and reasons for data collection.
+
+## **Introduction**
+This section provides details of data categories and includes information on subcategories, related information pages, Github links containing discussions on subcategory development, and reasons for data collection.
 	
 ## **1. BUILDING LOCATION DATA** 
 
-The basic building blocks for CCRP platforms that collect, collate, clearly visualise and disseminte building level spatial data on buildings stocks are comprehensive building footprint geometries and location data (e.g. address data and building coordinates). These are also essential for any detailed spatial analysis and spatial modelling of the building stock. In the UK, footprints for the entire country are contained within the OS MasterMap Topography Layer product (OSMM), overseen by The Department for Business, Energy and Industrial Strategy (BEIS) and managed by Ordnance Survey, the UK’s national mapping agency (Ordnance Survey, 2021a). These provide information on spatial location, building geometry, area, perimeter, and number and size and shape of walls, and can act as mini filing cabinets, within Geographic Information Systems (GIS), within which attribute data can be visualised and stored. Building footprints also support inference of other characteristics, such as age, height and 3D form (as discussed in Chapters 4, 5 and 7). Extrusions from footprints can also be used to generate simple 3D models. 
+The basic building blocks for CCRP platforms that collect, collate, clearly visualise and disseminate building level spatial data on buildings stocks are comprehensive building footprint geometries and location data (e.g. address data and building coordinates). These are also essential for any detailed spatial analysis and spatial modelling of the building stock. In the UK, footprints for the entire country are contained within the OS MasterMap Topography Layer product (OSMM), overseen by The Department for Business, Energy and Industrial Strategy (BEIS) and managed by Ordnance Survey, the UK’s national mapping agency (Ordnance Survey, 2021a). These provide information on spatial location, building geometry, area, perimeter, and number and size and shape of walls, and can act as mini filing cabinets, within Geographic Information Systems (GIS), within which attribute data can be visualised and stored. Building footprints also support inference of other characteristics, such as age, height and 3D form (as discussed in Chapters 4, 5 and 7). Extrusions from footprints can also be used to generate simple 3D models. 
 
 OSMM provides 100% footprint coverage in for Britain, geometric precision, systematic updating, and the tracking of footprint lifecycles (Ordnance Survey, 2021b). OSMM footprints will be therefore most one of the most important ingredients in any open data platform on the stock, Without these spatial data on buildings, current and historical, cannot be collated, captured, visualised or released, nor can spatial patterns relating to composition and change be clearly understood (with point data in visualisations being of much more limited use).Though OpenStreetMap footprints are available for UK cities these cannot currently compare with the accuracy, coverage or systematic updating of OSMM. The more accurate and comprehensive the footprint data,  the more accurate the analysis and modelling has he potential to be. 
 
 Microsoft/Bing’s current application of artificial intelligence to satellite imagery, generating open footprints including for the US, Canada, Uganda and Australia now being integrated by OSM, alongside open street-network and international national mapping agency data (where available), and other types of open, crowdsourced, geoinformation (Microsoft, 2019; 2020). The OSM/Microsoft partnership is important in that it means that footprints, which are the basic building block for open data platforms, are likely to become increasingly available at global scale. OSM therefore forms an extremely important repository of building footprint data which forms the basic building block for reproduction of CCRP open code by other cities and countries. OSM building IDs are therefore included as part of Colouring London location data, and maximise platform/data interoperability.
 
-This research looks, in the first instance, to access OSMM footprints from OS, as the basic building block of the open platform prototype, and to visualise, and through doing this, to show how prototypes can be built that can make multiple types of building attribute data for UK cities, easily accessible for the first time. This will require significant to work to overcome existing restrictions. 
+In the UK comprehensive open footprints are not available. Since 2016 permission has been given by Ordnance Survey, the UK's national mapping agency, for OS MasterMap footprints (OSMM) to be used to test the London prototype. (For this a separate agreement was also set up with The Greater London Authority to access its OSMM licence. For Colouring Britain a similar arrangement is being discussed with specific government departments0.  
 
-Colouring London 'Info' page description providing background to capture for readers:
-__'For Colouring London to be able to map the data you donate, and for you to be able see your building or buildings colour, we use up-to-date information on the location, and 'footprint' or ground plan outline of every building in London. Footprints act as mini filing cabinets, storing, locating and visualising contributed data. Since 2016 permission has been given by Ordnance Survey, the Uk's national mapping agency, to use OSMasterMap footprints (OSMM) for London for this specific purpose. A separate agreement has also had to be set up with The Greater London Authority to allow Colourng Londonto use its OSMM data via the GLA's licence. 
+As a result of the work of the open data movement, including Wikipedia, OpenStreetMap and The Open Data Institute, and sustained pressure from built environment stakeholders and others on the UK government to release location data and footprint geometries data, in 2017 the UK Treasury announced that, owing to the potential significance of OS MasterMap to the UK economy, its premium product, OSMM would begin to be opened up for public use. In 2019 The Geospatial Commission, comprising OS and other holders of large-scale spatial datasets, was also set up the government, to increase use of geospatial data. Further information on the opening up of UK location data can be found here https://www.ordnancesurvey.co.uk/business-government/public-sector-geospatial-agreement https://www.geoplace.co.uk/new-freedoms-to-share-uprns-and-usrns. 
 
-Colouring London is a product of the open data movement, driven in large part driven by the pioneering work of organisations such as Wikipedia, OpenStreetMap and The Open Data Institute. As a result also of sustained pressure on the UK government to release location data and footprint geometries data, from many sectors over many years, in 2017 the UK Treasury announced that, owing to the potential significance of OS MasterMap to the UK economy, its premium product, OSMM would begin to be opened up for public use. In 2019 The Geospatial Commission, was also set to increase use of geospatial data. Further information this can be found here https://www.ordnancesurvey.co.uk/business-government/public-sector-geospatial-agreement https://www.geoplace.co.uk/new-freedoms-to-share-uprns-and-usrns. Though we visualise spatial data, and offer downloads, and since 2020 have been permitted (using UPRNs) provide centroid coordinates, current OS copyright restrictions mean that, we still cannot release footprint geometries derived from OSMM.
+The CCRP's collaboration with Ordnance Survey has allowed us to demonstrate how and why the open release of comprehensive, updated national mapping agency data at building level is now essential to meet urban sustainability and resilience goals, and  to show how the release of national mapping data has the capacity to unlock vast repositories of currently untapped knowledge about the city's buildings, held by the public and by diverse sectors and organisations, and able to be used, and willing to be donated, for the common good. However though we are permitted to visualise spatial data using OSMM, and since 2020 have been allowed to offer open downloads of data with a UPRN linked centroid coordinate, we still cannot access government held UK address data, or release footprint geometries, or fully exploit these, using computational approaches to infer many types of building characteristic. 
 
-The CCRP's collaboration with Ordnance Survey has allowed us to demonstrate how and why the open release of comprehensive, updated national mapping agency data at building level is now essential to meet urban sustainability and resilience goals, and  to show how the release of national mapping data has the capacity to unlock vast repositories of currently untapped knowledge about the city's buildings, held by the public and by diverse sectors and organisations, and able to be used, and willing to be donated, for the common good.'. _  
+### **Location subcategories**
+* **Address**   - Building Name, numbers, street name, town, postcode
+* **Ordnance Survey TOID** (UK national mapping agency Topographic Identifier/ building polygon ID)
+* **Unique property reference number** (UPRN) (unique UK government property ref)
+* **OpenStreetmap ID**
+* **Latitude** (Polygon centroid)
+* **Longitude** (Polygon centroid)
 
-
-​
-
-Out data is also being linked to Open Street Map  to  OSM building ID's and lat/long data. The greater the number of location categories filled on our map, including building address, lat/long, OSMM UPRN and TOID, and OSM subcategories,  the darker the buildings  become to you allow you to see easily where more data are required. 
-
-**Address**   - Building Name
-              - Building Number
-              - Street Name 
-              - Town
-              - Postcode
-- Ordnance Survey TOID (UK national mapping agency Topographic Identifier/ building polygon ID)
-- Unique property reference number (UPRN) (unique UK government property ref)
-- OpenStreetmap ID
-- Latitude (Polygon centroid)
-- Longitude (Polygon centroid)
-
+### **GitHub issue, website info page, and map page links**
 https://colouringlondon.org/view/location
 https://github.com/colouring-london/colouring-london/issues/565
 https://www.pages.colouring.london/location	
 
-Examples of location data uses:
+### **Examples of location data uses**
 * Address data and UPRNs allows captured data to be linked with other socio-economic & environmental information
 * Building numbers are also particularly important in crowdsourcing to help users colour-in information for the correct building
 * Building footprint polygons provide:
