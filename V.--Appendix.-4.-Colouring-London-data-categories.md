@@ -130,6 +130,28 @@ https://colouringlondon.org/view/age
 https://github.com/colouring-london/colouring-london/issues/607
 https://www.pages.colouring.london/age
 
+•	Provides baseline data from which lifespans can be calculated
+•	Provides start-of-life data for extant stock
+Can be used to infer:
+•	Typology/3D form (with footprint & land use) 
+•	Land use (with footprint)
+•	Height (with footprint and typology)
+•	Materials and construction system (with local typology)
+•	Internal layout (with footprint and local typology)
+•	Roof type (with local typology)
+•	Plan complexity (with local typology)
+•	External detailing (with typology)
+•	Internal detailing (with typology) 
+•	Required to analyse age diversity of areas
+•	Dynamic classification (with land use and adjacency)
+•	Designation/protection level 
+•	Building standards to which building built
+•	Required as core building may have been hollowed out
+Infers
+•	Diversity of age in plots infers resilience and adaptability
+•	Construction and energy performance and building standards
+
+
 ## **5. SIZE**
 - Storeys (Core; Attic; Basement)
 - Height (to Apex; to Eaves)
@@ -145,6 +167,23 @@ https://colouringlondon.org/view/size
 https://github.com/colouring-london/colouring-london/issues/584
 https://www.pages.colouring.london/shapeandsize
 
+•	Provides data to calculate land use coverage
+•	Supports floorspace calculation
+•	Required to calculate space and material volumes
+•	Required for calculations relating to energy and waste flows
+•	Required for quantification of domestic and non-domestic floorspace available in cities for specific activities in relation to amount needed
+•	Required for valuation (with age, typology, land use, storeys)
+•	Can be used to infer height (with storeys) 
+•	Provides data for accessibility and adaptability analysis
+•	Required to calculate volume 
+•	Infer typology (with footprint and age)
+•	Provides approximation of floorspace (with ground floor area)
+•	Required for accessibility and adaptability analysis
+•	Can be used to infer height (with local typology/age)
+•	Provides data for heat loss analysis 
+•	Increases accuracy of material volume calculations
+
+
 ## **6. CONSTRUCTION** 
 - Core Material
 - Secondary Material
@@ -154,6 +193,16 @@ https://www.pages.colouring.london/shapeandsize
 https://colouringlondon.org/view/construction
 https://github.com/colouring-london/colouring-london/issues/605
 https://www.pages.colouring.london/construction
+
+•	Provides information method of construction
+•	Required in material waste flow calculation
+Can be used to infer:
+•	Age
+•	Building longevity 
+•	Complexity of repair
+•	Capacity for adaptation
+•	Potential health related issues
+
 
 ## **7. STREETSCAPE**
 - Pavement Width (Average)
@@ -166,6 +215,24 @@ https://www.pages.colouring.london/construction
 https://colouringlondon.org/view/streetscape	
 https://github.com/colouring-london/colouring-london/issues/609
 https://www.pages.colouring.london/greenery
+
+Plot geometry defined by physical boundary	•	Provides data for density/adaptability analysis
+•	Provides data to measure accessibility from 
+street 
+•	Infer dynamic tissue type
+Land ownership parcels	•	Required to assess adaptability 
+•	Can be used to quickly geolocate ‘campus’ tissue  
+•	Acts as a proxy for plot geometry
+Land ownership	•	Provides information on constraints on 
+adaptability 
+•	Infers potential resilience to demolition
+Street network geometry	•	Required for procedural typology generation
+•	Required to measure accessibility from street
+•	Required to measure capacity for adaptability/densification/resilience
+•	Infers land use
+•	Infers dynamic tissue type
+Street network width 	•	As above
+
 
 ## **8. TEAM**
 Where applicable:
@@ -181,6 +248,9 @@ Where applicable:
 https://colouringlondon.org/view/team
 https://github.com/colouring-london/colouring-london/issues/406
 https://www.pages.colouring.london/team
+
+
+
 
 ## **9. PLANNING**
 - Planning Portal Link
@@ -198,6 +268,19 @@ https://colouringlondon.org/view/planning
 https://github.com/colouring-london/colouring-london/issues/538
 https://www.pages.colouring.london/planning
 
+Designation/
+Protection status	•	Can be used to infer resilience to demolition/longevity
+•	Can be used to infer age (with footprint)
+•	Recognises value to city life
+Demolitions	•	Updates age data
+•	Provides end-of-life data
+•	Provides data for lifespan/metabolism rates 
+•	Provides data for calculating survival rates 
+•	Can be used to infer typology vulnerability
+•	Can be used to infer geolocation of new build in capacitated systems
+New build insertions	•	Provide information on additions to the stock as a system 
+•	Also provides age of new insertions
+
 ## **10. SUSTAINABILITY** 
 - BREAM Rating
 - DEC Rating
@@ -211,6 +294,12 @@ https://colouringlondon.org/view/sustainability
 https://github.com/colouring-london/colouring-london/issues/435
 https://www.pages.colouring.london/sustainability
 
+Energy rating	•	Provides information of energy performance r
+Retrofit status	•	Provides information on retrofit undertaken
+•	Can be used to infer retrofit still required
+Repairability rating	•	Can be used to indicate repairability of the buildings based on typology and construction type
+Adaptability rating	•	Adaptability based on capacity to adapt within plot
+
 ## **11. DYNAMICS**
 - Pairs of Dates for Years of Construction and Demolition of All Buildings Ever Built on Site
 - Lifespans Derived from Pairs
@@ -220,6 +309,19 @@ https://www.pages.colouring.london/sustainability
 https://colouringlondon.org/view/dynamics
 https://github.com/colouring-london/colouring-london/issues/545
 https://colouringlondon.org/view/dynamics
+
+Number and date of all historical construction and demolition pairs on site	•	Provides comprehensive lifespan data 
+Historical land use change 	•	Provides comprehensive land use change data
+Dynamic tissue type 	•	Infers 3D form
+•	Infers rates and rhythms of turnover 
+Longitudinal historical footprint data link (layered raster maps) 	•	Provides visual data on 2D adaptation/mutations 
+•	Provides data on historical densification patterns and adaptability
+•	Provides data on changes to floorspace availability over time 
+•	Can infer historical land use
+•	Can infer historical typology and form
+•	Geolocates all buildings in original age cohort
+•	Geolocates surviving cohort examplesSupports lifespan analysis/can be used to infer start and end of life
+
 
 ## **12. COMMUNITY** 
 - Do You Think This Building Contributes to Local Area/City?
