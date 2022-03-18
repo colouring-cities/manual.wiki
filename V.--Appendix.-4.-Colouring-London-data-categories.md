@@ -16,7 +16,7 @@ As a result of the work of the open data movement, including Wikipedia, OpenStre
 
 The CCRP's collaboration with Ordnance Survey has allowed us to demonstrate how and why the open release of comprehensive, updated national mapping agency data at building level is now essential to meet urban sustainability and resilience goals, and  to show how the release of national mapping data has the capacity to unlock vast repositories of currently untapped knowledge about the city's buildings, held by the public and by diverse sectors and organisations, and able to be used, and willing to be donated, for the common good. However though we are permitted to visualise spatial data using OSMM, and since 2020 have been allowed to offer open downloads of data with a UPRN linked centroid coordinate, we still cannot access government held UK address data, or release footprint geometries, or fully exploit these, using computational approaches to infer many types of building characteristic. 
 
-### **Location subcategories**
+* ### **Location subcategories**
 * **Address**   - Building Name, numbers, street name, town, postcode
 * **Ordnance Survey TOID** (UK national mapping agency Topographic Identifier/ building polygon ID)
 * **Unique property reference number** (UPRN) (unique UK government property ref)
@@ -24,16 +24,16 @@ The CCRP's collaboration with Ordnance Survey has allowed us to demonstrate how 
 * **Latitude** (Polygon centroid)
 * **Longitude** (Polygon centroid)
 
-### **GitHub issue, website info page, and map page links**
+* ### **GitHub issue, website info page, and map page links**
 https://colouringlondon.org/view/location
 
 https://github.com/colouring-london/colouring-london/issues/565
 
 https://www.pages.colouring.london/location	
 
-### **Examples of location data uses specifically in terms of attribute data provision**
-* Address data and UPRNs allows captured data to be linked with other socio-economic & environmental information
-* Building numbers are also particularly important in crowdsourcing to help users colour-in information for the correct building
+* ### **Examples of location data uses in relation to building attribute data provision**
+* Address data and UPRNs allows datasets to be linked 
+* Building numbers are also important in crowdsourcing to help users colour-in the correct building when adding data
 * Building footprint polygons provide:
 •	Spatial ‘filing cabinets’ allowing geolocated data to be captured, collated and visualised 
 •	Clearer and more dramatic colour visualisations than possible with point data 
@@ -55,11 +55,13 @@ https://www.pages.colouring.london/location
 
 ## **2. USE: Current building use**
 
+Land use is one of the data types most commonly used in city analysis and is relevant to the modelling of planning, energy, housing, transportation and economic development. However despite demand, comprehensive open land use data, at building level, are not currently available for London or any UK city. Data do exist, but access, and /or use is restricted. The main sources are HMRC's Valuation Office Agency, which holds land use information for approximately 27 million taxable UK properties, and Ordnance Survey's Addressbase products. Until existing land use datasets are opened up by the UK government, Colouring London will need to crowdsource this information.  Once open release does occur, the focus will be able to move from capturing land use data, to updating, verifying and enriching data instead. 
+
 Which buildings in London are used for which types of activity? Where do people live and work? Or experiment, research and create? Where can you eat out, or see a show?  Where can you learn, exercise or be cared for? How much space is allocated for each type of activity? How much is available for community use? How many different types of land use are there in London, and in which areas is land use most diverse? 
 
 In order to analyse cities in a more scientific way, we first need to count and locate what's in them as accurately as possible.  What kind? How many? Where? are the questions we need to ask. Once these spatial statistics have been captured, the data can then be analysed to identify patterns, and underlying causes for them, to help solve complex urban problems. Are certain mixtures of land use, for example, important in creating economically successful areas? Is an area likely to thrive less where a single land use dominates? Where do specific types of land use cluster in London and how does this affect the way the city operates?
 
-Land use is one of the data types most commonly used in city analysis and is relevant to the modelling of planning, energy, housing, transportation and economic development. However despite demand, comprehensive open land use data, at building level, are not currently available for London or any UK city. Data do exist, but access, and /or use is restricted. The main sources are HMRC's Valuation Office Agency, which holds land use information for approximately 27 million taxable UK properties, and Ordnance Survey's Addressbase products. Until existing land use datasets are opened up by the UK government, Colouring London will crowdsource this information.  Once open release does occur, we will move from our current focus on capturing land use, to updating, verifying and enriching data instead. 
+
 * **Current Use** (Group (e.g. dwelling) including mixed use - sub-group (e.g. flat) to be added in time)
 * **Current Use** (Order (e.g. residential) autogenerated from group)
 
