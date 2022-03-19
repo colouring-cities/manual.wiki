@@ -24,17 +24,16 @@ Current characteristics; Current state/performance; Dynamic behaviour (short & l
 * **Building data Classes**         
 Residential; Non-Residential 
 * **Building Data Orders**          
-e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
+E.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. (NB NLUD 'Community service grouping' check)  
 * **Building Data Family**        
-e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, workshops
+E.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, workshops
 * **Building Data Genus/Kind**           
-e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
-                                     Warehouses: Victorian warehouses
+E.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, Cold storage warehouse, Distribution centre
 * **Building Data Species/Typology**
-e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
+E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
                                      Victorian bonded warehouses 
 * **Building data Sub Species**     
-e.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
+E.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
