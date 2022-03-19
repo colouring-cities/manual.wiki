@@ -40,13 +40,17 @@ Data relating to the three divisions are distributed across 12 subject areas to 
 11. **Dynamics (long-term)**
 12. **Community**
 
-The 12 categories are then grouped in a colour- coded 3 x 4 category grid which also forms the main visual for the platform interface's keypad, and the platform logo (see also Section x. Interface design). e and is further discussed further below.
+The 12 categories are then grouped in a colour- coded 3 x 4 category grid which also forms the main visual for the platform interface's keypad, and the platform logo (see also Section x. Interface design).
 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
+* The distribution of the three data divisions is as follows:
+* Current stock composition: Location, Use, Type, Age, Size, Construction & Streetscape
+* Building performance/quality: Team, Sustainability & Community
+* Dynamic behaviour: Planning and Dynamics
 
-Three divisions of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespan
-* **Class**         
+
+         
 Within these divisions data on buildings with distinct type of layout and level of complexity are collected: (see urban morphology ADD). These can be summarised as spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
 * **Order**          
 With Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
@@ -58,6 +62,7 @@ E.g. for Dwellings: Victorian terraced houses, Edwardian mansion blocks, 1930s h
 E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g Victorian warehouses: Victorian bonded warehouses 
 * **Building data Sub Species**     
 E.g for Early Victorian terraced houses with sub basements: These with common later accretions such as full width rear extension.
+
 
 Subcategories Figure 9.4  Colouring London dashboard 2021 with interactive category grid open
 
