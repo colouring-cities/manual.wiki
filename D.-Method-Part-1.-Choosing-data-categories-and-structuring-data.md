@@ -13,7 +13,7 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomical classification**
-Data held within the Colouring London database/platform can be classified using taxonomic ranks broadly drawn from biological classifications:
+Data held within the Colouring London database/platform is classified using taxonomic ranks broadly drawn from biological classifications:
 
 * **Data Domain**:          Physical Infrastructure
 * **Data Kingdom**:         Buildings
