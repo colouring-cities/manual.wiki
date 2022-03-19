@@ -26,9 +26,9 @@ Residential; Non-Residential
 * **Order**          
 E.g. for Residential buildings (All residential buildings). E.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
-E.g. for Residential buildings: Dwellings, residential care homes etc.. E.g. for Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
+E.g. for Residential buildings: Dwellings, Residential care homes, etc.. E.g. for Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
 * **Building Data Genus/Kind**           
-E.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, Cold storage warehouse, Distribution centre
+E.g. for Dwellings: Victorian terraced houses, Edwardian mansion blocks, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, cold storage warehouses, distribution centres
 * **Building Data Species/Typology**
 E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g Victorian warehouses: Victorian bonded warehouses 
 * **Building data Sub Species**     
