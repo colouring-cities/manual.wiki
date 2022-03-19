@@ -19,12 +19,14 @@ Data held within the Colouring London database/platform is classified using taxo
 * **Building data Kingdom**:         Buildings
 * **Building data Divisions**:       Current building characteristics; Current state/performance; Dynamic behaviour (short & long-term)
 * **Building data Classes**:         Residential; Non-residential 
-* **Building data Orders**:          e.g. for Residential buildings (Residential buildings); e,g for Non-residential buildings (Retail, Industrial, 
-                                     Utilities, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
+* **Building data Orders**:          e.g. for Residential buildings (Dwellings, care homes, refuges); e.g for Non-residential buildings (Retail,
+                                     Industrial, Utilities, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
 * **Building data Families**:        e.g. for Residential buildings: Dwellings: Houses, flats, maisonettes; e.g. For Non-residential Retail buildings:
-                                     Highstreet shops, supermarkets, corner shops                       
-* **Building data Genus/Typology**:  e.g. for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house
-* **Building data Species**:         e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements
+                                     Highstreet shops, supermarkets, corner shops; e.g. for Non-residential Industrial buildings: Factories, Warehouses,
+                                     Industrial plants, workshops
+* **Building data Genus/Typology**:  e.g. for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house; e.g. for
+                                     Warehouses: Victorian warehouses
+* **Building data Species**:         e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements; 
 * **Building data Sub Species**:     e.g for Early Victorian terraced houses with sub basements: With full width extension
 
 ### **1. Building data classes**
