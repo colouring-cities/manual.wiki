@@ -13,18 +13,18 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomic classification**
-Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working. The classification focuses on building use and form. Attention is also paid to taxonomies for built form and 'urban tissue' developed in the context of urban morphology (see Kropf, Steadman) ADD 
+Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working. The classification is based on both building use and form. Attention is also paid to taxonomies for built form and 'urban tissue' developed in the context of urban morphology (see Kropf, Steadman, Berghauer Point and where the plot, street and building are all condsidered ) ADD 
 
 * **Domain**          
 Physical Infrastructure
 * **Kingdom**         
 Buildings
 * **Division**       
-Current characteristics; Current state/performance; Dynamic behaviour (short & long-term)
-* **Class**         
-Residential; Non-Residential 
+Building characteristics; Building operation/performance; Dynamic behaviour/lifespan
+* **Class (distinct type of layout and level of complexity)**         
+Blocks, slabs, detached houses (see urban morphology ADD)
 * **Order**          
-E.g. for Residential buildings (All residential buildings). E.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
+Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
 E.g. for Residential buildings: Dwellings, Residential care homes, etc.. E.g. for Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
 * **Building Data Genus/Kind**           
