@@ -19,10 +19,10 @@ Data held within the Colouring London database/platform can be classified using 
 * Data Kingdom: Buildings
 * Data Divisions: Current composition, Current state/performance, Dynamic behaviour
 * Data Classes: Residential, non-residential 
-* Data Order: E.g. Residential buildings, Retail, Industrial, Community Services, Utilities and infrastructure, Recreation and leisure, Transport  
-* Data Family:
-* Data Family:
-* Data Species: 
+* Data Orders: E.g. Residential buildings, Retail, Industrial, Community Services, Utilities and infrastructure, Recreation and leisure, Transport  
+* Data Families: Dwellings, factories, mosques, dairies, shops
+* Data Genus:
+* Data Species: e.g  
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
