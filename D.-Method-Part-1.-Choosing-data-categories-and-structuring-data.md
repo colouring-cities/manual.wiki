@@ -17,12 +17,12 @@ Data held within the Colouring London database/platform can be classified using 
 
 * Data Domain: Physical Infrastructure
 * Data Kingdom: Buildings
-* Data Divisions: Current composition, Current state/performance, Dynamic behaviour
+* Data Divisions: Current building characteristics, Current state/performance, Dynamic behaviour (short & long-term)
 * Data Classes: Residential, non-residential 
-* Data Orders: E.g. Residential buildings, Retail, Industrial, Community Services, Utilities and infrastructure, Recreation and leisure, Transport  
-* Data Families: Dwellings, factories, mosques, dairies, shops
-* Data Genus:
-* Data Species: e.g  
+* Data Orders: e.g. Residential buildings, Retail buildings, Industrial buildings, Educational buildings, religious buildings etc, Utilities and infrastructure buildings, Recreation and leisure buildings, Transport buildings (NB NLUD 'Community servive' check)  
+* Data Families: e.g Residential buildings, religious buildings, agricultural buildings,  for residential, Dwellings; for non-residential Factories, Mosques, Dairies, Shops
+* Data Genus: e.g for Dwellings: House, flat, maisonette. For 
+* Data Species: e.g for Houses: Victorian terraced house, interwar semi-detached house
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
