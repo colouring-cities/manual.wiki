@@ -13,19 +13,18 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomic classification**
-Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working. The classification is based on building use and form (and at species/typology level also closely linked to age). Attention is also paid to taxonomies for built form as a whole which continue to be developed in the context of urban morphology (see Kropf, Steadman, Berghauer Point), and where the plot, street and building are all considered, is is the way in which they relate) ADD 
+Building data falls within the domain of physical infrastructure data. Three kinds of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespanBuilding data held within the Colouring London database/platform is organised has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working. The classification is based on building use and form (and at species/typology level also closely linked to age). Attention is also paid to taxonomies for built form as a whole which continue to be developed in the context of urban morphology (see Kropf, Steadman, Berghauer Point), and where the plot, street and building are all considered, is is the way in which they relate) ADD 
 
 * **Domain**          
 Physical Infrastructure data
 * **Kingdom**         
 Buildings data
 * **Division**       
-Three kinds of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespan
+Three divisions of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespan
 * **Class**         
-Within these divisions data on buildings with distinct type of layout and level of complexit are collected: (see urban morphology ADD). These are:
-Spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
+Within these divisions data on buildings with distinct type of layout and level of complexity are collected: (see urban morphology ADD). These can be summarised as spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
 * **Order**          
-Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
+With Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
 E.g. for Residential buildings: Dwellings, Residential care homes, etc.. E.g. for Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
 * **Building Data Genus/Kind**           
