@@ -49,19 +49,10 @@ The distribution of data relating to each of the three divisions across subject 
 * Dynamic behaviour: Planning and Dynamics categories
 
 ## **Data subcategories**
-Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2), (road width (m)) lifespan (no.years); categorical data such as building name, architect name, land use, and qualitative data (non-narrative/statistical only) specifically relating to how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability.
+Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data captured across, for example 'Size', 'Streetscape' and 'Dynamics' categories (e.g. building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years)); categorical data captured across, for example 'Location', 'Use' and 'Team' categories (e.g. building name, builder/architect name, land use), and qualitative data (non-narrative/statistical only) captured within ' the Community section' on how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability.
+
+## **Dynamic tissue classifications**
          
-Within these divisions data on buildings with distinct type of layout and level of complexity are collected: (see urban morphology ADD). These can be summarised as spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
-* **Order**          
-With Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
-* **Family**        
-E.g. for Residential buildings: Dwellings, Residential care homes, etc.. E.g. for Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
-* **Building Data Genus/Kind**           
-E.g. for Dwellings: Victorian terraced houses, Edwardian mansion blocks, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, cold storage warehouses, distribution centres
-* **Building Data Species/Typology**
-E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g Victorian warehouses: Victorian bonded warehouses 
-* **Building data Sub Species**     
-E.g for Early Victorian terraced houses with sub basements: These with common later accretions such as full width rear extension.
 
 
 Subcategories Figure 9.4  Colouring London dashboard 2021 with interactive category grid open
