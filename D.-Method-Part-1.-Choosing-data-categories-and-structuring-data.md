@@ -15,7 +15,7 @@ The purpose of data capture can be summarised as follows:
 ## **Kinds of data collected and main data categories**
 Three kinds of microspatial data are collected. These relate to: 
 
-1. **the current composition of the stock** e.g building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
+1. **Current composition of the stock** e.g current building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
 
 2. **Building performance and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
@@ -42,24 +42,27 @@ Categories include:
 * **quantitative data** e.g. under 'Size' (building height (m), storeys (no. storeys), footprint area (m2), 'Streetscape' (road width (m)) and 'Dynamics' (lifespan (no.years)). 
 * **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus of land uses groups/orders)
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
+
 The naming and ordering of these categories is flexible and is further discussed further below.
 
 
-## **Action research approach to development of data categories**
-Four methods of selecting core types of data captured in the Colouring London prototype were used:
-Selection based on:  
+## **Method for selection and development of data categories**
+Main data categories and categories have been selected as part of the action research approach involving extensive research, consultation, testing and iteration since 2016. This process forms part of the core project design and is necessary to continues to ensure data categories continue to be of relevance to as many stakeholders as possible.
 
-* ** Using datatypes selected and tested at The Building Exploratory (see section 3.  Overview of Methods and Influences), within its  microspatial building attribute data platform built 1998-9)
+The method used in the selection of the 12 core types of data captured in the Colouring London prototype was as follows:
+These were: 
 
-* ** Building on research into the value of building age maps to geolocate typologies/target retrofit (see section 3 as above).. 
+* ** Step 1: Incorporation of datatypes tested at The Building Exploratory** (see section 3), within its microspatial building attribute data platform built between 1998 and 1999, to develop a draft category framework**.
 
-* **Tailoring the framework to support the sustainability and resilience agenda**: The literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B) (2014-2017).
+* ** Step 2: Addition of building age subcategories** in line with findings from research (2010) into the use of building age map development to geolocate typologies and target retrofit (see section 3). 
 
-* **Consultation: Adjusting to the framework following consultation to meet stakeholder needs (2016-2018).**
+* ** Step 3: Tailoring of framework to support the sustainability and resilience agenda**: The literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B) (2014-2017).
 
-* **Post platform set-up: testing and adjusting subcategories by development team to meet data user and data platform needs (2019-2022)**.
+* **Step 4: First stage consultation on categories with stakeholder(2016-2018) and adjustment following feedback (see below)**
+
+* **Step 5: Post 2018 platform set-up: testing and adjusting subcategories through the process of manual data upload**
  
-* **Post platform set-up: Adressing platform user feedback - currently underway**.
+* **Step 6. Second stage consultation with Colouring Research Programme Partners and platform users (proposed), including improvement of feedback routes. 
 
 **1. Drawing from an existing framework: The Building Exploratory (1998-9)** 
 Draft data categories for the Colouring London prototype were first selected based on the public GIS system interface visualising microspatial data on the building stock built, tested for the London Borough of Hackney, and designed by Polly Hudson for The Building Exploratory London, in 1998 and built by The London Borough of Hackney (see Section 2). Here building level information was collated, visualised and made accessible for viewing using Ordnance Survey building polygons (the precursor to OS Mastermap) on the Council's intranet only, via its OS licence.   Users were able to type in their address and zoom down fly onto vectorised footprint/polygon for a specific building, home or otherwise. The could then click on layers of colour coded vectorised data, or raster images. Building footprints and attribute data were not permitted for release or for visualisation on the internet. Specific interactive polygons, each providing streetview images were also integrated.  The only method for data capture tested was the upload of data available from the local authority, selected by Hudson. Data collection focused on current composition and dynamics data, not performance. 
