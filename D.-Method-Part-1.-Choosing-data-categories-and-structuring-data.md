@@ -13,23 +13,23 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomical classification**
-Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below:
+Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international co-working:
 
-* **Building data Domain**:          
+* **Building Data Domain**:          
 Physical Infrastructure
-* **Building data Kingdom**:         
+* **Building Data Kingdom**:         
 Buildings
-* **Building data Divisions**:       
+* **Building Data Divisions**:       
 Current characteristics; Current state/performance; Dynamic behaviour (short & long-term)
-* **Building data Classes**:         Residential; Non-Residential 
-* **Building data Orders**:          e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings,
-                                     Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
-* **Building data Families**:        e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings:
-                                     Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses,
-                                     Industrial plants, workshops
-* **Building data Genus**:           e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
+* **Building data Classes**:         
+Residential; Non-Residential 
+* **Building Data Orders**:          
+e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
+* **Building Data Family**:        
+e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, workshops
+* **Building Data Genus/Kind**:           e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
                                      Warehouses: Victorian warehouses
-* **Building data Species/Typology**:e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
+* **Building Data Species/Typology**:e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
                                      Victorian bonded warehouses 
 * **Building data Sub Species**:     e.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
 
