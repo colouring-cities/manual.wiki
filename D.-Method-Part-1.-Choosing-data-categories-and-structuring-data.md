@@ -26,6 +26,8 @@ This includes short-term dynamics data (planning data/speed & scale of current p
 ## **Main subject categories**
 Data relating to the three divisions are distributed across 12 subject areas to maximise simplicity of the platform and to support inclusive use and to try to begin to unravel information on the stock as a complex dynamic system. The 12 subject areas form the main data categories, and are also discussed in detail in Appendix 1. These hold data on the following
 
+![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
+
 1.  **Location**
 2.  **Use**
 3.  **Type**
@@ -61,7 +63,7 @@ The ‘Planning’ category is designed to provide direct links for each buildin
 The ‘Dynamics’ category is the most complex and unique of the twelve categories which has been developed in collaboration with Maciej Ziarkowski in discussion with the Survey of London and Historic England. The first of five proposed stages relating to collection of data on the metabolism of the stock, building survival, and building lifespans has recently been released and is shown in Figure 9.12. This allows historians to add data on estimated construction and demolition dates of all buildings previously constructed on a building’s site, as well as enabling weblinks to sources of historical data to be added. Lifespans are automatically calculated once both types of data are entered, with uncertainty measures also included. Users are requested to state whether the recorded demolished building was completely contained within the present-day plot boundary, and if not then to suggest approximately how much of it would have been contained in this boundary, earlier buildings possibly spanning multiple contemporary plots (https://colouringlondon.org/edit/dynamics/).
 
 
-![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
+
 
 
 
