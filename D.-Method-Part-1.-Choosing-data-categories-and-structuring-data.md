@@ -13,7 +13,7 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomic classification**
-Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international co-working:
+Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working:
 
 * **Domain**          
 Physical Infrastructure
