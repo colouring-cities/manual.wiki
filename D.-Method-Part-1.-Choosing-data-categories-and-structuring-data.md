@@ -16,13 +16,14 @@ The purpose of data capture can be summarised as follows:
 Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international and cross sector co-working. The classification is based on building use and form (and at species/typology level also closely linked to age). Attention is also paid to taxonomies for built form as a whole which continue to be developed in the context of urban morphology (see Kropf, Steadman, Berghauer Point), and where the plot, street and building are all considered, is is the way in which they relate) ADD 
 
 * **Domain**          
-Physical Infrastructure
+Physical Infrastructure data
 * **Kingdom**         
-Buildings
-* **Division**       
-Building characteristics; Building operation/performance; Dynamic behaviour/lifespan
-* **Class (distinct type of layout and level of complexity)**         
-Blocks, slabs, detached houses (see urban morphology ADD)
+Buildings data
+* **Division (**       
+Data on building characteristics; Building operation/performance; Dynamic behaviour/lifespan
+* **Class **         
+Data on distinct type of layout and level of complexity: (see urban morphology ADD)
+Spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise; Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise Dense mid-rise , with a combination of both high FSI and GSI values; and finally, Compact high-rise (Berghuaser Point ref)
 * **Order**          
 Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
