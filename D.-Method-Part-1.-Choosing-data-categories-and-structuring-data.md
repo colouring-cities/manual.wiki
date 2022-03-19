@@ -24,15 +24,15 @@ Current characteristics; Current state/performance; Dynamic behaviour (short & l
 * **Class**         
 Residential; Non-Residential 
 * **Order**          
-E.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
+E.g. for Residential buildings (All residential buildings). E.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
-E.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
+E.g. for Residential buildings: Dwellings, Residential care homes etc.. E.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
 * **Building Data Genus/Kind**           
 E.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, Cold storage warehouse, Distribution centre
 * **Building Data Species/Typology**
 E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses: Victorian bonded warehouses 
 * **Building data Sub Species**     
-E.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
+E.g for Early Victorian terraced houses with sub basements: These with later full width rear extension.
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
