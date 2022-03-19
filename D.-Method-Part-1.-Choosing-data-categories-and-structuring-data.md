@@ -13,12 +13,12 @@ The purpose of data capture can be summarised as follows:
 * **to engage stakeholders in this process**.
 
 ## **Types of data collected and taxonomical classification**
-Building data held within the Colouring London database/platform has been broadly classified drawing form biological taxonomic ranking as described below:
+Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below:
 
 * **Building data Domain**:          Physical Infrastructure
 * **Building data Kingdom**:         Buildings
 * **Building data Divisions**:       Current characteristics; Current state/performance; Dynamic behaviour (short & long-term)
-* **Building data Classes**:         Residential; Non-residential 
+* **Building data Classes**:         Residential; Non-Residential 
 * **Building data Orders**:          e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings,
                                      Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
 * **Building data Families**:        e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings:
