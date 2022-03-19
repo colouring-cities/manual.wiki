@@ -12,18 +12,23 @@ The purpose of data capture can be summarised as follows:
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**.
 
-## **Kinds of data collected and main data categories**
-Three kinds of microspatial data are collected. These relate to: 
+## **Types of data collected and taxonomical classification**
+Data held within the Colouring London database/platform, are classified in the following ways:
 
-1. **Current composition of the stock** e.g current building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
+### **Building data classes**
+These describes the three kind of building attribute data captured within the Colouring Cities Research Programme: 
 
-2. **Building performance and quality** (socio-cultural, economic and environmental).
+1. Data on the **Current composition of the stock** e.g current building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
+
+2. Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-3. **Dynamic behaviour of buildings and typologies**.
+3. Data on the **Dynamic behaviour of buildings and typologies**.
 Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the exsiting stock, and construction and demolition dates for all demolished buildings ever built). 
 
-These are split into the following 12 data categories which are in turn integrated into the CCRP logo and the platform's interactive keypad. (add image). Each of these categories are discussed in more detail in Appendix 1.
+### **Building data classes**
+
+These are split into the following 12 data categories to maximise simplicity of the system. This is reinforced by the use inclusion of the categories within the logo and on the platform's interface keypad (see also Section x. Interface design). Each of these categories are discussed in more detail in Appendix 1. They are: 
 
 1.  **Location**
 2.  **Use**
