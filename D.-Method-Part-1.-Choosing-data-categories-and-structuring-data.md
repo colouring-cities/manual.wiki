@@ -15,14 +15,17 @@ The purpose of data capture can be summarised as follows:
 ## **Types of data collected and taxonomical classification**
 Data held within the Colouring London database/platform can be classified using taxonomic ranks broadly drawn from biological classifications:
 
-* Data Domain: Physical Infrastructure
-* Data Kingdom: Buildings
-* Data Divisions: Current building characteristics, Current state/performance, Dynamic behaviour (short & long-term)
-* Data Classes: Residential, non-residential 
-* Data Orders: e.g. Residential buildings, Retail buildings, Industrial buildings, Educational buildings, religious buildings etc, Utilities and infrastructure buildings, Recreation and leisure buildings, Transport buildings (NB NLUD 'Community servive' check)  
-* Data Families: e.g Residential buildings, religious buildings, agricultural buildings,  for residential, Dwellings; for non-residential Factories, Mosques, Dairies, Shops
-* Data Genus: e.g for Dwellings: House, flat, maisonette. For 
-* Data Species: e.g for Houses: Victorian terraced house, interwar semi-detached house
+* **Data Domain**:          Physical Infrastructure
+* **Data Kingdom**:         Buildings
+* **Data Divisions**:       Current building characteristics, Current state/performance, Dynamic behaviour (short & long-term)
+* **Data Classes**:         Residential, non-residential 
+* **Data Orders**:          Residential buildings (Residential buildings); Non-residential buildings (e.g. Retail, Industrial, Educational, Religious
+                            Utilities, Recreation and leisure, Transport(NB NLUD 'Community service grouping' check)  
+* **Data Families**:        e.g for Residential buildings: Dwellings: House, flat, maisonette. For Non-residential retail: highstreet shop, supermarket,
+                            corner shop                       
+* **Data Genus/Typology**:  e.g for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house
+* **Data Species/**:        e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements
+* **Data Sub Species/**:    e.g for Early Victorian terraced houses with sub basements: With full width extension
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
