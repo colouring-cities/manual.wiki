@@ -15,17 +15,17 @@ The purpose of data capture can be summarised as follows:
 ## **Types of data collected and taxonomical classification**
 Data held within the Colouring London database/platform is classified using taxonomic ranks broadly drawn from biological classifications:
 
-* **Data Domain**:          Physical Infrastructure
-* **Data Kingdom**:         Buildings
-* **Data Divisions**:       Current building characteristics, Current state/performance, Dynamic behaviour (short & long-term)
-* **Data Classes**:         Residential, non-residential 
-* **Data Orders**:          Residential buildings (Residential buildings); Non-residential buildings (e.g. Retail, Industrial, Educational, Religious
-                            Utilities, Recreation and leisure, Transport(NB NLUD 'Community service grouping' check)  
-* **Data Families**:        e.g for Residential buildings: Dwellings: House, flat, maisonette. For Non-residential retail: highstreet shop, supermarket,
-                            corner shop                       
-* **Data Genus/Typology**:  e.g for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house
-* **Data Species/**:        e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements
-* **Data Sub Species/**:    e.g for Early Victorian terraced houses with sub basements: With full width extension
+* **Building data Domain**:          Physical Infrastructure
+* **Building data Kingdom**:         Buildings
+* **Building data Divisions**:       Current building characteristics; Current state/performance; Dynamic behaviour (short & long-term)
+* **Building data Classes**:         Residential; Non-residential 
+* **Building data Orders**:          Residential buildings (Residential buildings); Non-residential buildings (e.g. Retail, Industrial, Educational)
+                                     Utilities, Recreation and leisure, Transport (NB NLUD 'Community service grouping' check)  
+* **Building data Families**:        e.g for Residential buildings: Dwellings: House, flat, maisonette; e.g. For Non-residential  Retail buildings:
+                                     Highstreet shop, supermarket, corner shop                       
+* **Building data Genus/Typology**:  e.g for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house
+* **Building data Species/**:        e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements
+* **Building data Sub Species/**:    e.g for Early Victorian terraced houses with sub basements: With full width extension
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
