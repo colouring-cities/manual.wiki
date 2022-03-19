@@ -19,12 +19,12 @@ Building data held within the Colouring London database/platform has been broadl
 Physical Infrastructure
 * **Building Data Kingdom**         
 Buildings
-* **Building Data Divisions**       
+* **Building Data Division**       
 Current characteristics; Current state/performance; Dynamic behaviour (short & long-term)
-* **Building data Classes**         
+* **Building data Class**         
 Residential; Non-Residential 
-* **Building Data Orders**          
-E.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. (NB NLUD 'Community service grouping' check)  
+* **Building Data Order**          
+E.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Building Data Family**        
 E.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, workshops
 * **Building Data Genus/Kind**           
