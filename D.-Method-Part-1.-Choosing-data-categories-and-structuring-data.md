@@ -19,11 +19,11 @@ Building data held within the Colouring London database/platform has been broadl
 Physical Infrastructure data
 * **Kingdom**         
 Buildings data
-* **Division (**       
-Data on building characteristics; Building operation/performance; Dynamic behaviour/lifespan
-* **Class **         
-Data on distinct type of layout and level of complexity: (see urban morphology ADD)
-Spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise; Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise Dense mid-rise , with a combination of both high FSI and GSI values; and finally, Compact high-rise (Berghuaser Point ref)
+* **Division**       
+Three kinds of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespan
+* **Class**         
+Within these divisions data on buildings with distinct type of layout and level of complexit are collected: (see urban morphology ADD). These are:
+Spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
 * **Order**          
 Residential buildings; Non-residential buildings (Including retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
 * **Family**        
