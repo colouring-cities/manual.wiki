@@ -15,15 +15,15 @@ The purpose of data capture can be summarised as follows:
 ## **Types of data collected and taxonomical classification**
 Data held within the Colouring London database/platform, are classified in the following ways:
 
-### **Building data classes**
+### **1. Building data classes**
 These describes the three kind of building attribute data captured within the Colouring Cities Research Programme: 
 
-1. Data on the **Current composition of the stock** e.g current building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
+**Class 1**. Data on the **Current composition of the stock** e.g current building characteristics at building level. Includes information on building location, use, age, typology, dimensions, street context, and development team.
 
-2. Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
+**Class 2**. Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
 
-3. Data on the **Dynamic behaviour of buildings and typologies**.
+**Class 3**. Data on the **Dynamic behaviour of buildings and typologies**.
 Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the exsiting stock, and construction and demolition dates for all demolished buildings ever built). 
 
 ### **Building data classes**
