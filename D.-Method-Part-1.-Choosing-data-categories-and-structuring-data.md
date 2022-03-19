@@ -16,7 +16,6 @@ The purpose of data capture can be summarised as follows:
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected: 
 
 * **Division 1**: Data on the **Current composition of the stock** e.g current building characteristics at building level. 
-![vu  city](https://user-images.githubusercontent.com/42236514/159125249-4549fb47-777e-47c9-a89b-1de8418c3274.JPG)
 
 * **Division 2**: Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
@@ -42,6 +41,9 @@ Data relating to the three divisions are distributed across 12 subject areas to 
 12. **Community**
 
 The 12 categories are then grouped in a colour- coded 3 x 4 category grid which also forms the main visual for the platform interface's keypad, and the platform logo (see also Section x. Interface design). e and is further discussed further below.
+
+![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
+
 
 Three divisions of building data are collected: On current stock attributes/makeup; on building operation/performance; and on dynamic behaviour/lifespan
 * **Class**         
