@@ -40,15 +40,16 @@ Data relating to the three divisions are distributed across 12 subject areas to 
 
 The 12 categories are then grouped in a colour- coded 3 x 4 category grid which also forms the main visual for the platform interface's keypad, and the platform logo (see also Section x. Interface design).
 
+
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
-* The distribution of the three data divisions is as follows:
-* Current stock composition: Location, Use, Type, Age, Size, Construction & Streetscape
-* Building performance/quality: Team, Sustainability & Community
-* Dynamic behaviour: Planning and Dynamics
+The distribution of data relating to each of the three divisions across subject categories is as follows:
+* Current stock composition: Location, Use, Type, Age, Size, Construction & Streetscape categories
+* Building performance/quality: Team, Sustainability & Community categories
+* Dynamic behaviour: Planning and Dynamics categories
 
 ## **Data subcategories**
-Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2), (road width (m)) lifespan (no.years); categorical data such as building name, architect name, land use, and qualitative data (non-narrative/statistical only) specifically relating to how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability .
+Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2), (road width (m)) lifespan (no.years); categorical data such as building name, architect name, land use, and qualitative data (non-narrative/statistical only) specifically relating to how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability.
          
 Within these divisions data on buildings with distinct type of layout and level of complexity are collected: (see urban morphology ADD). These can be summarised as spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
 * **Order**          
