@@ -15,11 +15,14 @@ The purpose of data capture can be summarised as follows:
 ## **Types of data collected and taxonomical classification**
 Data held within the Colouring London database/platform can be classified using taxonomic ranks broadly drawn from biological classifications:
 
-Data Domain: Physical Infrastructure
-Data Kingdom: Buildings
-Data Divisions: Current composition, Current state/performance, Dynamic behaviour
-Data classes: Domestic, non-domestic 
-Data 
+* Data Domain: Physical Infrastructure
+* Data Kingdom: Buildings
+* Data Divisions: Current composition, Current state/performance, Dynamic behaviour
+* Data Classes: Residential, non-residential 
+* Data Order: E.g. Residential buildings, Retail, Industrial, Community Services, Utilities and infrastructure, Recreation and leisure, Transport  
+* Data Family:
+* Data Family:
+* Data Species: 
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
