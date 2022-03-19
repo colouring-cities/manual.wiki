@@ -12,7 +12,7 @@ The purpose of data capture can be summarised as follows:
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**.
 
-## **Types of data collected and taxonomical classification**
+## **Types of data collected and taxonomic classification**
 Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international co-working:
 
 * **Domain**          
