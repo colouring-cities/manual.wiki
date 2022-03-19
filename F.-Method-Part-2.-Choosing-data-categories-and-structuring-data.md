@@ -23,7 +23,7 @@ Includes information on current energy performance, value to communities and pot
 3. **Dynamic behaviour of buildings and typologies**.
 Includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the exsiting stock, and construction and demolition dates for all demolished buildings ever built). 
 
-These are split into the following 12 data categories which are in turn integrated into the CCRP logo and the platform's interactive keypad. (add image).
+These are split into the following 12 data categories which are in turn integrated into the CCRP logo and the platform's interactive keypad. (add image). Each of these categories are discussed in more detail in Appendix 1.
 
 1.  **Location**
 2.  **Use**
@@ -38,10 +38,9 @@ These are split into the following 12 data categories which are in turn integrat
 11. **Dynamics (long-term)**
 12. **Community**
 
-This includes:
-* **quantitative data** e.g. under 'Size' (building height, storeys, footprint area), 'Streetscape' (road width) and 'Dynamics' (lifespan). 
-* **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus)
-                & (ordinal) (though rarer)**, e.g. under 'Age' (earliest and latest dates a building could have been built) 
+Categories include:
+* **quantitative data** e.g. under 'Size' (building height (m), storeys (no. storeys), footprint area (m2), 'Streetscape' (road width (m)) and 'Dynamics' (lifespan (no.years)). 
+* **categorical data (nominal)**, e.g. under 'Location' (building name), 'Team' (development team names), and 'Landuse' (dropdown menus of land uses groups/orders)
 * **qualitative data (non-narrative/statistical only)** specifically relating to how well people think a building or typology works.
 The naming and ordering of these categories is flexible and is further discussed further below.
 
@@ -50,7 +49,9 @@ The naming and ordering of these categories is flexible and is further discussed
 Four methods of selecting core types of data captured in the Colouring London prototype were used:
 Selection based on:  
 
-* **Drawing from Polly Hudson's work at The Building Exploratory on a prototype public GIS platform layering microspatial data at building level on building stocks (1998-9), and on the development of building age maps to geolocate typologies/target retrofit (1996, 2010). 
+* ** Using datatypes selected and tested at The Building Exploratory (see section 3.  Overview of Methods and Influences), within its  microspatial building attribute data platform built 1998-9)
+
+* ** Building on research into the value of building age maps to geolocate typologies/target retrofit (see section 3 as above).. 
 
 * **Tailoring the framework to support the sustainability and resilience agenda**: The literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B) (2014-2017).
 
