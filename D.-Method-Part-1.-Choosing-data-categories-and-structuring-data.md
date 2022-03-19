@@ -12,7 +12,7 @@ The purpose of data capture can be summarised as follows:
 * **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
 * **to engage stakeholders in this process**.
 
-## **Types of data collected and data classification**
+## **Divisions and main categories of data captured**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected: 
 
 * **Division 1**: Data on the **Current composition of the stock** e.g current building characteristics at building level. 
@@ -22,8 +22,6 @@ Includes information on current energy performance, value to communities and pot
 
 * **Division 3**: Data on the **Dynamic behaviour of buildings and typologies**.
 This includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the existing stock, and construction and demolition dates for all demolished buildings ever built). 
-
-Data captured within these divisions includes quantitative data such as building height (m), storeys (no. storeys), footprint area (m2), (road width (m)) lifespan (no.years); Categorical data such as building name, architect name, land use, and qualitative data (non-narrative/statistical only) specifically relating to how well people think a building or typology works using dropdowns or Yes/No options.
 
 Data relating to the three divisions are distributed across 12 subject areas to maximise simplicity of the platform and to support inclusive use and to try to begin to unravel information on the stock as a complex dynamic system. The 12 subject areas form the main data categories, and are also discussed in detail in Appendix 1. These hold data on the following
 
@@ -49,7 +47,8 @@ The 12 categories are then grouped in a colour- coded 3 x 4 category grid which 
 * Building performance/quality: Team, Sustainability & Community
 * Dynamic behaviour: Planning and Dynamics
 
-
+## **Data subcategories**
+Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2), (road width (m)) lifespan (no.years); categorical data such as building name, architect name, land use, and qualitative data (non-narrative/statistical only) specifically relating to how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability .
          
 Within these divisions data on buildings with distinct type of layout and level of complexity are collected: (see urban morphology ADD). These can be summarised as spacious low-rise (e.g. villas); Compact low-rise; Dense low-rise (e.g. terraced houses); Spacious mid-rise; Compact mid-rise; Dense mid-rise; Compact high-rise (e.g. tower blocks) (Berghuaser Point ref)
 * **Order**          
