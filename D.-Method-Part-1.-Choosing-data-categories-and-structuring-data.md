@@ -19,15 +19,16 @@ Data held within the Colouring London database/platform is classified using taxo
 * **Building data Kingdom**:         Buildings
 * **Building data Divisions**:       Current building characteristics; Current state/performance; Dynamic behaviour (short & long-term)
 * **Building data Classes**:         Residential; Non-residential 
-* **Building data Orders**:          e.g. for Residential buildings (Dwellings, care homes, refuges); e.g for Non-residential buildings (Retail,
-                                     Industrial, Utilities, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
-* **Building data Families**:        e.g. for Residential buildings: Dwellings: Houses, flats, maisonettes; e.g. For Non-residential Retail buildings:
+* **Building data Orders**:          e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings,
+                                     Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
+* **Building data Families**:        e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings:
                                      Highstreet shops, supermarkets, corner shops; e.g. for Non-residential Industrial buildings: Factories, Warehouses,
                                      Industrial plants, workshops
-* **Building data Genus/Typology**:  e.g. for Houses: Victorian terraced house, Victorian semi-detached, interwar semi-detached house; e.g. for
+* **Building data Genus/Typology**:  e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
                                      Warehouses: Victorian warehouses
-* **Building data Species**:         e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements; 
-* **Building data Sub Species**:     e.g for Early Victorian terraced houses with sub basements: With full width extension
+* **Building data Species**:         e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
+                                     Victorian bonded warehouses 
+* **Building data Sub Species**:     e.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
 
 ### **1. Building data classes**
 Three classes of building attribute data captured within the Colouring Cities Research Programme: 
