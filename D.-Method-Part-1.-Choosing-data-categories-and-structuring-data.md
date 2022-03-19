@@ -15,23 +15,22 @@ The purpose of data capture can be summarised as follows:
 ## **Types of data collected and taxonomical classification**
 Building data held within the Colouring London database/platform has been broadly classified using biological taxonomic rankings as shown below. Improvements to this classification system will continue to be explored in a way that best supports international co-working:
 
-* **Building Data Domain**          
+* **Domain**          
 Physical Infrastructure
-* **Building Data Kingdom**         
+* **Kingdom**         
 Buildings
-* **Building Data Division**       
+* **Division**       
 Current characteristics; Current state/performance; Dynamic behaviour (short & long-term)
-* **Building data Class**         
+* **Class**         
 Residential; Non-Residential 
-* **Building Data Order**          
+* **Order**          
 E.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings, Industrial, Utility, Recreation and leisure, Religious, Medical, Transport buildings etc. NB NLUD 'Community service grouping' check)  
-* **Building Data Family**        
-E.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, workshops
+* **Family**        
+E.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings: Highstreet shops, supermarkets, corner shops etc.; for Non-residential Industrial buildings: Factories, Warehouses, Industrial plants, Workshops etc.
 * **Building Data Genus/Kind**           
 E.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for Warehouses: Bonded warehouses, Cold storage warehouse, Distribution centre
 * **Building Data Species/Typology**
-E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
-                                     Victorian bonded warehouses 
+E.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses: Victorian bonded warehouses 
 * **Building data Sub Species**     
 E.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
 
