@@ -22,11 +22,11 @@ Building data held within the Colouring London database/platform has been broadl
 * **Building data Orders**:          e.g. for Residential buildings (All residential buildings); e.g for Non-residential buildings (Retail buildings,
                                      Industrial, Utility, Recreation and leisure, Transport etc. (NB NLUD 'Community service grouping' check)  
 * **Building data Families**:        e.g. for Residential buildings: Dwellings, Residential care homes etc. e.g. For Non-residential Retail buildings:
-                                     Highstreet shops, supermarkets, corner shops; e.g. for Non-residential Industrial buildings: Factories, Warehouses,
+                                     Highstreet shops, supermarkets, corner shops; for Non-residential Industrial buildings: Factories, Warehouses,
                                      Industrial plants, workshops
-* **Building data Genus/Typology**:  e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
+* **Building data Genus**:           e.g. for Dwellings: Victorian terraced house, Edwardian mansion block, 1930s high rise flats. E.g for 
                                      Warehouses: Victorian warehouses
-* **Building data Species**:         e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
+* **Building data Species/Typology**:e.g for Victorian terraced houses: Early Victorian terraced houses with sub basements. E.g for Victorian warehouses:
                                      Victorian bonded warehouses 
 * **Building data Sub Species**:     e.g for Early Victorian terraced houses with sub basements: These with later full width rear extension
 
