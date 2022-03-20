@@ -12,7 +12,7 @@ The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute 
 
 ![categories](https://user-images.githubusercontent.com/42236514/159155867-c3d6d72e-2342-4287-acd5-9c5efed2c9db.JPG)
 
-![Uploading Big picture Colouring Cities graphic.JPG…]()
+![Big picture Colouring Cities graphic](https://user-images.githubusercontent.com/42236514/159155906-382e75dd-4edd-4b1b-bb19-1549adea4c27.JPG)
 
 ## **2. Key research areas**
 
