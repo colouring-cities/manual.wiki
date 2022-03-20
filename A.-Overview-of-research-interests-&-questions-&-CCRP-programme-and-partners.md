@@ -8,6 +8,12 @@ Our aim, over time, is to produce the highest quality, most comprehensive datase
 
 The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and AI, and was set up at ATI in 2020. It builds on research undertaken on the Colouring London prototype between 2016 and 2020,  at The Centre for Advanced Spatial Analysis, University College London. The project is currently funded as part of Turing's AI for science and government (ASG) grant programme. Previous funders include the Engineering and Physical Sciences Research Council (DTG training grant), Historic England, UCL Innovation and Enterprise, and Innovate UK, and the national programme has involved consultation with over sixty stakeholder organisations. The CCRP's international programme is developing a global network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. These platforms are funded and managed by academic institutions following CCRP protocols. They are currently being built and tested in Australia, Bahrain, Germany, Greece, Indonesia, and Lebanon, with discussions also taking place with research groups in Switzerland, Sweden and China. 
 
+
+
+![categories](https://user-images.githubusercontent.com/42236514/159155867-c3d6d72e-2342-4287-acd5-9c5efed2c9db.JPG)
+
+![Uploading Big picture Colouring Cities graphic.JPG…]()
+
 ## **2. Key research areas**
 
 Research since 2016 into Colouring London has focused on the following areas:
