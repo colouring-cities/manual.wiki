@@ -24,7 +24,7 @@ Includes information on current energy performance, value to communities and pot
 This includes short-term dynamics data (planning data/speed & scale of current plotsprawl), and long-term dynamics data (typology lifespans for the existing stock, and construction and demolition dates for all demolished buildings ever built). 
 
 ## **Main subject categories**
-Data relating to the three divisions are distributed across 12 subject areas to maximise simplicity of the platform and to support inclusive use and to try to begin to unravel information on the stock as a complex dynamic system. The 12 subject areas form the main data categories are Location, Use, Type, Age, Size, Construction, Streescape, Team, Planning, Sustainability, Dynamics. Each is discussed in detail in Appendix x. 
+Data relating to the three divisions are distributed across 12 subject areas to maximise simplicity of the platform and to support inclusive use and to try to begin to unravel information on the stock as a complex dynamic system. These subject areas, and  main data categories relate to : Building 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction', and to the 'Streetscape'/street context, the 'Team' involved in design and construction, the 'Planning' context (i.e. the context/potential for future change), the 'Sustainability' context and quality of the building, and the historical 'Dynamics' of the site, and dynamic potential of the typology. Each is discussed in detail in Appendix x. 
 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
