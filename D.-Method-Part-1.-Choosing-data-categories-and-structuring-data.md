@@ -56,6 +56,7 @@ The type of activities, and number of people a building was originally designed 
 Typology data us also important in allowing both vulnerable and resilient typologies to be more easily identified, for the depletion of finite typology reserves to be more easily monitored, for appropriate methods of retrofit to be better targeted, and for rules of typology makeup, and dynamic behaviour to be used in the generation of rule-based open simulation models of the stock to test energy scenarios and improve sustainable planning of the stock.  
 
 **Age**
+Building age, like typology is a data type likely to increase significantly in coming years owing to its value in energy analysis of stocks and in the prediction of building vulnerability and lifespans and urban metabolism rates. Along with footprint data it can be used to geolocate typologies, and can be used generate detailed 3D typology information on form which energy calculations, or rule-based models may be made. It can also be used, with footprints data,  to infer materials, construction methods and standards, building dimensions, and original interior layouts, roofshapes and internal and external detailing, and designation status. Age data also provide provides baseline data from which lifespans can be calculated, and potential for lifespan extension though adaptation within plots. Understanding age diversity is also important in resilience analysis (see Section x).
 
 **Construction**
 
