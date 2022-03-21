@@ -71,7 +71,7 @@ Within the 12 subject categories, over fifty subcategories of spatial data are p
 
 ### **12-category-grid and category nesting**
 
-The 12 categories are grouped in a colour 4 x 3 category grid which also forms the platform logo, and the main interactive keypad for the user interface (see also Section x. Interface design). The use of colour in the grid (though not specific colours) and of clear and very simple text and graphics has been found to be extremely important in attracting interest and engagement from the wide range of stakeholders the platform needs to reach to capture and maintain data of the highest standard (see data capture methods Section E) . The grid has undergone many iterations over the past five years with names category and subcategories held within them constantly fine tuned. Although at first glance the grid appears very simple and potentially rigid, over the past five years it has proven as a highly flexible tool making it extremely easy to adjust to add, move, rename and merge  main categories of data - as and when required as a result of platform testing and consultation. The design also anticipates the need for continuous micro-adjustments to be able to made on an ongoing basis in future to enable the most efficient structuring of data to be achieved through trial and error, and as learning from stakeholders is continuously absorbed. However it is important to note that whilst restructuring, renaming, and reordering of main categories will relatively straightforward, this is not true of subcategories held within them where changes to the specific nature of data captured and its format need to be minimised wherever possible to maintain the usefulness of the data (see also Subcategories below). 
+The 12 categories are grouped in a colour 4 x 3 category grid which also forms the platform logo, and the main interactive keypad for the user interface (see also Section x. Interface design). The use of colour in the grid (though not specific colours) and of clear and very simple text and graphics has been found to be extremely important in attracting interest and engagement from the wide range of stakeholders the platform needs to reach to capture and maintain data of the highest standard (see data capture methods Section F) . The grid has undergone many iterations over the past five years with names category and subcategories held within them constantly fine tuned. Although at first glance the grid appears very simple and potentially rigid, over the past five years it has proven as a highly flexible tool making it extremely easy to adjust to add, move, rename and merge  main categories of data - as and when required as a result of platform testing and consultation. The design also anticipates the need for continuous micro-adjustments to be able to made on an ongoing basis in future to enable the most efficient structuring of data to be achieved through trial and error, and as learning from stakeholders is continuously absorbed. However it is important to note that whilst restructuring, renaming, and reordering of main categories will relatively straightforward, this is not true of subcategories held within them where changes to the specific nature of data captured and its format need to be minimised wherever possible to maintain the usefulness of the data (see also Subcategories below). 
 
 The 12-category-grid is also designed to be able to be nested within more comprehensive grids made up of an unlimited number of cells to provide a simple portal to other types of relevant open data. An example is shown below. 
 
@@ -79,22 +79,21 @@ The 12-category-grid is also designed to be able to be nested within more compre
 
 
 ## **Method for selection and development of data categories**
-Main data categories and categories have been selected as part of the action research approach involving extensive research, consultation, testing and iteration since 2016. This process forms part of the core project design and is ongoing. This is essential to continues to ensure data categories continue to be of relevance to as many stakeholders as possible, and to maximise interoperability of infrastructure data systems.
+Main data categories and subcategories have been selected as part of the action research method applied since 2016 involving extensive research, consultation, testing and iteration. This process is ongoing and essential to ensure data categories continue to be of relevance to as many stakeholders as possible.
 
-The method used in the selection of the 12 core types of data captured in the Colouring London prototype was as follows:
-These were: 
+The method used in the selection of main data categories for the Colouring London prototype, and for subcategories,was as follows:
 
-* **Step 1: Incorporation of datatypes tested at The Building Exploratory's public GIS platform prototype for local building stocks** (See Section C: Overview of platform development methods, and influences), within its microspatial building attribute data platform built between 1998 and 1999, to develop a draft category framework**.
+* **Step 1**: Identification of datatypes used in The Building Exploratory's public GIS platform for local building stocks (built 1990s) (See Section C) for use in the draft framework.
 
-* **Step 2: Addition of building age subcategories** in line with findings from research (2010) into the use of building age map development to geolocate typologies and target retrofit (See Section 3). 
+* **Step 2**: Addition of relevant building age subcategories in line with findings from research (2010) into the use of building age map development to geolocate typologies and target retrofit (See Section 3). 
 
-* **Step 3: Tailoring of framework to support the sustainability and resilience agenda**: The literature review of studies identifying data currently used/required in the analysis of the sustainability and resilience of building stocks, with specific reference to research undertaken sustainability science, urban science and urban morphology (discussed in Section B) (2014-2017).
+* **Step 3**: Tailoring of framework to provide specific datasets identified as of importance within sustainability and resilience studies (2014-2017) and development of the draft grid.
 
-* **Step 4: First stage consultation on categories with stakeholder(2016-2018) and adjustment following feedback (see below)**
+* **Step 4**: First stage consultation on categories with stakeholder (2016-2018) and adjustment following feedback (see below)
 
-* **Step 5: Post 2018 platform set-up: testing and adjusting subcategories through the process of manual data upload**
+* **Step 5**: Post 2018 platform set-up: testing and adjusting subcategories through the process of manual data upload and adjustment
  
-* **Step 6. Second stage consultation with Colouring Research Programme Partners and platform users (current/proposed), including improvement of feedback routes**. 
+* **Step 6**. Second stage consultation with Colouring Research Programme Partners and platform users (current/proposed), including improvement of feedback routes. 
 
 ## **Method description** 
 ### **Steps 1 and 2: Drawing from previously tested work**
