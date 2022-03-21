@@ -62,6 +62,10 @@ The remaining six categories outlined in black below, operate in a different way
 ### **Data subcategories**
 Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These include quantitative data captured across, for example 'Size', 'Streetscape' and 'Dynamics' categories (e.g. building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years)); categorical data captured across, for example 'Location', 'Use' and 'Team' categories (e.g. building name, builder/architect name, land use), and qualitative data (non-narrative/statistical only) captured within ' the Community section' on how well people think a building or typology works, here using dropdowns or Yes/No options. These subcategories look to group buildings by their physical form, use and age, and by how well they work in and environmental terms, but also by their their potential for retrofit, and for longevity and resilience in relation to adaptability, repairability. Data subcategories are discussed in detail on individual pages (U1-12)
 
+### **Category nesting**
+
+![big picture 2](https://user-images.githubusercontent.com/42236514/159223163-27c06e4b-daa7-4fe5-9910-188b16786aab.JPG)
+
 
 ## **Method for selection and development of data categories**
 Main data categories and categories have been selected as part of the action research approach involving extensive research, consultation, testing and iteration since 2016. This process forms part of the core project design and is ongoing. This is essential to continues to ensure data categories continue to be of relevance to as many stakeholders as possible, and to maximise interoperability of infrastructure data systems.
