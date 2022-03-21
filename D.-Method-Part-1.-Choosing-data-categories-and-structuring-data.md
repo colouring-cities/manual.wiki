@@ -317,38 +317,4 @@ The fourth type of data relates to long-term stock dynamics and captures data ne
 
 
 
-## **Collaborative maintenance model for data capture **
-
--
-A core team ( minimum) incl. project lead with multidisciplinary experience + 1-2 software engineers (Core funded/funded through an academic research grant).
-Departmental/faculty hosting incl. support in the following areas: grant admin, grant applications, research management, comms, (Departmental overheads included in core grant) Department/faculty must feel it benefits from hosting platform in more than one way- e.g from new research collaborations, greater public engagement, access to previously unavailable datatypes, international partnership etc.)
-Research collaborations. Researchers within or outside the academic dept/faculty are encouraged to apply independently for grants able to enhance the Colouring Cities public resource whilst funding investigation into specific research questions. Researchers benefit from access to CC platforms for testing, help-in-kind for grants, team expertise, links with international group, CC platforms benefit from research collaborations, managed and fundraised for by others, able to enrich platforms,, and opportunities for co-authored academic papers.
-Collaborative maintenance partners (voluntarily adding, checking and applying data, and promoting public engagement at no cost to the platform): These include
-i) National government/local authority partners- Government benefits from free visualisation and integration and checking of local/regional/national datasets, provision of public resource disseminating information at minimal cost. CC platforms benefit from contribution of data, and from access to large-scale datasets.
-ii) National Institutions & 3rd sector - as above
-iii) Commercial sector - The commercial sector benefit from a free resource collating information relevance to the construction industry and to companies analysing and managing buildings in cities. CC platforms may be able to benefit from release of commercial data (held for example by mortgage, insurance and property data companies) as the sector realises that pooling at least some data on stocks, at the same time as other providers, will provide greater commercial opprtunities than not.
-iv) Community support networks. Communities (including residents, community groups and schools) can benefit from improve local areas, to challenge poor quality design, to better understand the local area in the context of the city and feel more empowered to support its sustainable development. CC platforms benefit from contribution of data, in expert knowledge of how well buildings work/quality, and from support in managing, verifying and updating specific datasets.
-v) The press.
-
-
-
-
-
-
-
-
-
-  For the model to be sustainable costs the national platform must be be run by a permanent, trustworthy body with a long-term vested interest in the sustainability of the CCRP and where project management costs are seen as exceptional value in relation to outputs and management costs. Value for money, efficiency, integration with multiple stakeholder agenda- where explicit/proven benefits for all stakeholders exist, and have been identified as key areas required to minimise risks of long-term platform failure  key is seen is essential to ensure core team funding identified as essential for the model to be sustainable in the long-term The database is seen as a permanent resource able to built on over time but through incremental adaptation to be as relevant in 100 years as today. . The core team is surrounded by five support rings. Each of these requires a separate development strategy as described below. The closer the ring the more important the value of the input.  Summary of management model:
-
-•	Core– PI and part time software engineer + Turing infrastructure support for research management comms & graphic design. Funded by Turing
-•	Ring I internal research support
-•	Ring 2 - Independently run/funded national and international research projects designed to benefit participating institutions, and the Colouring Cities prototype development and the CCRP, equally. The CCRP benefits from free relevant research input. Research institutions benefit from access to a free working platform able to create, collate and visualise and enrich relevant datasets, and which can be tailored to support their research needs. This ring is managed by the core team with individual research leads responsible for managing their own programmes. These support the four methods of  data upload (see chapter x) Examples include The Colouring Britain Academic Network (CBAN) is described in Chapter x, (crowdsourcing and automated upload, code development, data analysis, simulation and modelling). 
-•	Ring 3 - Collaborative maintenance programmes run with national organisations (e.g. professional/scholarly bodies) and government departments wishing to drive open release of high quality data on the building stock at low cost. British collaborators whch have signed up to this this ring include: Ordnance Survey, Historic England, The Department for Level Up and Communities, The Building Research Establishment, The Royal Institution of Chartered Surveyors, The Royal Institute of British Architects, The British Geological Survey, The Royal Geographical Society, The Centre for Digital Built Britain (University of Cambridge) and the Institute of Historical Research. Collaborative maintenance methods have been so far tested with Historic England (see below). These support open bulk upload and management and membership engagement.  
-•	Ring 4 – Collaborative maintenance with the historic environment sector (HES) (see below). This sector has been identified as holding the largest body of knowledge (rather than data) on composition of the stock; having expert knowledge of stock dynamics and history; having very well established local, regional and national networks in which experts observe the composition and operation stock on an ongoing basis at building level, and change to it; has access to a vast body of volunteers; has concrete reasons /is able to reap significant benefits from being involved (see also below). This sector has been identified as likely to provide and verify the largest amount of data of all potential sectors.
-•	Ring 5 - Partnership with other built environment stakeholders/data owners ranging from residents (not involved in HES work), schools, and other built environment professionals, to housing providers, insurance and mortgage brokers. These groups have been identified as potential dontaors and manegers of data but are considered less reliable than the HES having moe interest in individual interest rather than collective good.
-
-Editor polly64. Editing in progress
-
-Four data capture methods are tested within the Colouring Cities programme, as well as feedback loops between these. Each is discussed below.
-
 
