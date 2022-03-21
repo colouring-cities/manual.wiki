@@ -28,33 +28,30 @@ Data relating to these three division are distributed across 12 subject areas wh
 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
-The limited number of main data categories was influenced by four platform requirements:
+## **Choice of main subject categories**
+The choice of, and limited number of, main data categories was influenced by previous work into public mapping platforms for London on building stocks, by the literature review on data required to support sustainability science and urban science in meeting global sustainability goals, by national and international consultation, and by platform testing. These are discussed below. Main categories were also selected and structured in such a way as to meet the following five requirements identified during through this iterative development process:
+
 1. To maximise clarity of the platform, and of the stock as a complex system, for all stakeholders
 2. To make the project inclusive and encourage diverse stakeholder groups, including residents and young people, to become involved
 3. To aid the testing of the platform as a multifunctional tool not only providing data but also driving behavioural change
-4. To begin to unravel the relationship of building attributes to each other, and to understand the stock as a complex dynamic system using graphic representation. 
+4. To test the hypothesis that specific categories of data on the stock will be relevant across all countries (and be able to be easily shared across all countries), though local tailoring of some subcategories will always be required.
+5. To, using simple graphic representation, begin to unravel the underlying relationships between specific building characteristics, understand constraints to sustainable trajectories, forecast likely long-term dynamic behaviour within specific types of location, and to explore the logic of the stock as a _dynamic system_.
 
 The distribution of data relating to each of the three divisions across subject categories is as follows:
 * Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
 * Building performance/quality: 'Team', 'Sustainability' & 'Community'
 * Dynamic behaviour: 'Planning' and 'Dynamics.'
 
-### **Subject categories**
-
- Firstly the need to create a simple to understand interface accessible to all built environment stakeholders; for this the use of a limited number of categories and a clear graphic has been important. Secondly the testing of the hypothesis that the same main data categories will required across all countries to support sustainable urban development, and related research.
-Thirdly, that if these categories of data are ordered in a specific way, then, as in the Periodic table, then underlying relationships between specific building characteristics, constraints to sustainable trajectories, and likely dynamic trajectories, as well as an inherent order and logic in the system’s structure, may not only be better understood but revealed through 2D graphic representation. (Studies by Steadman and by Berghauser Pont also provide examples of research in urban morphology into the use of 2D graphics to infer current building form (see References)). 
-
-This third requirement however requires more extensive collaboration with international partners and forms part of the next stage of CCRP work (see Section x)  is planned to use the grid to further explore its value in aiding understanding of. The data category grid is also designed with the potential to be nested within other grids representing broader data infrastructure categories as shown in draft below. 
-
 ### **Single function categories: Location, Use, Type, Age, Size, Construction**
-In the data category grid, the initial six categories represent single function data types describing specific building and street attributes. Location is placed first as it is on this data type that all other spatial attribute data rely, with building footprint geometries functioning as the main building blocks for CCRP platform, without which they cannot be built. Next comes Current Use, current land use being the most commonly used data type. Type follows, as it provides data on original use and adjacency and, when combined with footprints, offers insights into 3D form. Age completes the four datasets that provide basic information on the stock and its 3D form. Size and Construction follow, these being used to allow the 3D skeleton of the stock to be fleshed out further and dimensions to be added. Streetscape, which provides plot and street network context, concludes this first group and is able to inform 3D procedural city generation (see also Appendix x). 
+As shown in the data category grid, the initial six categories represent single function data types describing specific building and street attributes. Location is placed first as it is on this data type that all other spatial attribute data rely, with building footprint geometries functioning as the main building blocks for Colouring Cities platform, without which they cannot be built. Next comes current Use, this having being noted during development as the most commonly used data type relating to the building stock. Use is followed by building type. Type description ( e.g. Victorian terraced house) is seen as a critical data category for analysis of long-term sustainability in the stock as detailed typology description can provide information on the rules of a typology's building 3D form, as well as an individual building's age, original use, relationship with other buildings in the street and its potential dynamic behaviour. Type is followed by Building age. Age is a critical factor inferring type. Data on type and age are considered likely to rise rapidly in value as the use of 3D and 4D rule-based simulation models (see Section x) increases. Size and Construction  categories follow, fleshing out detail of the stock's physical form, (with core construction methods and materials often being able to be inferred from type and age data). 
 
 ### **Multifunction categories**
+
 The remaining six categories outlined in black below, operate in a different way. Each provides attribute data but also has one or more additional functions used to help promote sustainability goals. 
 
-![Capture1](https://user-images.githubusercontent.com/42236514/159127469-169d68be-c9b5-4d6a-9939-48dc294f4d14.JPG)
+![data category mixed](https://user-images.githubusercontent.com/42236514/159233484-0015a9c0-02f4-4f7d-820d-fb10345a9884.JPG)
 
-* **Streetscape ADD**
+* **Streetscape ADD** These six categories 3D skeleton of the stock to be fleshed out further and dimensions to be added. Streetscape, which provides plot and street network context, concludes this first group and is able to inform 3D procedural city generation (see also Appendix x). 
 
 * **‘Team’** collects data on developers (including builder-owners), builders and architects, both for core build and for major extensions, as well as data on building awards and certificates of excellence. This also introduces a mechanism to drive up standards and incentivise developers to increase re-use and to use more sustainable approaches, allowing quality of buildings to be more easily tracked over time and space. Contractor performance, for example, can be compared with environmental and socio-economic performance indicators, including with energy data (held within Sustainability) or operational feedback (held within Community). The Team category is also designed to provide another incentive for historians to engage in the platform as a whole, allowing them to, collectively, upload data on builders’ names (most extant buildings in London date from before World War II and were speculatively built).
 
