@@ -9,11 +9,6 @@ All categories apart from ‘Team’ and ‘Streetscape’ are live as of Septem
 
 In Figure 9.6, alterations to main data categories since 2017 can be seen through comparison with 2017 pre-construction designs. These were influenced both through consultation and partner feedback as well as author testing. The most significant have been that: the ‘Design/Build’ section has been renamed ‘Team’; the ‘Street Front’ section has been expanded and renamed ‘Streetscape’; the Greenery section has been merged with ‘Streetscape’; the ‘Protection’ section has been expanded and renamed ‘Planning’; the ‘Demolitions’ section has been expanded and renamed ‘Dynamics;  the ‘Like me?’ section has been expanded and renamed ‘Community’, and a new section ‘Sustainability’ has been added.
 Consultation meetings were however not recorded and, though all consultees are credited on the platform, it is not possible to clearly identify the recommendations which led to all feature changes. Methods of better recording and crediting contributor design input through the platform’s feedback system, as well as through GitHub are currently being looked at. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author.  
-  
-Figure 9.10  Colouring London main categories- pre construction design 2017. Author and Louis Jobst.
-
-An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
-
 
 
 Figure 9.5  Colouring London dashboard 2021 with interactive category grid open
