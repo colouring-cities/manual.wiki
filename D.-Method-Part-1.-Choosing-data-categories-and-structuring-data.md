@@ -28,7 +28,7 @@ Data relating to these three division are distributed across 12 subject areas wh
 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
-The limited number of main data categories was influenced by three four platform requirements. The need to: maximise clarity of the platform, and of the stock as a complex system, for all stakeholders, including the general public; to make the project inclusive and encourage diverse stakeholder groups to become involved; to aid the testing of the platform as a multifunctinonal tool -providing data and driving behavioural change; and to begin to unravel the relationship of attributes to each other, and to understand the stock as a complex dynamic system through graphic representation. 
+The limited number of main data categories was influenced by four platform requirements. The need to: maximise clarity of the platform, and of the stock as a complex system, for all stakeholders; to make the project inclusive and encourage diverse stakeholder groups, including residents and young people, to become involved; to aid the testing of the platform as a multifunctinonal tool not only providing data but also driving behavioural change; and to begin to unravel the relationship of attributes to each other, and to understand the stock as a complex dynamic system through graphic representation. 
 
 The distribution of data relating to each of the three divisions across subject categories is as follows:
 * Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
