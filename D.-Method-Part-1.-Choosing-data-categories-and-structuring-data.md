@@ -3,7 +3,7 @@ Currently being edited
 Editor polly64. 
 
 
-## **Summary description**
+## **Overview**
 
 The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme, explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, run as an academic research initiative, that collates, visualises and releases open data supplied by diverse stakeholders across science, humanities. The prototype also experiments with a number of data capture methods and explores whether such platforms can also be used to drive up building quality and resource reuse, improve efficiency resource, and support a whole-of-society approach to complex urban problem solving. 
 
