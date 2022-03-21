@@ -43,10 +43,21 @@ The distribution of data relating to each of the three divisions across subject 
 * Dynamic behaviour: 'Planning' and 'Dynamics.'
 
 ### **Single function categories**
-As shown in the data category grid, the initial six categories represent single function data types describing specific building and street attributes. Location is placed first as it is on this data type that all other spatial attribute data rely, with building footprint geometries functioning as the main building blocks for Colouring Cities platform, without which they cannot be built. Next comes current Use, this having being noted during development as the most commonly used data type relating to the building stock. Use is followed by building type. Type description ( e.g. Victorian terraced house) is seen as a critical data category for analysis of long-term sustainability in the stock as detailed typology description can provide information on the rules of a typology's building 3D form, as well as an individual building's age, original use, relationship with other buildings in the street and its potential dynamic behaviour. Type is followed by Building age. Age is a critical factor inferring type. Data on type and age are considered likely to rise rapidly in value as the use of 3D and 4D rule-based simulation models (see Section x) increases. Size and Construction  categories follow, fleshing out detail of the stock's physical form, (with core construction methods and materials often being able to be inferred from type and age data). 
+As shown in the data category grid, the initial six categories represent single function data types describing specific building and street attributes. Location is placed first as it is on this data type that all other spatial attribute data rely, with building footprint geometries functioning as the main building blocks for Colouring Cities platform, without which they cannot be built. Next comes current Use, this having being noted during development as the most commonly used data type relating to the building stock. Use is followed by building type. Typology description (e.g. Victorian terraced house) is seen as a critical data category for analysis of long-term sustainability in the stock as detailed typology description can provide information on the rules of a typology's building 3D form, as well as an individual building's age, original use, relationship with other buildings in the street and its potential dynamic behaviour. Type is followed by Building age. Age is a critical factor inferring type. Data on type and age are considered likely to rise rapidly in value as the use of 3D and 4D rule-based simulation models (see Section x) increases. Size and Construction  categories follow, fleshing out detail of the stock's physical form, (with core construction methods and materials often being able to be inferred from type and age data). 
+
+**Location**: 
+
+**Use**
+
+**Type**
+
+**Age**
+
+**Construction**
+
+**Size**
 
 ### **Multifunction categories**
-
 The remaining six categories outlined in black below, operate in a different way. Each provides attribute data but also has one or more additional functions used to help promote sustainability goals. 
 
 ![data category mixed](https://user-images.githubusercontent.com/42236514/159233484-0015a9c0-02f4-4f7d-820d-fb10345a9884.JPG)
