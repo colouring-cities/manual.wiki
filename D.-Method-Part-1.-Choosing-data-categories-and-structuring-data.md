@@ -36,32 +36,6 @@ Consultation meetings were however not recorded and, though all consultees are c
   
 Figure 9.10  Colouring London main categories- pre construction design 2017. Author and Louis Jobst.
 
-An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
-
-
-As part of the iterative process of design, main categories were repeatedly renamed and moved and edited (see Appendix 2). New subcategories were introduced, and categories removed or temporarily reintroduced  with a slightly different focus between 2016 and 2019. Subcategory change fall into four areas. 
-
-* **Subcategory change caused by shifts to open data policy/new data availability**: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
-
-* **Subcategory change caused by detailed consultation with experts in relevant sectors**: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
-
-* **Subcategory change caused by ethical requirements**s relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
-
-* **Awareness of the opportunity to release new types of data in future**, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
-
-Of key importance to this iterative process of data selection within the prototype is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
-
- 
-
-
-
- 
-
-
-
-
-
-
 ## **Summary description**
 
 The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme, explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive data on national building stocks of the highest quality possible. The prototype tests a sustainable, collaborative maintenance model, run as an academic research initiative, that collates, visualises and releases open data supplied by diverse stakeholders across science, humanities. The prototype also experiments with a number of data capture methods and explores whether such platforms can also be used to drive up building quality and resource reuse, improve efficiency resource, and support a whole-of-society approach to complex urban problem solving. 
@@ -200,6 +174,22 @@ The 12-category-grid is also designed to be able to be nested within more compre
 
 ![big picture 2](https://user-images.githubusercontent.com/42236514/159223163-27c06e4b-daa7-4fe5-9910-188b16786aab.JPG)
 
+An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
+
+
+As part of the iterative process of design, main categories were repeatedly renamed and moved and edited (see Appendix 2). New subcategories were introduced, and categories removed or temporarily reintroduced  with a slightly different focus between 2016 and 2019. Subcategory change fall into four areas. 
+
+* **Subcategory change caused by shifts to open data policy/new data availability**: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
+
+* **Subcategory change caused by detailed consultation with experts in relevant sectors**: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
+
+* **Subcategory change caused by ethical requirements**s relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
+
+* **Awareness of the opportunity to release new types of data in future**, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
+
+Of key importance to this iterative process of data selection within the prototype is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
+
+
 
 ## **Method for selection and development of data categories**
 Main data categories and subcategories have been selected as part of the action research method applied since 2016 involving extensive research, consultation, testing and iteration. This process is ongoing and essential to ensure data categories continue to be of relevance to as many stakeholders as possible.
@@ -255,6 +245,35 @@ Alterations to main data categories since 2017 can be seen through comparison wi
 ### ### **Step 6**
   
 Figure 9.10  Colouring London main categories- pre construction design 2017. Author and Louis Jobst.
+
+
+
+An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
+
+
+As part of the iterative process of design, main categories were repeatedly renamed and moved and edited (see Appendix 2). New subcategories were introduced, and categories removed or temporarily reintroduced  with a slightly different focus between 2016 and 2019. Subcategory change fall into four areas. 
+
+* **Subcategory change caused by shifts to open data policy/new data availability**: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
+
+* **Subcategory change caused by detailed consultation with experts in relevant sectors**: For example in terms of 'Age' data, subcategories were added in response to historic environment sector concerns that different age facades and major accretions should also be recorded, and saw the option to add sources extremely important in ensuring accurate data was provided. In time more feedback from the general public on ideas for new categories or requests for clarity are expected.
+
+* **Subcategory change caused by ethical requirements**s relating to data release and the privacy and security of platform users, and of building occupiers and owners. The category most affected by this has been 'Community'  which allows the public and other stakeholders to colour buildings they think perform well, and where numerous iterations of questions have occurred owing to concerns regarding potential threats to inclusivity and in the worst case scenario geospatial bulling.  (This is further discussed under 'Phrasing of subcategory questions in Chapter x: 'Interface Design).'
+
+* **Awareness of the opportunity to release new types of data in future**, to support sustainable development and that thee could still have value as proposed subcategories without being activated. This was most relevant to the 'Sustainability' category where information as repairability, adaptability and longevity of buildings was considered extremely useful, and able to be inferred by combining current attribute subcategories such as age, typology, footprint, plot size, with 'Dynamics data' such as dynamic tissue type, and construction and demolition dates for typologies of demolished buildings.
+
+Of key importance to this iterative process of data selection within the prototype is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
 
 
 #Other 
