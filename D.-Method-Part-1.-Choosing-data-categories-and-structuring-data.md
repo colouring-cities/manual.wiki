@@ -9,8 +9,8 @@ The Colouring London/Colouring Britain prototype, tested within the Colouring Ci
 
 The purpose of data capture can be summarised as follows:
 * **to advance scientific research into the urban environment to support stock sustainability and resilience**
-* **to monitor and improve the quality and performance of the stock and help reduce energy and waste flows**
-* **to engage stakeholders in this process**.
+* **to openly monitor the quality and performance of the stock and help improve quality and reduce energy and waste flows**
+* **to involve all stakeholders in this process, to facilitate knowledge sharing and skills development, and to advance public engagement in data science**.
 
 ## **Main data divisions**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected: 
