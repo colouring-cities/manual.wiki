@@ -16,21 +16,7 @@ The purpose of data capture can be summarised as follows:
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected. These relate to the current composition of the stock, its quality and performance, and its short-term and long-term dynamic behaviour. 
 
 * **Division 1**: Data on the **Current composition of the stock** 
-Division 1 collects data on the characteristics of all buildings within the current stock to build a complete picture of stock composition. Research questions include: What types of buildings exist in the city/country? and how are these being used today? How many of each type are there? and where are these located? How old are they? What shape and size are they? What are they made of? and what type of urban context have they been built in? Can up to date information on these produce a live, free, public audit of the stock? Location data for example is a foundational data category with building footprints and centroid coordinates required to capture, visualise and disseminate all spatial data. Land use data helps answer what type of space, where, is available to provide specific services, and is likely to be able to be drawn on in future to meet specific socio-economic and cultural needs? Typology and age data answer how can we rapidly geolocate buildings of a similar 3D form to sud open 3D rule-based city models able to support planning simulations, and for the targeting of appropriate retrofit and solar energy interventions. Age data are also essential for dynamics data collection (below). (Sources are also sought for each attribute as are links to further information, and uncertainty features included as discussed in Chapter x). Other data categories and subcategories relating to current stock composition are listed below:
-
-* **i)   Location**:
-    Footprint geometry, address, coordinates, OpenStreetMap ID (for open platform integration), UK national mapping TOID & UPRN
-* **ii)  Land use**:
-    Land use (class e.g. flat; group e.g dwelling; order e.g residential) including mixed use.
-* **iii) Typology data**:
-    Adjacency (e.g. semi-detached/detached), architectural type, roof type, original building use and date of change of use 
-* **iv)  Age**:
-    Principal construction date (earliest possible /latest possible),facade date, major extension date, possible cladding
-    date 
-* **v)   Size**:
-    Height (to apex & eaves), floor area, volume, storeys (including basement and attic), frontage width, FAR ratio 
-* **vi)  Materials and Construction systems**:
-    Primary materials, secondary materials, roof materials, construction system type 
+Division 1 collects data on the characteristics of all buildings within the current stock to build a complete picture of stock composition. Research questions include: What types of buildings exist in the city/country? and how are these being used today? How many of each type are there? and where are they located? What do they look like? How big are they? What are they made of? and how are they built? What are their characteristics? 
 
 * **Division 2**: Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
