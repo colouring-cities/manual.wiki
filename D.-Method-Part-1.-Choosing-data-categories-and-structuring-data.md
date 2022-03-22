@@ -34,11 +34,10 @@ The distribution of data relating to each of the three divisions across subject 
 * Building performance/quality: 'Team', 'Sustainability' & 'Community'
 * Dynamic behaviour: 'Planning' and 'Dynamics.
 
-
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
 ## **Choice of main subject categories**
-The choice of, and limited number of main data categories was influenced by previous work into public mapping platforms for London on building stocks, by the literature review on data required to support sustainability science and urban science in meeting global sustainability goals, by national and international consultation, and by platform testing. These are discussed below. Main categories were also selected and structured in such a way as to meet the following five requirements identified during through this iterative development process:
+The choice of, and limited number of main data categories, was a result of four stages of work: assessment of 1990s work into public mapping platforms for London on building stocks, the literature review on data required to support sustainability science and urban science in meeting global sustainability goals, national and international consultation, and platform testing. ain categories were also selected and structured in such a way as to meet the following five requirements identified during through this iterative development process:
 
 1. To maximise clarity of the platform, and of the stock as a complex system, for all stakeholders
 2. To make the project inclusive and encourage diverse stakeholder groups, including residents and young people, to become involved
