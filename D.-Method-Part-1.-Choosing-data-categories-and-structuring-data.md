@@ -9,14 +9,14 @@ The Colouring London/Colouring Britain prototype, tested within the Colouring Ci
 
 The purpose of data capture can be summarised as follows:
 * **to advance scientific research into the urban environment to support stock sustainability and resilience**
-* **to openly monitor the quality and performance of the stock and help improve quality and reduce energy and waste flows**
-* **to involve all stakeholders in this process, to facilitate knowledge sharing and skills development, and to advance public engagement in data science**.
+* **to openly monitor the quality and performance of buildings and help improve quality and reduce energy and waste flows**
+* **to involve stakeholders in this process, to facilitate knowledge sharing and skills development, and to advance stakeholder engagement in data science and in complex problem solving relating to building stocks**.
 
 ## **Main data divisions**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected. These relate to the current composition of the stock, its quality and performance, and its short-term and long-term dynamic behaviour. 
 
 * **Division 1**: Data on the **Current composition of the stock** 
-Division 1 collects data on the characteristics of all buildings within the current stock to build a complete picture of stock composition. Research questions include: What types of buildings exist in the city/country? and how are these being used today? How many of each type are there? and where are they located? What do they look like? How big are they? What are they made of? and how are they built? What are their characteristics? 
+Division 1 collects data on the characteristics of all buildings within the current stock to build a complete picture of current stock composition. Research questions include: What types of buildings exist in the city/country and how are these being used today? How many of each type are there and where are they located? What can the 3D form of each building best be described and its relationship to adjacent buildings? What is the size of buildings? What are they made of? and how are they built? 
 
 * **Division 2**: Data on **Building state, performance, and quality** (socio-cultural, economic and environmental).
 Includes information on current energy performance, value to communities and potential for adaptation, retrofit, and lifespan extension
