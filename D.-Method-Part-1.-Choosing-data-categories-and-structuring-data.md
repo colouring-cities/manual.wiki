@@ -22,16 +22,18 @@ Division 1 comprises data on the characteristics of all buildings within the cur
 Division 2 comprises data on how well buildings work in socio-cultural, economic and environmental terms. This information is essential to improve monitoring and decision-making relating to stocks in the context of global sustainability goals (see Sections A and B). Data collected includes that relating to energy performance, to community views on how well buildings work at local and city level, to professional awards, and to those (current and historical) involved in a building's design development to incentivise developers to construct better performing/longer lasting building. New types of dataset -(inferred from other data collected) are also proposed providing. These include ratings for adaptability and potential for lifespan extension, repairability, and ease of retrofit. 
 
 * **Division 3**: Data on the **Dynamic behaviour of typologies and sites**.
-Division 3 comprises data to enable current change occurring in stocks to be more easily tracked (What? Where? How much? How fast?) and its implication over time to be better understood, for survival relates and vulnerability of specific cohorts and specificlocations to be better understood, and for rules of change to be identified with greater precision to improve the accuracy of stock forecasting models.  Data collected includes planning data on new builds and demolitions, on adaptation, and lifespan data (involving the capture from historians of construction and demolition dates, and location information, for all demolished buildings ever built. Information on dynamic characteristics (and anticipated future dynamic behaviour) of the urban tissue ( i.e. the type of building -plot- streetnetwork configuration is also captured  ( or urban tissue) to which it belongs, and the dynamic characteristics associated with this tissue type, has also been identified as important in predicting dynamic behaviour.  
-* **i)  Planning**: Current planning status, historic planning application links, designation status, other information on development constraints
-* **ii) Streetscape/Urban Context**:
-        Plot and land parcel locations and dimensions, urban tissue typology, distance to pavement, distance to street centreline
-* **iii)  Ownership (recorded under 'Community)**:
-    Buildings owned by state, non-profit housing bodies, community groups/charities, companies, other private ownership
-Constructions and demolition dates for all buildings ever built on the site, links to additional historical information.
+Division 3 comprises data to enable current change occurring in stocks to be more easily tracked (What? Where? How much? How fast?), contraints/opportunities for future change to be better understood;  and long-term potential in relation to vulnerability and resilience of specific cohorts, locations etc. over time to be analysed in more detail to improve long-term strategies and develop realistic rules for stock forecasting models.  Data collected includes planning data on new builds and demolitions, designation data (indicating locations with development constraints/where churn in the stock is consciously slowed), and lifespan data (involving the capture from historians of construction and demolition dates, and location information, for all demolished buildings ever built) from which typology/building survival rates and reasons for resilience/vulnerability can be assessed. Information on dynamic characteristics (and anticipated future dynamic behaviour) of the urban tissue ( i.e. the type of building -plot- streetnetwork configuration is also captured.
+.
 
-## **Main subject categories**
-Data relating to these three division are distributed across 12 subject areas which represent the main data categories. These are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. These subject areas relate to building Location', 'Use', 'Type', 'Age', 'Size', 'Construction';  to the 'Streetscape'/street context; to the 'Team' involved in design and construction; to the'Planning' context, i.e. the context/potential for future change and short-term dynamic context; to  the 'Sustainability' context i.e. in relation to the performance and quality of the building; and quality of the building; to the historical 'Dynamics' of the site, and the dynamic potential of typologies; and to the 'Community' context ie how well citizens think the building works, and ownership type i.e. the potential for owner engagement in the sustainability process. Each contains subcategories of data. Each main category is discussed individually in Sections UI-U12. 
+## **Division and main subject areas/data categories**
+Data relating to these three division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Use', 'Type', 'Age', 'Size', 'Construction', 'Streetscape', 'Team','Planning','Sustainability', 'Dynamics' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Each main category is discussed individually in Sections UI-U12. 
+
+ 
+The distribution of data relating to each of the three divisions across subject categories is as follows:
+* Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
+* Building performance/quality: 'Team', 'Sustainability' & 'Community'
+* Dynamic behaviour: 'Planning' and 'Dynamics.
+
 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
@@ -43,11 +45,6 @@ The choice of, and limited number of main data categories was influenced by prev
 3. To aid the testing of the platform as a multifunctional tool not only providing data but also driving behavioural change
 4. To test the hypothesis that specific categories of data on the stock will be relevant across all countries (and be able to be easily shared across all countries), though local tailoring of some subcategories will always be required.
 5. To, using simple graphic representation, begin to unravel the underlying relationships between specific building characteristics, understand constraints to sustainable trajectories, forecast likely long-term dynamic behaviour within specific types of location, and to explore the logic of the stock as a _dynamic system_.
-
-The distribution of data relating to each of the three divisions across subject categories is as follows:
-* Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
-* Building performance/quality: 'Team', 'Sustainability' & 'Community'
-* Dynamic behaviour: 'Planning' and 'Dynamics.'
 
 Within the 12 subject categories, over fifty subcategories of spatial data are proposed for collection at building level, and are at various atges of activation. These include quantitative data captured across, for example 'Size', 'Streetscape' and 'Dynamics' categories (e.g. building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years)); categorical data captured across, for example 'Location', 'Use' and 'Team' categories (e.g. building name, builder's or architect's name, land use), and qualitative data (non-narrative/statistical only) captured within ' the 'Community section' on how well people think a building or typology works- here using dropdowns or Yes/No options.  Data subcategories are discussed detail descriptions of main categories found on individual category/subject area pages in Sections U1-12.
 
