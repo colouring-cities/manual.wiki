@@ -1,33 +1,5 @@
-The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed (see Section x). 
+* # **CCRP Protocols, and protocol justification**
 
-1.   Access to open source code https://github.com/colouring-cities/colouring-london (open under a GNU license) 
-
-2.   Exclusive use of the Colouring Cities Research Programme logo
-
-3.   Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
-
-4.   Access to dedicated Zoom meetings for CCRP partners by The Alan Turing Institute:
-     i)   Software engineering drop-ins - monthly
-     ii)  PI zoom drop-ins - every other month
-     iii) CCRP PI updates + guest speakers - 3 times per year
-
-5.   Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
-     research-programme
-
-6.   Help-in-kind support for research funding applications which relate to international CCRP platform related research 
-
-7.   Engineering guidance is provided for the first stage of platform development - CCRP academic partners are encouraged to collaborate
-     with their internal engineering research department at an early a stage as possible. In some cases additional CCRP platform set up time may be
-     may be able to be bought in, at the initial stage, in discussion with Turing, in order to get a national/city demo model up and running to
-     lever interest and support.
-
-8.  Opportunities to co-work on code and platform design in a constructive, non-competitive environment and to discuss potential joint working on
-     analysis, modelling and application of AI, and relevance to national digital twins' programmes, 3D model development, open simulations etc.
-
-11.  Future potential of joint papers and joint funding applications.
-
-
-* ## **CCRP Protocols, and protocol justification**
 CCRP partners are asked to sign up to the following protocols: to maximise efficiency of the programme; to advance focused collaboration towards agreed sustainable goals; and to enable partners to operate within an agreed ethical framework:
 
 ### **PROTOCOL 1. Governance**
@@ -93,4 +65,35 @@ Essential (to be discussed)
 Protocol. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
 Justification: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
 
-Please see individual Colouring Cities pages for details of platforms run in each partner country.
+* # **Summary of CCRP Resources and oppportunites**
+
+The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed (see Section x). 
+
+1.   Access to open source code https://github.com/colouring-cities/colouring-london (open under a GNU license) 
+
+2.   Exclusive use of the Colouring Cities Research Programme logo
+
+3.   Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
+
+4.   Access to dedicated Zoom meetings for CCRP partners by The Alan Turing Institute:
+     i)   Software engineering drop-ins - monthly
+     ii)  PI zoom drop-ins - every other month
+     iii) CCRP PI updates + guest speakers - 3 times per year
+
+5.   Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
+     research-programme
+
+6.   Help-in-kind support for research funding applications which relate to international CCRP platform related research 
+
+7.   Turing engineering guidance for the first stage of platform development - CCRP academic partners are encouraged to collaborate
+     with their internal engineering research department at an early a stage as possible. In some cases additional set up time may be
+     may be able to be bought in discussion with Turing (at the initial stage), in order to get national/city demo models up and running to
+     drive cross sector interest and second stage grant support.
+
+8.  Opportunities to co-work on code and platform design in a constructive, non-competitive environment and to discuss potential joint working on
+     analysis, modelling and application of AI, and relevance to national digital twins' programmes, 3D model development, open simulations etc.
+
+11.  Future potential of joint papers and joint funding applications.
+
+
+
