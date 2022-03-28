@@ -21,7 +21,7 @@ Leighton Paisner, Shepphard Robson, Teighmore Limited, Gardinier & Theobald, Inv
 10 03_1](https://user-images.githubusercontent.com/42236514/160387800-55c81227-7551-4ae0-adf4-7f5f69ffdbc0.jpg)
 ![ex_geology_people_11 03_3](https://user-images.githubusercontent.com/42236514/160387855-bf283838-3809-4381-8cf3-f53daaad62a4.jpg)
 ![geological col pp](https://user-images.githubusercontent.com/42236514/160388005-94ef1bcb-f374-4bdb-8031-804e5abf9e39.jpg)
-![The Building Exploratory Hackney model copy](https://user-images.githubusercontent.com/42236514/160388051-60e427d3-6b50-481a-9a90-6ef925990e69.jpg)
+![image model](https://user-images.githubusercontent.com/42236514/160390202-1ab81b54-c577-43ae-8668-9567dbc73b76.JPG)
 ![Space72 copy](https://user-images.githubusercontent.com/42236514/160388117-b31259ba-1e64-4ff2-b995-0b8eeac274cc.jpg)
 ![tower block](https://user-images.githubusercontent.com/42236514/160389718-84ed1195-38f6-4b2b-80d7-073ee540ab8c.JPG)
 ![CABLE LONDON 1](https://user-images.githubusercontent.com/42236514/160389012-7dd5d210-0c5e-4691-9a42-b52a38bc13a0.JPG)
