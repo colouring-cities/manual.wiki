@@ -18,8 +18,6 @@ Leighton Paisner, Shepphard Robson, Teighmore Limited, Gardinier & Theobald, Inv
 
 ![density sculpture enhanced 09](https://user-images.githubusercontent.com/42236514/160386600-4e284f1c-106a-4047-915c-aa53c7e5621e.jpg)
 
-![TB_closeup2](https://user-images.githubusercontent.com/42236514/160388189-f7e76b89-0da8-4e7c-82b5-5b1f48f5cb1f.jpg)
-
 ![geo map cropped](https://user-images.githubusercontent.com/42236514/160387725-2df9f9f0-e067-4321-b19c-c467d5748d71.jpg)
 
 ![ex_geology_
