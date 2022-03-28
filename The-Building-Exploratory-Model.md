@@ -11,24 +11,17 @@ Charity, The Institute of Structural Engineers, JP Morgan Fleming Educational Tr
 Partnership, The Royal Society, Cable London, Thames Water, The Rayne Foundation, Stanhope PLC, Lend Lease, Pollard Thomas Edwards, Berwin
 Leighton Paisner, Shepphard Robson, Teighmore Limited, Gardinier & Theobald, Investland Group PLC, John Doyle Group, Service Point, Aan Baxter Associates. 
 
-![BUilding Exploratory Housing wall jpeg](https://user-images.githubusercontent.com/42236514/160386548-fd858738-efd1-43bf-9c8e-db8002add380.JPG)
 
-​
-![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
-
-![density sculpture enhanced 09](https://user-images.githubusercontent.com/42236514/160386600-4e284f1c-106a-4047-915c-aa53c7e5621e.jpg)
-
-![geo map cropped](https://user-images.githubusercontent.com/42236514/160387725-2df9f9f0-e067-4321-b19c-c467d5748d71.jpg)
-
-![ex_geology_
-![periodic table copy](https://user-images.githubusercontent.com/42236514/160388300-fdb062cd-d50c-4553-bc41-961dacc4af15.JPG)
-
+![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92cf4358245.jpg)
 ![RE voting wall recoloured 09](https://user-images.githubusercontent.com/42236514/160388270-88652745-9f2d-4a90-a5fe-795bb3293235.jpg)
+![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
+![density sculpture enhanced 09](https://user-images.githubusercontent.com/42236514/160386600-4e284f1c-106a-4047-915c-aa53c7e5621e.jpg)
+![geo map cropped](https://user-images.githubusercontent.com/42236514/160387725-2df9f9f0-e067-4321-b19c-c467d5748d71.jpg)
+![periodic table copy](https://user-images.githubusercontent.com/42236514/160388300-fdb062cd-d50c-4553-bc41-961dacc4af15.JPG)
 10 03_1](https://user-images.githubusercontent.com/42236514/160387800-55c81227-7551-4ae0-adf4-7f5f69ffdbc0.jpg)
 ![ex_geology_people_11 03_3](https://user-images.githubusercontent.com/42236514/160387855-bf283838-3809-4381-8cf3-f53daaad62a4.jpg)
 ![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160387921-6931074a-5fc7-465f-b33f-e3adadff8277.jpg)
 ![geological col pp](https://user-images.githubusercontent.com/42236514/160388005-94ef1bcb-f374-4bdb-8031-804e5abf9e39.jpg)
-![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92cf4358245.jpg)
 ![The Building Exploratory Hackney model copy](https://user-images.githubusercontent.com/42236514/160388051-60e427d3-6b50-481a-9a90-6ef925990e69.jpg)
 ![Space72 copy](https://user-images.githubusercontent.com/42236514/160388117-b31259ba-1e64-4ff2-b995-0b8eeac274cc.jpg)
 ![tower block with children copy 1](https://user-images.githubusercontent.com/42236514/160388150-7bf8f0c8-a7fb-4cf4-bfd1-dcbd50543d79.jpg)
