@@ -1,12 +1,8 @@
 The Building Exploratory was set up in London in 1996 to provide a model for local multidisciplinary Centres built by and for local communities, these were designed to provide free education about the local built environment and its building stock, support local education and skills development, provide local jobs and promote interdisciplinary thinking. It ran for over 25 years, becoming an independent charitable trust - between 1996 and 2001 as a live, experimental, arts/humanities, science/technology exhibition between 1996 and 2001, and between 2001 and 2019 as an educational exhibition and later outreach initiative until its closure in 2019.
 
- It was founded and directed by Polly Hudson, with exhibition design developed in collaboration with Dr Polly Richards. It physical exhibits/teaching tools were built as part of a seven year period educational programme by over 700 Hackney residents and local artists working with academic, industry and government collaborators. The project was generously supported by organisations Listed below) including the Clore Duffield Foundation, The Joseph Rowntree Trust, The Housing Corporation, English Heritage, the Arts Council, Hackney Council, The Hackney Society and the Department of National Heritage.
+The Building Exploratory contained over thirty physical exhibits/teaching tools were built incrementally, over five years, by over 700 Hackney residents and local artists working with academic, industry and government collaborators. The project was generously supported by many (see below) including the Clore Duffield Foundation, The Joseph Rowntree Trust, The Housing Corporation, English Heritage, the Arts Council, Hackney Council, The Hackney Society and the Department of National Heritage. The Exploratory was founded and directed by Polly Hudson, with exhibition design co-developed with Dr Polly Richards.
 
-Around thirty physical exhibits were built by community members for the permanent exhibition, which also included a mini science centre.  These were accompanied by a community Geographic Information System, designed by Polly Hudson and Spencer Chainey, GIS Manager at Hackney Council, in 1999. The system, which was funded by the Housing Corporation and New Islington and Hackney Housing Association, allowed residents to type in their address and zoom down onto their homes using council licensed OS maps and satellite imagery. Users could then bring up layered historical and current data relating to their homes and their local area, or the borough as a whole. The system also included a basic streetview facility, to enable images of housing association (HA)  properties to be viewed. This enabled both virtual inspection and comparison between location of HA and council properties, encouraging more efficient transfer of housing stock. 
-
- 
-
-3D animations, which visualised a range of London datasets, supplied by The Bartlett Centre for Advanced Spatial Analysis (CASA), University College London, were exhibited next to the giant multi- layered giant  jigsaw of London shown above.
+The exhibition was accompanied by a community Geographic Information System, designed by Polly Hudson and Spencer Chainey, GIS Manager at Hackney Council, in 1999. The system, which was funded by the Housing Corporation and New Islington and Hackney Housing Association, allowed residents to type in their address and zoom down onto their homes using council licensed OS maps and satellite imagery. Users could then bring up layered historical and current data relating to their homes and their local area, or the borough as a whole. The system also included a basic streetview facility, to enable images of housing association (HA)  properties to be viewed. This enabled both virtual inspection and comparison between location of HA and council properties, encouraging more efficient transfer of housing stock. 3D animations, which visualised a range of London datasets, supplied by The Bartlett Centre for Advanced Spatial Analysis (CASA), University College London, were exhibited next to the giant multi- layered giant  jigsaw of London shown above.
 
 The Building Exploratory would like to thank the following organisations for
 their funding and support since 1996: Hackney Society, Hackney Historic Buildings Trust, Hackney Education and Business Partnership, Department of Culture Media and Sport, The Ashden Trust, The Glass-House Trust, The Tudor Trust, The Housing Corporation, The Joseph Rowntree Foundation, the Clore Duffield Foundation, The Paul Hamlyn Foundation, The Ernest Cook Trust, the DETR, English Heritage, Arts Council England, Commission for Architecture and the Built Environment (CABE), the Heritage Lottery Fund, MLA, New Opportunities Fund, The Big Lottery, The City Bridge Trust, The Stuart Heath Charitable Settlement, The Stepney Community Trust, London Borough of Islington, London Borough of Hackney, The
@@ -14,17 +10,29 @@ Learning Trust, The JJ Charitable Trust, the Mark Leonard Trust, Jack Petchey Fo
 Charity, The Institute of Structural Engineers, JP Morgan Fleming Educational Trust, the Mercer’s Company, the Thames Gateway Creative Skills
 Partnership, The Royal Society, Cable London, Thames Water, The Rayne Foundation, Stanhope PLC, Lend Lease, Pollard Thomas Edwards, Berwin
 Leighton Paisner, Shepphard Robson, Teighmore Limited, Gardinier & Theobald, Investland Group PLC, John Doyle Group, Service Point, Aan Baxter Associates. 
+
 ![BUilding Exploratory Housing wall jpeg](https://user-images.githubusercontent.com/42236514/160386548-fd858738-efd1-43bf-9c8e-db8002add380.JPG)
 
 ​
+![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
+
 ![density sculpture enhanced 09](https://user-images.githubusercontent.com/42236514/160386600-4e284f1c-106a-4047-915c-aa53c7e5621e.jpg)
-![Uploading ex_geology_people_11.03_2.jpg…]()
-![ex_housing_towerblock_03_3](https://user-images.githubusercontent.com/42236514/160386660-04b13cdc-fb7e-42f4-9cb2-27d4f16dfb93.jpg)
-![Uploading exhousingtowerblock031.jpg…]()
-![Uploading geo map cropped.jpg…]()
-![Uploading The Building Exploratory Hackney model copy.jpg…]()
-![tower block boy with hat copy](https://user-images.githubusercontent.com/42236514/160386730-02b6e2c7-2e5f-4964-b78e-384ef0325070.jpg)
-![Uploading tower block with children.jpg…]()
-![Uploading jigsaw_2jpeg.jpg…]()
-![Uploading periodic table copy.JPG…]()
+
+![TB_closeup2](https://user-images.githubusercontent.com/42236514/160388189-f7e76b89-0da8-4e7c-82b5-5b1f48f5cb1f.jpg)
+
+![geo map cropped](https://user-images.githubusercontent.com/42236514/160387725-2df9f9f0-e067-4321-b19c-c467d5748d71.jpg)
+
+![ex_geology_
+![periodic table copy](https://user-images.githubusercontent.com/42236514/160388300-fdb062cd-d50c-4553-bc41-961dacc4af15.JPG)
+
+![RE voting wall recoloured 09](https://user-images.githubusercontent.com/42236514/160388270-88652745-9f2d-4a90-a5fe-795bb3293235.jpg)
+10 03_1](https://user-images.githubusercontent.com/42236514/160387800-55c81227-7551-4ae0-adf4-7f5f69ffdbc0.jpg)
+![ex_geology_people_11 03_3](https://user-images.githubusercontent.com/42236514/160387855-bf283838-3809-4381-8cf3-f53daaad62a4.jpg)
+![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160387921-6931074a-5fc7-465f-b33f-e3adadff8277.jpg)
+![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160387968-40b99d94-bcda-4e91-820f-b07acb58a7a2.jpg)
+![geological col pp](https://user-images.githubusercontent.com/42236514/160388005-94ef1bcb-f374-4bdb-8031-804e5abf9e39.jpg)
+![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92cf4358245.jpg)
+![The Building Exploratory Hackney model copy](https://user-images.githubusercontent.com/42236514/160388051-60e427d3-6b50-481a-9a90-6ef925990e69.jpg)
+![Space72 copy](https://user-images.githubusercontent.com/42236514/160388117-b31259ba-1e64-4ff2-b995-0b8eeac274cc.jpg)
+![tower block with children copy 1](https://user-images.githubusercontent.com/42236514/160388150-7bf8f0c8-a7fb-4cf4-bfd1-dcbd50543d79.jpg)
 
