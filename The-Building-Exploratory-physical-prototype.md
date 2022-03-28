@@ -2,6 +2,19 @@ Currently being edited by @polly64
 
 The Building Exploratory was set up in London in 1996 to provide a model for local multidisciplinary Centres built by and for local communities, these were designed to provide free education about the local built environment and its building stock, support local education and skills development, provide local jobs and promote interdisciplinary thinking. It ran for over 25 years, becoming an independent charitable trust - between 1996 and 2001 as a live, experimental, arts/humanities, science/technology exhibition between 1996 and 2001, and between 2001 and 2019 as an educational exhibition and later outreach initiative until its closure in 2019.
 
+The Exploratory was designed as model for low-cost physical centres about local areas and stocks designed to support organisations running: 
+* local planning groups trying to improve/conserve and restore/save areas and buildings
+* community arts programmes developing confidence and skills
+* local history museums/archives/urban study centres promoting the value of historical resources and research
+* environmental centres demoing sustainable practise
+* architecture centres promoting high quality design and construction
+* local authority departments involved in housing, planning, regeneration, conservation, education, community arts
+* academic departments involved in housing, planning, regeneration, mapping
+* the construction industry and construction training courses
+* science museums
+
+
+
 The Building Exploratory contained over thirty physical exhibits/teaching tools were built incrementally, over five years, by over 700 Hackney residents working with academic, industry and government collaborators. These were built as part of a free creative educational projects run by local artists, with local artists and designers also being directly commissioned. These included Escrapology - a collective of artists working with recycled materials, Russell Beck Studio (propmakers), and Tom Russell and James McKinnon who conceived of and built the Tower Block exhibit (see image below). The Exploratory was generously supported by many public bodies and trusts including the Clore Duffield Foundation, The Joseph Rowntree Trust, The Housing Corporation, English Heritage, the Arts Council, Hackney Council, The Hackney Society and the Department of National Heritage. The project was founded (and directed until 2001) by Polly Hudson, with exhibition design co-developed with Dr Polly Richards.
 
 The exhibition was accompanied by a community Geographic Information System, designed by Polly Hudson and Spencer Chainey, GIS Manager at Hackney Council, in 1999. The system, which was funded by the Housing Corporation and New Islington and Hackney Housing Association, allowed residents to type in their address and zoom down onto their homes using council licensed OS maps and satellite imagery. Users could then bring up layered historical and current data relating to their homes and their local area, or the borough as a whole. The system also included a basic streetview facility, to enable images of housing association (HA)  properties to be viewed. This enabled both virtual inspection and comparison between location of HA and council properties, encouraging more efficient transfer of housing stock. 3D animations, which visualised a range of London datasets, supplied by The Bartlett Centre for Advanced Spatial Analysis (CASA), University College London, were exhibited next to the giant multi- layered giant  jigsaw of London shown above.
