@@ -102,7 +102,10 @@ This dynamics section is influenced by research undertaken in Switzerland, Germa
 
 **Survival data** The idea is to lay the 1890 OS raster tiles provided by NLS under our 2022 OS footprints, on our Colouring London prototype. We will then ask our UK historic environment advisory group to contact its volunteer memberships of thousands of local historians. They will be asked if they can click on any uncoloured 2022 footprints and choose from one of 3 options: 'footprint matches 1890', 'doesn't match' and 'not sure'. As they select an option footprints will immediately colour (as they do when other types of data are entered now).
 
-![Uploading Aylesbury_1875 survivals 1916 - Copy.jpg…]()
+
+![Aylesbury_1875 survivals 1916 - Copy](https://user-images.githubusercontent.com/42236514/160597156-e93f57b6-ae63-4dbc-9086-7a7a5c15ba9e.jpg)
+![Poplar demolition 1960-2016](https://user-images.githubusercontent.com/42236514/160597574-a7ce9ccd-5f08-4594-9a30-e41b0943e452.jpg)
+![image](https://user-images.githubusercontent.com/42236514/160598095-b5370185-5cad-4b71-b8f1-898e75b6beb1.png)
 
 This will show us where all the buildings on the 1890 map survive today (though probably with later additions). If this was successful we would repeat the exercise for other historical maps available for NLS, and combine captured data with lifespan data/construction and demolition information currently collected in our 'Dynamics' section - to analyse survival rates/resilience of specific typologies/locations in more detail.
 
