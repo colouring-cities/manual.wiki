@@ -98,7 +98,9 @@ This dynamics section is influenced by research undertaken in Switzerland, Germa
 
 **Demolished building lifepans** This relates to the manual capture of construction and demolition dates, from historians, for all demolished buildings ever constructed on each site, with lifespans automatically calculated once both types of data are entered. Uncertainty measures (i.e. earliest and latest possible dates) are included. Weblinks provide further (generally) text/image based information about each site. Users are also asked to state whether demolished buildings were completely contained within the present-day plot boundary, and if not then to suggest approximately how much of it would have been contained, as earlier buildings would sometimes have spanned multiple contemporary plots. Lifespan data can be used to update the life expectancy information for typologies/age cohorts within the 'Sustainability' to allow less resilient typologies and locations to be identified. NB Typology/historical land use subcategory also needs to be added.
 
-![dynamics image](https://user-images.githubusercontent.com/42236514/160594710-3fc03ebf-ffac-4ba8-a260-b48e5d73d9d7.JPG)
+![dynamics 2](https://user-images.githubusercontent.com/42236514/160595798-95e85107-a3cf-4ca5-a94a-90d0d26059e3.JPG)
+
+![dynamics image 1](https://user-images.githubusercontent.com/42236514/160595889-5394ea5f-5d1f-467e-b2d3-b927222eeb19.JPG)
 
 
 **Survival data** The idea is to lay the 1890 OS raster tiles provided by NLS under our 2022 OS footprints, on our Colouring London prototype. We will then ask our UK historic environment advisory group to contact its volunteer memberships of thousands of local historians. They will be asked if they can click on any uncoloured 2022 footprints and choose from one of 3 options: 'footprint matches 1890', 'doesn't match' and 'not sure'. As they select an option footprints will immediately colour (as they do when other types of data are entered now).
