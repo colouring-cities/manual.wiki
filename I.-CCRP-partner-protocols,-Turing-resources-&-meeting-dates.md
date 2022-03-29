@@ -67,6 +67,7 @@ Essential (to be discussed)
 **Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Regular meetings are important for identifying general or specific problems and seeing he most efficient ways in which they can be solved, as a group.
 
 Meeting dates 2022:
+These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour Cities leads/Principal investigators (PIs) and engineering teams, every 8 weeks though everyone is welcome to sit in. 2 hour meetings are held, for everyone, 3 times a year to which guest speakers collaborating on the project will also be invited.  
 *      20 April      7-8am GMT (PIs)
 *      18 May        7-8am GMT (Engineering)
 *      25 May        7-9am GMT (All + guest speakers)
