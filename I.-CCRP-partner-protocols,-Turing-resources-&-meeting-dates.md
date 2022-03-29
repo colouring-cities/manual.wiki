@@ -61,9 +61,34 @@ Essential (to be discussed)
 
 **Justification**: This is a collaborative research programme and we need to ensure accreditation of Turing as the lead organisation as well as the contributions of partners involved in the CCRP.
 
+### **PROTOCOL 10. Meeting attendance**
+**Protocol**: CCRP partners commit to attending CCRP meetings and presenting where requested. Formats and contents of meetings are open to discussion by the group
+
+**Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Regular meetings are important for identifying general or specific problems and seeing he most efficient ways in which they can be solved, as a group.
+
+Meeting dates 2022:
+*      20 April      7-8am GMT (PIs)
+*      18 May        7-8am GMT (Engineering)
+*      25 May        7-9am GMT (All + guest speakers)
+*      5  June       7-8am GMT (PIs)
+*      TBC July      7-8am GMT (Engineering)
+*      10 August     7-8am GMT (PIs)
+*      TBC September 7-8am GMT (Engineering)
+*      21 September  7-9am GMT (All + guest speakers)
+*       5 October    7-8am GMT (PIs)
+*      30 November   7-8am GMT (PIs)
+*      TBC December  7-8am GMT (Engineering)
+*      21 December   7-9am GMT (All + guest speakers)
+Scheduled meeting dates 2023:
+*      25 January    7-8am GMT (PIs)
+
 ### **PROTOCOL 10. Partner withdrawal from the programme**
 Protocol. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
 Justification: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
+
+
+
+
 
 * # **Summary of CCRP Resources and oppportunites**
 
@@ -75,22 +100,7 @@ The following section describes resources made available by the Alan Turing Inst
 
 3.   Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
 
-4.   Access to dedicated Zoom meetings for CCRP partners by The Alan Turing Institute:
-Meeting dates 2022:
-*      20 April      7-8am GMT (PIs)
-*      18 May        7-8am GMT (Engineering)
-*      25 May        7-9am GMT (All)
-*      5  June       7-8am GMT (PIs)
-*      TBC July      7-8am GMT (Engineering)
-*      10 August     7-8am GMT (PIs)
-*      TBC September 7-8am GMT (Engineering)
-*      21 September  7-9am GMT (All)
-*       5 October    7-8am GMT (PIs)
-*      30 November   7-8am GMT (PIs)
-*      TBC December  7-8am GMT (Engineering)
-*      21 December   7-9am GMT (All)
-Meeting dates 2022:
-*      25 January    7-8am GMT (PIs)
+4.   Access to free dedicated Zoom meetings for CCRP partners managed by The Alan Turing Institute
 
 5.   Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
      research-programme
