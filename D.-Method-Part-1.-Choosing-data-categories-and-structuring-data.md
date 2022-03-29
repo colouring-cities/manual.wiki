@@ -5,12 +5,12 @@ Editor polly64.
 
 ## **Overview**
 
-The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solvings. 
+The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solvings. 
 
 The purpose of data capture can be summarised as follows:
 * **to advance scientific research into the urban environment to support stock sustainability and resilience**
 * **to monitor the performance and change to the physical state of buildings to improve their quality and energy efficiency, and to support disaster management**
-* **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in data science and in complex problem solving relating to building stocks**.
+* **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in collaborative maintenance of open data platforms and in complex problem solving, pattern interpretation, and spatial analysis relating to building stocks**.
 
 ## **Main data divisions**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected. These relate to the current composition of the stock, its quality and performance, and its short-term and long-term dynamic behaviour. 
