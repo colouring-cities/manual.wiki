@@ -76,9 +76,17 @@ The following section describes resources made available by the Alan Turing Inst
 3.   Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
 
 4.   Access to dedicated Zoom meetings for CCRP partners by The Alan Turing Institute:
-     i)   Software engineering drop-ins - monthly
-     ii)  PI zoom drop-ins - every other month
-     iii) CCRP PI updates + guest speakers - 3 times per year
+
+     Meeting dates:
+ 
+     20 April 2022, 7-8am GMT (PIs)
+     25 May 2022, 7-9am GMT (All)
+     5 June 2022, 7-8am GMT (PIs)
+     10 August 2022, 7-8am GMT (PIs)
+     21 September 2022, 7-9am GMT (All)
+      5 October 2022, 7-8am GMT (PIs)
+     30 November 2022, 7-8am GMT (PIs)
+     25 January  2023, 7-8am GMT (PIs)
 
 5.   Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
      research-programme
