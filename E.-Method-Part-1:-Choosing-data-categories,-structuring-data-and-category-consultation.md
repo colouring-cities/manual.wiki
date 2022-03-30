@@ -61,9 +61,16 @@ Colouring cities databases rely on access to location data and to building footp
 
 ![location](https://user-images.githubusercontent.com/42236514/160887702-42d58bde-9c96-4996-98c8-abd79b93eb41.JPG)
 
+
 * ### **Current Use** 
-https://colouringlondon.org/view/use
+
+**https://colouringlondon.org/view/use**
+
+**Subcategories:** Land use order/s; Land use group/s
+
 Land use is one of the most commonly used types of data in urban analysis and is relevant to the monitoring and management of buildings in planning, energy research, housing provision and property taxation. However despite this, comprehensive open land use data, at building level, are still not available at building level in countries such as the UK. This category captures data on the current type, or types of activity in each building. Owing to the fact that housing will be the dominant use in all CCRP platforms (making up over 93% of taxable properties in the UK), placed on the domestic data verification (rather than domestic data upload), and on mapping of non-residential use. Several land use classifications are used in the UK which required harmonisation. None are viewed as fit for purpose. We are currently testing the National Land Use Database classification system which though not yet implemented in the UK is the most comprehensive. We are currently looking to develop a landuse  classification system that can work across countries but also be tailored to address the local context.  We are currently testing the  Specific research questions of interest include:  How much land is used up for specific types of activity, can recognisable patterns of spatial distribution be recognised within and across countries for specific types of land use? Can certain mixtures of land use in specific locations make cities more efficient, resilient and/or sustainable, and loss of these mixtures do they opposite? Are these patterns consistent across cities and countries and if so how can rules be developed to improve accuracy of land use forecasting models? (see also Section U2) 
+
+![current use](https://user-images.githubusercontent.com/42236514/160889373-1751297e-a825-41b8-9cf1-3fc96c42c5dd.JPG)
 
 * ### **Type** 
 https://colouringlondon.org/view/type
