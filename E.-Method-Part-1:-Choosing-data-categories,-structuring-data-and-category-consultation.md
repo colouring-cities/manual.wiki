@@ -168,7 +168,7 @@ The steps taken in the selection of main data categories for the Colouring Londo
 
 * **Step 8**. Improve platform user feedback routes and adjust platform in accordance with feedback where it benefits the platform as a whole.
 
-* **Step 9**. Work with CCRP partners to identify and differentiate between categories of universal and local interest, and to integrate national/international standards and classification systems where applicable. 
+* **Step 9**. Work with international CCRP partners to identify and differentiate between categories of universal and local interest, and to integrate national/international standards and classification systems where applicable. 
 
 * **Step 10**. Repeat steps 7-9 as part of an ongoing iterative process of platform improvement. 
 
@@ -205,10 +205,8 @@ This initial stage of consultation with specialist groups commonly involved 2 ho
 8. Co-develop ideas for a long-term win–win scenario for each stakeholder group to encourage ongoing contributions and collaborative maintenance of data categories, and where relevant possible joint projects/funding applications.
 
 **Findings and limitations**
-Between 2015An  unexpected degree of agreement on relevant data types for inclusion was noted during UK consultation, and in discussion with CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
+An  unexpected degree of agreement on relevant data types for inclusion was noted during UK and international consultation. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support New Urban Agenda Goals and maximise effectiveness and efficiency. However considerable work is still required 
 
- In the latter case, roviding a working model that demonstrates how collaboratively maintained, high-quality, low-cost open building-attribute platforms are of value to international governments (through rollout of the Colouring Cities Research Programme) is considered the most effective path to government support. In the UK this is urgently needed to support footprint and property tax data release. However it was also considered important not to be distracted by short-term political goals as attempting to meet these was seen as capable of potentially undermining the development of a sustainable funding model. 
-As well as work with international CCRP partners, many informal research partnerships were also set up by the author with interested academics to maximise relevance of the platform to research as work progressed. These included those with Flora Roumpani (Turing), Kiril Stanilov, (UCL), The National Library of Scotland, Robert Hecht and Hendrik Herold (IOER Dresden), Stephen Law (Turing), the Survey of London (UCL); Falli Palaiologou (Loughborough University; Turing Computer Vision and Digital heritage Special Interest Group, Historic England, UCL Energy Institute and VU.CITY and the Centre for Digital Built Britain, University of Cambridge. These collaborations are referred to briefly in subsequent chapters, with many being advanced in the second stage development programme (see Appendix 6 for Colouring London Consultees 2016-2021).
 
 A major limitation of the first stage consultation process was that consultation meetings were not recorded and therefore detailed recommendations which have so far led to category adjustments have been lost. Methods of better recording input are discussed below
 
