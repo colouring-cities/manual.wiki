@@ -162,23 +162,27 @@ Of key importance to this iterative process of data selection within the prototy
 
 
 ## **Method for selection and development of data categories**
-Main data categories and subcategories have been selected as part of the action research method applied since 2016 involving extensive research, consultation, testing and iteration. This process is ongoing and essential to ensure data categories continue to be of relevance to as many stakeholders as possible.
+Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
 
 ### **Overview**
 
-The method used in the selection of main data categories for the Colouring London prototype, and for subcategories,was as follows:
+The steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
-* **Step 1**: Identification of datatypes used in The Building Exploratory's public GIS platform for local building stocks (built 1990s) (See Section C) for use in the draft framework.
+* **Step 1**: Use datatypes selected for The Building Exploratory's public GIS platform for local building stocks (1998) to generate the initial data category framework (see Section x).
 
-* **Step 2**: Addition of relevant building age subcategories in line with findings from research (2010) into the use of building age map development to geolocate typologies and target retrofit (See Section 3). 
+* **Step 2**: Add relevant building age subcategories in line with findings from research (2010) into the use of age to geolocate typologies and target retrofit (See Section x). 
 
-* **Step 3**: Tailoring of framework to provide specific datasets identified as of importance within sustainability and resilience studies (2014-2017) and development of the draft grid.
+* **Step 3**: Incorporate datasets identified as of importance within sustainability and resilience studies (2014-2017) (see Section B)
 
-* **Step 4**: First stage consultation on categories with stakeholder (2016-2018) and adjustment following feedback (see below)
+* **Step 4**: Set-up platform and test and adjusting subcategories through the process of manual data upload and adjustment
 
-* **Step 5**: Post 2018 platform set-up: testing and adjusting subcategories through the process of manual data upload and adjustment
+* **Step 5**: Undertake initial consultation with as wide a range of stakeholders as possible (2016-2018) and adjust draft framework accordingly (see below)
+
+* **Step 6**: Release platform live and continue to test and adjust subcategories through the process of manual data upload and adjustment and stakeholder discussion
  
-* **Step 6**. Second stage consultation with Colouring Research Programme Partners and platform users (current/proposed), including improvement of feedback routes. 
+* **Step 7**. Set up specific collaborations with stakeholders in relation to improvement of specific data categories. Add/adjust categories to improve effectiveness and efficiency of the platforms and usefulness of the data and to encourage oversight of these categories by collaborating stakeholders to support the collaboratively maintenaned system (see below).
+
+* **Step 7**. Improve platform user feedback routes.. 
 
 
 ### **Steps 1 and 2: Drawing from previously tested work**
