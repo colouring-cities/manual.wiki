@@ -1,29 +1,33 @@
 # Collaborators/consultees influencing design or supporting project development	
 
-* Bulk uploads (D),
-* Advice (A)
-* Design influence (I)	
-* Grant (G) 
-* Academic research partner: Colouring Cities (CCRP), 
-* Other help in kind (HIK)	
-* UK Education partner
-* Logo Use
-* Exhibition (E); 
-* Talk invitation (T); launch party (L); 
-* Article help (A);
+## Key
+* Academic Project Host (APH)
+* Funder (Gr) 
+* International academic research partner: Colouring Cities (CCRP),
+* UK research partner (UKRP)
+* Uk education Education partner (UKED)
+* Bulk uploads (Data),
+* Content advisor (CONT)
+* Design influence (I)		
+* Logo Use (Logo)
+* Exhibition/launch party (Ex/L); 
+* Talk invitation (Tk); 
+* Article help (Art);
 * Data licence (DL)
+Membership crowdsourcing (CROWD)
 
-* 1	Alan Baxter & Associates	        Alan Baxter/Stephen Coley	-	HIK	-	-	-	 E, L
-* 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	A	HIK	CC	tbc	X	H, T x 2
-* 3	American University of Beirut	        Dr Sara Najem	-	HIK	CC	-	X	T
-* 4	Better Archway Forum	                Kate Calvert	A	-	CL	-	-	-
-* 5	British Geological Society	        Amelia Baptie add	D	-	CL	X	X	T
-* 6	Building Exploratory	                Dr Nicole Crockett	I	-	-	-	-	-
-* 7	Building Research Establishment Trust	Dr Deborah Pullen	D	-	-	-	X	T
-8	Camden School 
-for Girls	Martin Evans	A	-	CL	-	-	T
-9	Camden History Society	David Hayes	D	-	-	-	-	-
-10	Centre for Metropolitan Studies	Mark Merry	A	-	-	-	-	-
+## Contributors and contributions
+
+* 1	Alan Baxter & Associates	        Alan Baxter/Stephen Coley	Ex/L
+* 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	APH, GR, CCRP, UKRP, Log, (Data)
+* 3	American University of Beirut	        Dr Sara Najem	                CCRP, CONT ADVICE, TK, 
+* 4	Better Archway Forum	                Kate Calvert	                CONT ADVICE, CROWD 
+* 5	British Geological Society	        Amelia Baptie                   LOGO, TK, (DATA)
+* 6	Building Exploratory	                Dr Nicole Crockett	        CONT ADVICE
+* 7	Building Research Establishment Trust	Dr Deborah Pullen	        CONT ADVICE, LOGO, DATA
+8	Camden School for Girls	                Martin Evans & students         CONT ADVICE
+9	Camden History Society	                David Hayes	                CONT ADVICE
+10	Centre for Metropolitan Studies	        Mark Merry	                CONT ADVICE	-	-	-	-	-
 11	City of Westminster	Sophie Johnson	A	-	-	-	-	T
 12	Greater London Authority	Paul Hodgson, Peter Kemp	A	HIK	CL	-	X	DL
 13	Geospatial Commission	Fiona Booth	-	G	-	-	X	T (unable)
