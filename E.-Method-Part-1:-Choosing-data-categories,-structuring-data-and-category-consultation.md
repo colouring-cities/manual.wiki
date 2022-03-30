@@ -264,7 +264,7 @@ The current method used in relation to category adjustment and alterations build
 Methods of better recording and crediting contributor design input through the platform’s feedback system, as well as through GitHub are currently being looked at. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author.
 #Other All main categories, other than 'Team' and 'Sustainability' had at least some level of activation, and data upload by September 2021. UPDATE
 
-
+## Key data category selection findings
 
 
 
