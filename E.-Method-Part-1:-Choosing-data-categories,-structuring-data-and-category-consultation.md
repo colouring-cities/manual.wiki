@@ -86,7 +86,7 @@ The type of activities and number of people a building was originally designed t
 
 **https://colouringlondon.org/view/age**
 
-**Subcategories:** Main construction date, earliest and latest construction dates, facade date, cladding data, last retrofit date
+**Subcategories:** Main construction date; Earliest and latest construction dates; Extension dates; Facade date; Cladding data (if applicable); Last retrofit date
 
 Age data forms one of the most important datasets in the Colouring Cities platform and is the data type, along with building footprint data, on which most time has been set during prototype development. In Colouring Cities core construction date is the main type of data captured, though facade date, cladding date and main extension date are all also sought. Importantly age is collected by individual year (with uncertainty accommodated through capturing earliest and latest possible date). This has been found to extremely important in addressing current issues with lack of interoperability of age data owing to frequent capture using different date intervals (i.e. morphological periods, by building regulation dates etc) which is essential when analysing age within, and across, countries, and inferring building characteristics.
 
