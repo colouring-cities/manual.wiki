@@ -187,16 +187,14 @@ This basic content framework both the interface and for data types of interest w
 First stage consultation on Colouring London was initially undertaken with those working in urban science (at CASA), in energy research (including UCL Energy Institute, UCL Institute of Environmental Design and Engineering, and the Building Research Establishment),and  building conservation (including Historic England, Survey of London, and IHS). Public consultation was undertaken with the Better Archway Forum (interviews) and Somers Town Neighbourhood Forums (community testing funded by Historic England). Two consultation exhibitions (in 2015  and 2018) were hosted by Alan Baxter Associates, where many national amenity societies and small London organisations are based. Between 2015 and 2021 consultation was expanded to main stakeholders representing academia, the construction industry, local and central government, and the voluntary and community sectors. Around sixty organisations and individuals were involved in commenting on the interface and data categories. A list of consultees and partners and the type of contribution offered is provided in Appendix x.
 
 The consultation strategy was designed to: 
-* extend the knowledge base
+* identify issues with proposed data categories 
+* extend the knowledge base and identify new categories required
 * build a network reaching all relevant stakeholders’ audiences
-* and develop the trust and goodwill and interest necessary to operate and sustain a collaborative maintenance system (see Section x ) . 
-* stimulate ongoing feedback on both proposed content, interface design and the wider value of the platform to ensure it was developed in a way that is as useful, efficient, effective and sustainable as possible.  
+* develop levels of trust, goodwill and interest necessary to operate and sustain a collaborative maintenance system (see Section x) . 
+* stimulate ongoing feedback on both proposed content, interface design and the wider value of the platform to ensure development in as  as useful, efficient, effective and sustainable way as possible.  
 
+This initial stage of consultation with specialist groups commonly involved 2 hour + discussions with specific stakeholders, using, in the first instance between 2015 and 2017, excel sheets to describe/promote discussion of proposed categories and subcategories, followed later by the addition of colour graphics for the category grid, and finally by the live prototype platform once released 2018 in 2018. 
 
-This initial stage of consultation with specialist groups commonly involved 2 hour + discussions with specific stakeholders, using, initially, excel sheets to describe/promote discussion of proposed categories and subcategories, followed later by colour graphics for the category grid, and finally by the live prototype platform once released 2018 in 2018. 
-
-An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
- 
 The consultation method designed to build the collaborative maintenance network foundations involved the following: 
 •	identifying stakeholders; 
 •	understanding which categories and features were of particular interest of interest and why; 
