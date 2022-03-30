@@ -35,7 +35,9 @@ The distribution of data relating to each of the three divisions across subject 
 ![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
 
 ## **Choice of main subject categories**
-The choice of, and limited number of main data categories, was a result of five stages of work: assessment of 1990s work into public mapping platforms for London on building stocks, an extensive literature review capturing information on building data identified in urban science and sustainability science studies as being critical in meeting global sustainability goals; national consultation; international consultation and platform testing. 
+The choice of, and limited number of main data categories, was the most complex aspect of interface design. The current categories remain fluid. Their selection has been result of a number of stages of work undertaken over a six year period, described below, which have involved: assessment of 1990s work into public mapping platforms for London on building stocks, an extensive literature review capturing information on building data identified in urban science and sustainability science studies as being critical in meeting global sustainability goals; stakeholder identification consultation; platform testing, and second stage consultation and adjustment, including with CCRP international partners to support platform efficiency, collaborative maintenance and ongoing improvement. Data structuring was the most complex aspect of interface design and significant work on this, as shown in previous chapters, was undertaken within the literature review. The category grid was designed to contain twelve main data categories providing data on a) the current composition of London’s stock and the physical characteristics of each of its building, on b) the operation, performance and quality, and on c) historical dynamic behaviour, and actual building lifespans data for each London site. 
+
+Each main category provides an access point to data and visualisations for each OS MasterMap polygon/footprint,  relating to:  its address, OSMM IDs and coordinates, under ‘Location’; its current use. including mixed use, under ‘Current Use’; its typology, under ‘Type’; its age and building history, under ‘Age’;  its dimensions and scale, under ‘Size’; its construction methods and materials, under ‘Construction’; its plot, street network and green context, under ‘Streetscape’; those involved in its design and construction, under ‘Team’; planning context, including protection, and information on likely change to its/planning status, under ‘Planning;  actual and potential sustainable performance, under ‘Sustainability’; the dynamic behaviour of the site from its original greenfield state, under ‘Dynamics’; and finally, how well users thinks it works for the locality and city and whether it is in public/community ownership, under ‘Community’. 
 
 Main categories were also selected and structured in such a way as to meet the following five requirements identified during through this iterative development process:
 1. To provide data on the stock to its quality and sustainability in a way relevant to all stakeholders, and to increase understanding of the stock as a complex dynamic system to improve long-term forecasting
@@ -136,7 +138,7 @@ The Community section is also used to track the loss and gain over time of build
 ![community](https://user-images.githubusercontent.com/42236514/160645849-7aaf8486-3aa4-4bd3-b00c-71a1d8f9c91c.JPG)
 
 # **12-category-grid: accessibility and flexibility**
-Colouring Cities' 12 main data categories are grouped in a colour 4 x 3 category grid, which forms the platform logo, and the main interactive keypad for the user interface (see also Section x. Interface design). The use of colour in the grid (though not specific colours) and of clear and very simple text and graphics has been found to be extremely important in attracting interest and engagement from the very wide range of stakeholders the platform needs to reach to both capture and maintain relevant information on the stock of the highest standard (see data capture methods Section F). The 12- category-grid has undergone many iterations over the past five years with names of categories, and subcategories held within them, repeatedly fine tuned. Although at first glance the grid appears perhaps over simple and rigid its design anticipates the need for continuous micro-adjustments to be able to made on an ongoing basis in future to enable the most efficient structuring of data to be achieved through trial and error, and as learning from stakeholders is continuously absorbed. Over the past five years it has proven to be a highly flexible tool, easy to adjust, and to add, move, rename and merge main categories of data as and when required, in response to testing and consultation.  However it is important to note that whilst restructuring, renaming, and reordering of main categories has been proven to be relatively straightforward, causing minimal disruption, as has been the relocation of subcategories across categories, changes to questions posed in relation to subcategories, and to format the data should be minimised as far as possible. Extensive consultation on additional subcategories required should be undertaken at the earliest stage to maximise the potential of ongoing usefulness and interoperability and of all collected data. 
+Colouring Cities' 12 main data categories are grouped in a colour 4 x 3 category grid, which forms the platform logo, and the main interactive keypad for the user interface (see also Section x. Interface design). The use of colour in the grid (though not specific colours) and of clear and very simple text and graphics has been found to be extremely important in attracting interest and engagement from the very wide range of stakeholders the platform needs to reach to both capture and maintain relevant information on the stock of the highest standard (see data capture methods Section F). The 12- category-grid has undergone many iterations over the past five years with names of categories, and subcategories held within them, repeatedly fine tuned. Although at first glance the grid appears perhaps over simple and rigid its design anticipates the need for continuous micro-adjustments to be able to made on an ongoing basis in future to enable the most efficient structuring of data to be achieved through trial and error, and as learning from stakeholders is continuously absorbed. Over the past five years it has proven to be a highly flexible tool, easy to adjust, and to add, move, rename and merge main categories of data as and when required, in response to testing and consultation.  However it is important to note that whilst restructuring, renaming, and reordering of main categories has been proven to be relatively straightforward, causing minimal disruption, as has been the relocation of subcategories across categories, changes to questions posed in relation to subcategories, and to format the data should be minimised as far as possible. Extensive consultation on additional subcategories required should be undertaken at the earliest stage to maximise the potential of ongoing usefulness and interoperability and of all collected data. Issues with funding platform engineering time during the project's first stage of development in fact proved beneficial in this area, in that incremental development of the front end meant that more time was allowed for content discussion.
 
 An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support New Urban Agenda goals and maximise effectiveness and efficiency (add ref).
 
@@ -158,19 +160,15 @@ The steps taken in the selection of main data categories for the Colouring Londo
 
 * **Step 3**: Incorporate datasets identified as of importance within sustainability and resilience studies (2014-2017) (see Section B)
 
-* **Step 4**: Set-up platform, begin to develop the category graphic and test and adjust subcategories through the process of initial bulk data upload.
-
-* **Step 5**: Undertake initial consultation with as wide a range of stakeholders as possible (2016-2018) and adjust draft framework accordingly (see below)
-
-* **Step 6**: Restructure and reword data categories where necessary for live release to make accessible and comprehensible stakeholders as possible
+* **Step 4**: Undertake initial consultation with as wide a range of stakeholders as possible (2016-2018) and restructure and reword data categories where necessary for live release to make accessible and comprehensible stakeholders as possible. 
  
-* **Step 7**. continue to test and adjust subcategories through the process of manual data upload and adjustment and stakeholder discussion and set up collaborations with specific stakeholders in relation to improvement of specific data categories. Add/adjust categories to improve effectiveness and efficiency of the platforms and usefulness of the data and to encourage oversight of these by these stakeholders to support the collaboratively maintained system (see below).
+* **Step 5**. Release live and continue to test and adjust subcategories through the process of manual data upload and adjustment and stakeholder discussion and set up collaborations with specific stakeholders in relation to improvement of specific data categories. Add/adjust categories to improve effectiveness and efficiency of the platforms and usefulness of the data and to encourage oversight of these by these stakeholders to support the collaboratively maintained system (see below).
 
-* **Step 8**. Improve platform user feedback routes and adjust platform in accordance with feedback where it benefits the platform as a whole.
+* **Step 6**. Improve platform user feedback routes and adjust platform in accordance with feedback where it benefits the platform as a whole.
 
-* **Step 9**. Work with international CCRP partners to identify and differentiate between categories of universal and local interest, and to integrate national/international standards and classification systems where applicable. 
+* **Step 7**. Work with international CCRP partners to identify and differentiate between categories of universal and local interest, and to integrate national/international standards and classification systems where applicable. 
 
-* **Step 10**. Repeat steps 7-9 as part of an ongoing iterative process of platform improvement. 
+* **Step 8**. Repeat steps 5-7 as part of an ongoing iterative process of data category fine tuning. 
 
 
 ### **Steps 1 and 2: Drawing from early prototype experimentation 1998-2010**
@@ -183,7 +181,7 @@ Between 2003 and 2010 work into the capture of dynamics data and building age da
 ### **Step 3: Literature review**
 This basic content framework both the interface and for data types of interest was then fleshed out through an extensive review of academic literature between 2014 and 2017. This specifically looked the types of data needed to analyse and forecast resilience and sustainability in the stock, which was funded by a doctoral research grant from the UK's Engineering and Physical Science Research Council (EPSRC). Findings from this review are recorded in Section B. Here it was identified that for this research data was urgently needed, across countries, for all buildings in the stock at building level, on current building characteristics, performance and quality, rate of scale of change/churn, and capacity for adaptation and survival. Specific data types identified were then extracted and began to be structured within a simple main data category graphic.   The main limitation of the literature review was though over 400 sources were referred to (see references) this still represented only a small percentage of research on data needs in relation to sustainability of the stock. The main finding from this step was that ongoing consultation was also required with each stakeholder group/field of expertise to ensure as many data subcategories as possible were able to be identified.  
 
-### **Step 4 and 5: First stage consultation and initial platform set up (2015-2018)**
+### **Step 4 First stage consultation and initial platform set up (2015-2018)**
 First stage consultation on Colouring London was undertaken in parallel with the set up of the prototype platform by Tom Russell (see Section x). The consultation strategy was designed to: 
 * identify issues with proposed data categories 
 * extend the knowledge base and identify new categories required
@@ -196,28 +194,18 @@ This initial stage of consultation with specialist groups commonly involved 2 ho
 
 **Specific steps used in consultation were as follows**: 
 1. Identify stakeholders/consultees through relevant writing/projects or recommendation by other consultees; 
-2. Approach consultees to set up  meeting ideally with recommended contact, emphasising the project as an open data project run by an academic host
-3. Identify which categories and features are of particular interest to each stakeholder and why; 
-4. Discuss what adjustments/additions could be made to existing categories to support their work. 
-5. Identify any related interface improvements to attract specific audiences- e.g. non technical category descriptions, non-technical interface, inclusion of option to add links to text based information and images
-6. Requesting information on ideal data formats 
-7. Work out how stakeholders might best like to contribute (such as through the provision of bulk data, coding support, voluntary contributions from members, expert advice, platform launch venues, publicity or funding). 
-8. Co-develop ideas for a long-term win–win scenario for each stakeholder group to encourage ongoing contributions and collaborative maintenance of data categories, and where relevant possible joint projects/funding applications.
+2. Approach consultees to set up meeting ideally with recommended contact, emphasising the project as an open data project run by an academic host
+3. Conduct face to face interviews (approx 2 hours)
+4. Identify which categories and features are of particular interest to each stakeholder and why; 
+6. Discuss what adjustments/additions could be made to existing categories to support their work. 
+7. Identify any related interface improvements to attract specific audiences- e.g. non technical category descriptions, non-technical interface, inclusion of option to add links to text based information and images
+8. Requesting information on ideal data formats 
+9. Work out how stakeholders might best like to contribute (such as through the provision of bulk data, coding support, voluntary contributions from members, expert advice, platform launch venues, publicity or funding). 
+10. Co-develop ideas for a long-term win–win scenario for each stakeholder group to encourage ongoing contributions and collaborative maintenance of data categories, and where relevant possible joint projects/funding applications.
 
 As noted above an unexpected degree of agreement on relevant data types for inclusion was noted during UK and international consultation. very few specific request for additional subcategories were made at this stage other than from the Historic England which asked for more detailed designation subcategories.  A notable limitation of the informality and ad hoc nature of the first stage consultation process was that consultation meetings were not recorded. This has meant that, though all consultees were/are credited on the platform,  recommendations leading to any category adjustments were not tracked. Methods to facilitate and improve recording of stakeholder input into category adjustments in future are outlined below
 
-
-### **Step 5: Platform set-up: Testing and adjustment**
-
-Alterations to main data categories since 2017 can be seen through comparison with 2017 pre-construction designs. These were influenced both through consultation and partner feedback as well as author testing. The most significant have been that: the ‘Design/Build’ section has been renamed ‘Team’; the ‘Street Front’ section has been expanded and renamed ‘Streetscape’; the Greenery section has been merged with ‘Streetscape’; the ‘Protection’ section has been expanded and renamed ‘Planning’; the ‘Demolitions’ section has been expanded and renamed ‘Dynamics;  the ‘Like me?’ section has been expanded and renamed ‘Community’, and a new section ‘Sustainability’ has been added. The process of additions to subcaegtories has not been systematically recorded, though iterations can be retrieved through GitHub's archive, with minor adjustments taking place on an ongoing basis. 
-
-### ### **Step 6**
-  
-Figure 9.10  Colouring London main categories- pre construction design 2017. Author and Louis Jobst.
-
-
-
-
+### **Step 5: Release live, first stage testing and adjustment** 
 As part of the iterative process of design, main categories were repeatedly renamed and moved and edited (see Appendix 2). New subcategories were introduced, and categories removed or temporarily reintroduced  with a slightly different focus between 2016 and 2019. Subcategory change fall into four areas. 
 
 * **Subcategory change caused by shifts to open data policy/new data availability**: For example in terms of 'Location' data new subcategories for London have been able to be added over the years owing to a gradual change in UK government attitude towards the economic value of open data (add Geospatial Commission ref). Here Ordnance Survey polygon/building footprint reference information could be included  from the outset but centroid coordinates (held in Unique Property Reference Numbers) allowing captured open data to be mapped were not released until 2020. 
@@ -232,31 +220,23 @@ n response to historic environment sector concerns that different age facades an
 
 Of key importance to this iterative process of data selection within the prototype is an awareness that as though subcategories may be swapped within main category headings, and be added or removed, changes to subcategories may cause new data collected to longer match with previously captured data, and which cause these data to become redundant. Though agility and ability to adapt are critical characteristics for this type of platform, it should be stressed that work on data subcategory selection needed largely carried out up front, using the literature review and focused stakeholder consultation approach to be carried out over a long period, to minimise risks in this regard. The current second phrase of platform testing with CCRP partners will provide detailed information on the extent to which these categories translate across countries, and on other categories and subcategories that may need to be included.
 
+Categories continue to be altered as part of the going live development strategy. Since  Alterations to main data categories since 2018 can be seen through comparison with 2017 pre-construction designs. These were influenced both through consultation and partner feedback as well as author testing. The most significant have been that: the ‘Design/Build’ section has been renamed ‘Team’; the ‘Street Front’ section has been expanded and renamed ‘Streetscape’; the Greenery section has been merged with ‘Streetscape’; the ‘Protection’ section has been expanded and renamed ‘Planning’; the ‘Demolitions’ section has been expanded and renamed ‘Dynamics;  the ‘Like me?’ section has been expanded and renamed ‘Community’, and a new section ‘Sustainability’ has been added. The process of additions/adjustment to main category names and subcaegtories is recorded within the GitHub's archives. 
 
+### **Steps 6-8**
 
  through the 'Discussion' forum,   and GitHub issues with have since been implemented. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author. 
-
-#Other 
-
-All main categories, other than 'Team' and 'Sustainability' had at least some level of activation, and data upload by September 2021. UPDATE
-
-	
-Data structuring was the most complex aspect of interface design and significant work on this, as shown in previous chapters, was undertaken within the literature review. The category grid was designed to contain twelve main data categories providing data on a) the current composition of London’s stock and the physical characteristics of each of its building, on b) the operation, performance and quality, and on c) historical dynamic behaviour, and actual building lifespans data for each London site. 
-Each main category provides an access point to data and visualisations for each OS MasterMap polygon/footprint,  relating to:  its address, OSMM IDs and coordinates, under ‘Location’; its current use. including mixed use, under ‘Current Use’; its typology, under ‘Type’; its age and building history, under ‘Age’;  its dimensions and scale, under ‘Size’; its construction methods and materials, under ‘Construction’; its plot, street network and green context, under ‘Streetscape’; those involved in its design and construction, under ‘Team’; planning context, including protection, and information on likely change to its/planning status, under ‘Planning;  actual and potential sustainable performance, under ‘Sustainability’; the dynamic behaviour of the site from its original greenfield state, under ‘Dynamics’; and finally, how well users thinks it works for the locality and city and whether it is in public/community ownership, under ‘Community’.
-All categories apart from ‘Team’ and ‘Streetscape’ are live as of September 2021. Overall, the grid is designed to contain over fifty subcategories of attribute data. The majority of subcategories were identified as being necessary during the literature review with this confirmed during the informal consultation process which tool place throughout the study period, and which is ongoing. The fact that these, without exception involved face-to-face meetings with relevant stakeholders to which a knowledge exchange platform on the sustainable of stocks was known from Building Exploratory work and the literature review  to be relevant (see Appendix 2)  e.g representing, housing, planning, energy, conservation/heritage, academic and local government departments working in the aforementioned areas, and community planning/residents’ groups, and schools.  This initial stage of consultation, primarily, looked not to identify relevance, which was already known, but to assess whether the proposed platform interface design and content was appealing enough for them to become engaged in its collaborative development and maintenance.
+Methods of better recording and crediting contributor design input through the platform’s feedback system, as well as through GitHub are currently being looked at. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author.
+#Other All main categories, other than 'Team' and 'Sustainability' had at least some level of activation, and data upload by September 2021. UPDATE
 
 
-In Figure 9.6, alterations to main data categories since 2017 can be seen through comparison with 2017 pre-construction designs. These were influenced both through consultation and partner feedback as well as author testing. The most significant have been that: the ‘Design/Build’ section has been renamed ‘Team’; the ‘Street Front’ section has been expanded and renamed ‘Streetscape’; the Greenery section has been merged with ‘Streetscape’; the ‘Protection’ section has been expanded and renamed ‘Planning’; the ‘Demolitions’ section has been expanded and renamed ‘Dynamics;  the ‘Like me?’ section has been expanded and renamed ‘Community’, and a new section ‘Sustainability’ has been added.
-Consultation meetings were however not recorded and, though all consultees are credited on the platform, it is not possible to clearly identify the recommendations which led to all feature changes. Methods of better recording and crediting contributor design input through the platform’s feedback system, as well as through GitHub are currently being looked at. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author.  
+
+
+
+
 
   
-Figure 9.10  Colouring London main categories- pre construction design 2017. Author and Louis Jobst.
 
-An unexpected degree of agreement on relevant data types for inclusion was noted during consultation, including from CCRP international partners. This indicated that a limited number of data subcategories could potentially be identified to support resilience and sustainability within stocks in any country, provided that accommodation for local variations could be made. This approach also addressed Morphet and Morphet’s highlighting of the need to collect the bare minimum of data necessary to both support NUA goals and maximise effectiveness and efficiency.
-
-
-
-
+  
 
 
 
