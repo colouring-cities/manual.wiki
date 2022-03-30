@@ -1,20 +1,23 @@
-	Collaborators/consultees influencing design or supporting project development	Contact	Data (D),
-advice (A), influence (I)	Funder
-grant (G) or help 
-in kind (HIK)	Research partner: Colouring Cities (CC), 
-Colouring London (CL)*	Edu.
-partner	Logo use	Other support:
-exhibition (E); 
-talk invitation (T); launch party (L); 
-article help (A);
-project host (H); 
-data licence (DL)
-1	Alan Baxter & Associates	Stephen Coley	-	HIK	-	-	-	 E, L
-2	Alan Turing Institute	Will Taylor	A	HIK	CC	tbc	X	H, T x 2
-3	American University of Beirut	Dr Sara Najem	-	HIK	CC	-	X	T
-4	Better Archway Forum	Kate Calvert	A	-	CL	-	-	-
-5	British Geological Society	Amelia Baptie	D	-	CL	X	X	T
-6	Building Exploratory	Dr Nicole Crockett	I	-	-	-	-	-
+# Collaborators/consultees influencing design or supporting project development	
+
+Bulk uploads (D),
+Advice (A)
+Design influence (I)	
+Grant (G) 
+Academic research partner: Colouring Cities (CCRP), 
+Other help in kind (HIK)	
+UK Education partner
+Logo Use
+Exhibition (E); 
+Talk invitation (T); launch party (L); 
+Article help (A);
+Data licence (DL)
+1	Alan Baxter & Associates	        Alan Baxter/Stephen Coley	-	HIK	-	-	-	 E, L
+2	Alan Turing Institute	                Will Taylor/Mark Birkin 	A	HIK	CC	tbc	X	H, T x 2
+3	American University of Beirut	        Dr Sara Najem	-	HIK	CC	-	X	T
+4	Better Archway Forum	                Kate Calvert	A	-	CL	-	-	-
+5	British Geological Society	        Amelia Baptie add	D	-	CL	X	X	T
+6	Building Exploratory	                Dr Nicole Crockett	I	-	-	-	-	-
 7	Building Research Establishment Trust	Dr Deborah Pullen	D	-	-	-	X	T
 8	Camden School 
 for Girls	Martin Evans	A	-	CL	-	-	T
