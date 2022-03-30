@@ -166,9 +166,11 @@ The steps taken in the selection of main data categories for the Colouring Londo
  
 * **Step 7**. Set up collaborations with specific stakeholders in relation to improvement of specific data categories. Add/adjust categories to improve effectiveness and efficiency of the platforms and usefulness of the data and to encourage oversight of these by these stakeholders to support the collaboratively maintained system (see below).
 
-* **Step 8**. Improve platform user feedback routes and adjust platform in accordance with feedback where it benefits the platform as a whole. 
+* **Step 8**. Improve platform user feedback routes and adjust platform in accordance with feedback where it benefits the platform as a whole.
 
-* **Step 9**. Repeat steps 7-8 as part of an ongoing iterative process of platform improvement. 
+* **Step 9**. Work with CCRP partners to identify and differentiate between categories of universal and local interest, and to integrate national/international standards and classification systems where applicable. 
+
+* **Step 10**. Repeat steps 7-9 as part of an ongoing iterative process of platform improvement. 
 
 
 ### **Steps 1 and 2: Drawing from early prototype experimentation 1998-2010**
