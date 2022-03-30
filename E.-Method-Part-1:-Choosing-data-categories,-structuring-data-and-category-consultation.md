@@ -86,7 +86,7 @@ The type of activities and number of people a building was originally designed t
 
 **https://colouringlondon.org/view/age**
 
-**Subcategories:** Main construction date; Earliest and latest construction dates; Extension dates; Facade date; Cladding data (if applicable); Last retrofit date
+**Subcategories:** Main construction date; Earliest and latest construction dates; Extension dates; Facade date; Cladding data (if applicable); Last retrofit date; Historical source links 
 
 Age data forms one of the most important datasets in the Colouring Cities platform and is the data type, along with building footprint data, on which most time has been set during prototype development. In Colouring Cities core construction date is the main type of data captured, though facade date, cladding date and main extension date are all also sought. Importantly age is collected by individual year (with uncertainty accommodated through capturing earliest and latest possible date). This has been found to extremely important in addressing current issues with lack of interoperability of age data owing to frequent capture using different date intervals (i.e. morphological periods, by building regulation dates etc) which is essential when analysing age within, and across, countries, and inferring building characteristics.
 
@@ -109,10 +109,14 @@ In the Construction category data on core construction systems, construction mat
 https://colouringlondon.org/view/size
 In the Size category, data collected includes building height (apex and eaves), storeys, floor area, frontage width (metric) (and number of rooms - do we want to include?). These support sustainability research by increasing accuracy in calculations of energy use/building volume, embodied energy and material waste and energy flows through demolition etc. Size data also allows for the quantification and geolocation of domestic and non-domestic floorspace available for specific activities, critical to urban analysis and monitoring, and building valuation. Frontage width is also collected as it is useful for studies relating to accessibility, and permeability of the urban tissue (add ref).  (see also Section U6)
 
+![size](https://user-images.githubusercontent.com/42236514/160893649-7b596fee-4d96-44cc-98bb-6f12eddc62d9.JPG)
+
+
 * ### **Streetscape** 
 https://colouringlondon.org/view/streetscape
 Streetscape data, in the first instance, provides information on the context of building including proximity to greenery and greenspace; distance to, and average, pavement and street widths; garden size, and percentage built on; modal height of buildings; and block permeability based on number of doors opening onto the street front (check if we want this). Links to open plot geometry and land parcel geometry are also included within this section. These are important in the analysis of urban density, accessibility and potential of building/sites/typologies for adaptation within plot constraints (see Section x). Land parcel and plot data are also important in inferring dynamic tissue type (see 'Dynamics') which provides information on likely relative rates of change, constraints on adaptability and potential resilience to demolition.  Street network data are needed for procedural typology generation, to measure accessibility from street, to measure capacity for adaptability/densification/resilience. (add refs). Street networks can also be used to infer land use and dynamic tissue type (see section x)  (see also Section U7). 
 
+![streetscape](https://user-images.githubusercontent.com/42236514/160893717-83d27d38-6c6e-48f0-98ac-a54ef0da8ac5.JPG)
 
 ## **Multifunctional categories: Colouring Cities platforms in the context of digital twins**
 The remaining five categories outlined in black below, operate in a different way. Each provides attribute data but also has one or more additional functions used to help promote sustainability goals. These, and feedback loops relating to data capture methods (described in Section E) distinguish Colouring Cities platforms from a basic digital databases or geographic information systems. Platforms contain databases but also are designed to operate as digital twins in which dynamic connection exist between the digital platform and the stock itself,helps drive the sustainability agenda, and where data are turned into insights that support improved decision making.' https://www.cdbb.cam.ac.uk/files/gemini_papers_-_what_are_connected_digital_twins.pdf
@@ -132,6 +136,8 @@ Though all of the 12 main categories capture data to support sustainable develop
 * ### **Planning** 
 https://colouringlondon.org/view/planning
 'Planning' is designed to provide direct links for each building to regulatory information on current planning applications, proposed demolitions, statutory protections and designations imposing potential constraints on development, and to historical planning applications. These data are, other than demolition data, often the only data on building stock released by local authority planning departments at building level and, in some cases, visualised as part of their public GIS interfaces. However spatial data on the live status of all planning applications is not currently available, where data can be accessed status is not currently easy to extract. This means that communities and developers have little idea of what change exactly is being proposed in their local area, region or in the country as a whole, nor what stage of approval the application is at. The Colouring London planning section will test a live planning visualisation/traffic tool which streams planning data and visualises application status. It will also allow communities to upload data on where they think/know development is planned to occur, before it is formally announced, to allow time for detailed challenges to be prepared if required. (see also Section U10)
+
+![planning](https://user-images.githubusercontent.com/42236514/160893814-ac6c7b44-5439-4a0a-941d-d69500964665.JPG)
 
 * ### **Dynamics**
 https://colouringlondon.org/view/dynamics
