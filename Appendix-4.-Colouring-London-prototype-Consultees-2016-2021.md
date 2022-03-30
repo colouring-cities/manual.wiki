@@ -1,24 +1,25 @@
 # Collaborators/consultees influencing design or supporting project development	
 
-Bulk uploads (D),
-Advice (A)
-Design influence (I)	
-Grant (G) 
-Academic research partner: Colouring Cities (CCRP), 
-Other help in kind (HIK)	
-UK Education partner
-Logo Use
-Exhibition (E); 
-Talk invitation (T); launch party (L); 
-Article help (A);
-Data licence (DL)
-1	Alan Baxter & Associates	        Alan Baxter/Stephen Coley	-	HIK	-	-	-	 E, L
-2	Alan Turing Institute	                Will Taylor/Mark Birkin 	A	HIK	CC	tbc	X	H, T x 2
-3	American University of Beirut	        Dr Sara Najem	-	HIK	CC	-	X	T
-4	Better Archway Forum	                Kate Calvert	A	-	CL	-	-	-
-5	British Geological Society	        Amelia Baptie add	D	-	CL	X	X	T
-6	Building Exploratory	                Dr Nicole Crockett	I	-	-	-	-	-
-7	Building Research Establishment Trust	Dr Deborah Pullen	D	-	-	-	X	T
+* Bulk uploads (D),
+* Advice (A)
+* Design influence (I)	
+* Grant (G) 
+* Academic research partner: Colouring Cities (CCRP), 
+* Other help in kind (HIK)	
+* UK Education partner
+* Logo Use
+* Exhibition (E); 
+* Talk invitation (T); launch party (L); 
+* Article help (A);
+* Data licence (DL)
+
+* 1	Alan Baxter & Associates	        Alan Baxter/Stephen Coley	-	HIK	-	-	-	 E, L
+* 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	A	HIK	CC	tbc	X	H, T x 2
+* 3	American University of Beirut	        Dr Sara Najem	-	HIK	CC	-	X	T
+* 4	Better Archway Forum	                Kate Calvert	A	-	CL	-	-	-
+* 5	British Geological Society	        Amelia Baptie add	D	-	CL	X	X	T
+* 6	Building Exploratory	                Dr Nicole Crockett	I	-	-	-	-	-
+* 7	Building Research Establishment Trust	Dr Deborah Pullen	D	-	-	-	X	T
 8	Camden School 
 for Girls	Martin Evans	A	-	CL	-	-	T
 9	Camden History Society	David Hayes	D	-	-	-	-	-
