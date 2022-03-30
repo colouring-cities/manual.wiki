@@ -95,8 +95,15 @@ Capturing data by year significantly increases the usefulness of the data. The m
 ![age top](https://user-images.githubusercontent.com/42236514/160891308-6c767be9-99bb-479c-943d-a04f99a92924.JPG)
 
 * ### **Construction (and materials)** 
+
 https://colouringlondon.org/view/construction
-In the Construction category data on core construction systems, construction materials and secondary materials, roof coverings, and foundation types are collected. Here integration of the Global Earthquake Model (GEM) taxonomy will be explored - for which detailed research on universal  classification systems relating to construction data has been undertaken. For vintage cohorts, simpler construction systems will often mean that construction characteristics and materials can be relatively easily be inferred. However for post-war buildings where rapid developments in technology have resulted in much greater diversity of materials and systems available, more detailed information on construction systems materials for individual buildings will is required. (NB extensions and additions also need to be addressed ADD on this). Data are particularly important for understanding embodied energy in stocks and calculating energy and material waste flows; managing housing supply in terms of anticipating resilience to system failure/demolition; assessing potential risk (and facilitating live data capture) with regard to earthquakes, and to climate change related events (e.g. extreme heat, fire, flooding etc.), and community well-being in terms of of risk to health (from say material toxicity) or community displacement (from demolition of unsafe stock).  (see also Section U5)
+
+**Subcategories:** Core material; Secondary materials; Main roof covering; Construction system; Foundation type
+
+In the Construction category data on core construction systems, construction materials and secondary materials, roof coverings, and foundation types are collected. Here Global Earthquake Model (GEM) classifications are currently being integrated. For vintage cohorts, simpler construction systems will often mean that construction characteristics and materials can be relatively easily be inferred. However for post-war buildings where rapid developments in technology have resulted in much greater diversity of materials and systems available, more detailed information on construction systems materials for individual buildings will is required. (NB extensions and additions also need to be addressed ADD on this). Data are particularly important for understanding embodied energy in stocks and calculating energy and material waste flows; managing housing supply in terms of anticipating resilience to system failure/demolition; assessing potential risk (and facilitating live data capture) with regard to earthquakes, and to climate change related events (e.g. extreme heat, fire, flooding etc.), and community well-being in terms of of risk to health (from say material toxicity) or community displacement (from demolition of unsafe stock).  (see also Section U5)
+
+![construction](https://user-images.githubusercontent.com/42236514/160892061-9262c0f2-5c2e-4a01-91f9-20e16c2dde3a.JPG)
+
 
 * ### **Size** 
 https://colouringlondon.org/view/size
