@@ -1,5 +1,6 @@
 
 ## **Collaborative maintenance model for data capture **
+formed the foundations for the extensive and resilient network required support a future collaborative maintenance system on which the enrichment and upkeep of the platform was to rely and to ensure it was both sustainable, and effected a whole- of society- approach (Logos were sought from partners with a public or charitable remit and used on the platform pages as quality assurance marks all consultees are credited on the platform).   
 
 -
 The collaborative maintenance method, as used at the Building Exploratory, and by Wikipedia and OSM,  has been described by the Open Data Institute, in the digital content, as having three common goals. Firstly to establish and nurture a community that collaborates continuously to solve a problem, secondly to produce a meaningful and high-quality database, and thirdly, to make data more accessible in a way that can be useful to as many people as possible (add ODI ref).
