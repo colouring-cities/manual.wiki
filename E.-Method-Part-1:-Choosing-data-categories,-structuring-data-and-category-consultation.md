@@ -55,7 +55,7 @@ The initial seven categories in the data-category-grid represent single function
 
 **https://colouringlondon.org/view/location**
 
-**Subcategories: Building address; Area code; Footprint ID; Unique Property Reference Number; OpenStreeMap ID; Centroid coordinates**
+**Subcategories**: Building address; Area code; Footprint ID; Unique Property Reference Number; OpenStreeMap ID; Centroid coordinates
 
 Colouring cities databases rely on access to location data and to building footprint geometries. Open building footprints (in the form of vectorised polygons) provide the basic building blocks for all Colouring Cities platforms, acting as mini filing cabinets, as in other types of Geographic Information System (GIS), within and through which attribute data can be collected and stored, collated, corrected, visualised and disseminated. These are also needed to facilitate interpretation of patterns by stakeholders, and analysis using computational methods. In addition, building polygons/footprints provide information/data on spatial location, building geometry, ground floor/total area, building perimeter, and number, size and shape of walls. They can also be used to infer other characteristics, such as age, height and 3D form. Extrusions from footprints can also be used to generate simple 3D models. Building numbers also important when colouring in building maps as in the case of terraces/rows houses individual buildings can be difficult to identify by plan alone. For dissemination and comparison with other types of data, all building attribute data requires some sort of spatial reference, compatible with commonly used spatial reference systems e.g. a centroid coordinates, government property reference, standard address format, nationally mapping agency polygon ID. OpenStreetMap ID etc. In Colouring Cities all of these are captured to maximise interoperability of data . Specific research questions of interest in relation to location data include: How easy are accurate, comprehensive, regularly updated open building footprints to access across countries? and what computational approaches are most relevant in increasing accessibility? (Further information on the Location category can be found in Section UI)
 
@@ -73,8 +73,14 @@ Land use is one of the most commonly used types of data in urban analysis and is
 ![current use](https://user-images.githubusercontent.com/42236514/160889373-1751297e-a825-41b8-9cf1-3fc96c42c5dd.JPG)
 
 * ### **Type** 
-https://colouringlondon.org/view/type
+
+**https://colouringlondon.org/view/type**
+
+**Subcategories:**Base type; Local typology; Original building use; Roof type; Adjacency/position; 3D open procedural model link
+
 The type of activities and number of people a building was originally designed to hold, as well as social and technical changes occurring within its period of construction period will affect its size, 3D form, construction system, materials and room layout. Gelocated data on building typology description (such as 'Victorian terraced house') can allow the stock not only to be quickly divided according to similar characteristics, and for 3D form, rough dimensions/volumes, relationship to adjacent buildings, roofshape, materials and methods of construction to all be inferred. This allows for computational approaches to be applied relatively easily to accelerate data coverage especially when footprint and age data are also available. Typology data is also particularly valuable when combined with lifespan data (see 'Dynamics') in allowing both vulnerable and resilient typologies to be geolocated, for the depletion of finite typology reserves to be more easily monitored, for appropriate methods of retrofit (and retrofit budgets) to be more precisely targeted, and for the potential for buildings to adapt and extend their lifespan over long time period to be assessed. The development of typology 'rules' as part of this process is particularly relevant to the generation of 3D and 4D rule-based open simulation models designed to test planning and energy scenarios (see also Section U.3 and Section x). The typology section currently looks to integrate a range of typology descriptions in order to allow for typology classification across countries, and at also local level. These are mainly drawn from urban morphology and are discussed further in section x.  (see also Section U3) 
+
+![Type](https://user-images.githubusercontent.com/42236514/160890085-9c3ead20-92e1-4237-9b54-1a854fdfb890.JPG)
 
 * ### **Age** 
 https://colouringlondon.org/view/age
