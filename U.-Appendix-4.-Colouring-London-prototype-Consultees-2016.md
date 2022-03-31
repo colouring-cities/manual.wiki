@@ -20,7 +20,7 @@ Membership crowdsourcing (CROWD)
 
 ## Contributors and contributions
 
-* 1	Alan Baxter & Associates: Alan Baxter/Stephen Coley: Ex/L
+* 1	Alan Baxter & Associates:               Alan Baxter/Stephen Coley: Ex/L
 * 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	APH, GR, CCRP, UKRP, LOGO
 * 3	American University of Beirut	        Dr Sara Najem	                CCRP, CONT ADVICE, TK, 
 * 4	Better Archway Forum	                Kate Calvert	                CONT ADVICE, CROWD 
@@ -29,7 +29,7 @@ Membership crowdsourcing (CROWD)
 * 7	Building Research Establishment Trust	Dr Deborah Pullen	        CONT ADVICE, LOGO, DATA
 * 8	Camden School for Girls	                Martin Evans & students         CONT ADVICE
 * 9	Camden History Society	                David Hayes	                CONT ADVICE
-* 10	Centre for Metropolitan Studies	        Mark Merry	                CONT ADVICE	-	-	-	-	-
+* 10	Centre for Metropolitan Studies	        Mark Merry	                CONT ADVICE	
 * 11	City of Westminster	Sophie Johnson	A	-	-	-	-	T
 * 12	Greater London Authority	Paul Hodgson, Peter Kemp	A	HIK	CL	-	X	DL
 * 13	Geospatial Commission	Fiona Booth	-	G	-	-	X	T (unable)
