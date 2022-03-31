@@ -100,22 +100,19 @@ edited by @poll64
 * 70	**University of Bahrain & the Bahrain Authority for Culture and Antiquities** (CCRP, LOGO) W.Alghatam
 
 
-## **Project Team. Alan Turing Institute**
+## **Alan Turing Institute project team 2022**
 
 * Principal Investigator: Polly Hudson (2016-Current)
-* International programme co-direction (Dr Falli Palaiologou (2017-Current)
-* Alan Turing Institute Research Management: Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
-
-**Software Engineering** 
 * Technical Architect: Tom Russell (2016-Current)
+* International programme co-direction (Dr Falli Palaiologou (2017-Current)
+* Research Management: Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
+
+**Software engineering**
 * Ed Chalstrey (Turing REG) (2021-Current)
 * Mateusz Konieczny (2021-Current)
 * Maciej Ziarkowski (2019-2021)
 
-Software engineering support CASA 2016-2020
-* .**Research Management:  Alan Turing Institute 2020-Current**
 
-The Centre for Advanced Spatial Analysis (CASA), University College. Acknowledgement
-Thanks to CASA for first stage hosting, initial funding, research support and grant coordination 2016-2020: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Jaime Denholm, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Lisa Cooper, Alastair (add). For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode.
+Colouring London was set up between 2016-2020 at The Centre for Advanced Spatial Analysis (CASA), University College funded by a Engineering and Physical Sciences doctoral training grant. Thanks go to the following people for their assistance during this period in project hosting, funding, providing research support and grant coordination: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Jaimie Denholm, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Alastair Tatum and Lisa Cooper. For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode. 
 
  
