@@ -41,7 +41,7 @@ edited by @poll64
 * 14	**Geospatial Commission** (FUND, LOGO)
 * 15	**Historic England** (FUND, LOGO, CONT, DATA, TALK, UKCORE, CLHEAG, UKED, COMMUN, SPC)
 * 16    **Institute of Historic Building Conservation (CLEAG, COMMUN)* 15	
-* 17    **Institute of Historical Research/Layers of London/Victoria County Histories (CONT, LOGO, CLHEAG, UKED, COMMUN, SPC)**
+* 17    **Institute of Historical Research/Layers of London/Victoria County Histories** (CONT, LOGO, CLHEAG, UKED, COMMUN, SPC)
 * 18    **Innovate UK (FUND)**
 * 19    **King’s College London (CCRP)**
 * 20	**London 1840**	(CONT) A.Byrne
