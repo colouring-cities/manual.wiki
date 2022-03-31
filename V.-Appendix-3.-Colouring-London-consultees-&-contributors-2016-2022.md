@@ -113,6 +113,6 @@ edited by @poll64
 * Maciej Ziarkowski (2019-2021)
 
 
-Colouring London was set up between 2016-2020 at The Centre for Advanced Spatial Analysis (CASA), University College funded by a Engineering and Physical Sciences doctoral training grant. Thanks go to the following people for their assistance during this period in project hosting, funding, providing research support and grant coordination: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Jaimie Denholm, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Alastair Tatum and Lisa Cooper. For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode. 
+Colouring London was set up between 2016-2020 at The Centre for Advanced Spatial Analysis (CASA), University College London, funded, initially, by am Engineering and Physical Sciences doctoral training grant. Thanks go to the following people for their assistance during this period in project hosting, funding, providing research support and grant coordination: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Jaimie Denholm, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Alastair Tatum and Lisa Cooper. For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode. 
 
  
