@@ -1,6 +1,6 @@
 edited by @poll64
 
-# **Collaborators/consultees 2016-2022**
+# **Consultees and collaborators 2016-2022**
 
 ## **Key**
 * Academic Project Host (HOST)
