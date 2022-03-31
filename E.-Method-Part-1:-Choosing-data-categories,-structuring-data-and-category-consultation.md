@@ -13,11 +13,11 @@ The purpose of data capture can be summarised as follows:
 * **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in collaborative maintenance of open data platforms and in complex problem solving, pattern interpretation, and spatial analysis relating to building stocks**.
 
 This section contains information on the following:
-*** Divisions of building attribute data captured**
-*** Choice of main categories and subcategories of building attribute captured and category links**
-*** Structuring of categories within the 12-category-grid**
-*** Methods of category selection**
-*** Discussion, limitations, and next steps**
+* ** Divisions of building attribute data captured**
+* ** Choice of main categories and subcategories of building attribute captured and category links**
+* ** Structuring of categories within the 12-category-grid**
+* ** Methods of category selection**
+* ** Discussion, limitations, and next steps**
 
 ## **Data divisions**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected. These relate to the current composition of the stock, its quality and performance, and its short-term and long-term dynamic behaviour. Each/all of the three divisions has been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
