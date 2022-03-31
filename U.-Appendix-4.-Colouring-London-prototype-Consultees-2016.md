@@ -27,7 +27,7 @@ edited by @poll64
 
 * 1	**Alan Baxter & Associates** (Ex/L)
 * 2	**Alan Turing Institute**: (HOST, FUND, LOGO, CONT, TALK, PR)
-* 3     **The Association for Studies in the Conservation of Historic Buildings (ASCHB)**  
+* 3     **The Association for Studies in the Conservation of Historic Buildings** (CLHEAG)
 * 4	**Better Archway Forum** (CONT, COMMUN) 
 * 5	**British Geological Society** (LOGO, TALK, DATA)
 * 6	**Building Exploratory** (INFL)
