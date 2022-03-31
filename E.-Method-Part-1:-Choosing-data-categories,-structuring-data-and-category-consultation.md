@@ -69,7 +69,7 @@ Colouring cities databases rely on access to location data and to building footp
 ![location](https://user-images.githubusercontent.com/42236514/160887702-42d58bde-9c96-4996-98c8-abd79b93eb41.JPG)
 
 
-* ### **Current Use** 
+### **2. Current Use** 
 
 **https://colouringlondon.org/view/use**
 
@@ -80,7 +80,7 @@ Land use is one of the most commonly used types of data in urban analysis and is
 ![current use](https://user-images.githubusercontent.com/42236514/160889373-1751297e-a825-41b8-9cf1-3fc96c42c5dd.JPG)
 
 
-* ### **Type** 
+### **3. Type** 
 
 **https://colouringlondon.org/view/type**
 
@@ -91,7 +91,7 @@ The type of activities and number of people a building was originally designed t
 ![Type](https://user-images.githubusercontent.com/42236514/160890085-9c3ead20-92e1-4237-9b54-1a854fdfb890.JPG)
 
 
-* ### **Age** 
+### **4. Age** 
 
 **https://colouringlondon.org/view/age**
 
@@ -104,7 +104,7 @@ Capturing data by year significantly increases the usefulness of the data. The m
 ![age top](https://user-images.githubusercontent.com/42236514/160891308-6c767be9-99bb-479c-943d-a04f99a92924.JPG)
 
 
-* ### **Construction** 
+### **5. Construction**
 
 https://colouringlondon.org/view/construction
 
@@ -115,7 +115,7 @@ In the Construction category data on core construction systems, construction mat
 ![construction](https://user-images.githubusercontent.com/42236514/160892061-9262c0f2-5c2e-4a01-91f9-20e16c2dde3a.JPG)
 
 
-* ### **Size** 
+### **6. Size**
 
 https://colouringlondon.org/view/size
 
@@ -126,7 +126,7 @@ In the Size category, data collected (metres) includes building height (apex and
 ![size](https://user-images.githubusercontent.com/42236514/160893649-7b596fee-4d96-44cc-98bb-6f12eddc62d9.JPG)
 
 
-* ### **Streetscape** 
+### **7. Streetscape**
 
 https://colouringlondon.org/view/streetscape
 
@@ -142,7 +142,7 @@ The remaining five categories outlined in black below, operate in a different wa
 ![data category mixed](https://user-images.githubusercontent.com/42236514/159233484-0015a9c0-02f4-4f7d-820d-fb10345a9884.JPG)
 
 
-* ### **Team** 
+### **8. Team** 
 
 https://colouringlondon.org/view/team
 
@@ -152,17 +152,7 @@ The Team category, in the first instance, collects data on those designing and c
 
 As well as recording data on teams, the Team section is also specifically tested as a new type of tool designed to increase transparency in building standards and incentivise developers to accelerate the move away from the longstanding focus on new build towards reuse and high quality adaptation. The platform offers opportunities to connect developers with spatially located buildings within their construction portfolios and to track these portfolios over time using performance data. Data on building awards and certificates of excellence are also included to support this process.  (See also Section U8)
 
-
-* ### **Sustainability**
- 
-https://colouringlondon.org/view/sustainability (possible name change to 'Resilience')
-
-* Data subcategories currently collected:** **
-
-Though all of the 12 main categories capture data to support sustainable development goals a dedicated category has been included for the following reasons. Firstly to bring together indicators currently used to track energy and building sustainability, i.e. those measuring energy performance in terms of energy performance certificates and sustainable construction certification. Secondly, to introduce new types of rating considered necessary to forecast sustainable performance (using data captured in the categories) e.g. ‘a repairability rating’, ‘an adaptability rating’ and information in  ‘typology life expectancy’, with 'max, min and average lifespans for typologies also included. These are currently included as unactivated subcategories to stimulate discussion. A diversity rating for street blocks, in terms of range of age and land use included within blocks is also proposed owing to the identified relationship, described by Jane Jacobs in the 1960s, between building age diversity and resilience (see Section x). The category will also include an emergency planning feature designed to capture data on structural stability/building state in emergency situations.(see also Section U9)
-
-
-* ### **Planning** 
+### **9. Planning** 
 
 https://colouringlondon.org/view/planning
 * Data subcategories currently collected:** **
@@ -171,7 +161,15 @@ https://colouringlondon.org/view/planning
 
 ![planning](https://user-images.githubusercontent.com/42236514/160893814-ac6c7b44-5439-4a0a-941d-d69500964665.JPG)
 
-* ### **Dynamics**
+### **10. Sustainability**
+ 
+https://colouringlondon.org/view/sustainability (possible name change to 'Resilience')
+
+* Data subcategories currently collected:** **
+
+Though all of the 12 main categories capture data to support sustainable development goals a dedicated category has been included for the following reasons. Firstly to bring together indicators currently used to track energy and building sustainability, i.e. those measuring energy performance in terms of energy performance certificates and sustainable construction certification. Secondly, to introduce new types of rating considered necessary to forecast sustainable performance (using data captured in the categories) e.g. ‘a repairability rating’, ‘an adaptability rating’ and information in  ‘typology life expectancy’, with 'max, min and average lifespans for typologies also included. These are currently included as unactivated subcategories to stimulate discussion. A diversity rating for street blocks, in terms of range of age and land use included within blocks is also proposed owing to the identified relationship, described by Jane Jacobs in the 1960s, between building age diversity and resilience (see Section x). The category will also include an emergency planning feature designed to capture data on structural stability/building state in emergency situations.(see also Section U9)
+
+### **11. Dynamics**
 
 https://colouringlondon.org/view/dynamics
 
@@ -202,7 +200,7 @@ The three dynamic tissue types for which data collected are: i) 'Old street netw
 (Note: Possible name change to 'History' or 'lifespan') ![static](https://user-images.githubusercontent.com/42236514/160620113-617cd5aa-9fc7-439c-99b9-07b5e34a1d17.JPG)
 
 
-### **Community**
+### **12. Community**
 
 https://colouringlondon.org/view/community
 
