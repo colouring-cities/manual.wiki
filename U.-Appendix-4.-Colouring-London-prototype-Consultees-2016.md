@@ -20,7 +20,8 @@ Membership crowdsourcing (CROWD)
 
 ## Contributors and contributions
 
-* 1	Alan Baxter & Associates:               Alan Baxter/Stephen Coley: Ex/L
+* 1	**Alan Baxter & Associates**
+        Alan Baxter, Stephen Coley: Ex/L
 * 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	APH, GR, CCRP, UKRP, LOGO
 * 3	American University of Beirut	        Dr Sara Najem	                CCRP, CONT ADVICE, TK, 
 * 4	Better Archway Forum	                Kate Calvert	                CONT ADVICE, CROWD 
