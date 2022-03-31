@@ -1,7 +1,6 @@
 currently being edited by @polly64
 
-# Collaborators/consultees influencing design or supporting project development	
-
+# Collaborators/consultees 2016-2022
 ## Key
 * Academic Project Host (APH)
 * Funder (Gr) 
@@ -20,17 +19,17 @@ Membership crowdsourcing (CROWD)
 
 ## Contributors and contributions
 
-* 1	**Alan Baxter & Associates**
-        Alan Baxter, Stephen Coley: Ex/L
-* 2	Alan Turing Institute	                Will Taylor/Mark Birkin 	APH, GR, CCRP, UKRP, LOGO
-* 3	American University of Beirut	        Dr Sara Najem	                CCRP, CONT ADVICE, TK, 
-* 4	Better Archway Forum	                Kate Calvert	                CONT ADVICE, CROWD 
-* 5	British Geological Society	        Amelia Baptie                   LOGO, TK, DATA
-* 6	Building Exploratory	                Dr Nicole Crockett	        CONT ADVICE
-* 7	Building Research Establishment Trust	Dr Deborah Pullen	        CONT ADVICE, LOGO, DATA
-* 8	Camden School for Girls	                Martin Evans & students         CONT ADVICE
-* 9	Camden History Society	                David Hayes	                CONT ADVICE
-* 10	Centre for Metropolitan Studies	        Mark Merry	                CONT ADVICE	
+* 1	**Alan Baxter & Associates**: Alan Baxter, Stephen Coley: Ex/L
+* 2	**Alan Turing Institute**	                Will Taylor/Mark Birkin 	APH, GR, CCRP, UKRP, LOGO
+* 3	**American University of Beirut**	        Dr Sara Najem	                CCRP, CONT ADVICE, TK, 
+* 4	**Better Archway Forum**	                Kate Calvert	                CONT ADVICE, CROWD 
+* 5	**British Geological Society**	        Amelia Baptie                   LOGO, TK, DATA
+* 6	**Building Exploratory**	                Dr Nicole Crockett	        CONT ADVICE
+* 7	**Building Research Establishment Trust**	Dr Deborah Pullen	        CONT ADVICE, LOGO, DATA
+* 8	**Camden School for Girls**	                Martin Evans & students         CONT ADVICE
+* 9	**Camden History Society**	                David Hayes	                CONT ADVICE
+* 10	**Centre for Advanced Spatial Analysis, University College London** 
+* 10	**Centre for Metropolitan Studies** - Mark Merry	                CONT ADVICE	
 * 11	City of Westminster	Sophie Johnson	A	-	-	-	-	T
 * 12	Greater London Authority	Paul Hodgson, Peter Kemp	A	HIK	CL	-	X	DL
 * 13	Geospatial Commission	Fiona Booth	-	G	-	-	X	T (unable)
