@@ -79,7 +79,7 @@ edited by @poll64
 * 52	**UCL Urban Laboratory** (CONT) C.Melhuish
 * 53	**University of Cambridge, Centre for Digital Built Britain** (PR, TALK, LOGO)
 * 54	**University of Cambridge, Department of Art History** (CONT) J.Sharp			
-* 55    **University of Glasgow (CONT) A.Basiri**
+* 55    **University of Glasgow** (CONT) A.Basiri
 * 56	**Victorian Society** (CLEAG, COMMUN, CONT) Joe O’Donnell
 * 57	**VU.CITY** (CONT) J.Holmes, M. Hayes
 * 58    **The Wildlife Trust** (COLLAB under discussion)
