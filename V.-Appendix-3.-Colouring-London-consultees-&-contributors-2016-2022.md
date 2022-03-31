@@ -98,3 +98,24 @@ edited by @poll64
 * 68	**University of New South Wales, Sydney** (CCRP) C.Pettit, M. Ng
 * 69    **University of S.California, Information Sciences Institute** (COLLAB under discussion) 
 * 70	**University of Bahrain & the Bahrain Authority for Culture and Antiquities** (CCRP, LOGO) W.Alghatam
+
+
+## **Project Team. Alan Turing Institute**
+**Direction**
+Principal Investigator: Polly Hudson (2016-Current)
+Technical Architect: Tom Russell (2016-Current)
+International programme co-direction (Dr Falli Palaiologou (2017-Current)
+
+**Software Engineering** 
+Ed Chalstrey (Turing REG) (2021-Current)
+Mateusz Konieczny (2021-Current)
+Maciej Ziarkowski (2019-2021)
+
+**Research Management:  Alan Turing Institute 2020-Current**
+Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
+
+**Research Management & Support: Centre for Advanced Spatial Analysis, University College London 2016-2020**
+Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Ana Basiri, Jaime Denholm, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Lisa Cooper, Alastair (add).
+
+**Additional software engineering input University College London 2016-2020**
+ Dominic Humphrey, Melda Salhab, Martin de Jode, 
