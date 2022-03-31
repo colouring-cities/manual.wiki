@@ -1,8 +1,8 @@
 edited by @poll64
 
-**# Collaborators/consultees 2016-2022**
+# **Collaborators/consultees 2016-2022**
 
-**## Key**
+## **Key**
 * Academic Project Host (HOST)
 * Funder (FUND) 
 * Significant funding in kind (FUNDIK)
@@ -23,7 +23,7 @@ edited by @poll64
 * Community Engagement (COMMUN)
 
 
-**## UK Contributors and contribution type**
+## **UK Contributors and contribution type**
 
 * 1	**Alan Baxter & Associates** (Ex/L)
 * 2	**Alan Turing Institute**: (HOST, FUND, LOGO, CONT, TALK, PR) 
@@ -61,6 +61,7 @@ edited by @poll64
 * 34	**Search and Rescue Assistance in Disasters (SARAID)**(CONT)
 * 35	**Somers Town History Club** (CONT, COMMUN, SPC)
 * 36	**Somers Town Neighbourhood Forum** (CONT, COMM, SPC)
+* 37	**Twentieth Century Society** (CLHEAG)
 * 37	**UCL Archaeology** (CONT)
 * 38	**UCL Centre for Advanced Spatial Analysis, University College London** (HOST, FUND, LOGO, CONT, TALK, PR, UKCORE) 
 * 39	**UCL Bartlett School of Architecture**	(CONT, UKCORE, SPC, LOGO) E.Denison
@@ -80,7 +81,7 @@ edited by @poll64
 * 53	**Victorian Society** (CLEAG, COMMUN, CONT) Joe O’Donnell
 * 54	**VU.CITY** (CONT) J.Holmes, M. Hayes
 
-**## International contributors and contribution type**
+## **International contributors and contribution type**
 
 * 1	**American University of Beirut** (CCRP, CONT, TALK)
 * 2     **Colour Research Institute, China Academy of Art** (CCRP)
