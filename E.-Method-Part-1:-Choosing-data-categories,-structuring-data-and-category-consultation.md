@@ -58,7 +58,7 @@ Within the 12 subject categories, over fifty subcategories of spatial data are c
 ## **Single function categories**
 The initial seven categories in the data-category-grid represent single function data types describing specific building and street attributes. Location data are placed first as they geolocate all other attribute data, and as building footprint geometries function as the main building blocks for Colouring Cities platform (without which they cannot be built). Next comes current use,  noted during UK prototype development to be the most commonly used building attribute data type. Use is followed by building Typology and then Age, both are predicted to rise rapidly in value owing to their importance in energy analysis, resilience assessment and the generation of 3D and 4D rule-based simulation models (see Section x). Size and Construction  categories follow, fleshing out detail of the stock's physical form. Finally 'Streetscape' provides information on the relationship between the building and the plot and street. Each of these categories is described briefly below:  
 
-* ### **Location** 
+### **1. Location** 
 
 **https://colouringlondon.org/view/location**
 
