@@ -105,7 +105,7 @@ edited by @poll64
 * Principal Investigator: Polly Hudson (2016-Current)
 * Technical Architect: Tom Russell (2016-Current)
 * International programme co-direction (Dr Falli Palaiologou (2017-Current)
-* Research Management: Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
+* Research Management: Mark Birkin (2020-Current), Kelin Yue (2022-Current), Will Taylor (2020-2021) 
 
 **Software engineering**
 * Ed Chalstrey (Turing REG) (2021-Current)
