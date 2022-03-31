@@ -101,21 +101,21 @@ edited by @poll64
 
 
 ## **Project Team. Alan Turing Institute**
-**Direction**
-Principal Investigator: Polly Hudson (2016-Current)
-Technical Architect: Tom Russell (2016-Current)
-International programme co-direction (Dr Falli Palaiologou (2017-Current)
+
+* Principal Investigator: Polly Hudson (2016-Current)
+* International programme co-direction (Dr Falli Palaiologou (2017-Current)
+* Alan Turing Institute Research Management: Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
 
 **Software Engineering** 
-Ed Chalstrey (Turing REG) (2021-Current)
-Mateusz Konieczny (2021-Current)
-Maciej Ziarkowski (2019-2021)
+* Technical Architect: Tom Russell (2016-Current)
+* Ed Chalstrey (Turing REG) (2021-Current)
+* Mateusz Konieczny (2021-Current)
+* Maciej Ziarkowski (2019-2021)
 
-**Research Management:  Alan Turing Institute 2020-Current**
-Kelin Yue (2022-Current), Will Taylor (2020-2021), Mark Birkin (2020-Current)
+Software engineering support CASA 2016-2020
+* .**Research Management:  Alan Turing Institute 2020-Current**
 
-**Research Management & Support: Centre for Advanced Spatial Analysis, University College London 2016-2020**
-Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Ana Basiri, Jaime Denholm, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Lisa Cooper, Alastair (add).
+The Centre for Advanced Spatial Analysis (CASA), University College. Acknowledgement
+Thanks to CASA for first stage hosting, initial funding, research support and grant coordination 2016-2020: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Duncan Smith, Sarah Wise, Jaime Denholm, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Lisa Cooper, Alastair (add). For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode.
 
-**Additional software engineering input University College London 2016-2020**
- Dominic Humphrey, Melda Salhab, Martin de Jode, 
+ 
