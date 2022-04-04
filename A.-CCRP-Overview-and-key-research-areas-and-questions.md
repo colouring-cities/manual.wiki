@@ -118,7 +118,7 @@ The Colouring Cities Manual provides the following information
 
 * ** Section A: CCRP Overview and key research areas and questions**
 * ** Section B: CCRP international group: partners, protocols, resources & meeting dates**
-* ** Section C: Why are integrated open databases on buildings stocks needed?
+* ** Section C: Why are integrated open databases on buildings stocks needed?**
 * ** Section D: **
 * ** Section E: **
 * ** Section F: **
