@@ -47,7 +47,7 @@ Colouring Cities platforms explores methods of capturing and generating four typ
 1.  Current stock composition
 2.  Current stock performance (environmental, socio-cultural & economic)
 3.  Dynamic behaviour - short-term (current demolition, new building, adaptation) & long-term (historical lifespans, cohort survival rates).
-Each of these data types is discussed further in Section C. 
+Each of these data types is discussed further in Section E and Appendix. 
 
 Data capture/generation methods tested focus on: 
 
