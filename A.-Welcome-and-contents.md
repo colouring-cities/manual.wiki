@@ -14,7 +14,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * ** Section G: Method Part 2: Selecting and testing data capture methods**
 * ** Section H: Method Part 3: Developing the open data ethics framework
 * ** Section I: Method Part 4: Designing the interface to encourage multi stakeholder engagement
-* ** Section J: Method Part 5
+* ** Section J: Method Part 5: Method Part 5. Developing a sustainable management and funding model
 * ** Section K: **
 
 * ** Appendix A: References**
