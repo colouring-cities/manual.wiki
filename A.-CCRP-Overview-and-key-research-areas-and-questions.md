@@ -118,7 +118,7 @@ The Colouring Cities Manual provides the following information
 
 * ** Section A: CCRP Overview and key research areas and questions**
 * ** Section B: CCRP international group: partners, protocols, resources & meeting dates**
-* ** Section C: **
+* ** Section C: Why are integrated open databases on buildings stocks needed?
 * ** Section D: **
 * ** Section E: **
 * ** Section F: **
@@ -134,9 +134,9 @@ The Colouring Cities Manual provides the following information
 * ** Appendix A: **
 
 * ** Section X1: ** Colouring Australia
-* ** Section X1: ** Colouring Bahrain
-* ** Section X1: ** Colouring Germany (prototype Dresden)
-* ** Section X1: ** Colouring Greece (prototype Athens)
-* ** Section X1: ** Colouring Indonesia
-* ** Section X1: ** Colouring Lebanon (prototype Beirut)
-* ** Section X1: ** Colouring Switzerland (prototype Zurich)
+* ** Section X2: ** Colouring Bahrain
+* ** Section X3: ** Colouring Germany (prototype Dresden)
+* ** Section X4: ** Colouring Greece (prototype Athens)
+* ** Section X5: ** Colouring Indonesia
+* ** Section X6: ** Colouring Lebanon (prototype Beirut)
+* ** Section X7: ** Colouring Switzerland (prototype Zurich)
