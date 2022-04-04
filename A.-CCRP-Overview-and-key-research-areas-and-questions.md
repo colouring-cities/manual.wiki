@@ -24,6 +24,7 @@ Work at Turing builds on research undertaken on the Colouring London prototype b
 ![categories](https://user-images.githubusercontent.com/42236514/159155867-c3d6d72e-2342-4287-acd5-9c5efed2c9db.JPG)
 
 
+
 ## **2. Key research areas**
 
 Research since 2016 into Colouring London has focused on the following areas:
@@ -53,14 +54,15 @@ All platform code are open and available on GitHub. Ways of  constantly improvin
 The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments within ten countries bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. The CCRP offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. Five out of the ten current CCRP programmes are led by women. International programmes are each at very different stages of development - please see Section X for information on individual, international, Colouring Cities platforms.
 
 
+
 ## **3. Research questions**
 
 ###  **Principal research question**
 
 Building attribute data are fragmented, incomplete and often restricted in many countries. Do open, online platforms on stocks, using diverse methods to capture data on the composition, performance and dynamics using diverse methods of data capture, and actively engaging built environment stakeholders in this process, have the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis necessary to support sustainable development? and could platform reproduction across countries offer new research opportunities for collaborative problem solving? 
 
-###  **Key CCRP research questions**
-Key research questions the CCRP looks to answer are as follows:
+###  **Main research questions**
+Main research questions the CCRP looks to answer are as follows:
 
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted? How does this differ across countries?
@@ -93,13 +95,14 @@ and more specifically:
     - reduce material resource wastage and extend building lifespans where possible?
 (see also Section E).
 
-### **Examples of additional questions of interest to be addressed 2022-23**
+### **Additional questions of interest, to be addressed 2022-23**
 * Could platforms double up as free disaster management tools able to support emergency situations and reconstruction programmes? 
 * Can sufficient amounts of data be collected to apply AI and machine learning computational approaches in order to rapidly accelerate data availability across countries and begin to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used in the context of digital twins to support the construction of open 3D and 4D rule based models and simulations of the building stock?
 
-## **4. Manual contents**
+
+## **4. Colouring Cities Manual: Contents**
 
 * ** Section A: **
 * ** Section B: **
