@@ -9,12 +9,12 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * ** Section B: CCRP Overview and research questions**
 * ** Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
 * ** Section D: The need for integrated open databases on buildings stocks**
-* ** Section E: Key influences and method overview**
-* ** Section F: Method 1: Choosing data categories, structuring data and category consultation**
-* ** Section G: Method 2: Selecting and testing data capture methods**
-* ** Section H: Method 3: 
-* ** Section I: Method 4:
-* ** Section J: Method 5
+* ** Section E: Key influences and platform setup method**
+* ** Section F: Method Part 1: Choosing data categories, structuring data and category consultation**
+* ** Section G: Method Part 2: Selecting and testing data capture methods**
+* ** Section H: Method Part 3: Developing the open data ethics framework
+* ** Section I: Method Part 4:
+* ** Section J: Method Part 5
 * ** Section K: **
 
 * ** Appendix A: References**
