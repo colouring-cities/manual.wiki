@@ -113,30 +113,3 @@ and more specifically:
 * Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
 
 
-## **5. Colouring Cities Manual: Contents**
-The Colouring Cities Manual provides the following information
-
-* ** Section A: CCRP Overview and key research areas and questions**
-* ** Section B: CCRP international group: partners, protocols, resources & meeting dates**
-* ** Section C: Why are integrated open databases on buildings stocks needed?**
-* ** Section D: Key influences and method overview**
-* ** Section E: Method 1: Selecting and testing data categories**
-* ** Section F: Method 2: Selecting and testing data capture methods**
-* ** Section G: Method 3: 
-* ** Section H: **
-* ** Section I: **
-* ** Section J: **
-
-* ** Appendix A: **
-* ** Appendix A: **
-* ** Appendix A: **
-* ** Appendix A: **
-* ** Appendix A: **
-
-* ** Section X1: ** Colouring Australia
-* ** Section X2: ** Colouring Bahrain
-* ** Section X3: ** Colouring Germany (prototype Dresden)
-* ** Section X4: ** Colouring Greece (prototype Athens)
-* ** Section X5: ** Colouring Indonesia
-* ** Section X6: ** Colouring Lebanon (prototype Beirut)
-* ** Section X7: ** Colouring Switzerland (prototype Zurich)
