@@ -61,8 +61,8 @@ The CCRP promotes Alan Turing's belief that the isolated individual does not dev
 
 Building attribute data are fragmented, incomplete and often restricted in many countries. Do open, online platforms on stocks, using diverse methods to capture data on the composition, performance and dynamics using diverse methods of data capture, and actively engaging built environment stakeholders in this process, have the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis necessary to support sustainable development? and could platform reproduction across countries offer new research opportunities for collaborative problem solving? 
 
-###  **Main research questions**
-Main research questions the CCRP looks to answer are as follows:
+* ###  **Main research questions**
+Examples of research questions the CCRP looks to answer are:
 
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted? How does this differ across countries?
@@ -95,7 +95,7 @@ and more specifically:
     - reduce material resource wastage and extend building lifespans where possible?
 (see also Section E).
 
-### **Additional questions of interest, to be addressed 2022-23**
+### **Additional questions of interest 2022-23**
 * Could platforms double up as free disaster management tools able to support emergency situations and reconstruction programmes? 
 * Can sufficient amounts of data be collected to apply AI and machine learning computational approaches in order to rapidly accelerate data availability across countries and begin to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
@@ -103,8 +103,9 @@ and more specifically:
 
 
 ## **4. Colouring Cities Manual: Contents**
+The Colouring Cities Manual provides the following information
 
-* ** Section A: **
+* ** Section A: CCRP Overview and key research areas and questions**
 * ** Section B: **
 * ** Section C: **
 * ** Section D: **
