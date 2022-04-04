@@ -25,20 +25,7 @@ We are also currently discussing the possibility of CCRP partnerships with insti
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
 
 
-##  **Examples of current prototype applications being tested with research partners**
 
-* Digital housing platform support tool (Colouring Australia)
-* Heritage recording, promotion and tracking tool (Colouring Bahrain)
-* Energy analysis and monitoring (Colouring Sweden (confirm) 
-* Emergency tool to support assessment of physical state, and resilience of the physical infrastructure (Colouring Lebanon)
-* Tools to support analysis of persistence/adaptability of form & Mortality/Survival Analysis (Colouring Dresden/Saxony)
-* Open public audit of stock for use in housing and planning (Colouring Britain national partners)
-* Tool to increase transparency and public engagement in the planning systems (Loughborough university)
-* Database and public able to support the development of 3D procedural models of stock (UK- Liverpool University)
-* Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
-* Relation between stock form and health conditions/mortality (Alan Turing Institute)
-* Use of Computer vision to extract historical footprints and plot data (Alan Turing Institute Computer Vision & Digital Heritage SIG)
-* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
 
 CCRP partners are asked to sign up to the following protocols: to maximise efficiency of the programme; to advance focused collaboration towards agreed sustainable goals; and to enable partners to operate within an agreed ethical framework:
 
