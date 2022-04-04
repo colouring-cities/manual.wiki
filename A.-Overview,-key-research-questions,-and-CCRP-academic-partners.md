@@ -136,6 +136,8 @@ Academic collaborators are as follows:
 * The Colour Research Institute, China Academy of Art
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
+We are also currently discussing the possibility of CCRP partnerships with academic institutions in Sweden and Columbia.
+
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
 
 
