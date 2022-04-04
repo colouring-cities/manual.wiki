@@ -102,6 +102,20 @@ and more specifically:
 * How could data be used in the context of digital twins to support the construction of open 3D and 4D rule based models and simulations of the building stock?
 
 
+##  **Examples of current prototype applications being tested with CCRP partners 2022**
+
+* Digital housing platform support tool including facilitating open auditing of housing stock
+* Planning application status visualisation tool
+* Energy monitoring tool 
+* Heritage recording, promotion and tracking tool
+* Tools to support analysis of persistence/adaptability of form & Mortality/Survival Analysis 
+* Database to support the development of 3D procedural models of stock
+* Implementation of inference algorithms (rule based and machine learning)
+* Relation between stock form and health conditions/mortality
+* Application of Computer vision approaches to extract historical footprints and plot data
+* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
+
+
 ## **4. Colouring Cities Manual: Contents**
 The Colouring Cities Manual provides the following information
 
