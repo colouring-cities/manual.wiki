@@ -2,13 +2,27 @@ Editor polly64. editing in progress
 
 ## **1. Introduction**
 
-The Colouring Cities Research Programme (CCRP) has been set up to improve the quality, efficiency and sustainability of national building stocks. It  looks to advance understanding of the stock as a dynamic system and of the relationship between the physical form of cities and their socio-economic and environmental performance; to drive a step-change in the amount of open building level attribute data available across countries for sustainable development application, and data analysis, modelling, and simulation; and to test methods of capturing, collating, verifying, visualising and releasing comprehensive building attribute datasets, with stakeholders, and across countries, to facilitate collaborative problem solving. 
+The Colouring Cities Research Programme (CCRP) was set up in 2020, at the Alan Turing Institute (the UK's National Institute of Data Science and Artificial Intelligence), to gather information, across countries, on national building stocks, to help improve their quality, efficiency, resilience and sustainability. The programme uses the process of data capture to explore the stock as a dynamic system; to better understand the relationship of its physical form with the socio-economic and environmental performance of the urban fabric as a whole; to drive a step-change in the amount of open building level attribute data available across countries for sustainable development application, and data analysis, modelling, and simulation; and to test methods of capturing, collating, verifying, visualising and releasing comprehensive building attribute datasets, with stakeholders and across countries, to facilitate collaborative problem solving. 
 
-Our work involves the development of open code for visual platforms that not only provide open databases on the stock, but also to incentivise built environment stakeholders to engage more in the process of sustainable urban development, and to contribute knowledge to support this. Our platform prototype, Colouring London, experiments with over 50 large-scale open building attribute datasets. Our aim is to work with CCRP partners to identify and release methods of producing and maintaining the highest quality, most comprehensive datasets possible, at the most granular scale whilst maintaining high data ethics standards that maximise security and privacy for both platform users and building occupiers. Data relates to three key areas relating to the stock: its composition (at building level);  its performance, state and operation; and its short and long-term dynamic behaviour. Choice of data types is driven by demand from sustainability science and urban science research and consultation with stakeholders involved in designing and building, managing and monitoring, conserving, retrofitting, analysing, research into, and using buildings. Four methods of data capture are currently being explored: bulk open upload, crowdsourcing, computational generation using inference, and live streaming.  Datasets are designed to be accessible to everyone, from communities requiring free tools to help save or record local buildings which contribute to local areas, to academic or government research programmes. Colour is used in a variety of ways to help make platforms as inclusive as possible.
+Our work involves the development and testing of open code for visual platforms that provide open databases about the building stock, and also that incentivise stakeholders to engage in the process of sustainable urban development by contributing their knowledge and skills. Our platform prototype, Colouring London, experiments with over 50 large-scale open building attribute datasets. Our plan is to test methods of producing and maintaining the highest quality, most comprehensive datasets possible, at the most granular scale, whilst maintaining data ethics standards that maximise security and privacy for both platform users and building occupiers. Choice of data is driven by demand from sustainability science and urban science research and consultation with stakeholders involved in designing and building, managing and monitoring, conserving, retrofitting, analysing, research into, and using buildings. Four methods of data capture are currently being explored: bulk open upload, crowdsourcing, computational generation using inference, and live streaming.  Datasets are designed to be accessible to everyone, from communities requiring free tools to help save or record local buildings which contribute to local areas, to academic or government research programmes. 
 
-The CCRP is run by the Alan Turing Institute (ATI), the UK's National Institute of Data Science and Artificial Intelligence, and was set up at ATI in 2020. It builds on research undertaken on the Colouring London prototype between 2016 and 2020 at The Centre for Advanced Spatial Analysis, University College London. The project is currently funded as part of Turing's AI for science and government (ASG) grant programme. Previous funders include the Engineering and Physical Sciences Research Council (DTG training grant), Historic England, UCL Innovation and Enterprise and Innovate UK. Colouring London/prototype development programme has involved consultation with over sixty stakeholders (see Appendix. 3). The CCRP's international programme is developing a global network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. These platforms are funded and managed by academic institutions following CCRP protocols. They are currently being built and tested in Australia, Bahrain, Germany, Greece, Indonesia, and Lebanon, with discussions also taking place with research groups in Switzerland, Sweden, China and Columbia. The CCRP also explores the value of the Colouring Cities model in terms of the digital twin agenda, and in relation to the release of open data on the built infrastructureas a whole. 
+Colouring Cities' platforms test methods of capturing and generating four types of microspatial data, at building or sub building level. These relate to: 
+
+1.  The current composition of the stock
+2.  The performance (environmental, socio-cultural & economic), state, quality of buildings and typologies 
+3.  The dynamic behaviour of the stock - short-term (current demolition, new building, adaptation) & long-term (historical lifespans, cohort survival rates).
+
+Platforms also test four methods of data capture/generation plus combinations of these: 
+
+1.  Curated existing open data bulk upload
+2.  Crowdsourcing (building level) from stakeholders, particularly the historic environment sector 
+3.  Computational generation using inference
+4.  Live streaming
+
+Work at Turing builds on research undertaken on the Colouring London prototype between 2016 and 2020 at The Centre for Advanced Spatial Analysis, University College London. The project is currently funded as part of Turing's AI for science and government (ASG) grant programme. Previous funders include the Engineering and Physical Sciences Research Council (DTG training grant), Historic England, UCL Innovation and Enterprise and Innovate UK. Colouring London/prototype development programme has involved consultation with over sixty stakeholders (see Appendix. 3). The CCRP's international programme is developing a global network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. These platforms are funded and managed at national level by academic institutions following CCRP protocols (see Section B). The programme is currently working in Australia, Bahrain, Germany, Greece, Indonesia, and Lebanon, with discussions also taking place in Switzerland, Sweden, China and Columbia. The CCRP is also exploring the value of the Colouring Cities model in the context of the digital twin agenda, and in relation to open data on the built infrastructure as a whole. 
 
 ![categories](https://user-images.githubusercontent.com/42236514/159155867-c3d6d72e-2342-4287-acd5-9c5efed2c9db.JPG)
+
 
 ## **2. Key research areas**
 
@@ -16,56 +30,37 @@ Research since 2016 into Colouring London has focused on the following areas:
 
 ### **Testing a model for sustainable, collaborative, publicly accessible building attribute data platforms**
 
-CCRP platforms are designed and tested as permanent public resources with sustainable models of governance and funding. Building attribute databases will always be needed in the development, monitoring and maintenance of cities and in research into their efficiency, sustainability and standard of operation.  The CCRP therefore explores the value of a low cost, low maintenance model for open platforms; run across countries by academic hosts; designed as live projects, adapted and improved over time; co-managed as collaborative maintenance systems by stakeholders, and acting as test beds for experimentation with cutting edge approaches to data capture, synthesis, analysis and dissemination. This includes testing interface features and the application of colour to make platforms as inclusive possible (See also Section B-L)
+CCRP platforms are designed and tested as permanent public resources with sustainable models of governance and funding. Building attribute data are becoming increasingly sought after in urban analysis and in energy research relating to building stocks driven by the need not only to produce more sustainable, efficient and resilient in cities but to monitor progress as well.  The CCRP explores a model for low cost, low maintenance open building attribute platforms; run across countries by academic hosts; designed as live projects, adapted and improved over time; co-managed as collaborative maintenance systems by stakeholders, that act as test beds for experimentation with diverse approaches, across discipline and sectors, to data capture, synthesis, analysis and dissemination. Data visualisation is key to this process and input from colour specialists and graphic designers is important in making platforms as inclusive as possible. (See also Section B-L)
 
 ### **Identifying methods of maximising openness and trustworthiness in open building attribute data platforms**
 
-CCRP platforms are tested as accessible platforms able to promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and seen as critical to project success. For this reason considerable work is undertaken in these areas. CCRP international platforms are development and run in collaboration with public academic research institutions and are the only platforms endorsed by ATI. Academic institutions are trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (see also 'Maximising reproducibility below).
+CCRP platforms are accessible platforms designed to promote the ethical collection and use of spatial data on building stocks. All code and data are open. User perception of the trustworthiness of platform and of data, and of security and privacy of users and building occupiers, is of paramount importance to the ATI, and is seen as critical to the success. For this reason considerable work is undertaken in these areas. CCRP international platforms are development and run in collaboration with public academic research institutions and are the only platforms endorsed by ATI. Academic institutions are trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education (see also 'Maximising reproducibility' below).
 
 ### **Selecting data types, ensuring data relevance, and identifying appropriate data capture methods**
 
-CCRP platforms experiment with the capture of data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems. They collect, primarily, spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, stakeholder identification and consultation, and diverse research collaborations in which data capture methods and applications of data are tested. For the development of the Colouring London prototype over 60 international, national, regional and local organisations were consulted between 2016 and 2022. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers. (See also Sections C-G)
-
+CCRP platforms experiment with the capture of data relevant to supporting sustainability, quality and efficiency in the stock and to solving complex urban problems. They collect, primarily, spatial statistics, on the composition, operation/performance, and dynamics of the stock. Data types are selected through ongoing literature reviews, stakeholder identification and consultation, and diverse research collaborations in which data capture methods and applications of data are tested. Time series data is also collected to help reveal recurring/locked-in patterns. For the development of the Colouring London prototype over 60 international, national, regional and local organisations were consulted between 2016 and 2022. The collective benefits, in terms of stock sustainability and quality,  of capture of identified datasets is also rigorously assessed in relation to the privacy and security of platform users, and of building occupiers. (See also Sections C-G)
+ 
 ### **Testing methods of maximising accuracy and database quality in open building attribute data platforms**
 
-CCRP platforms experiment with the capture of spatial building attribute data at building level and city or national scale and work to, _over time_, provide datasets of the highest quality possible. Visualisation and analysis of these data is necessary to understand and solve complex urban problems relating to building stocks. Methods of capturing time series data collection also need to be explored to find ways of revealing recurring/locked-in patterns. To maximise data quality and accuracy, features to engage diverse expert stakeholders are developed, and a variety of data capture methods tested. (Though computational approaches using inference may be used to accelerate data capture, manual additions and enrichment, verification and updating data are also needed to maximum reliability, and to provide high quality training data for use in inferring attributes at national level). Platforms need to be designed to help stakeholders to expend minimal resources and time to collectively add to and maintain, the highest quality database possible. Detailed consultation with stakeholders and diverse research collaborations are considered key to platform success. (see section x to x). 
+CCRP platforms experiment with the capture of spatial building attribute data at building level and city or national scale and work to, _over time_, provide datasets of the highest quality possible. To maximise data quality and accuracy, features to engage diverse expert stakeholders are developed, and a variety of data capture methods tested. (Though computational approaches using inference may be used to accelerate data capture, manual additions and enrichment, verification and updating data are also needed to maximum reliability, and to provide high quality training data for use in inferring attributes at national level). Platforms need to be designed to help stakeholders to expend minimal resources and time to collectively add to and maintain, the highest quality database possible. Detailed consultation with stakeholders and diverse research collaborations are considered key to platform success. (see section x to x). 
 
 ### **Maximising reproducibility of the Colouring London prototype, and developing methods to support ongoing improvement of platform code** 
 
 All platform code are open and available on GitHub. Ways of  constantly improving code and ease of concept reproduction are co-explored by CCRP partners. The Colouring London prototype has been designed from an early stage to be able to be reproduced and managed at low cost, to enable it to useful and accessible to many countries and cities as possible. Owing to the importance of maintaining trust and quality, branding for the Colouring Cities Research Programme platforms is carefully controlled to differentiate the CCRP/ATI research model from other applications of Colouring London's code which is freely available on GitHub. (see also Section G). Though anyone may reproduce platform code only platforms run by our academic partners are promoted by the CCRP. No other applications of Colouring Cities open code are endorsed by ATI. The CCRP also looks at how our international research group can best co-work on code and interface features to maximise knowledge sharing, to increase platform efficiency and lower costs, and to explore transferability of features and content across diverse international settings and methods of improving data relevance and quality.
 
-### **Promoting constructive, inclusive, collaborative, multidisciplinary working for researchers**
+### **Promoting constructive, inclusive, collaborative, multidisciplinary researcher**
 
-The CCRP offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in co-working on complex problems relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments from ten countries bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. Five out of the ten current CCRP programmes are led by women. International programmes are each at very different stages of development - please see Section X for information on individual international Colouring Cities platforms.
-
-
-
-## **3. Summary description of types of data collected and data capture methods**
-
-Colouring Cities platforms explores methods of capturing and generating four types of microspatial data, at building or sub building level relating to: 
-
-1.  Current stock composition
-2.  Current stock performance (environmental, socio-cultural & economic)
-3.  Dynamic behaviour - short-term (current demolition, new building, adaptation) & long-term (historical lifespans, cohort survival rates).
-Each of these data types is discussed further in Section E and Appendix 2. 
-
-Data capture/generation methods tested focus on: 
-
-1.  Curated existing open data bulk upload
-2.  Crowdsourcing (building level) from stakeholders, particularly the historic environment sector 
-3.  Computational generation using inference
-4.  Live streaming
-Plus combinations of these using feedback loops.
+The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” Alan Turing. https://www.turing.ac.uk/blog/what-alan-turing-means-us.  The programme currently involves academics/academic departments within ten countries bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. The CCRP offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. Five out of the ten current CCRP programmes are led by women. International programmes are each at very different stages of development - please see Section X for information on individual, international, Colouring Cities platforms.
 
 
-## **4. Hypothesis and Research questions**
+## **3. Hypothesis and Research questions**
 
-###  **What is the hypothesis is being tested?**
+###  **Hypothesis**
 
 The CCRP programme tests the following hypothesis: 'Building attribute data are fragmented, incomplete and often restricted in many countries. The development and testing of an open, online platform prototype, employing multi-disciplinary methods of data capture, and able to actively engage diverse built environment stakeholders, has the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis. Prototype reproduction could also offer new opportunities to improve collaborative problem solving relating to stock sustainability within, and across, countries.' 
 
 ###  **Key CCRP research questions**
-Examples of key research questions the CCRP looks to answer are as follows:
+Key research questions the CCRP looks to answer are as follows:
 
 * What are the main datasets needed to support the development of sustainable and resilient building stocks? 
 * Of these which are currently missing or restricted? How does this differ across countries?
@@ -96,7 +91,7 @@ and more specifically:
     - support open auditing of the housing stock and its quality?
     - support energy analysis?
     - reduce material resource wastage and extend building lifespans where possible?
-(see also Section E)
+(see also Section E).
 
 ### **Examples of additional questions of interest to be addressed 2022-23**
 * Could platforms double up as free disaster management tools able to support emergency situations and reconstruction programmes? 
@@ -104,14 +99,29 @@ and more specifically:
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used in the context of digital twins to support the construction of open 3D and 4D rule based models and simulations of the building stock?
 
+## **4. Manual contents**
 
+* ** Section A: **
+* ** Section B: **
+* ** Section C: **
+* ** Section D: **
+* ** Section E: **
+* ** Section F: **
+* ** Section G: **
+* ** Section H: **
+* ** Section I: **
+* ** Section J: **
 
+* ** Appendix A: **
+* ** Appendix A: **
+* ** Appendix A: **
+* ** Appendix A: **
+* ** Appendix A: **
 
-
-
-
-
-
-
-
-
+* ** Section X1: ** Colouring Australia
+* ** Section X1: ** Colouring Bahrain
+* ** Section X1: ** Colouring Germany (prototype Dresden)
+* ** Section X1: ** Colouring Greece (prototype Athens)
+* ** Section X1: ** Colouring Indonesia
+* ** Section X1: ** Colouring Lebanon (prototype Beirut)
+* ** Section X1: ** Colouring Switzerland (prototype Zurich)
