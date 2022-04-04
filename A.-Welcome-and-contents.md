@@ -10,7 +10,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * ** Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
 * ** Section D: The need for integrated open databases on buildings stocks**
 * ** Section E: Key influences and method overview**
-* ** Section F: Method 1: Selecting and testing data categories**
+* ** Section F: Method 1: Choosing data categories, structuring data and category consultation**
 * ** Section G: Method 2: Selecting and testing data capture methods**
 * ** Section H: Method 3: 
 * ** Section I: Method 4:
