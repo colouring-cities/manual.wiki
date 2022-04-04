@@ -1,7 +1,6 @@
 Editor polly64. editing in progress 
 
 ## **1. Introduction**
-
 The Colouring Cities Research Programme (CCRP) was set up in 2020, at the Alan Turing Institute (the UK's National Institute of Data Science and Artificial Intelligence), to gather information, across countries, on national building stocks, to help improve their quality, efficiency, resilience and sustainability. The programme uses the process of data capture to explore the stock as a dynamic system; to better understand the relationship of its physical form with the socio-economic and environmental performance of the urban fabric as a whole; to drive a step-change in the amount of open building level attribute data available across countries for sustainable development application, and data analysis, modelling, and simulation; and to test methods of capturing, collating, verifying, visualising and releasing comprehensive building attribute datasets, with stakeholders and across countries, to facilitate collaborative problem solving. 
 
 Our work involves the development and testing of open code for visual platforms that provide open databases about the building stock, and also that incentivise stakeholders to engage in the process of sustainable urban development by contributing their knowledge and skills. Our platform prototype, Colouring London, experiments with over 50 large-scale open building attribute datasets. Our plan is to test methods of producing and maintaining the highest quality, most comprehensive datasets possible, at the most granular scale, whilst maintaining data ethics standards that maximise security and privacy for both platform users and building occupiers. Choice of data is driven by demand from sustainability science and urban science research and consultation with stakeholders involved in designing and building, managing and monitoring, conserving, retrofitting, analysing, research into, and using buildings. Four methods of data capture are currently being explored: bulk open upload, crowdsourcing, computational generation using inference, and live streaming.  Datasets are designed to be accessible to everyone, from communities requiring free tools to help save or record local buildings which contribute to local areas, to academic or government research programmes. 
@@ -26,7 +25,6 @@ Work at Turing builds on research undertaken on the Colouring London prototype b
 
 
 ## **2. Key research areas**
-
 Research since 2016 into Colouring London has focused on the following areas:
 
 * ### **Testing a model for sustainable, collaborative, publicly accessible building attribute data platforms**
@@ -95,15 +93,14 @@ and more specifically:
     - reduce material resource wastage and extend building lifespans where possible?
 (see also Section E).
 
-### **Additional questions of interest 2022-23**
+* ### **Additional questions of interest 2022-23**
 * Could platforms double up as free disaster management tools able to support emergency situations and reconstruction programmes? 
 * Can sufficient amounts of data be collected to apply AI and machine learning computational approaches in order to rapidly accelerate data availability across countries and begin to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used in the context of digital twins to support the construction of open 3D and 4D rule based models and simulations of the building stock?
 
 
-##  **Examples of current prototype applications being tested with CCRP partners 2022**
-
+## **4. Applications currently being tested (2022)**
 * Digital housing platform support tool including facilitating open auditing of housing stock
 * Planning application status visualisation tool
 * Energy monitoring tool 
@@ -116,7 +113,7 @@ and more specifically:
 * Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
 
 
-## **4. Colouring Cities Manual: Contents**
+## **5. Colouring Cities Manual: Contents**
 The Colouring Cities Manual provides the following information
 
 * ** Section A: CCRP Overview and key research areas and questions**
