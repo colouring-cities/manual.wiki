@@ -1,22 +1,16 @@
-# CCRP Protocols, and protocol justification
-
+edited by polly@64
 
 ## **Which countries and research institutions belong to the CCRP?**
 
 Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
 
-CCRP partners:
-    - are permanent, trusted and impartial academic institutions set up to advance public knowledge, each with extensive supporting infrastructure,  where high standards of data ethics are already in place
-    - understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
-    - hold knowledge and expertise about buildings stocks across a number of disciplines (from housing, geography, heritage, planning, energy and architecture to software engineering, colour and graphic design)
-    - commit to working towards sustainable management and funding models
-    - commit to working in a supportive, collaborative way with other CCRP partners, and prioritising the common good
-    - actively promote the CCRP and release all data and code generated through the programme in line with CCRP open licences
+CCRP partners are permanent, trusted and impartial academic institutions set up to advance public knowledge, each with extensive supporting infrastructure,  where high standards of data ethics are already in place. These institutions: understand the need for extensive development and testing of systems over long periods to produce high quality research outputs; hold knowledge and expertise about buildings stocks across a number of disciplines (from housing, geography, heritage, planning, energy and architecture to software engineering, colour and graphic design); prioritising the common good. The commit, as part of the CCRP, to co-working on inclusive, accessible platforms designed to improve stock sustainability and resilience; to work towards sustainable management and funding models;  to support other CCRP partners in their research wherever possible; to
+actively promoting the CCRP; and to releasing all data and code generated through the programme in line with CCRP open licence rrequirements.
 
-Academic collaborators are as follows: 
-*  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
-        National de Recherche Scientifique (CNRS-Lebanon).
-* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab
+Collaborators are as follows: 
+*  The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
+        National de Recherche Scientifique (CNRS-Lebanon): Colouring Lebanon/Beirut 
+* The University of Bahrain's Urban and Housing Lab working with the Cultural Ministry of Bahrain: Colouring Bahrain 
 * Colouring Dresden/Colouring Saxony: The Leibniz Institute of Ecological Urban and Regional Development (IOER), Germany
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
 * Colouring Athens: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA), in collaboration with Geochoros
@@ -26,7 +20,7 @@ Academic collaborators are as follows:
 * The Colour Research Institute, China Academy of Art
 * The Swiss Federal Laboratories for Material Science and Technology (EMPA)
 
-We are also currently discussing the possibility of CCRP partnerships with academic institutions in Sweden and Columbia.
+We are also currently discussing the possibility of CCRP partnerships with institutions in Sweden and Columbia.
 
 Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
 
