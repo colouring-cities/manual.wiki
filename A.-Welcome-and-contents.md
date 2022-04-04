@@ -8,7 +8,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * ** Section A: Home and Contents**
 * ** Section B: CCRP Overview and research questions**
 * ** Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
-* ** Section D: Why are integrated open databases on buildings stocks needed?**
+* ** Section D: The need for integrated open databases on buildings stocks**
 * ** Section E: Key influences and method overview**
 * ** Section F: Method 1: Selecting and testing data categories**
 * ** Section G: Method 2: Selecting and testing data capture methods**
