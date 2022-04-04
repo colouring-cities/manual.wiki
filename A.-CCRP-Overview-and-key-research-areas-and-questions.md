@@ -106,7 +106,7 @@ and more specifically:
 The Colouring Cities Manual provides the following information
 
 * ** Section A: CCRP Overview and key research areas and questions**
-* ** Section B: **
+* ** Section B: CCRP international group: partners, protocols, resources & meeting dates**
 * ** Section C: **
 * ** Section D: **
 * ** Section E: **
