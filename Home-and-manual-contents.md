@@ -17,7 +17,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * ** Section J: **
 
 * ** Appendix A: References**
-* ** Appendix A: Colouring London prototype consultees**
+* ** Appendix A: Open building attribute data availability for London 2021**
 * ** Appendix A: Colouring London open data availability**
 * ** Appendix A: **
 * ** Appendix A: **
