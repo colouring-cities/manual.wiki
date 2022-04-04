@@ -5,22 +5,23 @@ Please feel free to use text from the manual. Our only requirement is that you u
 
 ## Contents**
 
-* ** Section A: CCRP Overview and research questions**
-* ** Section B: CCRP partners, partner protocols, CCRP resources & meeting dates**
-* ** Section C: Why are integrated open databases on buildings stocks needed?**
-* ** Section D: Key influences and method overview**
-* ** Section E: Method 1: Selecting and testing data categories**
-* ** Section F: Method 2: Selecting and testing data capture methods**
-* ** Section G: Method 3: 
-* ** Section H: **
-* ** Section I: **
-* ** Section J: **
+* ** Section A: Home and Contents**
+* ** Section B: CCRP Overview and research questions**
+* ** Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
+* ** Section D: Why are integrated open databases on buildings stocks needed?**
+* ** Section E: Key influences and method overview**
+* ** Section F: Method 1: Selecting and testing data categories**
+* ** Section G: Method 2: Selecting and testing data capture methods**
+* ** Section H: Method 3: 
+* ** Section I: Method 4:
+* ** Section J: Method 5
+* ** Section K: **
 
 * ** Appendix A: References**
-* ** Appendix A: Open building attribute data availability for London 2021**
-* ** Appendix A: Colouring London open data availability**
-* ** Appendix A: **
-* ** Appendix A: **
+* ** Appendix B: Open building attribute data availability for London 2021**
+* ** Appendix C: Colouring London consultees & contributors 2016-2021**
+* ** Appendix D: **
+* ** Appendix E: **
 
 * ** Section X1: ** Colouring Australia
 * ** Section X2: ** Colouring Bahrain
