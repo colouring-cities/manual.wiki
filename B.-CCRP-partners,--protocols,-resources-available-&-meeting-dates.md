@@ -1,5 +1,51 @@
 # CCRP Protocols, and protocol justification
 
+
+## **Which countries and research institutions belong to the CCRP?**
+
+Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working o. Colouring Cities' open code. These can be identified by their exclusive use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website - https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities open code is available subject to everyone this is the only application of the code specifically endorsed by the Alan Turing Institute. A dedicated CCRP website, providing a portal to CCRP partner projects is also planned. 
+
+CCRP partners:
+    - are permanent, trusted and impartial academic institutions set up to advance public knowledge, each with extensive supporting infrastructure,  where high standards of data ethics are already in place
+    - understand the need for extensive development and testing of systems over long periods to produce high quality research outputs
+    - hold knowledge and expertise about buildings stocks across a number of disciplines (from housing, geography, heritage, planning, energy and architecture to software engineering, colour and graphic design)
+    - commit to working towards sustainable management and funding models
+    - commit to working in a supportive, collaborative way with other CCRP partners, and prioritising the common good
+    - actively promote the CCRP and release all data and code generated through the programme in line with CCRP open licences
+
+Academic collaborators are as follows: 
+*  Colouring Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil
+        National de Recherche Scientifique (CNRS-Lebanon).
+* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab
+* Colouring Dresden/Colouring Saxony: The Leibniz Institute of Ecological Urban and Regional Development (IOER), Germany
+* Colouring Australia: The Cities Future Research Centre at the University of New South Wales
+* Colouring Athens: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA), in collaboration with Geochoros
+       Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development
+       and Destination Management Agency.
+* Colouring Indonesia: King's College London & Institut Teknologi Bandung (Colouring Indonesia)
+* The Colour Research Institute, China Academy of Art
+* The Swiss Federal Laboratories for Material Science and Technology (EMPA)
+
+We are also currently discussing the possibility of CCRP partnerships with academic institutions in Sweden and Columbia.
+
+Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
+
+
+##  **Examples of current prototype applications being tested with research partners**
+
+* Digital housing platform support tool (Colouring Australia)
+* Heritage recording, promotion and tracking tool (Colouring Bahrain)
+* Energy analysis and monitoring (Colouring Sweden (confirm) 
+* Emergency tool to support assessment of physical state, and resilience of the physical infrastructure (Colouring Lebanon)
+* Tools to support analysis of persistence/adaptability of form & Mortality/Survival Analysis (Colouring Dresden/Saxony)
+* Open public audit of stock for use in housing and planning (Colouring Britain national partners)
+* Tool to increase transparency and public engagement in the planning systems (Loughborough university)
+* Database and public able to support the development of 3D procedural models of stock (UK- Liverpool University)
+* Implementation of inference algorithms (rule based and machine learning) (Alan Turing Institute)
+* Relation between stock form and health conditions/mortality (Alan Turing Institute)
+* Use of Computer vision to extract historical footprints and plot data (Alan Turing Institute Computer Vision & Digital Heritage SIG)
+* Demonstrate importance of diversity of age and form in physical structure to improve stock resilience, longevity, and socio-economic performance
+
 CCRP partners are asked to sign up to the following protocols: to maximise efficiency of the programme; to advance focused collaboration towards agreed sustainable goals; and to enable partners to operate within an agreed ethical framework:
 
 ### PROTOCOL 1. Governance
