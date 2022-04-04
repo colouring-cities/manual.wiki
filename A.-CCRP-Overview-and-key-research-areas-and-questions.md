@@ -57,7 +57,7 @@ The CCRP promotes Alan Turing's belief that the isolated individual does not dev
 
 ###  **Principal research question**
 
-Building attribute data are fragmented, incomplete and often restricted in many countries. Do open, online platforms on stocks, using diverse methods to capture data on the composition, performance and dynamics using diverse methods of data capture, and actively engaging built environment stakeholders in this process, have the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis necessary to support sustainable development? and can prototype reproduction across countries offer new opportunities for collaborative problem solving? 
+Building attribute data are fragmented, incomplete and often restricted in many countries. Do open, online platforms on stocks, using diverse methods to capture data on the composition, performance and dynamics using diverse methods of data capture, and actively engaging built environment stakeholders in this process, have the potential to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis necessary to support sustainable development? and could platform reproduction across countries offer new research opportunities for collaborative problem solving? 
 
 ###  **Key CCRP research questions**
 Key research questions the CCRP looks to answer are as follows:
