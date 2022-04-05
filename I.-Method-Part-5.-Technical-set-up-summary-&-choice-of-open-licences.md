@@ -9,7 +9,7 @@ xxx
 ## Engineering skills required for platform set up and management
 xxx
 
-## use of Colouring Cities domain name
+## Use of Colouring Cities domain name
 xxx
 
 ## Server requirements
@@ -19,8 +19,10 @@ xxx
 xxx
 
 ## Translation
+xxx
 
 ## Anticipated ongoing technical costs
+xxx
 
 ## Software engineering history 2016- present
 xxx
