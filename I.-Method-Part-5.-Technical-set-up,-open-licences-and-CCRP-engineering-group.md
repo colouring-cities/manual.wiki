@@ -14,7 +14,7 @@ This section describes technical set up and open licences and is written for bot
 ....
 
 ## **Engineering skills required for platform set up and management**
-Essential
+* Essential
 - Programming knowledge of JavaScript and/or TypeScript
 - Web development experience, including knowledge of NodeJS, using
 Express and React or similar libraries
@@ -23,7 +23,7 @@ Express and React or similar libraries
 (e.g. AWS EC2 or Azure VMs and related services)
 - Commitment to working openly and collaboratively on the project
 - Positive approach to and interest in a range of types of problem solving
-Desirable
+* Desirable
 - Experience developing backend web applications using PostgreSQL,
 Nginx, NodeJS
 - Interest in user experience (UX), frontend web and user interface
