@@ -28,10 +28,11 @@ The CCRP does this by developing open code for open data platforms able to captu
 
 The aim is to produce comprehensive datasets of the highest quality possible, at the most granular scale, whilst maintaining high data ethics standards that maximise security and privacy for both platform users and building occupiers. Choice of data is driven by demand from sustainability science and urban science research and consultation with stakeholders involved in designing and building, managing and monitoring, conserving, retrofitting, analysing, research into, and using buildings. The platform is also specifically designed to help stakeholders contribute time and knowledge. The platform prototype, Colouring London can be accessed at https://colouringlondon.org/.  
 
-![edit history](https://user-images.githubusercontent.com/42236514/161776903-c4e3081d-9fb0-4552-b9c9-8b77918a6247.JPG)
-
+![col](https://user-images.githubusercontent.com/42236514/161777349-22007d0b-6da0-4af8-b653-4ce4d944ef2d.JPG)
 
 The CCRP is made up of a global network of public research institutions interested in developing and managing open source databases/platforms on building stocks and in testing Colouring London's open code. Platforms are funded and managed at national level by academic institutions following CCRP protocols (see Section C). Platforms are currently being set up in Australia, Bahrain, Germany, Greece, Indonesia, and Lebanon. Discussions re reproduction of open code are also taking place with institutions in Switzerland, Sweden, China and Columbia. 
+
+
 
 Work at Turing builds on research undertaken on the Colouring London prototype between 2016 and 2020 at The Centre for Advanced Spatial Analysis, University College London. The project is currently funded as part of Turing's AI for science and government (ASG) grant programme. Previous funders include the Engineering and Physical Sciences Research Council (DTG training grant), Historic England, UCL Innovation and Enterprise and Innovate UK. Colouring London/prototype development programme has involved consultation with over sixty stakeholders (see Appendix. 6). 
 
