@@ -1,14 +1,14 @@
 Editors: Tom Russell and Ed Chalstrey PH. Editing in progress
-This section describes technical set up and open licences and is written for technical and non-technical users. 
+This section describes technical set up and open licences and is written for both technical and non-technical users. 
 
 ## Key links
 https://github.com/colouring-london/colouring-london/
 https://github.com/colouring-cities
 
 ## Technical summary 
-....The main computer languages used were TypeScript (69.3%), TSQL (14.8%), CSS5 (6%), Python (5.5%), Shell (2.9%), HTML (1.1%), JavaScript (0.8%). 
-![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
 
+![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
+....The main computer languages used were TypeScript (69.3%), TSQL (14.8%), CSS5 (6%), Python (5.5%), Shell (2.9%), HTML (1.1%), JavaScript (0.8%). 
 
 ## **CCRP platform technical requirements**
 ....
@@ -71,6 +71,8 @@ Copyright on Colouring London open code, released via GitHub, is shared among al
 
 
 ## Use of GitHub
+
+
 
 ## **CCRP software engineering international group**
 * Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
