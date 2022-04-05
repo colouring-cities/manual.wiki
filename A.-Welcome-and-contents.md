@@ -5,6 +5,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 
 
 ## **Contents**
+
 * Section A: Home and Contents**
 * Section B: CCRP Overview and research questions**
 * Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
@@ -19,16 +20,16 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * Section L1: Method Part 7: International testing set up and management
 * Section L2: Colouring Australia
 * Section L3: Colouring Bahrain
-* Section L4: Colouring Germany (prototype Dresden)
-* Section L5: Colouring Greece (prototype Athens)
+* Section L4: Colouring Germany/Dresden
+* Section L5: Colouring Greece/Athens
 * Section L6: Colouring Indonesia
-* Section L7: Colouring Lebanon (prototype Beirut)
-* Section L8: Colouring Switzerland (prototype Zurich)
+* Section L7: Colouring Lebanon/Beirut
 * Section M:  CCRP timetable 2022-24
 
+
 * Appendix A: References
-* Appendix B: Open data availability for Colouring London 2021
-* Appendix C: Colouring London consultees & contributors 2016-2021
+* Appendix B: Open data availability for Colouring London (2021)
+* Appendix C: Colouring London consultees & contributors (2016-2021)
 * Appendix D: 
 * Appendix E: 
 
