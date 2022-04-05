@@ -3,6 +3,7 @@ This section describes technical set up and open licences and is written for tec
 
 ## Technical summary 
 The main computer languages used were TypeScript (69.3%), TSQL (14.8%), CSS5 (6%), Python (5.5%), Shell (2.9%), HTML (1.1%), JavaScript (0.8%). 
+![tom image](https://user-images.githubusercontent.com/42236514/161728467-a573afe0-fdeb-4c04-bb8e-cf412db61238.JPG)
 
 ## **CCRP platform technical requirements**
 xxx
