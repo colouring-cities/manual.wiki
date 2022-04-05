@@ -1,37 +1,72 @@
-Editors: Tom Russell and Ed Chalstrey. Editing in progress
+Editors: Tom Russell and Ed Chalstrey PH. Editing in progress
 This section describes technical set up and open licences and is written for technical and non-technical users. 
 
+## Key links
+https://github.com/colouring-london/colouring-london/
+https://github.com/colouring-cities
+
 ## Technical summary 
-The main computer languages used were TypeScript (69.3%), TSQL (14.8%), CSS5 (6%), Python (5.5%), Shell (2.9%), HTML (1.1%), JavaScript (0.8%). 
-![tom image](https://user-images.githubusercontent.com/42236514/161728467-a573afe0-fdeb-4c04-bb8e-cf412db61238.JPG)
+....The main computer languages used were TypeScript (69.3%), TSQL (14.8%), CSS5 (6%), Python (5.5%), Shell (2.9%), HTML (1.1%), JavaScript (0.8%). 
+![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
+
 
 ## **CCRP platform technical requirements**
-xxx
+....
 
 ## **Engineering skills required for platform set up and management**
-xxx
+Essential
+- Programming knowledge of JavaScript and/or TypeScript
+- Web development experience, including knowledge of NodeJS, using
+Express and React or similar libraries
+- Experience using Git and GitHub for version control
+- Experience setting up and maintaining cloud-based web applications
+(e.g. AWS EC2 or Azure VMs and related services)
+- Commitment to working openly and collaboratively on the project
+- Positive approach to and interest in a range of types of problem solving
+Desirable
+- Experience developing backend web applications using PostgreSQL,
+Nginx, NodeJS
+- Interest in user experience (UX), frontend web and user interface
+(UI) design
+- Interest or experience in working with geospatial data and
+interactive visualisation, particularly web-maps (tools like Mapnik,
+tileservers, Leaflet.js, MapboxGL.js)
+- Interest in open geospatial data generally (OpenStreetMap, government
+and public open data initiatives)
+- Ability to break down features into focussed tasks/stories and
+deliver incrementally
+- Excellent interpersonal skills, easy to work with, patient.
+- Ability to work in an efficient and focussed way
+- Interest in identifying ways to facilitate engagement with diverse
+audiences (including public and private sector organisations, schools,
+community groups and academics).
 
 ## **Use of Colouring Cities domain name**
-xxx
+.....Turing can provide citycountry.colouringcities.org at no extra cost as we own colouringcities.org already. We can also and point domain names using research institutions info i.e. colouringathens.ntua.gr to the same site
 
 Background: In 2017 (chk) a range of 'Colouring London’ domain names (add all) were purchased, initially, for a two year period, with x subequently renewed.  In 2019 the Colouring Cities domain names were also purchased (add all). (PH to check)
 
 ## **Server requirements**
-xxx
+.....
 
-## **Translation**
-xxx
+## **Translation tools**
+....
 
 ## **Backups and security**
 Alan Turing Institute’s Microsoft Azure account. Accessible at Turing by secure password. Hard copies of collected data are also held in ATI’s server racks. 
 
 ## **Anticipated ongoing technical costs**
-xxx
+...,
 
 ## **Open Licences**
-Recommendations for open data and open code licences were recommended and implemented by Russell. The process of granting open licences was extremely important in giving users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. Open data licences were first released in 2002 by Creative Commons, a non-profit organisation in the US (Creative Commons 2021). Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.). 
+....Recommendations for open data and open code licences have been recommended by Tom Russell. The process of granting open licences is essential to give users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. 
+
+Open data licences were first released in 2002 by Creative Commons, a non-profit organisation in the US (Creative Commons 2021). 
+Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.). 
+
 For open data platforms, open licences are required for both data and for software. In terms of data sharing, owing to the fact that built environment stakeholders span the private, public and third sectors, open licences need to ensure third party use, to permit innovative collaborative working with commercial firms. All open data generated by Colouring London were therefore  released under an OKF Open Database Licence (ODbL),    as recommended by Russell. This type of licence is also used by OSM (OpenStreetMap Wiki, 2021d). It is similar to the Creative Commons CC BY licence, but is designed for databases rather than individually collected records (Creative Commons 2021). It allows users to copy, distribute, transmit and adapt data, as long as Colouring London and its contributors are credited. To maximise openness, the licence requires that data can be altered or built on and that the result may only be distributed under the same licence type. 
-Information on Colouring London’s ODbL licence is provided on the Contributor Agreement page.  The Contributor Agreement also states that data sources need to be included where possible to improve accuracy. This ODbL agreement, like the Code of Conduct, has to be accepted on the platform’s sign-up page, along with the Data Accuracy Agreement (see below), before users can edit data. The latter agreement was considered necessary by the author to protect host institutions against claims relating to data inaccuracy.
+
+Information on Colouring London’s ODbL licence is provided on the Contributor Agreement page (add link).  The Contributor Agreement also states that data sources need to be included where possible to improve accuracy. This ODbL agreement, like the Code of Conduct, has to be accepted on the platform’s sign-up page, along with the Data Accuracy Agreement (see below), before users can edit data. The latter agreement was considered necessary by the author to protect host institutions against claims relating to data inaccuracy.
 Copyright on Colouring London open code, released via GitHub, is shared among all contributors and licenced under a GNU General Public Licence (GPL), version 3 or later.  This is a commonly used open software licence published by the Free Software Foundation. It was selected by Russell as it ensures that code can be reproduced at no cost and allows end users the freedom to run, share and modify the software, provided that the source is credited and that the code is released on the same or equivalent licence terms. 
 
 
