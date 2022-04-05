@@ -2,8 +2,8 @@ Editors: Tom Russell and Ed Chalstrey PH. Editing in progress
 This section describes technical set up and open licences and is written for both technical and non-technical users. 
 
 ## Key links
-https://github.com/colouring-london/colouring-london/
-https://github.com/colouring-cities
+* https://github.com/colouring-london/colouring-london/
+* https://github.com/colouring-cities
 
 ## Technical summary 
 
