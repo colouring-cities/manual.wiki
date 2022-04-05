@@ -6,6 +6,8 @@ Please feel free to use text from the manual. Our only requirement is that you u
 
 ## **Contents**
 
+### **Sections**
+
 * Section A: Home and Contents**
 * Section B: CCRP Overview and research questions**
 * Section C: CCRP partners, partner protocols, CCRP resources & meeting dates**
@@ -26,7 +28,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * Section L7: Colouring Lebanon/Beirut
 * Section M:  CCRP timetable 2022-24
 
-
+### **Appendices**
 * Appendix A: References
 * Appendix B: Open data availability for Colouring London (2021)
 * Appendix C: Colouring London consultees & contributors (2016-2021)
