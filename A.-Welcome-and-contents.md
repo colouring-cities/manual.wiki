@@ -18,15 +18,15 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * Section H:   Method Part 3: Developing the open data ethics framework
 * Section I:   Method Part 4: Technical set up
 * Section J:   Method Part 5: Designing the interface to encourage multi stakeholder engagement
-* Section K:   Method Part 6: Method Part 5. Developing a sustainable management and funding model: Colouring Britain
-* Section L1:  Method Part 7: International testing set up and management
-** Section L2:  Colouring Australia
+* Section K:   Method Part 6: Developing a sustainable management and funding model: Colouring Britain
+* Section L1:  International testing set up and results. CCRP setup
+* Section L2: Colouring Australia
 * Section L3:  Colouring Bahrain
 * Section L4:  Colouring Germany/Dresden
 * Section L5:  Colouring Greece/Athens
 * Section L6:  Colouring Indonesia
 * Section L7:  Colouring Lebanon/Beirut
-* Section M:  CCRP timetable 2022-24
+* Section M:   CCRP timetable 2022-24
 
 ### **Appendices**
 * Appendix A: References
