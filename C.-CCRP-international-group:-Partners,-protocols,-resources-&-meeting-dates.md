@@ -6,7 +6,7 @@ Colouring Cities Research Programme partners are publicly funded academic instit
 
 CCRP partners are public academic institutions set up to advance public knowledge. Academic research institutions are: dedicated to research and the advancement of knowledge; are generally viewed as trustworthy and impartial;  have extensive supporting infrastructure: long lasting and understand the need for extensive development and testing of systems over long periods to produce high quality research outputs; hold knowledge and expertise about buildings stocks across a number of disciplines (from housing, geography, heritage, planning, energy and architecture to software engineering, colour and graphic design); prioritise the common good. 
 
-CCRP partners sign to protocols as set below. These provide a commitment from CCRP partners to co-work with others within the CCRP international research group to developing accessible platforms that to improve stock sustainability and resilience; to testing sustainable management and funding models;  to supporting other CCRP partners wherever possible; to actively promoting the CCRP and ensuring proper accreditation of the group; and to releasing all data and code generated through the programme in line with open license requirements.
+Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programme. CCRP partners also sign to protocols as set out below. These provide a commitment from CCRP partners to co-work with others within the CCRP international research group to developing accessible platforms that to improve stock sustainability and resilience; to testing sustainable management and funding models;  to supporting other CCRP partners wherever possible; to actively promoting the CCRP and ensuring proper accreditation of the group; and to releasing all data and code generated through the programme in line with open license requirements.
 
 CCRP research partners currently developing Colouring Cities platforms are as follows: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
@@ -16,12 +16,7 @@ CCRP research partners currently developing Colouring Cities platforms are as fo
 * Colouring Lebanon/Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
 * Colouring Indonesia: King's College London & Institut Teknologi Bandung
 
-We are also discussing platform testing with The Colour Research Institute, China Academy of Art, The Swiss Federal Laboratories for Material Science and Technology (EMPA) and with research institutions in Sweden and Columbia.
-
-Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programmes. For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC)  and the Open Data Institute. 
-
-
-
+We are also discussing open platform code testing with The Colour Research Institute, China Academy of Art, The Swiss Federal Laboratories for Material Science and Technology (EMPA) and with research institutions in Sweden and Columbia.
 
 CCRP partners are asked to sign up to the following protocols: to maximise efficiency of the programme; to advance focused collaboration towards agreed sustainable goals; and to enable partners to operate within an agreed ethical framework:
 
