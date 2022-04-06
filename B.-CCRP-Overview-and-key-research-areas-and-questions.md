@@ -30,7 +30,7 @@ CCRP research builds on earlier work undertaken on the Colouring London prototyp
 
 
 
-##**3. Summary of key areas of CCRP Research**
+## **3. Summary of key areas of CCRP Research**
 CCRP prototype development and open code rollout focuses on the following specific areas:
 
 * ### **Testing a model for sustainable, collaborative, publicly accessible building attribute data platforms**
