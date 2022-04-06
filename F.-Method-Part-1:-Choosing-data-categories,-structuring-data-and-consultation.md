@@ -1,5 +1,3 @@
-Currently being edited 
-
 Editor polly64. 
 
 
