@@ -29,7 +29,8 @@ The CCRP is made up of a rapidly expanding international network of academic ins
 CCRP work builds on research undertaken on the Colouring London prototype between 2016 and 2020 at The Centre for Advanced Spatial Analysis, University College London. The management of the programme is currently funded under a UK AI for science and government (ASG) grant.(see also Section K). 
 
 
-## **3. Summary of key areas of CCRP Research **
+
+##**3. Summary of key areas of CCRP Research**
 CCRP prototype development and open code rollout focuses on the following specific areas:
 
 * ### **Testing a model for sustainable, collaborative, publicly accessible building attribute data platforms**
@@ -69,7 +70,6 @@ To answer this questions the CCRP explores a model for low cost, low maintenance
 * Can sufficient amounts of data be collected to apply AI and machine learning computational approaches in order to rapidly accelerate data availability across countries and begin to reveal patterns and address complex problems unable to be seen/understood before? 
 * Might universal spatiotemporal 'rules' of dynamic behaviour exist for stocks, and if so how could these support more accurate forecasting?
 * How could data be used in the context of digital twins to support the construction of open 3D and 4D rule based models and simulations.
-
 
 * ### **Identifying methods of maximising openness and trustworthiness in open building attribute data platforms**
 As well as providing open platform code and data, CCRP platforms are also designed to promote the ethical collection and use of spatial data on building stocks, trustworthiness of platform and of data, and security and privacy of users and building occupiers. These are seen as critical to platform success success. For this reason considerable work is undertaken in these areas. CCRP international platforms are developed and run in collaboration with public academic research institutions which are trusted, intellectually independent bodies, required to meet high ethical standards and regulated by national bodies for higher education. CCRP platforms are the only platform using Colouring Cities open code endorsed by The Alan Turing Institute. (See also Section H).
