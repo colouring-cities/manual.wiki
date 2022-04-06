@@ -1,12 +1,12 @@
 edited by polly@64
 
-## **Which countries and research institutions belong to the CCRP?**
+## **1. Which countries and research institutions belong to the CCRP?**
 
-Colouring Cities Research Programme partners are publicly funded academic institutions testing and co-working on Colouring Cities open code. CCRP partners can be identified by their use the Colouring Cities logo, combined with their listing on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. Though Colouring Cities code is open to everyone to use, the CCRP is the only application of the code endorsed by Turing. A dedicated CCRP website, providing a portal to all CCRP partner projects is planned for late 2022. 
+The Colouring Cities Research Programme is managed by the Alan Turing Institute from the UK. It was set up in 2020 to support international research institutions wishing to test, and co-work, on Colouring Cities open platform code. As well as open code (available to all),  resources provided by Turing to CCRP partners include use of the Colouring Cities Logo, support with initial platform set up and help-in-kind in CCRP related funding applications (see also below). CCRP partners can be identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. These are the only applications of the code endorsed by Turing. A dedicated CCRP website, providing a portal to all CCRP partner projects is planned for late 2022. 
 
-CCRP partners are public academic institutions set up to advance public knowledge. Academic research institutions are: dedicated to research and the advancement of knowledge; are generally viewed as trustworthy and impartial;  have extensive supporting infrastructure: long lasting and understand the need for extensive development and testing of systems over long periods to produce high quality research outputs; hold knowledge and expertise about buildings stocks across a number of disciplines (from housing, geography, heritage, planning, energy and architecture to software engineering, colour and graphic design); prioritise the common good. 
+Public research institutions have been selected as CCRP partners and platform hosts they are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; hold expertise often across a number of relevant fields (e.g. housing, geography, heritage, planning, energy and architecture, software engineering, design); are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/). prioritise the common good. 
 
-Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programme. CCRP partners also sign to protocols as set out below. These provide a commitment from CCRP partners to co-work with others within the CCRP international research group to developing accessible platforms that to improve stock sustainability and resilience; to testing sustainable management and funding models;  to supporting other CCRP partners wherever possible; to actively promoting the CCRP and ensuring proper accreditation of the group; and to releasing all data and code generated through the programme in line with open license requirements.
+Each CCRP partner is responsible for its own funding, management and sustainable management strategy, stakeholder consultation/partner development and collaborative maintenance network programme. Each is asked to sign up to CCRP protocols as set out below. These provide a statement of commitment to: co-working with Turing and CCRP partners to test Colouring Cities' code; to share knowledge of stocks; to advance sustainable management and funding models; to release all data and code generated through the programme in line with open license requirements; and to promote and credit the CCRP. 
 
 CCRP research partners currently developing Colouring Cities platforms are as follows: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
@@ -16,14 +16,17 @@ CCRP research partners currently developing Colouring Cities platforms are as fo
 * Colouring Lebanon/Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
 * Colouring Indonesia: King's College London & Institut Teknologi Bandung
 
-We are also discussing open platform code testing with The Colour Research Institute, China Academy of Art, The Swiss Federal Laboratories for Material Science and Technology (EMPA) and with research institutions in Sweden and Columbia.
+We are also discussing platform testing with The Colour Research Institute, China Academy of Art, The Swiss Federal Laboratories for Material Science and Technology (EMPA) and with research institutions in Sweden and Columbia.
+
+
+## **CCRP protocols**
 
 CCRP partners are asked to sign up to the following protocols: to maximise efficiency of the programme; to advance focused collaboration towards agreed sustainable goals; and to enable partners to operate within an agreed ethical framework:
 
 ### PROTOCOL 1. Governance
-**Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Research institution emails are required to access ATI resources (see Section x).
+**Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. 
 
-**Justification**: Academic institutions have been selected as CCRP platform hosts as they are: set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; hold expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
+**Justification**: (see 1. above) 
 
 ### PROTOCOL 2. Ethical framework
 
