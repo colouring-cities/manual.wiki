@@ -13,15 +13,15 @@ The CCRP also tests a specific type of governance model. This has been selected 
 This governance model is also chosen because public research institutions are institutions:  dedicated to advancing knowledge on the sustainability stock; are trusted and impartial; understand and accept the need for testing methods over long temporal periods, and for an incremental, trial and error approach; are likely to hold expertise across a number of relevant fields (e.g. housing, geography, heritage, planning, energy and architecture, software engineering, design); are permanent bodies able to plan for the very long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (e.g. UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/); and prioritise the common good. 
 
 
-## **2. Which countries and research institutions belong to the CCRP?**
+## **2. CCRP international partners and platform hosts?**
 
 CCRP academic partners currently developing Colouring Cities platforms are as follows: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
-* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab working with the Bahrain Authority for Culture and Antiquities  
+* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities  
 * Colouring Dresden/Colouring Saxony: The Leibniz Institute of Ecological Urban and Regional Development
-* Colouring Greece/Athens: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA), in collaboration with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development and Destination Management Agency.
-* Colouring Lebanon/Beirut: The American University of Beirut's Urban Lab, working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
-* Colouring Indonesia: King's College London & Institut Teknologi Bandung
+* Colouring Greece/Athens: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development and Destination Management Agency.
+* Colouring Lebanon/Beirut: The American University of Beirut's Urban Lab - working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
+* Colouring Indonesia: King's College London & the Institut Teknologi Bandung
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Columbia.
 
@@ -31,7 +31,7 @@ We are also discussing platform testing with The Swiss Federal Laboratories for 
 CCRP partners are asked to sign up to the following protocols to advance the research agenda, to maximise efficiency of the programme, and to enable partners to operate within a clearly defined ethical framework:
 
 ### PROTOCOL 1. Governance
-**Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. (E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations). Acadenic emails are required to access Turing resources.
+**Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. (E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations). Academic emails are required to access Turing resources.
 
 **Justification**: (see 1. above). Academic emails demonstrated that resources are being accessed by research institution staff/approved collaborators. 
 
