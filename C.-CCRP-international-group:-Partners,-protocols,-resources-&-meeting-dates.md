@@ -1,6 +1,6 @@
 edited by polly@64
 
-## **1. Which countries and research institutions belong to the CCRP?**
+## **1. Overview**
 
 The Colouring Cities Research Programme (CCRP) is a branded research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' free, reproducible model for open data platforms designed to improve the sustainability, quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
