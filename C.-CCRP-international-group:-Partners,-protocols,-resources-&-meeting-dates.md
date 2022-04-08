@@ -13,7 +13,7 @@ The CCRP also tests a specific type of governance model. This has been selected 
 This governance model is also chosen because public research institutions are institutions:  dedicated to advancing knowledge on the sustainability stock; are trusted and impartial; understand and accept the need for testing methods over long temporal periods, and for an incremental, trial and error approach; are likely to hold expertise across a number of relevant fields (e.g. housing, geography, heritage, planning, energy and architecture, software engineering, design); are permanent bodies able to plan for the very long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (e.g. UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/); and prioritise the common good. 
 
 
-## **1. Which countries and research institutions belong to the CCRP?**
+## **2. Which countries and research institutions belong to the CCRP?**
 
 CCRP academic partners currently developing Colouring Cities platforms are as follows: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
@@ -26,7 +26,7 @@ CCRP academic partners currently developing Colouring Cities platforms are as fo
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Columbia.
 
 
-## **CCRP protocols**
+## **3. CCRP Protocols**
 
 CCRP partners are asked to sign up to the following protocols to advance the research agenda, to maximise efficiency of the programme, and to enable partners to operate within a clearly defined ethical framework:
 
@@ -90,7 +90,14 @@ CCRP partners are asked to sign up to the following protocols to advance the res
 
 **Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Regular meetings are important for identifying general or specific problems and seeing he most efficient ways in which they can be solved, as a group. Keeping manual pages up to date means that all partners can quickly understand progress status across countries.
 
-**Meeting dates 2022**
+### PROTOCOL 10. Partner withdrawal from the programme
+
+**Protocol**. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
+
+**Justification**: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
+
+
+## **4. Meeting dates 2022**
 These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour Cities leads/Principal investigators (PIs) and engineering teams, every 8 weeks though everyone is welcome to sit in. 2 hour meetings are held, for everyone, 3 times a year to which guest speakers collaborating on the project will also be invited.
 
 | Date          | Time      | Audience
@@ -114,15 +121,7 @@ Scheduled meeting dates 2023:
 |---------------|-----------|----------------------
 | 25 January    | 7-8am GMT | PIs
 
-### PROTOCOL 10. Partner withdrawal from the programme
-
-**Protocol**. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
-
-**Justification**: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
-
-
-
-##3.Summary of CCRP Resources and opportunities##
+## **5.Summary of CCRP Resources and opportunities**
 
 The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed (see Section x). 
 
