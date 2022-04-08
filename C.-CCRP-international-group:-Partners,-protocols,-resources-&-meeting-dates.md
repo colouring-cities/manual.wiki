@@ -123,7 +123,7 @@ Scheduled meeting dates 2023:
 
 ## **5.Summary of CCRP Resources and opportunities**
 
-The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed (see Section x). 
+The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed. 
 
 *      Access to open source code https://github.com/colouring-cities/colouring-london (open under a GNU license) 
 
