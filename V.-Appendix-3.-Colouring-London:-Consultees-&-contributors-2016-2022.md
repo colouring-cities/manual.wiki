@@ -100,11 +100,11 @@ edited by @poll64
 * 70	**University of Bahrain & the Bahrain Authority for Culture and Antiquities** (CCRP, LOGO) W.Alghatam
 
 
-## **Alan Turing Institute project team 2022**
+## **Alan Turing Institute project team**
 
 * Direction/Principal Investigator: Polly Hudson (2016-Current)
-* International programme co-direction (Dr Falli Palaiologou (2017-Current)
-* Research Management: Mark Birkin (2020-Current), Kelin Yue (2022-Current), Will Taylor (2020-2021) 
+* International Programme Co-direction: Dr Falli Palaiologou (2017-Current)
+* Research Management: Professor Mark Birkin, Kelin Yue, Will Taylor (2020- Current)
 
 **Software engineering**
 * Technical Architect: Tom Russell (2016-Current)
@@ -113,6 +113,6 @@ edited by @poll64
 * Maciej Ziarkowski (2019-2021)
 
 
-Colouring London was set up in 2016 at The Centre for Advanced Spatial Analysis (CASA), University College London, funded by grants from the CASA/Engineering and Physical Sciences Research Council, Innovate UK, UCL Innovation and Business, The MacArthur Foundation and Historic England. It moved to the Alan Turing Institute in 2020. Thanks go to the following people at UCL for their assistance in project hosting, funding, provision of research support and grant coordination: Professor Andy Hudson-Smith, Professor Mike Batty, Sonja Curtis, Dr Falli Palaiologou, Dr Flora Roumpani, Dr Elsa Arcaute, Jaimie Denholm, Dr Duncan Smith, Dr Edward Denison, Dr Sarah Wise, Alastair Tatum, Professor Ana Basiri, Dr Duncan Hay, Carol Trent, Dr Anna Mavrogianni, Dr Adam Dennett, Dr Martin Austwick, and Lisa Cooper. For software engineering input thanks go also to Melda Salhab and Dr Martin de Jode, and to Dominic Humphrey and UCL Energy Institute for kind assistance in bulk uploads and advice on data category selection. 
+Colouring London was set up in 2016 at The Centre for Advanced Spatial Analysis (CASA), University College London, funded by grants from the CASA/Engineering and Physical Sciences Research Council, Innovate UK, UCL Innovation and Business, The MacArthur Foundation and Historic England. It moved to the Alan Turing Institute in 2020. Thanks go to the following people at UCL for their assistance in project hosting, funding, provision of research support and grant coordination: Professor Andy Hudson-Smith, Professor Mike Batty, Sonja Curtis, Dr Falli Palaiologou, Dr Flora Roumpani, Dr Elsa Arcaute, Jaimie Denholm, Dr Duncan Smith, Dr Edward Denison, Dr Sarah Wise, Alastair Tatum, Professor Ana Basiri, Dr Duncan Hay, Carol Trent, Dr Anna Mavrogianni, Dr Adam Dennett, Dr Martin Austwick, and Lisa Cooper. For software engineering input thanks go also to Melda Salhab and Dr Martin de Jode, and to Dominic Humphrey and to UCL Energy Institute for their kind assistance in bulk uploads and advice on data category selection. 
 
  
