@@ -1,4 +1,7 @@
 
+
+
+
 ## **Contents**
 
 * Section A: Home and Contents
@@ -28,6 +31,3 @@
 * Appendix 4: Colouring London: Testing manual, granular data capture (2015-17)
 * Appendix 5: The choice of London as the CCRP prototype
 * Appendix 6: The Building Exploratory
-
-
-
