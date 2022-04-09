@@ -102,19 +102,17 @@ edited by @poll64
 
 ## **Alan Turing Institute project team 2022**
 
-* Principal Investigator: Polly Hudson (2016-Current)
-* Technical Architect: Tom Russell (2016-Current)
+* Direction/Principal Investigator: Polly Hudson (2016-Current)
 * International programme co-direction (Dr Falli Palaiologou (2017-Current)
 * Research Management: Mark Birkin (2020-Current), Kelin Yue (2022-Current), Will Taylor (2020-2021) 
 
 **Software engineering**
+* Technical Architect: Tom Russell (2016-Current)
 * Ed Chalstrey (Turing REG) (2021-Current)
 * Mateusz Konieczny (2021-Current)
 * Maciej Ziarkowski (2019-2021)
 
 
-
-
-Colouring London was set up in 2016 at The Centre for Advanced Spatial Analysis (CASA), University College London, funded by grants from the Engineering and Physical Sciences Research Council and Historic England. It moved to the Alan Turing Institute in 2020. Thanks go to the following people at CASA for their assistance in project hosting, funding, provision of research support and grant coordination: Andy Hudson-Smith, Mike Batty, Sonja Curtis, Flora Roumpani, Elsa Arcaute, Jaimie Denholm, Duncan Smith, Sarah Wise, Ana Basiri, Duncan Hay, Carol Trent, Adam Dennett, Martin Austwick, Alastair Tatum and Lisa Cooper. For software engineering input thanks to Dominic Humphrey, Melda Salhab and Martin de Jode. 
+Colouring London was set up in 2016 at The Centre for Advanced Spatial Analysis (CASA), University College London, funded by grants from the CASA/Engineering and Physical Sciences Research Council, Innovate UK, UCL Innovation and Business, The MacArthur Foundation and Historic England. It moved to the Alan Turing Institute in 2020. Thanks go to the following people at UCL for their assistance in project hosting, funding, provision of research support and grant coordination: Professor Andy Hudson-Smith, Professor Mike Batty, Sonja Curtis, Dr Falli Palaiologou, Dr Flora Roumpani, Dr Elsa Arcaute, Jaimie Denholm, Dr Duncan Smith, Dr Edward Denison, Dr Sarah Wise, Alastair Tatum, Professor Ana Basiri, Dr Duncan Hay, Carol Trent, Dr Anna Mavrogianni, Dr Adam Dennett, Dr Martin Austwick, and Lisa Cooper. For software engineering input thanks go also to Melda Salhab and Dr Martin de Jode, and to Dominic Humphrey and UCL Energy Institute for kind assistance in bulk uploads and advice on data category selection. 
 
  
