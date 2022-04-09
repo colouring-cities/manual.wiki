@@ -126,3 +126,103 @@ v) The press.
 
  For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC) and the Open Data Institute. 
 
+
+
+## **Relevant links**
+Platform not yet activated see Colouring London for model (https://colouringlondon.org/)
+
+## **Background**
+Colouring Britain represents an extension to the Colouring London prototype, and is run by the Alan Turing Institute (ATI) as part of the Colouring Cities Research Programme (CCRP). The main difference in the engagement of academic partners in each is that in the national programme research institutions are provided with a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level. In the international programme, CCRP partners adapt Colouring London prototype code, and fund and manage their own national platforms. In both cases however academic partners are encouraged to engage in the testing and improvement of a range of data capture methods, and of interface features, content categories, open code etc. 
+
+'Colouring Britain' is being tested initially rather than 'Colouring UK'. This is because Ordnance Survey (OS), Britain's national mapping agency, which provides building footprints (that is the building block of platforms), does not cover Northern Ireland. Thee are managed separately by OS Northern Ireland.  (The United Kingdom (UK) is a political term referring to England, Scotland, Wales and Northern Ireland. 'Great Britain'/'Britain' refers to a geographic area comprising England, Scotland and Wales). Political issues relating to the four countries mean it also likely that some or all UK countries may wish in time to to set up their open building stock databases. Colouring Britain therefore needs to mindful of this. Mechanisms that help move towards integration of building attribute data at national and international level will continue to be built.
+
+The Colouring London prototype provides the foundation, and model for Colouring Britain. Expanding Colouring London to national level is relatively simple techncially as the prototype has been engineered from the outset to be easily scaled. Unactivated building footprints (OS MasterMap polygons- OSMM) for Britain can in fact already be viewed on the Colouring London prototype by zooming out of London (Feb 2022). Originally it was envisaged that Colouring London code would be tested by individual cities and towns in Britain, with separate OSMM licences having to be negotiated with OS. However, since set the start of prototype development in 2016, changes in attitude by the UK government regarding the release of national mapping data - driven largely by  the work of the open data movement in providing evidence of the potential value of open data to national economies/solving societal problems- and the set up of the UK Geospatial Commission, have led to some relaxation of the UK's previously tightly controlled location datasets. This has allowed the  original agreement between UCL (where Colouring London was initiated) and OS to begin to be extended at Turing to cover Britain. OSMM represents the most comprehensive accurate building footprint data available for Britain, it is unmatched in quality and is regularly updated. It provides not only the crucial spatial filing cabinet allow data on buildings to be captured, collated, visualised and analysed, but also provides a critical source of information on building form necessary to sustainable city research.  At the time of writing licensing issues relating to the OS/Turing agreement are being put in place (Feb 2022). 
+
+Discussion within Britain regarding opportunities for national rollout have also been helped by the fact that national rollout is already being tested and planned by a number of CCRP international partners  i.e. Colouring Australia, Colouring Bahrain and Colouring Indonesia. Findings from these international programmes will also be useful in assessing the impact on countries that failing to facilitate release/capture and analyse data on stocks at this scale, in terms of being able to advance knowledge sharing exchange across sectors, disciplines and communities and to exploit advanced computational approaches to urban problem solving.
+
+## **Summary of governance model**
+
+Core team (minimum) project lead with multidisciplinary experience + 1-2 software engineers (Core funded/funded through an academic research grant).
+Departmental/faculty hosting incl. support in the following areas: grant admin, grant applications, research management, comms, (Departmental overheads included in core grant) Department/faculty must feel it benefits from hosting platform in more than one way- e.g from new research collaborations, greater public engagement, access to previously unavailable datatypes, international partnership etc.)
+Research collaborations. Researchers within or outside the academic dept/faculty are encouraged to apply independently for grants able to enhance the Colouring Cities public resource whilst funding investigation into specific research questions. Researchers benefit from access to CC platforms for testing, help-in-kind for grants, team expertise, links with international group, CC platforms benefit from research collaborations, managed and fundraised for by others, able to enrich platforms,, and opportunities for co-authored academic papers.
+Collaborative maintenance partners (voluntarily adding, checking and applying data, and promoting public engagement at no cost to the platform): These include
+i) National government/local authority partners- Government benefits from free visualisation and integration and checking of local/regional/national datasets, provision of public resource disseminating information at minimal cost. CC platforms benefit from contribution of data, and from access to large-scale datasets.
+ii) National Institutions & 3rd sector - as above
+iii) Commercial sector - The commercial sector benefit from a free resource collating information relevance to the construction industry and to companies analysing and managing buildings in cities. CC platforms may be able to benefit from release of commercial data (held for example by mortgage, insurance and property data companies) as the sector realises that pooling at least some data on stocks, at the same time as other providers, will provide greater commercial opportunities than not.
+iv) Community support networks. Communities (including residents, community groups and schools) can benefit from improve local areas, to challenge poor quality design, to better understand the local area in the context of the city and feel more empowered to support its sustainable development. CC platforms benefit from contribution of data, in expert knowledge of how well buildings work/quality, and from support in managing, verifying and updating specific datasets.
+v) The press.
+
+## **Start date**
+Not yet started, planned 2022. (London prototype started 2016)
+
+## **Management (with Colouring London and CCRP)**
+Managing body: The Alan Turing Institute (ATI);
+Department/Programme: Urban Analytics;
+Current Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Falli Palaiologou (Loughborough University), Mateusz Konieczny, Maciej Ziarkowski. 
+
+## **2022 Funding**
+Grant 1: Date (from/to)
+Amount: Add
+Funder: Turing
+Purpose: Core funding for Project lead and ATI REG software engineering
+
+## **Open building footprint source**
+By special agreement with Ordnance Survey (Britain's national mapping agency) for use of OS MasterMap building polygons. Highest quality footprints available for Britain. Ongoing updating. Historical footprints also available in 20 year increments for many areas of Britain, as raster sheets. from c 1870. Vectorised footprints available from 1990s as OS Landline and then from 2004 as OS MasterMap. 
+
+## **Action plan 2022 (see also Colouring London)**
+* finalise a licence agreement with OS re use of OSMM polygons at national level
+* activate OSMM polygons/building footprints at national level and scale up the Colouring London platform 
+* rebrand the Colouring London platform as Colouring Britain
+* set up regional hubs run by public research institutions to advance the following goals:
+  * to maximise the amount of data inputted, in the most efficient, cost effective way
+  * to maximise the quality/accuracy of data input, in the most efficient, cost effective way
+  * to explore diverse applications for the data captured
+  * to bring together and support researchers/departments in Britain involved in research into the sustainable development of the national stock and/or public engagement in stock quality/sustainability
+  * to understand and address additional data needs of those researching into Britain's building stock
+* set up a network of relevant national bodies involved in built environment/stock data management in Britain
+* set up the 'Showcase/Application' section to show data applications and encourage industry to increase open data release 
+
+## **What does Colouring Britain have the potential to do?**
+Colouring Britain offers the potential:
+* to provide the first open national database on Britain's stock
+* to provide an open tool allowing for an ongoing, visual, public audit of the stock- i.e. what do we have here? how many? how well are they working?
+* to test the Colouring London prototype at national level
+* to drive bulk data capture, required to explore patterns using AI
+* to maximise efficiency in terms of Turing engineers' time, and to reducing costs of engineering time needed to develop and manage public building attribute databases for British cities to O.
+* to provide a centralised database collaboratively maintained database, able to be added and used by multiple sectors and disciplines at national level -by academia, industry, government and the third sector- involved in creating, managing and monitoring the built environment, reduce costs of data capture and analysis for everyone, improving data availability, quality and quantity, and driving information and knowledge sharing
+* to facilitate a whole-of-society, more inclusive approach towards urban sustainability provision allowing allowing all citizens access to contribute to, and draw from the platform, as and when required
+* to provide a free tool that allows for citizens to come together with professionals/experts and researchers to demonstrate and celebrate both the power of our collective knowledge and the richness, potential and diversity of our built heritage
+* to provide a working prototype for international partners
+* to provide a source of free, high quality, volume data for use in academic research relating to the sustainability of the building stock
+
+## **Colouring Britain Academic Network (CBAN)**
+CBAN is an academic network being set up by ATI to generate a maximum of 11 academic hubs coordinating data upload to Colouring Britain - 9 regional hubs for England and country hubs for Scotland and Wales. Regional hubs commit to maintaining and funding academic time to coordinate data upload from local networks and regional networks. Hubs benefit from the provision of free to use national platform infrastructure; free platform management; data upload support; exclusive use of the Colouring Cities logo- with other academic partners; and additional resources/coordination of CBAN meetings. ATI also provides support for applications for research funding to sustainably manage hubs. CBAN is being specifically designed to be of interest and relevance to academic departments already involved in collecting regional/city wide data as part of their academic research/teaching remit. It will appeal to those who do not want the hassle of managing the technical side of a platform but who see the potential of the platform to support the capture, collation, visualisation and release of data on buildings and cities. Collaboration between research institutions within regions is also strongly encouraged. To express interest in becoming part of CBAN please contact Polly Hudson at phudson@turing.ac.uk.
+
+## **CBAN Protocols**
+
+The following CBAN protocols have been adapted from protocols adopted by international partners as part of the Colouring Cities Research Programme: 
+
+* **PROTOCOL 1** Governance Protocol: CBRP Colouring Cities GB research programme partners must be publicly funded academic research institutions, regulated by UKRI see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations. Academic institutions are targeted for the following reasons: They are set up to advance knowledge; research focused; impartial; understand the need for testing over long temporal periods, and for an incremental, trial and error approach; contain expertise often across a number of relevant fields; are permanent bodies; are able to plan for the long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (for example in UK the UK Research Integrity Office publishes a Check list for researchers which we follow, http://ukrio.org/publications/checklist-for-researchers/).
+
+* **PROTOCOL 2** Sustainable management and funding Protocol: Partners commit to working towards sustainable collaborative maintenance systems in which diverse sectors and local networks all benefit from contributing additions and verifications of data. Though hubs can be as large or small as managing research institutions with, we are particularly interested in testing a model that looks at maximising efficiency and minimising costs. Departments already experienced in data capture on stocks/the built environment for use in research/teaching programmes are therefore ideally suited. 
+
+* **PROTOCOL 3** Ethical framework and ethical framework ** Protocol: CBRP partners commit to high ethical standards and to advancing open knowledge in the field of urban sustainability, and sign up to Colouring Cities' Ethical principles (see Chapter x)
+
+* **PROTOCOL 4** Openness Protocol: CBRP partners commit to releasing all data  under specified open licences which include for 3rd party use, and to follow agreed open data protocols. On no account may data be charged for or released to specific audiences only. CBRP partners commit to release their data under an ODBL licence; to release platform code under a GNU licence, and to follow open data protocols. CBRP partners also commit to openness/transparency within the group regarding their activities in relation to Colouring Cities programmes, and their funding once secured. Coluring Cities is an open data research project which has been set up specifically to test tools that increase access to, and encourage sharing of free data and knowledge on building stocks. Open access with third party use is essential to ensure fairness of access, and to broaden audiences, applications and drive innovation.
+
+* **PROTOCOL 5** Building Stock Expertise Protocol: CBRP regional partners must have  ongoing research focus on at least one area of the following areas - housing, planning, heritage/building history, architecture/building design and construction, building retrofit, urban metabolism, building related energy use and/or sustainable cities. The department must also be committed to multidisciplinary research and to engaging stakeholders from all the above areas, as well as citizens themselves. Expert knowledge of the stock, and its physical form, is essential within the research programme. Interest must be not be just in collecting data but also using/testing it as well within current and future research programmes. 
+
+* **PROTOCOL 6** Multidisciplinary approaches: CBRP regional partners commit to advancing multidisciplinary approaches across sectors and disciplines, and across science, the humanities and the arts. Recognition of expert knowledge held by citizens and the independent voluntary sector (including in historic environment and community planning organisations where building reuse, repair, resource conservation and lifespan extension have long been advocated), as well as by experts in the construction industry, government and academia is also critical. The research programme is designed to test the value of multidisciplinary tools in sustainable stocks research, and of knowledge exchange across subjects, sectors and fields. Focus needs to be placed on the interests of mutliple sectors/group,  to advance a whole-of-society approach to data capture, enrichment, release and analysis.
+
+* **PROTOCOL 7.** Conduct and inclusivity Protocol: CCBRP partners commit to working in a collaborative, respectful manner and to adhering to our code of contact https://colouringlondon.org/code-of-conduct.html. All viewpoints and ideas are treated with respect. The programme is specifically designed to support academics working in urban sustainability that also wish to work on open data initiatives that promote whole-of-society knowledge exchange. It is also designed to support individual academics' where their research is also designed to benefit CBRP research programmes as a whole, and to encourage greater diversity and representation within data science. Central to all CBRP work is a recognition of the importance of thoughtful and considerate treatment of others, of their ideas and comments, of their data contributions, and their homes/buildings (about which data are collected), and an understanding that many types of expert knowledge are needed to understand and describe the composition stocks and their dynamic behaviour, and to measure their socio-economic and environmental performance.
+
+* **PROTOCOL 8** Data capture. CBRP partners commit to working to capture high quality data on the building stock, at building level, for the region as a whole
+
+* **PROTOCOL 9** Partner withdrawal from the programme Protocol. CBRP partners are entitled at any point to withdraw from the CBRP and to continue work on their regional areas outside the programme. This may for example occur where partners feel Colouring Cities protocols constrain their work. In such a situation a CBRP partner must agree to cease using the Colouring Cities name and logo provided, CBRP resources, help-in-kind for funding applications, and to the shared expertise of the CCBRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme. Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCBRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is.
+
+* **PROTOCOL 10** Accreditation Protocol: CBRP partners commit to full accreditation of the CBRP and the Alan Turing Institute within all presentations and publications. Open code and open data licences are dealt with separately. This is a collaborative research programme and we need to ensure accurate accreditation.
+
+## **Colouring Britain regional hub case study. Loughborough**  
+Falli to edit
+
+
