@@ -13,6 +13,9 @@ This section describes technical set up and open licences and is written for bot
 ## **CCRP platform technical requirements**
 ....
 
+## **CCRP demonstration platform set up requirements, stages and typical time frame**
+....
+
 ## **Engineering skills required for platform set up and management**
 * Essential
 - Programming knowledge of JavaScript and/or TypeScript
@@ -40,6 +43,8 @@ deliver incrementally
 - Interest in identifying ways to facilitate engagement with diverse
 audiences (including public and private sector organisations, schools,
 community groups and academics).
+
+
 
 ## **Use of Colouring Cities domain name**
 Turing can provide citycountry.colouringcities.org at no cost as we own colouringcities.org already (purchased in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
