@@ -1,7 +1,7 @@
 Currently being edited by @polly64. 
 
 ## **Introduction**
-The Colouring London prototype provides a model for cityscale open data platforms on building stocks, able to be easily expanded to national level. The Colouring Britain platform, currently being built, illustrates this expansion. 
+The Colouring London prototype provides a model for cityscale open data platforms on building stocks, able to be easily expanded to national scale. The Colouring Britain platform, currently being built at the Alan Turing Institute, illustrates this expansion. 
 
 Though national platforms are being set up by some Colouring Cities Research Programme partners from scratch, and may be a more efficient approach for smaller countries (see Colouring Bahrain), in general initial testing for a single city or town or series of cities is recommended. CCRP open code allows for detailed demonstration models  to be set up, quickly, at low cost, by academic hosts. These can be then be used in stakeholder consultation (see Section E) consultation/engagement, content testing, and identifying relevance to environmental and socio-economic strategies and targets at national level.  This section describes key stages in Colouring London testing, and the current rollout of Colouring Britain. It also explains the thinking behind the use of a low cost, collaborative maintenance model. 
 
