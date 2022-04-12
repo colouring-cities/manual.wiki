@@ -23,8 +23,9 @@ Each CCRP partner is responsible for:
 *  Research paper coordination with CCRP/Alan Turing Institute
 *  Joint CCRP funding applications
 
-The CCRP sustainable management model however looks to distribute responsibilities relating to the following:
- 
+The CCRP sustainable management model however looks to share responsibilities to other research bodies interest in managing Colouring Cities datahubs at regional or city level. The aim is to harness knowledge and skills of stakeholders at a more local level.                                                                                        
+
+* funding for testing/research into specific features
 
 The model main difference in the engagement of academic partners in each is that in the national programme research institutions are provided with a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level. 
 
