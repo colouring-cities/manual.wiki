@@ -7,9 +7,12 @@ The Colouring London prototype, described in he previous sections, provides a mo
 In this section the sustainable funding and management model tested for the UK context is described. The United Kingdom (UK) is a political term referring to the countries of England, Scotland, Wales and Northern Ireland. 'Great Britain' and 'Britain' refer to the geographic area comprising only England, Scotland and Wales. 'Colouring Britain' is first tested in terms of a national prototype rather than 'Colouring UK' as building footprints, i.e. the basic building blocks of CCRP platforms, are managed separately for Northern Ireland.  Changing political circumstances also mean that individual countries in the UK, may wish, at some point, to set up separate platforms. Though as a rule as much integration as possible between countries is sought within the CCRP, accommodation for future lawful changes to geographic boundaries is important and relevant to all CCRP partners. 
 
 ## National platform management.
-In Section B of the Manual, reasons are discussed for the choice of academic institutions, and ideally national research institutions, as CCRP platform management hosts. As part of the international programme, researchers across participating countries work together to adapt and co-work on prototype code, to maximise platform accessibility, reproducibility, usefulness and quality. Each CCRP partner is responsible for securing funding for platform/database management and development and for overseeing national platform rollout, where desired.
+In Section B of the Manual, reasons are discussed for the choice of academic institutions, and ideally national research institutions, as CCRP platform management hosts. As part of the international programme, researchers across participating countries work together to adapt and co-work on prototype code, to maximise platform accessibility, reproducibility, usefulness and quality. Each CCRP partner is responsible for:
+*  managing and securing funding for CCRP city model/demonstration model platform setup and development
+*  managing and securing funding for CCRP regional/national model set up and development 
+, and for overseeing national platform rollout as and when appropriate.
 
-To support national rollout within CCRP partner countries, a model is being trialled for the UK.   the s The main difference in the engagement of academic partners in each is that in the national programme research institutions are provided with a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level. 
+The model main difference in the engagement of academic partners in each is that in the national programme research institutions are provided with a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level. 
 
 
 
