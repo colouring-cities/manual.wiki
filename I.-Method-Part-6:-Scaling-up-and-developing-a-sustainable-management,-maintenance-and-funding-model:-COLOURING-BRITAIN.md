@@ -16,10 +16,12 @@ Each CCRP partner is responsible for:
 *  Technical oversight
 *  Translation
 *  Integration of data capture methods
-*  Integration of different data capture methods
-*  Integration of relevant data subcategories
+*  Integration of main data categories and relevant subcategories (see Section E)
+*  Integration of different data capture methods (see Section F)
 *  Open license/accessibility oversight
 *  Data security,user privacy oversight
+*  Research paper coordination with CCRP/Alan Turing Institute
+*  Joint CCRP funding applications
 
 The CCRP sustainable management model however looks to distribute responsibilities relating to the following:
  
