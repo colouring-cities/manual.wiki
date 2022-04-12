@@ -23,9 +23,11 @@ Each CCRP partner is responsible for:
 *  Research paper coordination with CCRP/Alan Turing Institute
 *  Joint CCRP funding applications
 
-The CCRP sustainable management model however looks to share responsibilities to other research bodies interest in managing Colouring Cities datahubs at regional or city level. The aim is to harness knowledge and skills of stakeholders at a more local level.                                                                                        
+The national management model being tested for Colouring Britain looks at whether research into methods of harnessing knowledge and skills of stakeholders to maximise data quality can be managed at regional level by individual research institutions or regional research consortia. Institutions benefit from access to a free managed national platform providing open data the building stock which they can enrich/support through data upload at their own pace, in their own way. This model, and the visual nature of platforms, also facilitates constructive competition between regions to colour in their polygons on the national map, as well as  promoting collaborative work and sharing of methods through the Shocase and Research collaboration (proposed_ pages on the national platform.
 
-* funding for testing/research into specific features
+Responsibilities considered relevant to regional research partners are as follows: 
+* regional funding coordination for testing/research into capture/upload data types of interest to the university
+
 
 The model main difference in the engagement of academic partners in each is that in the national programme research institutions are provided with a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level. 
 
