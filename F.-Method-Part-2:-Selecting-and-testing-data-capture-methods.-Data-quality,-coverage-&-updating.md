@@ -612,6 +612,35 @@ The historic environment sector, in the UK context, has been identified as the m
 
 Opportunities also exist to exploit the growing interest in adaptation and refurbishment of urban stocks in architecture, in which debate and interest has traditionally largely focused on new build. In 2020 Oliver Wainwright, writing on architect-driven initiatives in the Netherlands that track material reserves, posed the question, ‘_What if every existing building had to be preserved, adapted and reused, and new buildings could only use what materials were already available_? _Could we continue to make and remake our cities out of what is already there_?’ (Wainwright, 2020). In 2016 Daniel Abramson, in his book 'Obsolescence', explored the economic drivers in the US behind the promotion of building obsolescence from the 1920s, and the misconception that new buildings will always outperform old (Abramson, 2016). In 'Buildings Must Die', published in 2014,  Cairns and Jacobs address why building mortality and decay have been so little explored in architecture (Cairns and Jacobs, 2014), citing Kevin Lynch’s argument, from 1960, that future remodelling, demolition or dismantling of buildings should always be considered at the building design stage (ibid.). Stewart Brand, in 'How Buildings Learn', argued, in the 1990s, that architecture should be rebranded as ‘the design-science of the life of buildings’ with reuse placed at the forefront of its work (Brand, p. 210). He described the benefits of incremental, extension and adaptation, and of the process of trial-and-error in building, stating that ‘slow is healthy’ (ibid.). Brand believed that ‘designers should study the present the way historians study the past- diachronically, in terms of changes over time’. (ibid., 1994, p. 210). He also called for much greater discussion of building vulnerability, mortality and failure. ‘We need failure analysis that is systemic over the full scope of building-related activities and the entire life of buildings’ (ibid., p. 214). The need for a wider discussion of failure was also raised by Stephen Groak, who in 1990 described an ‘epidemic’ of building failure ‘in the past 30 or so years’ (Groák, 1990, p. 163). Longevity, reuse and adaptability were also all advocated in the 1960s by William Howell. In his review, in 1967, of Jane Jacob’s RIBA lecture of the same year, he stated, ‘_We cannot afford the waste of national resources involved in knocking down buildings with good life in them and which in any case may be housing social and economic activities which would not survive transplantation…we are never in our foreseeable economic future going to be able to afford to treat buildings like Kleenex_’ (HKPA, 2016).
 Opportunities now exist to harness knowledge held within the historic environment sector, and the construction industry, (and the growing interest of the former in data analytics, and of the latter in building reuse), to bring together knowledge from science, humanities and the arts to support the development of open building attribute data platforms. This requires partnerships to be developed across sectors and for features to be specifically designed to support sector engagement as tested in Chapter 9.
+Hi Robert, issues of data quality are being written up/drafted in the manual - which can then be built on with the CCRP group https://github.com/colouring-cities/manual/wiki. I am working on this now but they will end up in section F.
 
-**## Building Surveying**
+Re quality control the main mechanisms we have using the example of age is that
+a) bulk uploads are moderated by us
+
+b) manual entries can only be done building by building- This can be speeded up using the copy and paste tool. We have specifically chosen not to use the ArcGIS highlight large area and paste option for this reason
+
+c) the following will indicate reliability of data
+name of editor/edit history
+type of source
+source link
+
+d) the verification buttons tells you  how many other users agree with date
+e) We are building a network of specialist users (see CLHEAG) to check and enrich data. Local planning groups. and local civic societies are set up specifically to oversee change in local areas. It is therefore in their interest to verify and monitor data as well as to enrich
+
+f) for age we are looking to cross check data generated using a number of methods these include:
+upload from unknown user
+upload from known expert group
+upload using historical street network inference
+upload using UK gov energy performance certificate data
+upload (if every released) of VOA property tax data
+g)It is possible that we might have a feature where we allow all dates ever
+
+entered for a building to be viewed at once and link to editor name
+h) we are making last editor name more visible
+
+i) we may include image of facade but would need to do this in a way to keep storage light and also to not link to commercial products- e.g. googlestreetview where they could just change terms and conditions at any stage ( as they have for analysing the streetview data)
+
+k) we will probably include typology dropdown diagrams in the 'Type section' so this will also act as an additional verification
+
+I am also interested in feedback loops between the automated processes and manual checking and how not to override the specialist input. We are trying to move towards a system which allows you to download say age data and asses the reliability yourself using all the above info. 
 
