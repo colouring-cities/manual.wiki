@@ -24,10 +24,10 @@ See Sections A-C
 ## **What could we add/do that would be of use?**
 n/a
 
-## **Collaboration start date**
-n/a (Colouring Britain setup 2022. Colouring London setup at UCL 2016).
+## **Start date**
+Colouring London testing began at the Centre for Advanced Spatial Analysis, University College London in 2016. The CCRP was set up at the Alan Turing Institute Turing in 2020. Testing for Colouring Britain began at Turing in 2022. 
 
-## **Colouring Britain Team**
+## **Colouring London/Britain Team**
 * Direction/Principal Investigator: Polly Hudson (2016-Current)
 * Technical Architect: Tom Russell (2016-Current)
 * Ed Chalstrey (Turing REG) (2021-Current)
