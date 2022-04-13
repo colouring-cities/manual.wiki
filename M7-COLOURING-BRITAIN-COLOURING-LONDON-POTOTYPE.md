@@ -32,8 +32,14 @@ n/a
 n/a Colouring Britain set up began 2022. (Colouring London set up began at UCL began 2016 building on research undertaken from 1999).
 
 ## **Colouring Britain Team (here you can record contributions over time even if short term)**
+* Direction/Principal Investigator: Polly Hudson (2016-Current)
+* Technical Architect: Tom Russell (2016-Current)
+* Ed Chalstrey (Turing REG) (2021-Current)
+* Mateusz Konieczny (2021-Current)
+* Maciej Ziarkowski (2019-2021)
 
-
+* International Programme Co-direction: Dr Falli Palaiologou (2017-Current)
+* Research Management: Professor Mark Birkin, Kelin Yue, Will Taylor (2020- Current)
 
 ## **Funding**
 Grant 1: Date (from/to) Amount: Funder: Purpose:
