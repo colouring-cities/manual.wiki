@@ -1,7 +1,15 @@
 ## **Relevant links**
+https://colouringlondon.org/
+
 ## **Academic institution and department**
-## **Primary research interest/s in reproduction of platform code**
+The Alan Turing Institute. Urban Analytics
+
+## **Primary & research interest/s in reproduction of platform code**
+See Sections A and B
+
 ## **Secondary research interest/s for reproduction of platform code**
+See Section B
+
 ## **What are the most useful aspects of the Colouring Cities Research Programme for you?**
 ## **What are the greatest challenges you anticipate during platform set up e.g. open footprint access, engineering support funding etc?**
 ## **What could we add/do that would be of use? (e.g add features, new data categories, joint papers, joint funding applications etc.**
