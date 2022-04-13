@@ -29,10 +29,8 @@ Colouring London testing began at the Centre for Advanced Spatial Analysis, Univ
 
 ## **Colouring London/Britain Team**
 * Direction/Principal Investigator: Polly Hudson (2016-Current)
-* Technical Architect: Tom Russell (2016-Current)
-* Ed Chalstrey (Turing REG) (2021-Current)
-* Mateusz Konieczny (2021-Current)
-* Maciej Ziarkowski (2019-2021)
+* Software engineering: Tom Russell (Technical Architect, 2016-Current); Ed Chalstrey (Turing REG, 2021-Current); Mateusz Konieczny (2021-Current)
+Maciej Ziarkowski (2019-2021)
 
 * International Programme Co-direction: Dr Falli Palaiologou (2017-Current)
 * Research Management: Professor Mark Birkin, Kelin Yue, Will Taylor (2020- Current)
