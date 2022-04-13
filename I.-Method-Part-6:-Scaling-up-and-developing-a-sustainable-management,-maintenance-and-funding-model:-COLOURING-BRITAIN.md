@@ -1,8 +1,11 @@
 Currently being edited by @polly64. 
 
 ## **Introduction**
-The Colouring London prototype, described in he previous sections, provides a model for cityscale open data platforms on building stocks. Open code are is currently being developed at the Alan Turing Institute to show how the model can be easily expanded to operate at national scale. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible,at the lowest cost and with the simplest management. Explain in context of G20 insights. _https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/_
- _Governance_
+The Colouring London prototype, described in he previous sections, provides a model for cityscale open data platforms on building stocks. Open code are is currently being developed at the Alan Turing Institute to show how the model can be easily expanded to operate at national scale. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management. 
+
+ tries as well as within and between countries. Such an approach to infrastructure technology policy would not rely on technological solutionism but proposes the development of open and trusted data alliances. Federated data spaces provide access to the emerging data economy, especially for SMEs, and can foster the innovation of new digital services. Such 
+
+Infrastructure remains one of the least innovative and digitalised sectors. Connected open and trusted data alliances are now need to foster innovation, connect to the digital economy, foster innovation and provide responsible digital governance to make the sector more resilient, efficient and able to meet ambitious global decarbonisation and environmental protection targets (Bulher et al, 2021) (https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/.
 
 
 
