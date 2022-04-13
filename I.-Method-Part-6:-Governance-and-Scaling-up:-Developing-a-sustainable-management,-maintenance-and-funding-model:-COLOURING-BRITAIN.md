@@ -9,9 +9,9 @@ Governance of infrastructure data platforms is seen as their most important dime
 
 The CCRP tests a specific type of governance model for low cost, open data platforms on national building stocks, managed by an informal consortia of international academic hosts. These are collaboratively maintained with stakeholders, but also double as research tools that support research and knoweledge exchange on stocks across countries. The stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007). The stock is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Growing demand for granular, comprehensive data on the composition, performance and dynamic behaviour of buildings required to support sustainable development is discussed in Section C. Below Colouring London and Colouring Britain prototypes are used to explain the governance and maintenance model being tested. 
 
-## **Governance**
+## **Governance model**
 
-The CCRP governance mode
+The CCRP programme is coordinated by the Alan Turing Institute from the UK. It involves an informal consortia of academic institutions across countries which are currently testing an academic governance model for open data platforms,  collaboratively maintained  with stakeholders, that double as research tools. Details of CCRP academic partners is provided in Section B. As noted in this section these have been chosen 
 
 It also addresses Governance , design, protocols and use cases, implemntation. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management.
 
