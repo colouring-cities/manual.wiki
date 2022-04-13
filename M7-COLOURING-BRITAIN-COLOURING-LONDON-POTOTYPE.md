@@ -19,10 +19,7 @@ See Sections A-C
 
 ## **What are the greatest challenges you anticipate during Colouring Britain platform set up?
 * Semi restricted access to UK national mapping footprints: Access to the highest quality building footprints (Ordnance Survey MasterMap) continues to be an issue though progress in release has been made and Colouring Britain has permission to use footprints for data capture  (see appendix add ref). Download of polygons by the public is still however not permitted. This, and lack of open access to national address data also continues to hinder interface development. 
-*  Restrictions on UK property tax data (see Section E). These are able to provide several hundred million data entries for Colouring Britain but are unlikely to be lifted in the near future by the UK government. This means that significant time is required to test alternative data capture methods (see Section F). This will result in fewer opportunities to analyse data with UK researchers and CCRP colleagues and to to share results and data across countries
-
-## **What could we add/do that would be of use?**
-n/a
+*  Restrictions on UK property tax data (see Section E). These are able to provide several hundred million data entries for Colouring Britain but are unlikely to be lifted in the near future by the UK government. This means that significant time is required to test alternative data capture methods (see Section F). This will result in fewer opportunities to analyse data with UK researchers and CCRP colleagues and to to share results and data across countries.
 
 ## **Start date**
 Colouring London testing began at the Centre for Advanced Spatial Analysis, University College London in 2016. The CCRP was set up at the Alan Turing Institute Turing in 2020. Testing for Colouring Britain began at Turing in 2022. 
