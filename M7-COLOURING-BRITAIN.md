@@ -26,8 +26,15 @@ See Sections A-C
 *  Restrictions on open property tax data (see Section E), able to provide several hundred million data entries within Colouring Britain are unlikely to be lifted in the near future by the UK government. This means that time is required to test alternative data capture methods (see Section F) offering fewer opportunities for analysis of data within Britain and across countries
 
 ## **What could we add/do that would be of use? (e.g add features, new data categories, joint papers, joint funding applications etc.**
+n/a
+
 ## **Collaboration start date**
-## **Colouring Team (here you can record contributions over time even if short term)**
+n/a Colouring Britain set up began 2022. (Colouring London set up began at UCL began 2016 building on research undertaken from 1999).
+
+## **Colouring Britain Team (here you can record contributions over time even if short term)**
+
+
+
 ## **Funding**
 Grant 1: Date (from/to) Amount: Funder: Purpose:
 
