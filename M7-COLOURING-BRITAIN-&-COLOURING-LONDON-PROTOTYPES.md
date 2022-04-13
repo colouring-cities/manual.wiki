@@ -69,23 +69,32 @@ Amount: 100,000
 Funder: Historic England
 Purpose: Advancing Historic England’s strategic objectives	
 
-* Grant 6: (Help in kind) 
+* Grant 8: 
+Date: Sep 2021 – Aug 2022
+Amount: 
+Funder: AI and Science for Government (ASG via the Alan Turing Institute
+Purpose:  
+
+* Grant 8: 
+Date: Sep 2021 – Aug 2022
+Amount:
+Funder: Alan Turing Institute
+Purpose: 
+
+* Help in kind 
 Date: October 2020–September 2021 
 Amount: £70,000 	
 Provider: Alan Turing Institute
 Purpose: Project management to support open data platform design,  national and international knowledge sharing relating to data science and the development of public engagement tools	
 
-* Grant 7: (Help in kind)
+* Help in kind
 Date: 2016–2022 
-Amount: tbc
+Amount: c. £50,000 equivalent value per year
 Provider: Ordnance Survey 
 Purpose: Facilitate testing of Colouring London and CCRP
 
-* Grant 8: 
-Date 
-
 ## **Open building footprint source**
-
-## **Description of footprint source, any restrictions, plans for updating, level of accuracy, issues arising etc**
+Ordnance Survey MasterMap by agreement with Ordnance Survey. Vectorised data however has to be incorporated within the platform as raster tiles owing to restrictions to public access/ download of vectorised data. Coordinates may also not be derived from footprints/polygons though Unique Property Reference Numbers (UPRNs) released in 2020 (check date) now enable us to provide these.
 
 ## **Plan of action 2022**
+(See Section L)
