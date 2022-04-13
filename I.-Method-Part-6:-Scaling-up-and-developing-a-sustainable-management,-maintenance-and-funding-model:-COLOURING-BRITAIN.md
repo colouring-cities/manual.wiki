@@ -1,11 +1,11 @@
 Currently being edited by @polly64. 
 
 ## **Introduction**
-The Colouring London prototype, described in he previous sections, provides a model for cityscale open data platforms on building stocks. Open code are is currently being developed at the Alan Turing Institute to show how the model can be easily expanded to operate at national scale. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management. 
+The Colouring Cities research Programme (CCRP) provides a model for cityscale open data platforms on building stocks. Open code is also currently being developed at the Alan Turing Institute, in collaboration with international partners, to show how the model can be easily expanded to operate at national scale. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management. 
 
- tries as well as within and between countries. Such an approach to infrastructure technology policy would not rely on technological solutionism but proposes the development of open and trusted data alliances. Federated data spaces provide access to the emerging data economy, especially for SMEs, and can foster the innovation of new digital services. Such 
+Buhler et al. (2021 (https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/.) note how infrastructure remains one of the least innovative and digitalised sectors/ They argue that the sharing and reuse of infrastructure data within connected open and trusted data ecosystem are needed to foster innovation, connect stakeholders, and provide responsible digital governance to make the sector more resilient, efficient and able to meet ambitious global decarbonisation and environmental protection targets (OECD, 2021) and to produce human-centred infrastructure (Samans and Davis, 2017). 
 
-Infrastructure remains one of the least innovative and digitalised sectors. Connected open and trusted data alliances are now need to foster innovation, connect to the digital economy, foster innovation and provide responsible digital governance to make the sector more resilient, efficient and able to meet ambitious global decarbonisation and environmental protection targets (Bulher et al, 2021) (https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/.
+The Colouring Cities governance model looks to address these goals. It also 
 
 
 
