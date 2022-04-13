@@ -4,10 +4,7 @@ https://colouringlondon.org/
 ## **Academic institution and department**
 The Alan Turing Institute. Urban Analytics. Colouring Cities Research Programme host.
 
-## **Primary & research interest/s in reproduction of platform code**
-See Sections A-C
-
-## **Secondary research interest/s for reproduction of platform code**
+## **Reasons for development of platform code**
 See Sections A-C
 
 ## **What are the most useful aspects of the Colouring Cities Research Programme for you?**
@@ -20,18 +17,17 @@ See Sections A-C
 * Understanding similarities and differences in buildings stocks across countries
 * Learning from other countries as to what is needed to improve sustainability and resilience of stocks.
 
+## **What are the greatest challenges you anticipate during Colouring Britain platform set up?
+* Semi restricted access to UK national mapping footprints: Access to the highest quality building footprints (Ordnance Survey MasterMap) continues to be an issue though progress in release has been made and Colouring Britain has permission to use footprints for data capture  (see appendix add ref). Download of polygons by the public is still however not permitted. This, and lack of open access to national address data also continues to hinder interface development. 
+*  Restrictions on UK property tax data (see Section E). These are able to provide several hundred million data entries for Colouring Britain but are unlikely to be lifted in the near future by the UK government. This means that significant time is required to test alternative data capture methods (see Section F). This will result in fewer opportunities to analyse data with UK researchers and CCRP colleagues and to to share results and data across countries
 
-## **What are the greatest challenges you anticipate during platform set up e.g. open footprint access, engineering support, funding etc?**
-* Semi restricted access to national mapping footprints: Access to the highest quality building footprints (Ordnance Survey MasterMap) continues to be an issue though progress in release has been made and Colouring Britain has permission to use footprints for data capture  (see appendix add ref). Download of polygons by the public is still however not permitted. This, and lack of open access to national address data also continues to hinder interface development. 
-*  Restrictions on open property tax data (see Section E), able to provide several hundred million data entries within Colouring Britain are unlikely to be lifted in the near future by the UK government. This means that time is required to test alternative data capture methods (see Section F) offering fewer opportunities for analysis of data within Britain and across countries
-
-## **What could we add/do that would be of use? (e.g add features, new data categories, joint papers, joint funding applications etc.**
+## **What could we add/do that would be of use?**
 n/a
 
 ## **Collaboration start date**
-n/a Colouring Britain set up began 2022. (Colouring London set up began at UCL began 2016 building on research undertaken from 1999).
+n/a (Colouring Britain setup 2022. Colouring London setup at UCL 2016).
 
-## **Colouring Britain Team (here you can record contributions over time even if short term)**
+## **Colouring Britain Team**
 * Direction/Principal Investigator: Polly Hudson (2016-Current)
 * Technical Architect: Tom Russell (2016-Current)
 * Ed Chalstrey (Turing REG) (2021-Current)
