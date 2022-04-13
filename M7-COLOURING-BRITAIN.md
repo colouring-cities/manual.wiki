@@ -12,12 +12,18 @@ See Sections A-C
 
 ## **What are the most useful aspects of the Colouring Cities Research Programme for you?**
 * Seeing the open code for London/Britain being tested across countries
+* Learning from international research colleagues re why the platform is useful to them and what challenges they face in platform set up- and how different or similar are these to other CCRP partners
 * Learning from international research colleagues re improvements required to open code
-* Co-working with international research colleagues on content, code and research papers
- 
+* Co-working with international research colleagues on data categories/types, data standards/formatting, and research papers
+* Co testing data capture methods and improving methods for data verification/increased data accuracy 
+* Understanding potential applications/use cases in an international context 
+* Understanding simularities and differences in buildings stocks across countries
+* Learning from other countries as to what is needed to improve sustainability and resilience of stocks.
 
 
 ## **What are the greatest challenges you anticipate during platform set up e.g. open footprint access, engineering support funding etc?**
+Access to the highest quality building footprints (Ordnance Survey MasterMap) continues to be an issue though progress in release has been made and Colouring Britain has permission to use footprints for data capture  (see appendix add ref). Download of polygons by the public is still however not permitted. This, and lack of open access to national address data also continues to hinder interface development.  Restrictions on open property tax data (see Section C, able to provide several hundred million data entries within Colouring Britain is unlikely to be released by the government. This will mean the platform will offer fewer opportunities to 
+
 ## **What could we add/do that would be of use? (e.g add features, new data categories, joint papers, joint funding applications etc.**
 ## **Collaboration start date**
 ## **Colouring Team (here you can record contributions over time even if short term)**
