@@ -33,9 +33,56 @@ Maciej Ziarkowski (2019-2021)
 * Research Management: Professor Mark Birkin, Kelin Yue, Will Taylor (2020- Current)
 
 ## **Funding**
-Grant 1: Date (from/to) Amount: Funder: Purpose:
+* Grant 1: 
+Date: October 2014-September 2018 
+Amount: £70,000 
+Funder: Engineering & Physical Sciences Research Council (EPSRC) via Studentship grant awarded by the Centre for Advanced Spatial Analysis (CASA), University College London.
+Purpose: Doctoral Training Grant funding Colouring London research
 
-Grant 2: Date (from/to) Amount: Funder: Purpose: etc
+* Grant 2: 
+Date: June 2017–May 2019	) 
+Amount: £46,318
+Funder: Historic England
+Purpose: To advancing Historic England’s strategic objectives
+
+* Grant 3: 
+Date: Nov 2018–April 2019 
+Amount: £19,163
+Funder: MacArthur Foundation via CASA, UCL	
+Purpose: New Urban Agenda delivery	
+
+* Grant 4:
+Date: (March 2019– July 2020	)
+Amount: £55,200
+Funder: EPSRC Impact Acceleration Grant AA grant via UCL Innovation and Enterprise	
+Purpose: UK innovation in data science, open data provision	
+
+* Grant 5:
+Date: June 2019–April 2020	
+Amount: 159,996
+Funder: Innovate UK:/ Geospatial Commission (VU.City lead partner)	
+Purpose: Academic/business partnership to develop open tools to improve public consultation on planning	
+
+* Grant 5: 
+Date: October 2020–September 2021
+Amount: 100,000
+Funder: Historic England
+Purpose: Advancing Historic England’s strategic objectives	
+
+* Grant 6: (Help in kind) 
+Date: October 2020–September 2021 
+Amount: £70,000 	
+Provider: Alan Turing Institute
+Purpose: Project management to support open data platform design,  national and international knowledge sharing relating to data science and the development of public engagement tools	
+
+* Grant 7: (Help in kind)
+Date: 2016–2022 
+Amount: tbc
+Provider: Ordnance Survey 
+Purpose: Facilitate testing of Colouring London and CCRP
+
+* Grant 8: 
+Date 
 
 ## **Open building footprint source**
 
