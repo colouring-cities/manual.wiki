@@ -97,4 +97,4 @@ Purpose: Facilitate testing of Colouring London and CCRP
 Ordnance Survey MasterMap by agreement with Ordnance Survey. Vectorised data however has to be incorporated within the platform as raster tiles owing to restrictions to public access/ download of vectorised data. Coordinates may also not be derived from footprints/polygons though Unique Property Reference Numbers (UPRNs) released in 2020 (check date) now enable us to provide these.
 
 ## **Plan of action 2022**
-(See Section L)
+(See Sections L & I)
