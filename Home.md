@@ -9,20 +9,21 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * Section B:   CCRP Overview and research questions
 * Section C:   CCRP partners, partner protocols, CCRP resources & meeting dates
 * Section D:   The need for integrated open databases on buildings stocks
-* Section E:   Key influences and methods: prototype platform set-up overview
+* Section E:   Key influences and methods: Colouring London prototype platform set-up overview
 * Section F:   Method Part 1: Choosing data categories, structuring data and consultation
 * Section G:   Method Part 2: Selecting and testing data capture methods
-* Section H:   Method Part 3: Developing the open data ethics framework
-* Section I:   Method Part 4: Technical set up
+* Section H:   Method Part 3: Developing the open data ethics framework & choosing open data licences
+* Section I:   Method Part 4: Technical requirements
 * Section J:   Method Part 5: Designing the interface to support multi stakeholder engagement
-* Section K:   Method Part 6: Developing a sustainable management and funding model: Colouring Britain
+* Section K:   Method Part 6: Developing a sustainable management and funding model
 * Section L1:  CCRP set-up and international testing
-* Section L2:  Colouring Australia
-* Section L3:  Colouring Bahrain
-* Section L4:  Colouring Germany/Dresden
-* Section L5:  Colouring Greece/Athens
-* Section L6:  Colouring Indonesia
-* Section L7:  Colouring Lebanon/Beirut
+* Section M1:  Colouring Australia
+* Section M2:  Colouring Bahrain
+* Section M3:  Colouring Britain
+* Section M4:  Colouring Germany (Saxony/Dresden demo)
+* Section M5:  Colouring Greece (Athens demo)
+* Section M6:  Colouring Indonesia (Bandung demo)
+* Section M7:  Colouring Lebanon (Beirut demo)
 * Section M:   CCRP plans 2022-24. Additional Research collaborations
 
 ### **Appendices**
