@@ -22,10 +22,6 @@ The main language used is TypeScript, with Python scripts for some data preparat
 ## **Engineering skills required for platform set up and management**
 Colouring Cities Technical Requirements 
 
-This document has notes on a person specification and notes on server specification (using cloud services), for Colouring Cities projects. 
-
-Person Specification  
-
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
 Essential 
@@ -60,15 +56,8 @@ Ability to work in an efficient and focussed way.
 
 Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
 
-Technical notes on the project 
 
-The Colouring London code is here: https://github.com/colouring-london/colouring-london/ 
 
-The Colouring Cities Research Programme GitHub organisation (which your technical team can join) is here: https://github.com/colouring-cities  
-
- 
-
-Server Specification 
 
 Cloud services suggested for running a Colouring Cities application. 
 
