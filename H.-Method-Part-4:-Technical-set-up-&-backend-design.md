@@ -13,9 +13,6 @@ This section describes technical set up and open licences and is written for bot
 
 The main language used is TypeScript, with Python scripts for some data preparation.
 
-## **CCRP platform technical requirements**
-....
-
 ## **CCRP demonstration platform set up requirements, stages and typical time frame**
 ....
 
