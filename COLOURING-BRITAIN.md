@@ -5,7 +5,7 @@ https://colouringlondon.org/
 The Alan Turing Institute. Urban Analytics. Colouring Cities Research Programme host.
 
 ## **Reasons for development of platform code**
-See Sections A-C
+As Colouring London. See Sections A-C
 
 ## **What are the most useful aspects of the Colouring Cities Research Programme for you?**
 * Seeing the open code for London/Britain being tested across countries
@@ -30,9 +30,9 @@ Colouring London testing began at the Centre for Advanced Spatial Analysis, Univ
 Maciej Ziarkowski (2019-2021)
 
 * International Programme Co-direction: Dr Falli Palaiologou (2017-Current)
-* Research Management: Professor Mark Birkin, Kelin Yue, Will Taylor (2020- Current)
+* Research Management Alan Turing Institute: Professor Mark Birkin, Kelin Yue, Will Taylor (2020-Current)
 
-## **Funding**
+## **Funding (including Colouring London grants)**
 * **Grant 1**: 
 Date: October 2014-September 2018 
 Amount: £70,000 
