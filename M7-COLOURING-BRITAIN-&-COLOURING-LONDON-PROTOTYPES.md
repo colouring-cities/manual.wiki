@@ -72,7 +72,7 @@ Purpose: Advancing Historic England’s strategic objectives
 * **Grant 7**: 
 Date: Sep 2021 – Aug 2022
 Amount: 
-Funder: AI and Science for Government (ASG via the Alan Turing Institute
+Funder: AI and Science for Government (ASG) via the Alan Turing Institute
 Purpose:  
 
 * **Grant 8**: 
@@ -81,13 +81,12 @@ Amount:
 Funder: Alan Turing Institute
 Purpose: 
 
-* **Help in kind** 
+* **help in kind, in addition to stakeholder contributions in time to collaborative maintenance/feature design and content** 
 Date: October 2020–September 2021 
 Amount: £70,000 	
 Provider: Alan Turing Institute
 Purpose: Project management to support open data platform design,  national and international knowledge sharing relating to data science and the development of public engagement tools	
 
-* **Help in kind**
 Date: 2016–2022 
 Amount: c. £50,000 equivalent value per year
 Provider: Ordnance Survey 
