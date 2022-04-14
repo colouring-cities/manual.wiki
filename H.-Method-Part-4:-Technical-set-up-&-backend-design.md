@@ -21,37 +21,37 @@ Colouring Cities Technical Requirements
 
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
-Essential 
+**Essential** 
 
-Programming knowledge of JavaScript and/or TypeScript. 
+* Programming knowledge of JavaScript and/or TypeScript. 
 
-Web development experience, including knowledge of NodeJS, using Express and React or similar libraries for frontend and backend development. 
+* Web development experience, including knowledge of NodeJS, using Express and React or similar libraries for frontend and backend development. 
 
-Experience using Git and GitHub for version control. 
+* Experience using Git and GitHub for version control. 
 
-Knowledge of setting up and maintaining cloud-based web applications (for example with AWS EC2 or Azure VMs and related services). 
+* Knowledge of setting up and maintaining cloud-based web applications (for example with AWS EC2 or Azure VMs and related services). 
 
-Commitment to working openly and collaboratively on the project. 
+* Commitment to working openly and collaboratively on the project. 
 
-Positive approach to and interest in a range of types of problem solving. 
+* Positive approach to and interest in a range of types of problem solving. 
 
-Desirable 
+**Desirable** 
 
-Experience developing backend web applications using PostgreSQL, Nginx, NodeJS. 
+* Experience developing backend web applications using PostgreSQL, Nginx, NodeJS. 
 
-Interest in user experience (UX), frontend web and user interface (UI) design. 
+* Interest in user experience (UX), frontend web and user interface (UI) design. 
 
-Interest or experience in working with geospatial data and interactive visualisation, particularly web-maps (tools like Mapnik, tileservers, Leaflet.js, MapboxGL.js). 
+* Interest or experience in working with geospatial data and interactive visualisation, particularly web-maps (tools like Mapnik, tileservers, Leaflet.js, MapboxGL.js). 
 
-Interest in open geospatial data generally (OpenStreetMap, government and public open data initiatives). 
+* Interest in open geospatial data generally (OpenStreetMap, government and public open data initiatives). 
 
-Ability to break down features into focussed tasks/stories and deliver incrementally. 
+* Ability to break down features into focussed tasks/stories and deliver incrementally. 
 
-Excellent interpersonal skills, easy to work with, patient. 
+* Excellent interpersonal skills, easy to work with, patient. 
 
-Ability to work in an efficient and focussed way. 
+* Ability to work in an efficient and focussed way. 
 
-Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
+* Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
 
 
 ## **Use of Colouring Cities domain name**
