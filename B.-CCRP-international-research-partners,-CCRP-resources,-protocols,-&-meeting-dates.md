@@ -23,7 +23,7 @@ We are also discussing platform testing with The Swiss Federal Laboratories for 
 
 ## **3. CCRP Protocols**
 
-CCRP partners are asked to sign up to the following protocols to advance the research agenda, to maximise efficiency of the programme, and to enable partners to operate within a clearly defined ethical framework:
+CCRP partners are asked to sign up to the following protocols to to enable partners to operate within a clearly defined ethical framework, help advance co-working on key research questions, to maximise efficiency of the programme, and to create a welcoming, non-competitive environment for researchers interested on open knowledge and in multidisciplinary approaches to energy reduction and urban problem solving.
 
 ### PROTOCOL 1. Governance
 **Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. (E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations). Academic emails are required to access Turing resources.
