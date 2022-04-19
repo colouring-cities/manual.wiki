@@ -71,7 +71,7 @@ Collaborative development on specific prototype features and applications, with 
 ### Project 2
 **Prototype enhancement**: Integration of GEM construction and materials section taxonomy to support emergency work/earthquake and data classification system relevant across countries  
 
-**Collaboration Type**: Collaborative development on Colouring London prototype features with international non-profit partner
+**Collaboration Type**: Collaborative development on Colouring London prototype features with international non-profit partner. Integration of components from classification system developed by GEM.
 
 **Research partners**: 
 * Alan Turing Institute CCRP
