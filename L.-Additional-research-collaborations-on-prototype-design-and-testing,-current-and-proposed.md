@@ -5,6 +5,7 @@ Currently being edited by @polly64
 ### Project 1
 **Prototype enhancement collaboration**: Integration of vectorised historical footprint layer (1890)
 **Relevant subject areas**: Computer Vision/Digital heritage/Historical data/Stock Dynamics
+
 **Collaborating organisations**: 
 * Alan Turing Institute CCRP
 * Alan Turing Institute 'Living with Machines'
@@ -19,7 +20,9 @@ Currently being edited by @polly64
 
 ### Project 2
 **Prototype enhancement collaboration**: Integration of 3D open procedural model
+
 **Relevant subject areas**: Procedural modelling, digital twins, planning simulations, 3D dynamic modelling
+
 **Collaborating organisations**: 
 * Alan Turing Institute CCRP
 * Liverpool University (Dr Flora Roumpani)
@@ -32,7 +35,9 @@ Currently being edited by @polly64
 
 ### Project 1
 **Prototype enhancement collaboration**: Visual planning application status traffic light system/Live streaming of planning data
+
 **Relevant subject areas**: Planning, public consultation
+
 **Collaborating organisations**: 
 * Alan Turing Institute CCRP
 * Loughborough University (UK)
@@ -42,11 +47,13 @@ Currently being edited by @polly64
 **Timeframe**: May - September 2022
 
 
-## **Prototype enhancement projects completed**
+## **Prototype enhancement collaborations completed**
 
 ### Project 1
-Prototype enhancement area:
-Subject area:
+Prototype enhancement area: API
+* Centre for Advanced Spatial Analysis University College London
+* VU.CITY
+Subject area: Open data platform interoperability, commercial applications of open data 
 Collaborating organisation:
-Funder:
-Timeframe:
+Funder: Innovate UK
+Timeframe: 2019
