@@ -32,8 +32,6 @@ Collaborative development on specific prototype features and applications, with 
 
 **Timeframe**: Under discussion
 
-**Link**:
-
 
 ### Project 2
 **Prototype enhancement**: Integration of 3D open procedural model
