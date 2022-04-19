@@ -19,13 +19,14 @@ Currently being edited by @polly64
 
 
 ### Project 2
-**Prototype enhancement collaboration**: Integration of 3D open procedural model
+**Prototype enhancement**: Integration of 3D open procedural model
+
+**Research partners**: 
+* Alan Turing Institute CCRP
+* Liverpool University (Dr Flora Roumpani)
 
 **Relevant subject areas**: Procedural modelling, digital twins, planning simulations, 3D dynamic modelling
 
-**Collaborating organisations**: 
-* Alan Turing Institute CCRP
-* Liverpool University (Dr Flora Roumpani)
 **Funding**: Funding to be applied
 
 **Timeframe**: Under discussion
@@ -34,11 +35,11 @@ Currently being edited by @polly64
 # **Prototype enhancement joint research initiatives about to commence**
 
 ### Project 1
-**Prototype enhancement collaboration**: Visual planning application status traffic light system/Live streaming of planning data
+**Prototype enhancement**: Visual planning application status traffic light system/Live streaming of planning data
 
 **Relevant subject areas**: Planning, public consultation
 
-**Collaborating organisations**: 
+**Research Partners**: 
 * Alan Turing Institute CCRP
 * Loughborough University (UK)
 
@@ -50,10 +51,15 @@ Currently being edited by @polly64
 # **Prototype enhancement collaborations completed**
 
 ### Project 1
-Prototype enhancement area: API
+**Prototype enhancement**: API
+
+**Research collaborators**
 * Centre for Advanced Spatial Analysis University College London
 * VU.CITY
-Subject area: Open data platform interoperability, commercial applications of open data 
+
+Relevant subject areas: Open data platform interoperability, commercial applications of open data 
 Collaborating organisation:
+
 Funder: Innovate UK
+
 Timeframe: 2019
