@@ -32,10 +32,10 @@ Development of a centralised platform run by academia which allows stakeholders 
 
 **Solutions being tested**: 
 * Use academic computer science departments within the host university, or a partner university, interested in the larger aims of the project. 
-* Be very specific in job specs on range of non technical attribute required. Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisiplinary work, open data and the sustainability agenda are seen key.  (see Section x)    
+* Be very specific in job specs on range of non technical attribute required. Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisciplinary work, open data and the sustainability agenda are seen key.(see Section x)    
 * Develop flexible teams allowing engineers to leave and return to maintain the knowledge base
 * Avoid use of commercial contractors to reduce costs and knowledge loss.
-* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share koweldge and reduce costs
+* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share knoweldge and reduce costs
 
  
 ## **Developing Sustainable governance models**
