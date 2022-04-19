@@ -2,11 +2,11 @@ edited by @polly64
 
 # **Introduction**
 * Three types of collaborative working are investigated by the CCRP
-* Collaborative development and maintenance of open databases on the stock by stakeholders at national level (See Section
-* Collaborative development of platform code by international partners (see Section 
-* Collaborative development on specific prototype features with research partners
+* Collaborative development and maintenance of open databases on the stock by stakeholders at national level (See Sections E, F & I)
+* Collaborative development of platform code by international partners (see Section K)
+* Collaborative development on specific prototype features with research partners (this section)
 
-
+Collaborative development on specific prototype features, with research partners also forms part of the funding strategy for natioal platforms, as discussed in Section
 
 # Initiatives
 
