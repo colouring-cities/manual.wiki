@@ -1,7 +1,7 @@
 edited by @polly64
 
 # **Introduction**
-A number of ways of collaborative working are explored in the Colouring Cities Research Programme. These are:
+A number of ways of collaborative working are explored in the Colouring Cities Research Programme to help enhance platform design and improve knowledge/data sharing. These are:
 * Collaborative working across sectors, disciplines, across science, humanities, and the arts, and local communities (See Section I) 
 * Collaborative development and maintenance of building attribute databases/platforms by stakeholders (See Sections E, F & I)
 * Collaborative working on Colouring Cities platform code and feature recommendation, by CCRP international partners (see Section K) 
