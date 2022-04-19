@@ -14,10 +14,12 @@ Community planning groups are rare in that they often hold expert knowledge of c
 * No integrated platform currently exists to capture data for and with stakeholders requiring information on the composition, performance/quality and/or the
 
 **Solutions being tested:** 
-* Produce a centralised platform to which all stakeholders can contribute
-* Allow stakeholders to see each other's contributions to motivate upload
-* Enable curation of datasets by specific expert stakeholders
-* Develop incrementally to build trust with stakeholders, and check things actually work 
+Produce a centralised platform which allows stakeholders to:
+* contribute very easily without technical knoweldge
+* see each other's contributions visualised to motivate upload and understand the gaps
+* curate/co-curate datasets for which they have expert knowledge
+* become involved at their own speed and begin to trust the initiative over time
+* be credited for their involvement on the edit history/leaderboard/Who's involved page
 
 ## **Sustaining high quality engineering teams, and doing this in an affordable way** 
 ### Issues identified
