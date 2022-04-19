@@ -1,6 +1,6 @@
 Currently being edited by @polly64
 
-## **Prototype enhancement joint research initiatives being discussed**
+# **Prototype enhancement joint research initiatives being discussed**
 
 ### Project 1
 **Prototype enhancement collaboration**: Integration of vectorised historical footprint layer (1890)
@@ -31,7 +31,7 @@ Currently being edited by @polly64
 **Timeframe**: Under discussion
 
 
-## **Prototype enhancement joint research initiatives about to commence**
+# **Prototype enhancement joint research initiatives about to commence**
 
 ### Project 1
 **Prototype enhancement collaboration**: Visual planning application status traffic light system/Live streaming of planning data
@@ -47,7 +47,7 @@ Currently being edited by @polly64
 **Timeframe**: May - September 2022
 
 
-## **Prototype enhancement collaborations completed**
+# **Prototype enhancement collaborations completed**
 
 ### Project 1
 Prototype enhancement area: API
