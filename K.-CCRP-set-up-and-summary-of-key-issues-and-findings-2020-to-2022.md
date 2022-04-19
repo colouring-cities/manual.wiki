@@ -25,17 +25,19 @@ Development of a centralised platform run by academia which allows stakeholders 
 ## **Sustaining high quality engineering teams, and doing this in an affordable way** 
 ### Issues identified
 
-* High quality software engineering teams are very difficult to maintain** 
-* Money is not a major incentive for engineers interested in open data projects**
-* Very good engineers will likely want to experiment on a range of project**
-* Not all engineers will be interested in/suitable for multidisciplinary projects where co-design work is required between those involved in science, humanities and the arts
+* High quality software engineering teams are very difficult to maintain
+* Money is not a major incentive for engineers interested in open data projects
+* Very good engineers often want to experiment on a range of projects**
+* Not all engineers will be interested in working on code with those working in the humanities and the arts
 
 **Solutions being tested**: 
-* Use academic computer science departments within the host university, or a partner university, interested in the larger aims of the project. 
-* Be very specific in job specs on range of non technical attribute required. Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisciplinary work, open data and the sustainability agenda are seen key.(see Section x)    
-* Develop flexible teams allowing engineers to leave and return to maintain the knowledge base
-* Avoid use of commercial contractors to reduce costs and knowledge loss.
-* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share knoweldge and reduce costs
+* Collaborate with academics in computer science departments either within host and/or with partner universities and that are also interested in applications of the data. 
+* Where appointments need to be made providejob specs clearly explaining range of non technical skills required (Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisciplinary work, open data and the interest in the sustainability agenda have all been found to be important.(see example in Section x)
+* Find funding that allows for as much flexibility as possible enabling engineers to work part time, and to also in the longer term leave and return to work on other projects maintain the knowledge base
+* Encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas alongside other tasks
+* Create manageable sized engineering teams ideally we think at present, for national projects, 2 part time and 1 full time post plus additional support from CCRP group 
+* Avoid use of funds to employ commercial contractors to minimise costs and knowledge loss, though encourage voluntary contributions to code, in  areas of  specific to the commercial sector, from commercial engineering teams.
+* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share knowledge and reduce costs
 
  
 ## **Developing Sustainable governance models**
