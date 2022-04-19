@@ -16,7 +16,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * I:   Designing the interface to facilitate multi-stakeholder engagement
 * J:   Developing a sustainable management and funding model & scaling up
 * K:   CCRP set-up and international testing. Summary of key findings 2020 to 2022
-* L:   Prototype enhancement: Collaborative CCRP research initiatives
+* L:   Platform enhancement: Complementary collaborative research initiatives
 * M1:  Colouring Australia
 * M2:  Colouring Bahrain
 * M3:  Colouring Britain
