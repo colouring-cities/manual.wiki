@@ -13,7 +13,7 @@ Collaborative development on specific prototype features and applications, with 
 
 # **Under discussion**
 
-### Project 1
+* ### Project 1
 **Prototype enhancement**: Integration of vectorised historical footprint layer (1890)
 
 **Collaboration Type**: Collaborative development on Colouring London prototype features with other international research partners
@@ -32,7 +32,7 @@ Collaborative development on specific prototype features and applications, with 
 **Timeframe**: Under discussion
 
 
-### Project 2
+* ### Project 2
 **Prototype enhancement**: Integration of 3D open procedural model
 
 **Collaboration Type**: Collaborative development on Colouring London prototype features with UK academic partner
@@ -50,7 +50,7 @@ Collaborative development on specific prototype features and applications, with 
 
 # **Under development/About to commence**
 
-### Project 1
+* ### Project 1
 **Prototype enhancement type**: Visual planning application status traffic light system/Live streaming of planning data
 
 **Collaboration Type**: Collaborative development on Colouring London prototype features with UK academic partners. Innovation initiative.
@@ -67,7 +67,7 @@ Collaborative development on specific prototype features and applications, with 
 
 **Link**:
 
-### Project 2
+* ### Project 2
 **Prototype enhancement**: Integration of GEM construction and materials section taxonomy to support emergency work/earthquake and data classification system relevant across countries  
 
 **Collaboration Type**: Collaborative development on Colouring London prototype features with international non-profit partner. Integration of components from classification system developed by GEM.
@@ -85,7 +85,7 @@ Collaborative development on specific prototype features and applications, with 
 
 # **Completed**
 
-### Project 1
+* ### Project 1
 **Prototype enhancement type**: API development, testing streaming data into a commercial platform
 
 **Collaboration Type**: Collaborative development on Colouring London prototype features with UK commercial partner. Innovation initiative.
