@@ -5,9 +5,8 @@ A number of types of collaborative working on Colouring Cities platforms are exp
 * Collaborative working across sectors, disciplines, across science, humanities, and the arts, and local communities (See Section I) 
 * Collaborative development and maintenance of building attribute databases/platforms by stakeholders (See Sections E, F & I)
 * Collaborative working on Colouring Cities platform code and feature recommendation, by CCRP international partners (see Section K) 
-* Collaborative development on Colouring London prototype features with other international research partners (this section) 
-* Collaborative development on Colouring London prototype features with UK partner (this section)
-* Collaborative development on international prototypes with national partners (this section and individual country pages)
+* Collaborative development on specific Colouring London prototype features or datasets with other international research partners
+* Collaborative development on specific Colouring London prototype features with other international research partners 
 
 
 Collaborative development on specific prototype features and applications, with external research partners also forms part of the funding strategy for national platforms (See Section J). Feature development and application testing is divided below into initiatives that are 'Under discussion', 'In development' or 'Completed.'
