@@ -1,7 +1,8 @@
 Currently being edited by @polly64
 
-## **Prototype enhancement research projects being discussed**
+## **Prototype enhancement joint research initiatives being discussed**
 
+### Project 1
 **Prototype enhancement collaboration**: Integration of vectorised historical footprint layer (1890)
 **Relevant subject areas**: Computer Vision/Digital heritage/Historical data/Stock Dynamics
 **Collaborating organisations**: 
@@ -15,16 +16,35 @@ Currently being edited by @polly64
 
 **Timeframe**: Under discussion
 
-## **Prototype enhancement projects about to commence**
 
-Prototype enhancement area:
-Subject area:
-Collaborating organisation:
-Funder:
-Timeframe:
+### Project 2
+**Prototype enhancement collaboration**: Integration of 3D open procedural model
+**Relevant subject areas**: Procedural modelling, digital twins, planning simulations, 3D dynamic modelling
+**Collaborating organisations**: 
+* Alan Turing Institute CCRP
+* Liverpool University (Dr Flora Roumpani)
+**Funding**: Funding to be applied
 
-## **Prototype enhancement projects about to commence**
+**Timeframe**: Under discussion
 
+
+## **Prototype enhancement joint research initiatives about to commence**
+
+### Project 1
+**Prototype enhancement collaboration**: Visual planning application status traffic light system/Live streaming of planning data
+**Relevant subject areas**: Planning, public consultation
+**Collaborating organisations**: 
+* Alan Turing Institute CCRP
+* Loughborough University (UK)
+
+**Funding**: £50,000. Loughborough University Enterprise Project Group grant
+
+**Timeframe**: May - September 2022
+
+
+## **Prototype enhancement projects completed**
+
+### Project 1
 Prototype enhancement area:
 Subject area:
 Collaborating organisation:
