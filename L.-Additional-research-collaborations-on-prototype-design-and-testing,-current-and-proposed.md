@@ -1,4 +1,4 @@
-Currently being edited by @polly64
+edited by @polly64
 
 # **Prototype enhancement joint research initiatives being discussed**
 
