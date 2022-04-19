@@ -3,7 +3,7 @@ Currently being edited by @polly64
 # **Prototype enhancement joint research initiatives being discussed**
 
 ### Project 1
-**Prototype enhancement collaboration**: Integration of vectorised historical footprint layer (1890)
+**Prototype enhancement type**: Integration of vectorised historical footprint layer (1890)
 **Relevant subject areas**: Computer Vision/Digital heritage/Historical data/Stock Dynamics
 
 **Collaborating organisations**: 
@@ -19,7 +19,7 @@ Currently being edited by @polly64
 
 
 ### Project 2
-**Prototype enhancement**: Integration of 3D open procedural model
+**Prototype enhancement type**: Integration of 3D open procedural model
 
 **Research partners**: 
 * Alan Turing Institute CCRP
@@ -35,7 +35,7 @@ Currently being edited by @polly64
 # **Prototype enhancement joint research initiatives about to commence**
 
 ### Project 1
-**Prototype enhancement**: Visual planning application status traffic light system/Live streaming of planning data
+**Prototype enhancement type**: Visual planning application status traffic light system/Live streaming of planning data
 
 **Relevant subject areas**: Planning, public consultation
 
@@ -51,7 +51,7 @@ Currently being edited by @polly64
 # **Prototype enhancement collaborations completed**
 
 ### Project 1
-**Prototype enhancement**: API
+**Prototype enhancement type**: API development
 
 **Research collaborators**
 * Centre for Advanced Spatial Analysis University College London
