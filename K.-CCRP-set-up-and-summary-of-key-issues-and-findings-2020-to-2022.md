@@ -1,6 +1,6 @@
 currently being edited by polly@64
 
-Below is a summary of key findings from prototype development 
+Below is a summary of key findings from Colouring Cities platform development 
 
 ## **Addressing data fragmentation by harnessing stakeholders' expert knowledge**
 ### Issues identified: 
