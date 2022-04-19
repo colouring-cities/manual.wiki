@@ -26,9 +26,9 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * M7:  Colouring Lebanon (Beirut demo)
 
 ### **Appendices  (Section N)**
-* Appendix 1: Colouring London: References
-* Appendix 2: Colouring London: Open data availability (2021)
-* Appendix 3: Colouring London: Consultees & contributors (2016-2021)
-* Appendix 4: Colouring London: Testing manual, granular data capture (2015-17)
-* Appendix 5: The choice of London as the CCRP prototype
-* Appendix 6: The Building Exploratory
+* N1. Appendix 1: Colouring London: References
+* N2. Appendix 2: Colouring London: Consultees & contributors (2016-2021)
+* N3. Appendix 3: Colouring London: Open data availability for Uk & London (2021)
+* N4. Appendix 4. Colouring London: Development and testing of interface requirements for manual data capture (2015 17)
+* N5. Appendix 5: The choice of London as the CCRP prototype city
+* N6. Appendix 6: The Building Exploratory
