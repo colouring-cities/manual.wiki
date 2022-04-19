@@ -27,6 +27,7 @@ Community planning groups are rare in that they often hold expert knowledge of c
 * * credit stakeholders for their involvement through the edit history, leaderboard and/or Who's involved page
 
 
+
 ## **Sustaining high quality engineering teams, and doing this in an affordable way** 
 ### Issues identified
 
