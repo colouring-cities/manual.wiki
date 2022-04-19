@@ -25,7 +25,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * M6:  Colouring Indonesia (Bandung demo)
 * M7:  Colouring Lebanon (Beirut demo)
 
-### **Appendices  (Section N)**
+### **Appendices**
 * N1. Appendix 1: Colouring London: References
 * N2. Appendix 2: Colouring London: Consultees & contributors (2016-2021)
 * N3. Appendix 3: Colouring London: Open data availability for Uk & London (2021)
