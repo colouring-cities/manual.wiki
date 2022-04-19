@@ -5,8 +5,8 @@ A number of types of collaborative working on Colouring Cities platforms are inv
 * Collaborative development and maintenance of building attribute databases by stakeholders, within countries (See Sections E, F & I)
 * Collaborative working on Colouring Cities platform code and feature recommendation, by CCRP international partners (see Section K) 
 * Collaborative development on Colouring London prototype features with other international research partners (this section) 
-* Collaborative development on Colouring London prototype features with UK research partners (this section)
-* Collaborative development on international prototypes with national research partners (this section and individual country pages)
+* Collaborative development on Colouring London prototype features with UK partner (this section)
+* Collaborative development on international prototypes with national partners (this section and individual country pages)
 
 Collaborative development on specific prototype features and applications, with external research partners also forms part of the funding strategy for national platforms (See Section J). Feature development and application testing is divided below into initiatives that are 'Under discussion', 'In development' or 'Completed'
 
@@ -32,28 +32,11 @@ Collaborative development on specific prototype features and applications, with 
 
 **Link**:
 
-### Project 2
-**Prototype enhancement**: Integration of 3D open procedural model
-
-**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
-
-**Research partners**: 
-* Alan Turing Institute CCRP
-* Liverpool University (Dr Flora Roumpani)
-
-**Relevant subject areas**: Procedural modelling, digital twins, planning simulations, 3D dynamic modelling
-
-**Funding**: Funding to be applied
-
-**Timeframe**: Under discussion
-
-**Link**:
-
 
 ### Project 2
 **Prototype enhancement**: Integration of 3D open procedural model
 
-**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK academic partner
 
 **Research partners**: 
 * Alan Turing Institute CCRP
@@ -71,7 +54,7 @@ Collaborative development on specific prototype features and applications, with 
 ### Project 1
 **Prototype enhancement type**: Visual planning application status traffic light system/Live streaming of planning data
 
-**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK academic partners. Innovation initiative.
 
 **Relevant subject areas**: Planning, public consultation
 
@@ -91,7 +74,7 @@ Collaborative development on specific prototype features and applications, with 
 ### Project 1
 **Prototype enhancement type**: API development, testing streaming data into a commercial platform
 
-**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK commercial partner. Innovation initiative.
 
 **Research collaborators**
 * Centre for Advanced Spatial Analysis University College London
