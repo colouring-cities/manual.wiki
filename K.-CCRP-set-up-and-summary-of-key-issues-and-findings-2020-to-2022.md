@@ -9,13 +9,19 @@ currently being edited by polly@64
 * All stakeholders hold expert knowledge on the stock but often in relation to very specific areas aspects of buildings, or buildings in specific locations.
 * Stakeholders won't put in extensive time/expertise unless they trust the project, believe they will directly benefit from the project, and where applicable consider that their business models are enhanced rather than compromised
 Stakeholders across countries want open data on many areas of the stock but find it extremely difficult to find. 
-* Stakeholders could potentially monitor and maintain specific datasets relevant to their area of expertise (e.g. historic environment departments agencies could oversee protected assets, energy departments/research bodies could oversee if the benefits are significant enough and tailor to suit their needs
+* Stakeholders could potentially monitor and maintain specific datasets relevant to their area of expertise (e.g. historic environment departments agencies could oversee protected assets, energy departments/research bodies could oversee if the benefits are significant enough and tailor to suit their needs)
+Community planning groups are rare in that they often hold expert knowledge of composition, quality and dynamics of buildings, though at a very local level
 * No integrated platform currently exists to capture data for and with stakeholders requiring information on the composition, performance/quality and/or the
+
 **Solutions being tested:** 
-* Develop trust over time
+* Produce a centralised platform to which all stakeholders can contribute
+* Allow stakeholders to see each other's contributions to motivate upload
+* Enable curation of datasets by specific expert stakeholders
+* Develop incrementally to build trust with stakeholders, and check things actually work 
 
-Develop incrementally to build trust with stakeholders, and check things work 
+## **Sustaining high quality engineering teams, and doing this in an affordable way** 
+### Issues identified
 
-* High quality engineering teams are very difficult to maintain. Money is often not a major incentive, and testing of is difficult to obtain as software engineers  as flexible.
+*  are very difficult to maintain. Money is often not a major incentive, and testing of is difficult to obtain as software engineers  as flexible.
 
 Proposed solution:  Develop incrementally to build trust with stakeholders, and check things work 
