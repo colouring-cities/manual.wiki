@@ -1,20 +1,22 @@
 currently being edited by polly@64
 
-## **Harnessing building stock stakeholder knowledge and resources**
+Below is a summary of key findings from prototype development 
+
+## **Addressing data fragmentation by harnessing stakeholders' expert knowledge**
 ### Issues identified: 
-* A whole-of-society approach to incentivise sustainable urban development is required if cities are to engage stakeholders in a way that meets UN Global sustainability goals. 
-* Building stock stakeholders are diverse ranging, from academic researchers in housing, planning, energy and consevation, and government policy makers to building industry specialists, residents and schools.
-* Stakeholders will be very similar in most countries 
-* Stakeholders need data on stocks for extremely diverse purposes e.g. research papers, policy documents, planning applications, school projects
-* All stakeholders hold expert knowledge on the stock but often in relation to very specific areas aspects of buildings, or buildings in specific locations.
-* Stakeholders won't put in extensive time/expertise unless they trust the project, believe they will directly benefit from the project, and where applicable consider that their business models are enhanced rather than compromised
-Stakeholders across countries want open data on many areas of the stock but find it extremely difficult to find. 
+* A whole-of-society approach to incentivising sustainable urban development is urgently needed, one that advances UN sustainability goals. 
+* Building stock stakeholders are very diverse, ranging from academic researchers and government policy makers  working in housing, planning, energy and conservation, to building industry specialists, residents and schools.
+* Stakeholders across countries appear to be similar 
+* Stakeholders need data on stocks for diverse purposes e.g. research papers, policy documents, planning applications, school projects
+* Stakeholders find free, high quality, accurate, relevant data extremely difficult to find.
+* All stakeholders hold some expert knowledge on the stock but often in relation to very specific areas aspects of buildings, or buildings in specific locations.
+* Stakeholders won't put in extensive time/expertise unless they trust the project, believe they/their sectors will directly benefit from the project, and where applicable consider that their business models are enhanced rather than compromised 
 * Stakeholders could potentially monitor and maintain specific datasets relevant to their area of expertise (e.g. historic environment departments agencies could oversee protected assets, energy departments/research bodies could oversee if the benefits are significant enough and tailor to suit their needs)
 Community planning groups are rare in that they often hold expert knowledge of composition, quality and dynamics of buildings, though at a very local level
-* No integrated platform currently exists to capture data for and with stakeholders requiring information on the composition, performance/quality and/or the
+* Integrated platform do not currently exist designed so as to capture data on the composition, performance/quality and/or dynamics in a way that caters for all stakeholders
 
 **Solutions currently being tested:** 
-Development of a centralised platform run by academia which allows stakeholders to:
+Set up of a centralised platform run by academia which allows stakeholders to:
 * contribute very easily without technical knowledge
 * see each other's contributions visualised to motivate upload and understand the gaps
 * curate/co-curate datasets for which they have expert knowledge
@@ -45,4 +47,4 @@ Development of a centralised platform run by academia which allows stakeholders 
 Single source funding can restrict innovation, design and diversity of outputs necessary in this type of integrated, multidisciplinary multliapplication model with sectors/disciplines often interested in prioritising benefits to their own specific area
 
 
-### Issues identified
+### Solutions tested
