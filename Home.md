@@ -24,7 +24,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * Section M5:  Colouring Greece (Athens demo)
 * Section M6:  Colouring Indonesia (Bandung demo)
 * Section M7:  Colouring Lebanon (Beirut demo)
-* Section M:   CCRP plans 2022-24. Additional Research collaborations
+* Section N:   CCRP plans 2022-24. Additional Research collaborations
 
 ### **Appendices**
 * Appendix 1: Colouring London: References
