@@ -17,6 +17,10 @@ Currently being edited by @polly64
 
 **Timeframe**: Under discussion
 
+**Link**:
+
+
+
 
 ### Project 2
 **Prototype enhancement type**: Integration of 3D open procedural model
@@ -47,19 +51,23 @@ Currently being edited by @polly64
 
 **Timeframe**: May - September 2022
 
+**Link**:
+
 
 # **Prototype enhancement collaborations completed**
 
 ### Project 1
-**Prototype enhancement type**: API development
+**Prototype enhancement type**: API development, testing streaming data into q commercial platform
 
 **Research collaborators**
 * Centre for Advanced Spatial Analysis University College London
 * VU.CITY
 
-Relevant subject areas: Open data platform interoperability, commercial applications of open data 
+**Relevant subject areas**: Open data platform interoperability, commercial applications of open data 
 Collaborating organisation:
 
-Funder: Innovate UK
+**Funder**: Innovate UK
 
-Timeframe: 2019
+**Timeframe**: 2019
+
+**Link**: https://twitter.com/VUCITY_/status/1290941995079348224
