@@ -15,7 +15,8 @@ Collaborative development on specific prototype features and applications, with 
 ### Project 1
 **Prototype enhancement**: Integration of vectorised historical footprint layer (1890)
 
-**Type**
+**Collaboration Type**: Collaborative development on Colouring London prototype features with other international research partners
+
 **Relevant subject areas**: Computer Vision/Digital heritage/Historical data/Stock Dynamics
 
 **Collaborating organisations**: 
@@ -32,7 +33,9 @@ Collaborative development on specific prototype features and applications, with 
 **Link**:
 
 ### Project 2
-**Prototype enhancement type**: Integration of 3D open procedural model
+**Prototype enhancement**: Integration of 3D open procedural model
+
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
 
 **Research partners**: 
 * Alan Turing Institute CCRP
@@ -48,7 +51,9 @@ Collaborative development on specific prototype features and applications, with 
 
 
 ### Project 2
-**Prototype enhancement type**: Integration of 3D open procedural model
+**Prototype enhancement**: Integration of 3D open procedural model
+
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
 
 **Research partners**: 
 * Alan Turing Institute CCRP
@@ -66,6 +71,8 @@ Collaborative development on specific prototype features and applications, with 
 ### Project 1
 **Prototype enhancement type**: Visual planning application status traffic light system/Live streaming of planning data
 
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
+
 **Relevant subject areas**: Planning, public consultation
 
 **Research Partners**: 
@@ -82,7 +89,9 @@ Collaborative development on specific prototype features and applications, with 
 # **Completed**
 
 ### Project 1
-**Prototype enhancement type**: API development, testing streaming data into q commercial platform
+**Prototype enhancement type**: API development, testing streaming data into a commercial platform
+
+**Collaboration Type**: Collaborative development on Colouring London prototype features with UK research partners
 
 **Research collaborators**
 * Centre for Advanced Spatial Analysis University College London
