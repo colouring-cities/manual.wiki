@@ -13,7 +13,7 @@ Below is a summary of key findings from prototype development
 * Stakeholders won't put in extensive time/expertise unless they trust the project, believe they/their sectors will directly benefit from the project, and where applicable consider that their business models are enhanced rather than compromised 
 * Stakeholders could potentially monitor and maintain specific datasets relevant to their area of expertise (e.g. historic environment departments agencies could oversee protected assets, energy departments/research bodies could oversee if the benefits are significant enough and tailor to suit their needs)
 Community planning groups are rare in that they often hold expert knowledge of composition, quality and dynamics of buildings, though at a very local level
-* Integrated platform do not currently exist designed so as to capture data on the composition, performance/quality and/or dynamics in a way that caters for all stakeholders
+* Integrated platform do not currently exist designed so as to capture data on the composition, performance/quality and/or dynamics in a way that caters for multiple stakeholders
 
 **Solutions currently being tested:** 
 Set up of a centralised platform run by academia which allows stakeholders to:
