@@ -1,17 +1,21 @@
 edited by @polly64
 
 # **Introduction**
-* Three types of collaborative working are investigated by the CCRP
-* Collaborative development and maintenance of open databases on the stock by stakeholders at national level (See Sections E, F & I)
-* Collaborative development of platform code by international partners (see Section K)
-* Collaborative development on specific prototype features with research partners (this section)
+A number of types of collaborative working on Colouring Cities platforms are investigated by the CCRP
+* Collaborative development and maintenance of building attribute databases by stakeholders, within countries (See Sections E, F & I)
+* Collaborative working on Colouring Cities platform code and feature recommendation, by CCRP international partners (see Section K) 
+* Collaborative development on Colouring London prototype features with other international research partners (this section) 
+* Collaborative development on Colouring London prototype features with UK research partners (this section)
+* Collaborative development on international prototypes with national research partners (this section and individual country pages)
 
-Collaborative development on specific prototype features and applications, with research partners also forms part of the funding strategy for national platforms (See Section J). Feature development and application testing is divided below into 'In discussion', 'In development' and 'Completed'
+Collaborative development on specific prototype features and applications, with external research partners also forms part of the funding strategy for national platforms (See Section J). Feature development and application testing is divided below into initiatives that are 'Under discussion', 'In development' or 'Completed'
 
-# **Research Collaboration initiatives**
+# **Under discussion**
 
 ### Project 1
-**Prototype enhancement type**: Integration of vectorised historical footprint layer (1890)
+**Prototype enhancement**: Integration of vectorised historical footprint layer (1890)
+
+**Type**
 **Relevant subject areas**: Computer Vision/Digital heritage/Historical data/Stock Dynamics
 
 **Collaborating organisations**: 
@@ -26,9 +30,6 @@ Collaborative development on specific prototype features and applications, with 
 **Timeframe**: Under discussion
 
 **Link**:
-
-
-
 
 ### Project 2
 **Prototype enhancement type**: Integration of 3D open procedural model
@@ -46,7 +47,21 @@ Collaborative development on specific prototype features and applications, with 
 **Link**:
 
 
-# **Prototype enhancement joint research initiatives about to commence**
+### Project 2
+**Prototype enhancement type**: Integration of 3D open procedural model
+
+**Research partners**: 
+* Alan Turing Institute CCRP
+* Liverpool University (Dr Flora Roumpani)
+
+**Relevant subject areas**: Procedural modelling, digital twins, planning simulations, 3D dynamic modelling
+
+**Funding**: Funding to be applied
+
+**Timeframe**: Under discussion
+
+
+# **Under development/About to commence**
 
 ### Project 1
 **Prototype enhancement type**: Visual planning application status traffic light system/Live streaming of planning data
@@ -64,7 +79,7 @@ Collaborative development on specific prototype features and applications, with 
 **Link**:
 
 
-# **Prototype enhancement collaborations completed**
+# **Completed**
 
 ### Project 1
 **Prototype enhancement type**: API development, testing streaming data into q commercial platform
