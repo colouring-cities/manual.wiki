@@ -10,7 +10,9 @@ Currently being edited by @polly64
 * Alan Turing Institute 'Machine Reading Maps
 * University of Southern California. Information Sciences Institute
 * National Library of Scotland
+
 **Funding**: Existing research programme funding
+
 **Timeframe**: Under discussion
 
 ## **Prototype enhancement projects about to commence**
