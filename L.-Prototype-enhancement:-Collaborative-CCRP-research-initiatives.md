@@ -6,9 +6,9 @@ edited by @polly64
 * Collaborative development of platform code by international partners (see Section K)
 * Collaborative development on specific prototype features with research partners (this section)
 
-Collaborative development on specific prototype features, with research partners also forms part of the funding strategy for natioal platforms, as discussed in Section
+Collaborative development on specific prototype features and applications, with research partners also forms part of the funding strategy for national platforms (See Section J). Feature development and application testing is divided below into 'In discussion', 'In development' and 'Completed'
 
-# Initiatives
+# **Research Collaboration initiatives**
 
 ### Project 1
 **Prototype enhancement type**: Integration of vectorised historical footprint layer (1890)
