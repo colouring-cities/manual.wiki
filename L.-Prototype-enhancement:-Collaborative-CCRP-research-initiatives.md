@@ -68,6 +68,21 @@ Collaborative development on specific prototype features and applications, with 
 
 **Link**:
 
+### Project 2
+**Prototype enhancement**: Integration of GEM construction and materials section taxonomy to support emergency work/earthquake and data classification system relevant across countries  
+
+**Collaboration Type**: Collaborative development on Colouring London prototype features with international non-profit partner
+
+**Research partners**: 
+* Alan Turing Institute CCRP
+* Global Earthquake Model (GEM) Foundation
+
+**Relevant subject areas**: Risk assessment, disaster management, construction data
+
+**Funding**: n/a
+
+**Timeframe**: 2022
+
 
 # **Completed**
 
