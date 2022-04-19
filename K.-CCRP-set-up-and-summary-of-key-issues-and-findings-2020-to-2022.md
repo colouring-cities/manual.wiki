@@ -13,17 +13,34 @@ Stakeholders across countries want open data on many areas of the stock but find
 Community planning groups are rare in that they often hold expert knowledge of composition, quality and dynamics of buildings, though at a very local level
 * No integrated platform currently exists to capture data for and with stakeholders requiring information on the composition, performance/quality and/or the
 
-**Solutions being tested:** 
-Produce a centralised platform which allows stakeholders to:
-* contribute very easily without technical knoweldge
+**Solutions currently being tested:** 
+Development of a centralised platform run by academia which allows stakeholders to:
+* contribute very easily without technical knowledge
 * see each other's contributions visualised to motivate upload and understand the gaps
 * curate/co-curate datasets for which they have expert knowledge
 * become involved at their own speed and begin to trust the initiative over time
 * be credited for their involvement on the edit history/leaderboard/Who's involved page
+* time to develop relationships and understand expertise and data needs of stakeholder groups to produce win-win scenerios
 
 ## **Sustaining high quality engineering teams, and doing this in an affordable way** 
 ### Issues identified
 
-*  are very difficult to maintain. Money is often not a major incentive, and testing of is difficult to obtain as software engineers  as flexible.
+* High quality software engineering teams are very difficult to maintain** 
+* Money is not a major incentive for engineers interested in open data projects**
+* Very good engineers will likely want to experiment on a range of project**
+* Not all engineers will be interested in/suitable for multidisciplinary projects where co-design work is required between those involved in science, humanities and the arts
 
-Proposed solution:  Develop incrementally to build trust with stakeholders, and check things work 
+**Solutions being tested**: 
+* Use academic computer science departments within the host university, or a partner university, interested in the larger aims of the project. 
+* Be very specific in job specs on range of non technical attribute required. Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisiplinary work, open data and the sustainability agenda are seen key.  (see Section x)    
+* Develop flexible teams allowing engineers to leave and return to maintain the knowledge base
+* Avoid use of commercial contractors to reduce costs and knowledge loss.
+* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share koweldge and reduce costs
+
+ 
+## **Developing Sustainable governance models**
+### Issues identified
+Single source funding can restrict innovation, design and diversity of outputs necessary in this type of integrated, multidisciplinary multliapplication model with sectors/disciplines often interested in prioritising benefits to their own specific area
+
+
+### Issues identified
