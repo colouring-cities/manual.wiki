@@ -27,7 +27,7 @@ Development of a centralised platform run by academia which allows stakeholders 
 
 * High quality software engineering teams are very difficult to maintain
 * Money is not a major incentive for engineers interested in open data projects
-* Very good engineers often want to experiment on a range of projects**
+* Very good engineers often want to experiment on a range of projects
 * Not all engineers will be interested in working on code with those working in the humanities and the arts
 
 **Solutions being tested**: 
