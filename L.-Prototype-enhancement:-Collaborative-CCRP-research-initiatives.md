@@ -1,6 +1,14 @@
 edited by @polly64
 
-# **Prototype enhancement joint research initiatives being discussed**
+# **Introduction**
+* Three types of collaborative working are investigated by the CCRP
+* Collaborative development and maintenance of open databases on the stock by stakeholders at national level (See Section
+* Collaborative development of platform code by international partners (see Section 
+* Collaborative development on specific prototype features with research partners
+
+
+
+# Initiatives
 
 ### Project 1
 **Prototype enhancement type**: Integration of vectorised historical footprint layer (1890)
