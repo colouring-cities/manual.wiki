@@ -18,7 +18,7 @@ CCRP academic partners currently developing Colouring Cities platforms are as fo
 * Colouring Lebanon Colouring Beirut demo): The American University of Beirut's Urban Lab - working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
 * Colouring Indonesia: King's College London & the Institut Teknologi Bandung
 
-We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Columbia.
+We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
 
 ## **3. CCRP Protocols**
