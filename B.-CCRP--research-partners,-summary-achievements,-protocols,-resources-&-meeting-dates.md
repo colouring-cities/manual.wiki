@@ -1,16 +1,10 @@
 edited by polly@64
 
-## **1. Overview**
+## **CCRP research partners and platform hosts**
 
-The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms. These are being set up  to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
+The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
-Free support provided by Turing to CCRP partners (in addition to code available to all via GitHub) includes: technical advice initial platform set up; dedicated sessions as required with members of the Turing Colouring Cities team; access to expert knowledge within the group across diverse relevant fields; help-in-kind from Turing for CCRP related funding applications, promotion on the Turing Colouring Cities webpage, and joint research opportunities as an international group (see also below). CCRP partners are identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP partner projects is planned for late 2022. CCRP partner platforms are the only applications of Colouring Cities code and data endorsed by Turing. 
-
-In turn, CCRP academic partners commit to furthering CCRP research goals by agreeing to co-work with Turing and CCRP partners to test Colouring Cities'code; share knowledge on the composition, performance and dynamics of stocks; advance CCRP ethical principles; explore sustainable management and funding models; produce platforms for and in collaboration with diverse stakeholders as multidsciplinary research tools promoting knowledge exchange across sectors and communities, as well as across science, humanities and the arts; release all data and code generated through the programme in line with CCRP open license requirements; promote and fully credit the CCRP on developed platforms; work with Turing on related academic papers; and support other CCRP partners wherever possible. CCRP academic partners are responsible for their own funding. direction and sustainable management strategies, for platform tailoring to suit national/ local contexts, for local stakeholder consultation/partner development and for collaborative maintenance development. CCRP protocols are set out detail below. (See Section I for further information on the CCRP governance model).  
-
-## **2. CCRP international partners and platform hosts**
-
-CCRP academic partners currently developing Colouring Cities platforms are as follows: 
+Current CCRP partners are as follows: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
 * Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities  
 * Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
@@ -19,9 +13,47 @@ CCRP academic partners currently developing Colouring Cities platforms are as fo
 * Colouring Indonesia: King's College London & the Institut Teknologi Bandung
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
+For further information please see individual country pages
+
+## **CCRP Resources**
+
+Free support is provided to CCRP partners by the Turing Institute. in addition to code available to all via GitHub) includes: technical advice initial platform set up; dedicated sessions as required with members of the Turing Colouring Cities team; access to expert knowledge within the group across diverse relevant fields; help-in-kind from Turing for CCRP related funding applications, promotion on the Turing Colouring Cities webpage, and joint research opportunities as an international group (see also below). CCRP partners are identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP partner projects is planned for late 2022. CCRP partner platforms are the only applications of Colouring Cities code and data endorsed by Turing. 
+
+## **CCRP Resources**
+
+The following resources are made available by the Alan Turing Institute to Colouring Research Programme Partners:
+
+*      Access to open source code https://github.com/colouring-cities/colouring-london (also publicly available on GitHub)
+
+*      Exclusive use of the Colouring Cities Research Programme logo
+
+*      Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
+
+Dedicate platform pages on the Colouring Cities Wiki https://github.com/colouring-cities/manual/wiki/
 
 
-## **3. CCRP Protocols**
+*      Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
+       research-programme
+
+*      Access to free dedicated Zoom meetings for CCRP partners managed by The Alan Turing Institute (see meeting programme below)
+
+*      Help-in-kind support for research funding applications which relate to international CCRP platform related setup and research 
+
+*      Turing software engineering guidance for the first stage of platform development
+
+ - CCRP academic partners are encouraged to collaborate
+      with their internal engineering research department at an early a stage as possible. In some cases additional set up time may be
+       may be able to be bought in discussion with Turing (at the initial stage), in order to get national/city demo models up and running to
+       drive cross sector interest and second stage grant support.
+
+*      Opportunities to co-work on code and platform design in a constructive, non-competitive environment and to discuss potential joint working on
+       analysis, modelling and application of AI, and relevance to national digital twins' programmes, 3D model development, open simulations etc.
+
+*      Future potential of joint papers and joint funding applications.
+
+In turn, CCRP academic partners commit to furthering CCRP research goals by agreeing to co-work with Turing and CCRP partners to test Colouring Cities'code; share knowledge on the composition, performance and dynamics of stocks; advance CCRP ethical principles; explore sustainable management and funding models; produce platforms for and in collaboration with diverse stakeholders as multidsciplinary research tools promoting knowledge exchange across sectors and communities, as well as across science, humanities and the arts; release all data and code generated through the programme in line with CCRP open license requirements; promote and fully credit the CCRP on developed platforms; work with Turing on related academic papers; and support other CCRP partners wherever possible. CCRP academic partners are responsible for their own funding. direction and sustainable management strategies, for platform tailoring to suit national/ local contexts, for local stakeholder consultation/partner development and for collaborative maintenance development. CCRP protocols are set out detail below. (See Section I for further information on the CCRP governance model).  
+
+## **CCRP Protocols**
 
 CCRP partners are asked to sign up to the following protocols to to enable partners to operate within a clearly defined ethical framework, help advance co-working on key research questions, to maximise efficiency of the programme, and to create a welcoming, non-competitive environment for researchers interested on open knowledge and in multidisciplinary approaches to energy reduction and urban problem solving.
 
@@ -46,12 +78,10 @@ CCRP partners are asked to sign up to the following protocols to to enable partn
 
 **Justification**: CCRP is an open data research project which has been set up specifically to test tools that increase access to, and encourage sharing of open data and knowledge on building stocks. Open access with third party use is essential to ensure fairness of access, and to broaden audiences, applications and drive innovation. Openness between partners is also required to fully exploit opportunities for knowledge sharing. Publication of updated information through dedicate Manual pages is necessary to allow CCRP partners, and Manual readers, to quickly get an overview of what is happening in each participating country. These pages are also important for enabling research institutions, interested becoming part of the CCRP, to see the value of CCRP membership summarised by each partner, aswell the diversity of participants' backgrounds and of types of funding source. 
 
-
 ### PROTOCOL 5. Building Stock Expertise and multidisciplinary work
 **Protocol**: CCRP partners commit to running their platforms within academic faculties/departments with expertise in, and an ongoing research focus on at least one area of the following areas - housing, planning, heritage/building history, architecture/building design, building construction, building retrofit, urban metabolism, building related energy use, and/or disaster management involving the building stock. Colouring Cities' academic teams commit to encouraging multidisciplinary work, and must be led by those with experience or an interest and commitment to knowledge exchange on stocks across sectors and disciplines, science, humanities and the arts, and a commitment to multistakeholder engagement. 
 
 **Justification**: Expert knowledge of the stock, and its physical form, is essential within the research programme. Computer science/engineering departments are, for example, extremely important collaborators, but not suitable as CCRP platform hosts. Interest must be not be just in collecting data but also using/testing it within current and future research programmes to support sustainable development. The research programme is designed to test the value of multidisciplinary tools in sustainable stocks research, and of knowledge exchange across subjects, sectors and fields. Multidisciplinary team leaders are also needed to prevent focus being placed on the interests of a single sector/group, to advance a whole-of-society approach to data capture, enrichment, release and analysis, and to maximise knowledge sharing. Recognition of expert knowledge held by citizens and the independent voluntary sector (including in historic environment and community planning organisations where building reuse, repair, resource conservation and lifespan extension have long been advocated), as well as by experts in the construction industry, government and academia is also critical.
-
 
 ### PROTOCOL 6. Conduct and inclusivity
 **Protocol**: CCRP partners commit to working in a non-competitive, collaborative, respectful manner and to adhering to our code of contact https://colouringlondon.org/code-of-conduct.html. All viewpoints and ideas are treated with respect. The programme is specifically designed to support academics working in urban sustainability that also wish to work on open data initiatives that promote whole-of-society knowledge exchange. It is also designed to support individual academics' where their research is also designed to benefit CCRP research programmes as a whole, and to encourage greater diversity and representation within data science. Full and accurate and respectful accreditation of individual CCRP partner input is also required (see also below).
@@ -116,32 +146,7 @@ Scheduled meeting dates 2023:
 |---------------|-----------|----------------------
 | 25 January    | 7-8am GMT | PIs
 
-## **5.Summary of CCRP Resources and opportunities**
 
-The following section describes resources made available by the Alan Turing Institute to  Colouring Research Programme Partners, once agreement of CCRP protocols has been confirmed. 
-
-*      Access to open source code https://github.com/colouring-cities/colouring-london (open under a GNU license) 
-
-*      Exclusive use of the Colouring Cities Research Programme logo
-
-*      Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
-
-*      Access to free dedicated Zoom meetings for CCRP partners managed by The Alan Turing Institute
-
-*      Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
-       research-programme
-
-*      Help-in-kind support for research funding applications which relate to international CCRP platform related research 
-
-*      Turing engineering guidance for the first stage of platform development - CCRP academic partners are encouraged to collaborate
-      with their internal engineering research department at an early a stage as possible. In some cases additional set up time may be
-       may be able to be bought in discussion with Turing (at the initial stage), in order to get national/city demo models up and running to
-       drive cross sector interest and second stage grant support.
-
-*      Opportunities to co-work on code and platform design in a constructive, non-competitive environment and to discuss potential joint working on
-       analysis, modelling and application of AI, and relevance to national digital twins' programmes, 3D model development, open simulations etc.
-
-*      Future potential of joint papers and joint funding applications.
 
 
 
