@@ -26,28 +26,16 @@ The following resources are provided by the Alan Turing Institute to CCRP academ
 * Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
 research-programme
 * Free use of the Colouring Cities domain name
-
 * Dedicated partner page on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/
-
 * Access to online CCRP partner meetings managed by The Alan Turing Institute (see meeting programme below)
-
 * Software engineering guidance for the first stage of platform development
-
-* Opportunities to co-work on platform code
-
+* Opportunities to co-work on platform code and share engineering expertise 
 * Opportunities to co-work on content and interface design
-
+* Opportunities to co-work on platform additions including animations, simulations, 3D models etc.
+* Opportunities to co-work on research papers
+* Opportunities to co-work on international funding bids
 * Help-in-kind support for research funding applications which relate to international CCRP platform related setup and research 
-
 * CCRP academic partners are encouraged to collaborate
-*       with their internal engineering research department at an early a stage as possible. In some cases additional set up time may be
-*        may be able to be bought in discussion with Turing (at the initial stage), in order to get national/city demo models up and running to
-*        drive cross sector interest and second stage grant support.
-
-* Opportunities to co-work on code and platform design in a constructive, non-competitive environment and to discuss potential joint working on
-*        analysis, modelling and application of AI, and relevance to national digital twins' programmes, 3D model development, open simulations etc.
-
-* Future potential of joint papers and joint funding applications.
 
 ## **CCRP partner commitments and protocols**
 
