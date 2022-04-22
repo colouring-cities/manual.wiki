@@ -20,14 +20,11 @@ CCRP academic partners can be identified by their use the Colouring Cities logo,
  
 
 ## **CCRP Resources**
-
 The following resources are provided by the Alan Turing Institute to CCRP academic partners in addition to access to open-source code:
 
 * Use of the Colouring Cities Research Programme logo
-
 * Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
 research-programme
-
 * Free use of the Colouring Cities domain name
 
 * Dedicated partner page on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/
