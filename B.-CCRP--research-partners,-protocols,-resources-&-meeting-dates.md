@@ -29,12 +29,13 @@ research-programme
 * Dedicated partner page on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/
 * Access to online CCRP partner meetings managed by The Alan Turing Institute (see meeting programme below)
 * Software engineering guidance for the first stage of platform development
+* Help-in-kind support for funding applications which relate platform setup 
 * Opportunities to co-work on platform code and share engineering expertise 
 * Opportunities to co-work on content and interface design
 * Opportunities to co-work on platform additions including animations, simulations, 3D models etc.
 * Opportunities to co-work on research papers
 * Opportunities to co-work on international funding bids
-* Help-in-kind support for research funding applications which relate to international CCRP platform related setup and research 
+
 
 ## **CCRP partner commitments and protocols**
 
