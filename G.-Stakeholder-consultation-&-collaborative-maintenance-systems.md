@@ -3,7 +3,11 @@ Currently being edited by poly@64
 ## **Introduction**
 Extensive and detailed stakeholder consultation and engagement is an essential part of the set up, management and maintenance of any Colouring Cities platform. Stakeholder input has been identified as critical to platform sustainability and success. Engagement across sectors and disciplines, and with communities, is an integral part of platform design, not an add on, and the most efficient way to produce the quality of data required. 
 
-Colouring Cities tests an adapted version of the highly successful _collaborative maintenance_ model operated at global level by open data platforms such as Wikipedia and OpenStreetMapwork. Here data are supplied, checked and updated by platform users. Contributors also manage platforms ADD. The key difference between these initiatives and Colouring Cities is that they run as foundations (see also Governance Section x) and unlike Colouring Cities have not been set up as research initiatives or designed to answer specific research questions
+Colouring Cities tests an adapted version of the highly successful _collaborative maintenance_ model operated at global level by open data platforms such as Wikipedia and OpenStreetMapwork. Here data are supplied, checked and updated by platform users. Contributors also manage platforms ADD. The key difference between these initiatives and Colouring Cities initiatives  is that they are run as foundations, not research programmes (see also Governance Section x) and are not designed to capture data to allow specific research questions to be answered. Furthermore there is no concept of a platform being 'complete' whereas in Colouring Cities it is the Colouring in of the whole map, and indeed of multiple maps that is the aim as _comprehensive_, _granular_ attribute data is what is sought. This allows for full a picture of view of the stock as a complex dynamic system as possible facilitating  analysis at multiple levels. 
+
+Once maps are fully coloured in they Colouring Cities constant enrichment and updating must occur, the idea of developing data capture methods that allow the all pieces of the puzzle to be fitted for each data type for cities, an ultimately as a whole city.. Once the most efficient has been identified then it can be used to update and enrich coreto be filling information idea of data havig to filled in They also do not need toseek to As such they do not need to identify specific types of expertise  . This difference means that specific types of expertise are not specifically sought. 
+
+
 
 
 
