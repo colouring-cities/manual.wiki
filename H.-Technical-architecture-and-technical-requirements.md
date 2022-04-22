@@ -152,7 +152,7 @@ Technical architecture for Colouring London was set up by Tom Russell in 2017 (f
 In 2019 an Innovate UK grant brought in funding for additional engineering input from Maciej Ziarkowski (later funded by Historic England) who worked on the project between 2019 and 2021, making a significant contribution to many areas, particularly user interface operation and design......  
 
 
-## **CCRP Findings re: Sustaining high quality engineering teams, and doing this in an affordable way** 
+## **CCRP Key findings in relation to sustaining high quality core software engineering expertise** 
 ### Issues identified
 
 * High quality software engineering (SE) teams are very difficult to maintain and significant change in is likely to occur in teams over time
