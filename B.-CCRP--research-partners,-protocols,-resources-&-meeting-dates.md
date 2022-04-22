@@ -14,20 +14,20 @@ Current CCRP partners are as follows. Please also see dedicated pages:
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
-## **Endorsement**
+## **Alan Turing Institute Endorsement**
 
-CCRP academic partners can be identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. These mechansims are also used to maintain control on CCRP quality. Colouring Cities platforms included on ATI's website are the only applications of Colouring Cities open-source code endorsed by ATI. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022.
+CCRP academic partners can be identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These mechanisms are also used to quality control the research programme. Colouring Cities platforms included on ATI's website are the only applications of Colouring Cities open-source code endorsed by the Alan Turing Institute. 
  
 
 ## **CCRP Resources**
 
 The following resources are made available by the Alan Turing Institute to Colouring Research Programme Partners:
 
-*      Access to open source code https://github.com/colouring-cities/colouring-london (also publicly available on GitHub)
+Access to open source code https://github.com/colouring-cities/colouring-london (also publicly available on GitHub)
 
-*      Exclusive use of the Colouring Cities Research Programme logo
+Exclusive use of the Colouring Cities Research Programme logo
 
-*      Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
+Free use of the Colouring Cities domain name- to include CCRP partner city/country as required
 
 Dedicate platform pages on the Colouring Cities Wiki https://github.com/colouring-cities/manual/wiki/
 
