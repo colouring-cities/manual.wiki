@@ -14,8 +14,9 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
 ## **Alan Turing Institute Endorsement**
-CCRP academic partners can be identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These mechanisms are also used to quality control the research programme as open-source code developed by the programme may be forked by all. CCRP partners are also required to sign up to protocols set out below. Colouring Cities platforms included on the Alan Turing Institute website are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. 
- 
+Colouring Cities branding is tightly controlled to maintain programme and platform quality, and to maximise trust in the CCRP. Branding is particularly important as platform code is open and applications cannot be quality controlled. Experimentation with code by software developers and engineers is also desired. CCRP branding enables partners to work together to design and test a prototype to the highest standard and to ensure ethical considerations are prioritised. Clear branding also necessary to quickly understand the purpose and principles of Colouring Cities platforms regardless of what country they are in.   
+
+CCRP academic partners are identified by their use the Colouring Cities logo and their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. CCRP partners are also required to sign up to CCRP protocols set out below.
 
 ## **CCRP Resources**
 The following resources are provided by the Alan Turing Institute to CCRP academic partners in addition to access to open-source code:
@@ -91,8 +92,7 @@ CCRP partners are asked to sign up to the following protocols to enable academic
 ### PROTOCOL 11. Partner withdrawal from the programme
 **Protocol**. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
 
-**Justification**: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
-
+**Justification**: An exit strategy is required for partners wishing to exit the programme for any reason. 
 
 ## **Meeting dates 2022**
 These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour Cities leads/Principal investigators (PIs) and engineering teams, every 8 weeks though everyone is welcome to sit in. 2 hour meetings are held, for everyone, 3 times a year to which guest speakers collaborating on the project will also be invited.
