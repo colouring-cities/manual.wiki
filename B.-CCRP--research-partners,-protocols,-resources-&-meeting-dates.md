@@ -35,13 +35,10 @@ research-programme
 * Opportunities to co-work on research papers
 * Opportunities to co-work on international funding bids
 * Help-in-kind support for research funding applications which relate to international CCRP platform related setup and research 
-* CCRP academic partners are encouraged to collaborate
 
 ## **CCRP partner commitments and protocols**
 
-In turn, CCRP academic partners commit to furthering CCRP research goals by agreeing to co-work with Turing and CCRP partners to test Colouring Cities'code; share knowledge on the composition, performance and dynamics of stocks; advance CCRP ethical principles; explore sustainable management and funding models; produce platforms for and in collaboration with diverse stakeholders as multidsciplinary research tools promoting knowledge exchange across sectors and communities, as well as across science, humanities and the arts; release all data and code generated through the programme in line with CCRP open license requirements; promote and fully credit the CCRP on developed platforms; work with Turing on related academic papers; and support other CCRP partners wherever possible. CCRP academic partners are responsible for their own funding. direction and sustainable management strategies, for platform tailoring to suit national/ local contexts, for local stakeholder consultation/partner development and for collaborative maintenance development. CCRP protocols are set out detail below. (See Section I for further information on the CCRP governance model).  
-
-CCRP partners are asked to sign up to the following protocols to to enable partners to operate within a clearly defined ethical framework, help advance co-working on key research questions, to maximise efficiency of the programme, and to create a welcoming, non-competitive environment for researchers interested on open knowledge and in multidisciplinary approaches to energy reduction and urban problem solving.
+CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and within a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
 
 ### PROTOCOL 1. Governance
 **Protocol**: The Colouring Cities Research Programme (CCRP) is designed to support publicly funded academic research institutions, regulated by a country's national body for higher education. Demonstration of this status if required. (E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations). Academic emails are required to access Turing resources.
