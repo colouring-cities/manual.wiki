@@ -1,12 +1,12 @@
-Currently being edited
+Currently being edited by poly@64
 
-## Introduction
-Extensive stakeholder consultation and engagement is an essential part of development of Colouring Cities platforms. Stakeholder input is seen as critical to the sustainability of platforms and their success. It is an integral component in platform design and not an add on. Colouring Cities applies an adapted version of the highly successful _collaborative maintenance_ models operated at global level by open data platforms such as Wikipedia and OpenStreetMapwork. Here data are supplied, checked and updated by platform users. ADD
-
-
+## **Introduction**
+Extensive stakeholder consultation and engagement is an essential part of the set up, management and maintenance of all Colouring Cities platforms. Stakeholder input is seen as critical to the sustainability of platforms and their success. It is an integral component in platform design and not an add on. Colouring Cities applies an adapted version of the highly successful _collaborative maintenance_ models operated at global level by open data platforms such as Wikipedia and OpenStreetMapwork. Here data are supplied, checked and updated by platform users. Contributors can also create and suggest new categories for inclusion. ADD. Both these initiatives are run by foundations (see also Governance Section x) and unlike Colouring Cities are not set up as research initiatives or designed to answer specific research questions
 
 
 
+
+## **Steps**
 
 * identify issues with proposed data categories 
 * extend the knowledge base and identify new categories required
