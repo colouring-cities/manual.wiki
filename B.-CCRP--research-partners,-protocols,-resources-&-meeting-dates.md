@@ -4,7 +4,7 @@ edited by polly@64
 
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
-Current CCRP partners are as follows. Please also see dedicated pages: 
+Current CCRP partners are as follows. Please also see dedicated Manual pages: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
 * Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities  
 * Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
