@@ -1,7 +1,6 @@
 edited by polly@64
 
 ## **CCRP research partners and platform hosts**
-
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
 Current CCRP partners are as follows. Please also see dedicated Manual pages: 
@@ -15,7 +14,6 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
 ## **Alan Turing Institute Endorsement**
-
 CCRP academic partners can be identified by their use the Colouring Cities logo, combined with their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These mechanisms are also used to quality control the research programme as open-source code developed by the programme may be forked by all. CCRP partners are also required to sign up to protocols set out below. Colouring Cities platforms included on the Alan Turing Institute website are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. 
  
 
@@ -38,7 +36,6 @@ research-programme
 
 
 ## **CCRP partner commitments and protocols**
-
 CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and within a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
 
 ### **PROTOCOL 1. Governance**
@@ -71,33 +68,33 @@ CCRP partners are asked to sign up to the following protocols to enable academic
 
 **Justification**: This is a collaborative research programme and we need to ensure accreditation of Turing as the lead organisation as well as the contributions of partners involved in the CCRP. The Colouring London prototype for has been developed over since 2016 and has involved thousands of hours of research, consultation and testing, and input from many organisations and individuals.
 
-### PROTOCOL 6. Sustainable management and funding
+### PROTOCOL 7. Sustainable management and funding
 **Protocol**: CCRP partners commit to working towards sustainable models of governance and funding for Colouring Cities platforms; to transparency regarding funding; to setting up platforms with a view to permanent use; to the development of agile systems able to exploit technical advances over time to ensure continued usefulness and accessibility. Partners also commit to minimising energy wastage, knowledge wastage, and platform costs through collaborative maintenance of databases across user groups, and through collaborative working and skills sharing.
 
 **Justification**: Building attribute data will always be necessary in the analysis of cities, especially in relation to housing and construction, planning, energy monitoring and conservation. As such, Colouring Cities platform need to last. Multiple funding routes need to be explored and cultivated over time with stakeholders to ensure resilience of the funding structure. Ongoing commitment to testing of data categories, data capture/data verification methods, and data applications is required. Though the size of CCRP partner teams will vary by country, the aim is to produce low-cost/minimal management models as tested in Colouring Britain (see Section K).
 
-### PROTOCOL 7. Collaboration, onduct and inclusivity
+### PROTOCOL 8. Collaboration, onduct and inclusivity
 **Protocol**: CCRP partners commit to working in a non-competitive, collaborative, respectful manner and to adhering to our code of contact https://colouringlondon.org/code-of-conduct.html. All viewpoints and ideas are treated with respect. The programme is specifically designed to support academics working in urban sustainability that also wish to work and support  on open data initiatives that promote whole-of-society knowledge exchange. It is also designed to support individual academics' where their research is also designed to benefit CCRP research programmes as a whole, and to encourage greater diversity and representation within data science. Full and accurate and respectful accreditation of individual CCRP partner input is also required (see also below).
 
 **Justification**: Central to all CCRP work is a recognition of the importance of thoughtful and considerate treatment of others, of their ideas and comments, of their data contributions, and of privacy and security issues in relation to buildings about which data are collected. This also extends to an understanding that many types of expert knowledge will be needed to understand and describe the composition of stocks and their dynamic behaviour, and to measure their socio-economic and environmental performance.
 
-### PROTOCOL 8. Intellectual independence 
+### PROTOCOL 9. Intellectual independence 
 **Protocol**: CCRP platforms commit to intellectual independence, including from government, irrespective to the scale of funding provided. CCRP partners commit to ensuring that commercial interests are not promoted. Commercial organisations may  be encouraged to increase their profile on the platform in the following ways: name included as the source of a data entry; number of edits recorded on the Leaderboard; accreditation of significant voluntary time/resources credited on the Who's Involved page. Platforms reserve the right to remove data provided by 3rd parties where there are ethical concerns.
 
 **Justification**: Integrity and independence are critical to the CCRP programme. It is essential that funding contributions cannot be used to influence the platform's independence. The Colouring London has (between 2016 and Feb 2022) received 7 grants since 2016 all of which come from public sources (see Section K). Colouring London does not accept grants from the commercial sector, other than from charitable arms of companies for specific areas of work. Platform features and content are included only where these can be demonstrated to support the project's public facing work, and have been assessed by against the specified ethical principles.
 
-### PROTOCOL 9. Meeting attendance and updating Manual pages
+### PROTOCOL 10. Meeting attendance and updating Manual pages
 **Protocol**: CCRP partners commit to attending CCRP meetings and presenting where requested as far as possible. Formats and contents of meetings are open to discussion by the group. Partners also commit to keeping closely in touch with Turing management and to keeping Colouring Cities Manual pages up to date.
 
 **Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Regular meetings are important for identifying general or specific problems and deciding on he most efficient ways in which they can be solved, as a group. Keeping manual pages up to date means that all partners can quickly understand progress status across countries.
 
-### PROTOCOL 10. Partner withdrawal from the programme
+### PROTOCOL 11. Partner withdrawal from the programme
 **Protocol**. CCRP partners are entitled at any point to withdraw from the CCRP and to continue work on their platforms outside the programme. (This may for example occur where partners feel Colouring Cities protocols constrain their work). In such a situation a CCRP partner must agree to cease using the Colouring Cities name and logo and agree will relinquish access. to free CCRP resources, help-in-kind for funding applications, and to the shared expertise of the CCRP group. In the unlikely event that protocols are consciously breached (and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support other than those made publicly available through open licences.
 
 **Justification**: Colouring Cities branding is tightly controlled to maintain programme quality and to maximise trust in the CCRP. This is essential for its long-term success and is required to ensure that data are handled by platforms, and known to be handled, to the highest standards. It also helps those using Colouring Cities platforms to understand exactly what their purpose is, and how they are being managed in an ethical and sustainable way.
 
 
-## **4. Meeting dates 2022**
+## **Meeting dates 2022**
 These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour Cities leads/Principal investigators (PIs) and engineering teams, every 8 weeks though everyone is welcome to sit in. 2 hour meetings are held, for everyone, 3 times a year to which guest speakers collaborating on the project will also be invited.
 
 | Date          | Time      | Audience
