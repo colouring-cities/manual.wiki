@@ -169,19 +169,7 @@ OS offer has meant that a new approach to platform management is now able to be 
 -	National/international grants
 
 
-## **Start date**
-Not yet started, planned 2022. (London prototype started 2016)
 
-## **Management (with Colouring London and CCRP)**
-Managing body: The Alan Turing Institute (ATI);
-Department/Programme: Urban Analytics;
-Current Team: Polly Hudson (ATI), Tom Russell (University of Oxford), Ed Chalstrey (ATI), Falli Palaiologou (Loughborough University), Mateusz Konieczny, Maciej Ziarkowski. 
-
-## **2022 Funding**
-Grant 1: Date (from/to)
-Amount: Add
-Funder: Turing
-Purpose: Core funding for Project lead and ATI REG software engineering
 
 ## **Open building footprint source**
 By special agreement with Ordnance Survey (Britain's national mapping agency) for use of OS MasterMap building polygons. Highest quality footprints available for Britain. Ongoing updating. Historical footprints also available in 20 year increments for many areas of Britain, as raster sheets. from c 1870. Vectorised footprints available from 1990s as OS Landline and then from 2004 as OS MasterMap. 
