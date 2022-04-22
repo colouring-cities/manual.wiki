@@ -152,5 +152,20 @@ Technical architecture for Colouring London was set up by Tom Russell in 2017 (f
 In 2019 an Innovate UK grant brought in funding for additional engineering input from Maciej Ziarkowski (later funded by Historic England) who worked on the project between 2019 and 2021, making a significant contribution to many areas, particularly user interface operation and design......  
 
 
+## **CCRP Findings re: Sustaining high quality engineering teams, and doing this in an affordable way** 
+### Issues identified
 
+* High quality software engineering (SE) teams are very difficult to maintain and significant change in is likely to occur in teams over time
+* Money is not a major incentive for software engineers interested in open data projects and therefore additional funding is unlikely to solve the problem of SE knowledge loss
+* Very good engineers often want to experiment on a range of projects
+* Not all engineers will be interested in working on code with those working in the humanities and the arts
+
+**Solutions being tested**: 
+* Collaborate with academics in computer science departments either within host and/or with partner universities interested in the specific research applications to allow for as much continuity as possible. 
+* Where appointments need to be made provide job specs clearly explaining range of non technical skills required (Reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims,interest in multidisciplinary work, open data and the interest in the sustainability agenda have all been found to be important.(see example in Section x)
+* Find funding that allows for as much flexibility as possible enabling engineers to work part time, and to also in the longer term leave and return to work on other projects maintain the knowledge base
+* Encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas alongside other tasks
+* Create manageable sized engineering teams ideally we think at present, for national projects, 2 part time and 1 full time post plus additional support from CCRP group 
+* Avoid use of funds to employ commercial contractors to minimise costs and knowledge loss, though encourage voluntary contributions to code, in  areas of  specific to the commercial sector, from commercial engineering teams.
+* Set up an international CCRP group to allow engineers to meet and discuss and work on specific aspects of prototype code to share knowledge and reduce costs
 
