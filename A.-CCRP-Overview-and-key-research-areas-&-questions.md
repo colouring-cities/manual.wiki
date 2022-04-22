@@ -10,7 +10,8 @@ The CCRP is unique in that it:
 * tests a number of data capture methods as well as feedback loops between these to improve data richness and quality.
 * uses colour to support inclusivity, promote diversity, and bring together and celebrate the expert knowledge of citizens, and of professionals working across sectors and disciplines, and within science, the humanities and arts.
 
-The Colouring Cities concept is very simple. Platforms use comprehensive building footprints for cities to capture, collate, verify, visualise and release over 50 types of data on stock composition, building performance and site dynamics. These are grouped within 12 main categories shown below. As information is added buildings colour. Four methods of data capture are tested: bulk upload of open data (moderated by academic hosts), crowdsourcing at building level (moderated by the crowd), computational generation (in collaboration with academic research partners), or live streaming (from public sources). 
+The Colouring Cities concept is very simple. Platforms use comprehensive building footprints for cities to capture, collate, verify, visualise and release over 50 types of data on stock composition, building performance and site dynamics. Data are grouped within 12 main categories shown below. As information is added the buildings will automatically colour. Four methods of data capture are tested: bulk upload of open data (moderated by academic hosts), crowdsourcing at building level (checked by users/stakeholders), computational generation (in collaboration with academic research partners), and live streaming (from public sources). 
+
 
 ![categories](https://user-images.githubusercontent.com/42236514/159155867-c3d6d72e-2342-4287-acd5-9c5efed2c9db.JPG)
 
