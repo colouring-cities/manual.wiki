@@ -36,7 +36,7 @@ research-programme
 * Opportunities to co-work on international funding bids
 
 
-## **CCRP partner commitments and protocols**
+## **CCRP partner protocols**
 CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and within a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
 
 ### **PROTOCOL 1. Governance**
