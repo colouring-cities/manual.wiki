@@ -60,6 +60,7 @@ As part of the process of platform development a number of sub questions are add
 * How can platforms be designed to maximise engagement from built environment stakeholders/experts to create collaboratively maintained systems? Why is this critical for project sustainability and who should be consulted?
 * How can we ensure the highest standards of data ethics and the security and privacy of both platform users and building occupiers/owners  
 * What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
+* How can we best illustrate applications of the data?
 * What are the main challenges faced? 
 
 The manual addresses these questions in its sections on:
@@ -82,16 +83,14 @@ Examples of questions the CCRP aims to answer from data collection, in time, inc
 * How easily can we rapidly expand the volume of data available by using computational approaches, and understanding the the relationship between attributes to infer characteristics?
 
 
+typology geolocation for retrofit targeting; planning application status tracking; developer performance tracking; energy monitoring; material waste flow tracking; heritage recording; community consultation;  building lifespan analysis and assessment of cohort survival rates; dynamic tissue classification; open 3D/4D procedural model/digital twin generation; risk assessment relating to buildings and climate change; and disaster management/reconstruction programmes support. 
+
+
  
 
 * ### **Promoting constructive, inclusive, collaborative, multidisciplinary research**
 The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” (https://www.turing.ac.uk/blog/what-alan-turing-means-us).  The programme currently involves academics/academic departments within ten countries bringing together expertise in open data, data ethics, data science, computer science and software engineering, computer vision, artificial intelligence, machine learning, urban science, procedural modelling, physics, architectural history, historical maps, environmental science, material science, computer vision, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. The CCRP offers a friendly, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, in data ethics, and in the capture and dissemination of open building attribute data. The programme is designed to be as welcoming as possible and to encourage diversity of skills, and of gender and cultural representation. The CCRP also promotes the Turing Way way, set up by The Alan Turing Institute to involve and support a diverse community of contributors to make data science accessible, comprehensible and effective for everyone  https://www.turing.ac.uk/research/research-projects/turing-.
 
-* ### **Use of the platform design to support stakeholder commitment to sustainability and to test specific applications** 
-Colouring Cities platforms are made more efficient through their dual role as open, visual, live databases and as free public education, research and monitoring tools. Examples of applications of the CCRP model currently being assessed by Turing, and CCRP partners include: Live auditing of the housing stock; typology geolocation for retrofit targeting; planning application status tracking; developer performance tracking; energy monitoring; material waste flow tracking; heritage recording; community consultation;  building lifespan analysis and assessment of cohort survival rates; dynamic tissue classification; open 3D/4D procedural model/digital twin generation; risk assessment relating to buildings and climate change; and disaster management/reconstruction programmes support. (See also Manual Section M)
-
-* ### **Maximising reproducibility of the Colouring London prototype and assessing value of research applications** 
-  (See also Manual Section L-M)
 
 
 
