@@ -24,6 +24,7 @@ https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GREECE
 https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
 
 * Colouring Indonesia: King's College London & the Institut Teknologi Bandung
+https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-INDONESIA
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
