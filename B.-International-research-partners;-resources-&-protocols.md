@@ -10,10 +10,12 @@ https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA
 * Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities
 https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
 
-Colouring Britain: The Alan Turing Institute 
+* Colouring Britain: The Alan Turing Institute
+https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
 
- 
 * Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
+
+
 * Colouring Greece (Colouring Athens demo): Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development and Destination Management Agency.
 * Colouring Lebanon Colouring Beirut demo): The American University of Beirut's Urban Lab - working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
 * Colouring Indonesia: King's College London & the Institut Teknologi Bandung
