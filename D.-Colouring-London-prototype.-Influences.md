@@ -1,5 +1,5 @@
 
-Currently being edited
+Not yet active
 
 2.4 Methodological framework
 The open platform prototype, entitled Colouring London,  has, and continues to be, developed as an action research project. Action research is classified as any research into practice undertaken by those involved in that practisewith  the primary goal of encouraging continued reflection to make improvement,  https://jalt-publications.org/node/4985/articles/5631-linking-research-action-simple-guide-writing-action-research-report.  The method is concerned with both action and with research as well as the link between the two, and was coined by the psychologist Kurt Lewin (1890-1947). ‘ 
