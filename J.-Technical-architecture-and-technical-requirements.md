@@ -1,4 +1,4 @@
-Editors: Tom Russell and Ed Chalstrey PH. Editing in progress.
+Semi active Editing in progress.
 
 This section describes technical set up and open licences and is written for both technical and non-technical users. 
 
