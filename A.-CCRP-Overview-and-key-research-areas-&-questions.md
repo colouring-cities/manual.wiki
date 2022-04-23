@@ -71,7 +71,7 @@ The manual addresses these questions in its sections on:
 * Governance, sustainable management and funding
 * Individual CCRP partner progress
 
-Examples of questions the CCRP aims to answer from data collection include:
+Examples of questions the CCRP aims to answer from data collection, in time, include:
 * What kinds of buildings exist in the cites/national stocks within and across countries, where is each located are they are what are their specific characteristics? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? Which do communities think work best?
