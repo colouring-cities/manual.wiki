@@ -1,4 +1,7 @@
 
+* ### **Maximising data accuracy and quality**
+CCRP platforms experiment with the capture of spatial building attribute data at building level and city or national scale and work to, _over time_, provide datasets of the highest quality possible. To improve data quality and particularly accuracy and interoperability, specific features are required to engage  specific types of expert groups with knowledge of specific aspects of buildings e.g. energy specialists, residents, historians etc..  This also requires different types of data capture methods. For example computational approaches using inference and bulk uploads can accelerate data capture and increase the scale of data available, but manual additions and enrichment, verification and updating  at local level are also vital to maximise reliability. Platforms also require features to be designed to help stakeholders expend minimal resources and time to enrich, maintain and access data, and to make this process as enjoyable as possible. Detailed consultation with stakeholders and diverse research collaborations, and involvement of specialists working in art and design and in communication is, as such, a critical part of the development process. 
+
 * # **Suitability of specific data capture methods for specific data types**
 
 Four types of method of data capture were identified during the literature review and public consultation process. These are:
