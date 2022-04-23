@@ -1,4 +1,4 @@
-Editor polly64. editing in progress 
+Editor polly64.
 
 * ## **Introduction**
 Creating a clear ethical framework for the Colouring Cities Research Programme (CCRP), identifying potential security and privacy issues, and implementing features to maximise, privacy, security, transparency, inclusivity, data quality, interoperability and data/code accessibility, and to develop platform user trust, are all key areas of CCRP work. Data capture is only undertaken where data are considered to be able to be safely released into the public domain, where potential negative impact on platform users and building owners of data collection has been assessed in detail, and where data collection can be clearly justified as being necessary to support the sustainability of the building stock. Specific ethical issues relating to location data are particularly relevant. The Colouring Cities framework, and the method by which is has been developed are described below. 
@@ -146,7 +146,6 @@ The CCRP look to support the following articles in particular (of 30 Articles):
 - **Article 27**: _Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits. Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author._
 
 
-
 * ## **Colouring London: specific ethics policies** 
 
 As well as checking platform features and data release against the above sets of principles, specific policies have been developed for Colouring London, in relation to privacy, security, transparency, inclusivity, data quality, interoperability, and data and code accessibility, in response to findings during the platform's first development phase (2016-22). These are as follows:
@@ -278,31 +277,37 @@ _Though rigorously assess each data type to protect users' and building occupier
 
 ### **10. See also data ethics canvas assessment add link **
 
-Unedited text
+## **Notes on issues/questions we need to address**
 
- 11. Can we introduce a traffic light system for built infrastructure data in countries explaining what is and isn't available, and if not available what are the reasons? (security/privacy, commercial etc)Ethical principles/frameworks against which Colouring Cities' content and feature development are checked against: 
- Ethical issues are also discussed at though this section of the website needs to be expanded. The Centre for Digital Built Britain's summary of ethical issues (with which the CCRP was involved) is useful in highlighting areas of general concern in relation to the capture and use of built environment data https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/.
- Make explicit reference to all items in the 'PRIVACY/SECURITY' section discussed above on both the 'About' and 'Data ethics' Menu pages, and update on this GitHub issue and on the Data ethics page, as new issues arise
- Also make explicit reference on the 'Sign up' page and associated agreements to: a) Reasons for anonymity being encouraged, b) need for constructive contributions, c) treatment of data on interior of homes as private data, d) how emails are secured, e) security methods e.g. blocks on free text boxes,
- State in the contributor agreement that when you make a contribution to Colouring London, you are creating a permanent, public record of all data added, removed, or changed by you; that the database records the username and ID of the user making the edit, along with the time and date of the change, and that this information is also made publicly available through the website and through bulk downloads of the edit history.
- Design specific features to support more transparent governance and citizen engagement (see 'Planning' and 'Community' categories).
- Make explicit in the contributor 'Sign' up' and the 'About 'page that all data collected on the composition, operation and performance and dynamics of the stock buildings and of people's homes (e.g relating to location/address, use , age, size, construction materials, design team, energy performance ratings, site history, planning status, lifespan, and whether citizens think the building contributes to the city as a whole, and whether it is publicly/community owned) are intended to be used to provide data to support scientific research into urban sustainability about buildings and for anyone living in, managing, designing, building, monitoring, developing, analysing, modelling, simulating, and exploring the city's buildings - be these residents, schools, government officials, , researchers, developers, construction professionals or others. But that we as these data are open we cannot track or control their use.
- Make explicit that we do not collect data on the inside of homes - e.g. we do not link to Zoopla/Right move images, or collect information on number of rooms because we consider the internal space to be private. Make explicit exceptions to this e.g. interiors of public buildings, or planning data (e.g. listed status or live planning application status and Energy Performance Certificates both of which must be made available by government and are therefore already in the public domain.
- Make explicit that Colouring London is a prototope platform designed to facilitate a whole- of society apprach to data capture, and maintenance, and which is collaboratively created, checked and updated high quality, accurate open datasets on stock using a combination of methods- here bulk upload of existing monitored data, crowdsourcing, computational generation using inference, and live streaming.
- Create Showcase section to allow users to upload info on how they are using data
- Make explicit that the location, energy performance (EPCs), height and planning data (etc) we release are already released by government as open data- to help maintain trust on menu pages and by using icons.
-[ ] Create a Colouring Cities Research Programme GitHub site so that CCRP international outputs/code and visualisations can be easily accessed.
- Add a variety of feedback mechanisms but in a way that takes into account small size of team/need for project sustainability- .e.g filtering out noise to ensure important issues are highlighted first.
- Make edit histories clearly visible.
+* Introduce a traffic light system for built infrastructure data in countries explaining what is and isn't available, and if not available what are the reasons
 
+* Make clearer how data are checked against our ethical principles/framework
 
+*  Make explicit reference to all items in the prototype Menu 'PRIVACY/SECURITY' section discussed above on both the 'About' and 'Data ethics' Menu pages, and update on this GitHub issue and on the Data ethics page, as new issues arise
 
- Platform set up to provide a unique model for open databases on stocks able to support the UN New Urban Agenda
- Looks to collate and improve relevant open existing datasets on stocks to make more accessible, to add missing/new data of to create large-scale high quality granular datasets at city scale relevant to academia (multiple discipline), the construction industry, local government & central government (esp. planning, housing, energy, heritage), the third sector and citizens
- Data are designed to be used to be used in conjunction with machine learning and AI approaches to explore patterns in the stock, including those using made visible through longitudinal data, to reveal impediments to sustainable trajectories. Visualisation of data also allows for discussion of patterns across citizens and sectors.
- Mechanisms are required to allow for data visualisation to spot missing data, and mechanisms to be in place to allow these to be filled
- First platform to captures spatial statistics allowing long-term site dynamics to me modelled
- Show how data can be used for public good on 'Showcase' - what do we do about talking about/ identifying negative uses of data?
+* Make explicit reference on the prototype 'Sign up' page and associated agreements to: a) Reasons for anonymity being encouraged, b) need for constructive contributions, c) treatment of data on interior of homes as private data, d) how emails are secured, e) security methods e.g. blocks on free text boxes,
+
+* State in the contributor agreement that when you make a contribution to Colouring London, you are creating a permanent, public record of all data added, removed, or changed by you; that the database records the username and ID of the user making the edit, along with the time and date of the change, and that this information is also made publicly available through the website and through bulk downloads of the edit history.
+
+*  Design additional  features to support more transparent governance and citizen engagement
+
+* Make explicit in the contributor 'Sign' up' and the 'About 'page that all data collected on the composition, operation and performance and dynamics of the stock buildings and of people's homes (e.g relating to location/address, use , age, size, construction materials, design team, energy performance ratings, site history, planning status, lifespan, and whether citizens think the building contributes to the city as a whole, and whether it is publicly/community owned) are intended to be used to provide data to support scientific research into urban sustainability about buildings and for anyone living in, managing, designing, building, monitoring, developing, analysing, modelling, simulating, and exploring the city's buildings - be these residents, schools, government officials, , researchers, developers, construction professionals or others. But that we as these data are open we cannot track or control their use.
+
+* Make explicit that we do not collect data on the inside of homes - e.g. we do not link to Zoopla/Right move images, or collect information on number of rooms because we consider the internal space to be private. Make explicit exceptions to this e.g. interiors of public buildings, or planning data (e.g. listed status or live planning application status and Energy Performance Certificates both of which must be made available by government and are therefore already in the public domain.
+
+* Make explicit that Colouring London is a prototope platform, live tested
+
+* Create Showcase section to allow users to upload info on how they are using data
+
+* Make explicit that the location, energy performance (EPCs), height and planning data (etc) we release are already released by government as open data- to help maintain trust on menu pages and by using icons.
+
+* Create a Colouring Cities Research Programme GitHub site so that CCRP international outputs/code and visualisations can be easily accessed.
+ 
+* Add a variety of feedback mechanisms but in a way that takes into account small size of team/need for project sustainability- .e.g filtering out noise to ensure important issues are highlighted first.
+
+* Make edit histories clearly visible.
+
+* Show how data can be used for public good on 'Showcase' - what do we do about talking about/ identifying negative uses of data?
 
 
 
