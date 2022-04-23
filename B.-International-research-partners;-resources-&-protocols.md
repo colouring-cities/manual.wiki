@@ -40,7 +40,7 @@ The following resources are provided by the Alan Turing Institute to CCRP academ
 * Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
 research-programme
 * Free use of the Colouring Cities domain name
-* Dedicated partner page on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/
+* Dedicated partner pages on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/ and Wiki co-editing rights 
 * Access to online CCRP partner meetings managed by The Alan Turing Institute (see meeting programme below)
 * Software engineering guidance for the first stage of platform development
 * Help-in-kind support for funding applications which relate platform setup 
@@ -52,7 +52,7 @@ research-programme
 
 
 ## **CCRP partner protocols**
-CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and within a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
+CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and maintain a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
 
 ### **PROTOCOL 1. Governance**
 **Protocol**: The Colouring Cities Research Programme (CCRP) is open to registered public research institutions/universities, or national consortia of these, involved in advancing knowledge on the sustainability of the building stock. Only one research institution or one consortia institutions is able to be represented on the CCRP per country. Demonstration of partner status as a publicly funded academic research institution, regulated by a country's national body for higher education is required (E.g for the Alan Turing Institute see: https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa/ukri-list-of-approved-research-organisations). Academic emails are needed to access Turing resources.
