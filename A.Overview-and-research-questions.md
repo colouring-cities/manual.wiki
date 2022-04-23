@@ -74,7 +74,7 @@ The manual addresses these questions in its sections on:
 * Data capture and data quality
 * Interface design and stakeholder engagement
 * Governance, sustainable management and funding
-* Individual CCRP partner progress
+* Use of open data platforms as multipurpose tools
 
 Examples of questions the CCRP aims to answer from data collection, in time, include:
 * What kinds of buildings exist in the cites/national stocks within and across countries, where is each located are they are what are their specific characteristics? - e.g typology, age, use, size etc? 
@@ -85,12 +85,6 @@ Examples of questions the CCRP aims to answer from data collection, in time, inc
 * How can granular building attribute improve our understanding of the relationship of the physical environment to the socio-cultural, economic and environmental performance of stocks? 
 * How similar are typologies, and patterns relating to stocks across countries ? What learning can be shared on the success of sustainability and resilience strategies?
 * How easily can we rapidly expand the volume of data available by using computational approaches, and understanding the the relationship between attributes to infer characteristics?
-
-
-typology geolocation for retrofit targeting; planning application status tracking; developer performance tracking; energy monitoring; material waste flow tracking; heritage recording; community consultation;  building lifespan analysis and assessment of cohort survival rates; dynamic tissue classification; open 3D/4D procedural model/digital twin generation; risk assessment relating to buildings and climate change; and disaster management/reconstruction programmes support. 
-
-
- 
 
 ## **4. Promoting constructive, inclusive, collaborative, multidisciplinary research**
 The CCRP promotes Alan Turing's belief that the isolated individual does not develop any intellectual power and that it is necessary for the individual to be "_immersed_" in an environment of others, "_The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_.” (https://www.turing.ac.uk/blog/what-alan-turing-means-us). The programme brings together stakeholders expertise from across sectors, from across communities, and from across science, the humanities and the arts. It also harnesses multidisciplinary academic expertise from across countries in relation to many areas of research including: open data, data ethics, data science, computer science and software engineering,  computer vision, artificial intelligence, machine learning, energy, urban science, industrial ecology, urban morphology, procedural modelling, physics, the mathematics of cities, architectural history, history, cartography, GIS, spatial data analysis, environmental science, material science, conservation and heritage, housing, planning and architecture, crowdsourcing, community engagement, graphic design and colour. 
