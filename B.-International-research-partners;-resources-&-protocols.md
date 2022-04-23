@@ -29,12 +29,12 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
 ## **Quality control**
-Colouring Cities branding is tightly controlled to maintain programme and platform quality, and to maximise trust in the CCRP. Branding is particularly important as platform code is open and applications of it cannot be quality controlled. Experimentation with code by software developers and engineers is also desired. CCRP branding enables partners to work together to design and test a prototype to the highest standards and to ensure ethical considerations are prioritised. Clear branding also necessary to allow the purpose and principles of Colouring Cities platforms to be quickly understood, regardless of where they are based.   
+the Colouring Cities Research Programme branding is tightly controlled to maintain programme and platform quality, and to maximise trust in the CCRP. Branding is particularly important as platform code is open, and experimentation with code by software developers and engineers is also encouraged.It enables CCRP research partners to work together to design and test a prototype to the highest academic standards and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles and quality of Colouring Cities platforms to be quickly understood regardless of where they are located.   
 
-CCRP academic partners are identified by their use the Colouring Cities logo and their inclusion on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. CCRP partners are also required to sign up to CCRP protocols below.
+CCRP academic partners are identified by the Colouring Cities logo and their inclusion on in the wiki Manual and on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. CCRP partners are also required to sign up to CCRP protocols discussed further below.
 
 ## **CCRP Resources**
-The following resources are provided by the Alan Turing Institute to CCRP academic partners in addition to access to open-source code:
+The following resources are provided by the Alan Turing Institute to CCRP academic partners in addition to open-source code:
 
 * Use of the Colouring Cities Research Programme logo
 * Inclusion on Turing's Colouring Cities webpage https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-
