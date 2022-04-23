@@ -47,7 +47,7 @@ Problems with incompleteness, fragmentation, aggregation, inconsistency, inaccur
 New approaches are new urgently sought to address issues of access, fragmentation, completeness and quality that bring together multidisiplinary expertise from communities, from academia, government, industry and the third sector, and from across science, humanities and the arts. At present no public accessible integrated and linked data platforms exist, for and across countries, able to support research and practice related to providing the quality, efficiency, sustainability and resilience of stocks. The CCRP has been set up to at the Alan Turing Institute to produce a new type model for such platforms and to support its testing at international level.
 
 ## **3. Research questions**
-The main question the CCRP asks is whether open, integrated, online platforms on stocks,  on the composition, performance and dynamics, that use diverse methods of data capture and actively engaging built environment stakeholders, could create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?
+The main question the CCRP asks is whether free open data platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, could be successfully set up and managed by research institutions, at low cost to create a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?
 
 To answer this questions the CCRP explores a model for low cost, low maintenance open building attribute platforms tested across countries by academic hosts, each designed as live projects, able to be adapted and improved over time and co-managed as collaborative maintenance systems by stakeholders. These are also used test beds for experimentation with diverse approaches to data capture, synthesis, analysis and application, and double as free tools that support open, visual auditing of the stock; performance and risk monitoring; public education and school curricula; and data capture in emergency situations. As previously noted the use of colour and data visualisation to help engage diverse stakeholder groups is also central to platform design. 
 
@@ -71,7 +71,7 @@ The manual addresses these questions in its sections on:
 * Demand
 * Influences
 * Data categories
-* Data capture methods
+* Data capture and data quality
 * Interface design and stakeholder engagement
 * Governance, sustainable management and funding
 * Individual CCRP partner progress
