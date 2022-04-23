@@ -11,20 +11,20 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 > **COLOURING BAHRAIN**: The University of Bahrain's Urban and Housing Lab
 * https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
 
-* **COLOURING BRITAIN**: The Alan Turing Institute
-* * https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
+> **COLOURING BRITAIN**: The Alan Turing Institute
+* https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
 
-* **COLOURING GERMANY**: The Leibniz Institute of Ecological Urban and Regional Development
-* * https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-GERMANY
+> **COLOURING GERMANY**: The Leibniz Institute of Ecological Urban and Regional Development
+* https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-GERMANY
 
-* **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
-* * https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GREECE
+> **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
+* https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GREECE
 
-* **COLOURING LEBANON**: The American University of Beirut's Urban Lab
-* * https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
+> **COLOURING LEBANON**: The American University of Beirut's Urban Lab
+* https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
 
-* **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
-* * https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-INDONESIA
+> **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
+* https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-INDONESIA
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
