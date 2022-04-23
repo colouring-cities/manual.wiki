@@ -27,8 +27,7 @@ It also addresses Governance , design, protocols and use cases, implemntation. T
 
 
 
-## **Colouring Britain and national geographic boundaries**
-The CCRP prototype Colouring London, is currently being tested as a sustainable funding and management model tested for the UK context is described. The United Kingdom (UK) is a political term referring to the countries of England, Scotland, Wales and Northern Ireland. 'Great Britain' and 'Britain' refer to the geographic area comprising only England, Scotland and Wales. 'Colouring Britain' is first tested in terms of a national prototype rather than 'Colouring UK' as building footprints, i.e. the basic building blocks of CCRP platforms, are managed separately for Northern Ireland.  Changing political circumstances also mean that individual countries in the UK, may wish, at some point, to set up separate platforms. Though as a rule as much integration as possible between countries is sought within the CCRP, accommodation for future lawful changes to geographic boundaries is important and relevant to all CCRP partners. 
+ 
 
 ## National platform management.
 In Section B of the Manual, reasons are discussed for the choice of academic institutions, and ideally national research institutions, as CCRP platform management hosts. As part of the international programme, researchers across participating countries work together to adapt and co-work on prototype code, to maximise platform accessibility, reproducibility, usefulness and quality. 
