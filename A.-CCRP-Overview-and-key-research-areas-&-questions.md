@@ -62,13 +62,26 @@ As part of the process of platform development a number of sub questions are add
 * What is the best way to test reproduction the platform model at international scale? How can we best assess CCRP success?
 * What are the main challenges faced? 
 
-Examples of questions the CCRP asks from the data collected includes:
+The manual addresses these questions in its sections on:
+* Demand
+* Influences
+* Data categories
+* Data capture methods
+* Interface design and stakeholder engagement
+* Governance, sustainable management and funding
+* Individual CCRP partner progress
+
+Examples of questions the CCRP aims to answer from data collection include:
 * What kinds of buildings exist in the cites/national stocks within and across countries, where is each located are they are what are their specific characteristics? - e.g typology, age, use, size etc? 
 * How many of each are there? Who is responsible for them? 
 * Which are the most energy efficient? Which do communities think work best?
 * How long do different types of building last and why? Which should we be saving/adapting? All? If not why not?
 * How many buildings have been retrofitted and where? can knowledge of typology location accelerate the retrofit process?
+* How can granular building attribute improve our understanding of the relationship of the physical environment to the socio-cultural, economic and environmental performance of stocks? 
+* How similar are typologies, and patterns relating to stocks across countries ? What learning can be shared on the success of sustainability and resilience strategies?
 * How easily can we rapidly expand the volume of data available by using computational approaches, and understanding the the relationship between attributes to infer characteristics?
+
+
  
 
 * ### **Promoting constructive, inclusive, collaborative, multidisciplinary research**
