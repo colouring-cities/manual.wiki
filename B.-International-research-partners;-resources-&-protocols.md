@@ -7,7 +7,10 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
 https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA
 
-* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities 
+* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities
+https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
+
+Colouring Britain: The Alan Turing Institute 
 
  
 * Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
