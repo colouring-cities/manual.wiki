@@ -1,6 +1,7 @@
 edited by polly@64
 
 ## **CCRP research partners and platform hosts**
+
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
 Current CCRP partners are as follows. Please also see dedicated Manual pages: 
@@ -13,11 +14,13 @@ https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
 * Colouring Britain: The Alan Turing Institute
 https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
 
-* Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
+* Colouring Germany: The Leibniz Institute of Ecological Urban and Regional Development
+https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-GERMANY
 
+* Colouring Greece: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA)
 
-* Colouring Greece (Colouring Athens demo): Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development and Destination Management Agency.
-* Colouring Lebanon Colouring Beirut demo): The American University of Beirut's Urban Lab - working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
+* Colouring Lebanon: The American University of Beirut's Urban Lab 
+
 * Colouring Indonesia: King's College London & the Institut Teknologi Bandung
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
