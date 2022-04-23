@@ -1,4 +1,4 @@
-Not yet active
+Page not yet active
 
 Editor polly64. editing in progress
 
