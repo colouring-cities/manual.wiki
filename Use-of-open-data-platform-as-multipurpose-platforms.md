@@ -1,11 +1,13 @@
 
 Not yet active
 
-* typology geolocation for retrofit targeting
+* retrofit targeting
 
-* planning application status tracking; developer performance tracking
+* planning application status tracking
 
-* energy monitoring
+* developer performance tracking
+
+* energy monitoring, incentivising behaviour through visualisation
 
 * demolition/material waste flow tracking
 
