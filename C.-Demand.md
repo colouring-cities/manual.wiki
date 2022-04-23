@@ -1,3 +1,5 @@
+Not yet active
+
 Editor polly64. editing in progress
 
 # Why are integrated open data bases on stocks needed?
