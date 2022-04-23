@@ -5,25 +5,25 @@ edited by polly@64
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
 Current CCRP partners are as follows. Please also see dedicated Manual pages: 
-* **COLOURING AUSTRALIA**: The Cities Future Research Centre at the University of New South Wales
+**COLOURING AUSTRALIA**: The Cities Future Research Centre at the University of New South Wales
 * https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA
 
-* **COLOURING BAHRAIN**: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities
+**COLOURING BAHRAIN**: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities
 * https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
 
-* **COLOURING BRITAIN**: The Alan Turing Institute
+**COLOURING BRITAIN**: The Alan Turing Institute
 * https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
 
-* **COLOURING GERMANY**: The Leibniz Institute of Ecological Urban and Regional Development
+**COLOURING GERMANY**: The Leibniz Institute of Ecological Urban and Regional Development
 * https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-GERMANY
 
-* **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA)
+**COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA)
 * https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GREECE
 
-* **COLOURING LEBANON**: The American University of Beirut's Urban Lab
+**COLOURING LEBANON**: The American University of Beirut's Urban Lab
 * https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
 
-* **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
+**COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
 * https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-INDONESIA
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
