@@ -1,4 +1,7 @@
-9.2 Main interface functions  
+Not yet active. 
+Edited by @polly64
+
+
 9.2.1 Introduction
 Colouring London has been built, in its first iteration, to incorporate four core interface functions: 'View Maps', ‘Add/Edit Maps’, ‘Download Data’ and ‘Showcase’. Each is briefly described below, with initial page briefs produced by the author and Louis Jobst, in 2017, for technical feasibility checking by Tom Russell, and as pre construction consultation images are shown in Appendix 9.  
 All are four functions are active except Showcase, which is now planned for release in 2022.
