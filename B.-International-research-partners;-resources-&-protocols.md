@@ -5,7 +5,11 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 
 Current CCRP partners are as follows. Please also see dedicated Manual pages: 
 * Colouring Australia: The Cities Future Research Centre at the University of New South Wales
-* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities  
+https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA
+
+* Colouring Bahrain: The University of Bahrain's Urban and Housing Lab - working with the Bahrain Authority for Culture and Antiquities 
+
+ 
 * Colouring Germany (Colouring Dresden/Saxony demo): The Leibniz Institute of Ecological Urban and Regional Development
 * Colouring Greece (Colouring Athens demo): Urban Planning Research Lab, School of Architecture, National Technical University of Athens (NTUA)-  working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering (NTUA) supported by the Athens Development and Destination Management Agency.
 * Colouring Lebanon Colouring Beirut demo): The American University of Beirut's Urban Lab - working with the National Center for Remote Sensing (CNRS) of the Conseil National de Recherche Scientifique (CNRS-Lebanon)
