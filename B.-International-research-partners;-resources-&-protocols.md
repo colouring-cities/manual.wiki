@@ -1,4 +1,4 @@
-edited by polly@64
+Edited @polly64
 
 ## **CCRP research partners and platform hosts**
 
