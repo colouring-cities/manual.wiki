@@ -1,6 +1,6 @@
 Edited @polly64
 
-## **CCRP research partners and platform hosts**
+## **1. CCRP research partners/platform hosts**
 
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute, from London/the UK. The programme supports collaboration between international academic partners wishing to test, and co-work on Colouring Cities' reproducible model for open data platforms to improve the quality, efficiency and resilience of national stocks, and to advance the United Nations' global sustainability goals.
 
@@ -28,12 +28,12 @@ Current CCRP partners are as follows. Please also see dedicated Manual pages:
 
 We are also discussing platform testing with The Swiss Federal Laboratories for Material Science and Technology (EMPA), The Colour Research Institute, China Academy of Art, and with research institutions in Sweden and Colombia.
 
-## **Quality control**
+## **2. CCRP Quality control**
 The Colouring Cities Research Programme branding is tightly controlled to maintain programme and platform quality, and to maximise trust in the CCRP. Branding is particularly important as platform code is open, and experimentation with code by software developers and engineers is also encouraged. It enables CCRP research partners to work together to design and test a prototype to the highest academic standards and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles and quality of Colouring Cities platforms to be quickly understood regardless of where they are located.   
 
 CCRP academic partners are identified by the Colouring Cities logo and their inclusion on in the wiki Manual and on the Alan Turing Institute (ATI) CCRP website at https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme. A dedicated CCRP website, providing a portal to all CCRP platforms is also planned for late 2022. These are the only applications of Colouring Cities code endorsed by the Alan Turing Institute. CCRP partners are also required to sign up to CCRP protocols discussed further below.
 
-## **CCRP Resources**
+## **3. CCRP Resources**
 The following resources are provided by the Alan Turing Institute to CCRP academic partners in addition to open-source code:
 
 * Use of the Colouring Cities Research Programme logo
@@ -51,7 +51,7 @@ research-programme
 * Opportunities to co-work on international funding bids
 
 
-## **CCRP partner protocols**
+## **4. CCRP partner protocols**
 CCRP partners are asked to sign up to the following protocols to enable academic teams to operate within a clearly defined ethical framework, help advance key research questions, maximise efficiency, and maintain a welcoming, non-competitive environment that promotes open knowledge, multidisciplinary working and seeks to help solve complex urban problems and address sustainability issues for the public good.
 
 ### **PROTOCOL 1. Governance**
@@ -109,16 +109,14 @@ CCRP partners are asked to sign up to the following protocols to enable academic
 
 **Justification**: An exit strategy is required for partners wishing to exit the programme for any reason. 
 
-## **Meeting dates 2022**
+## **5. CCRP Meeting dates 2022**
 These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour Cities leads/Principal investigators (PIs) and engineering teams, every 8 weeks though everyone is welcome to sit in. 2 hour meetings are held, for everyone, 3 times a year to which guest speakers collaborating on the project will also be invited.
 
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
 | 20 April      | 7-8am GMT | PIs
 | 18 May        | 7-8am GMT | Engineering
-| 25 May        | 7-9am GMT | All + guest speakers
-| 5  June       | 7-8am GMT | PIs
-| 13 July       | tbc       | Engineering
+| tbc  June     | 7-8am GMT | PIs
 | 10 August     | 7-8am GMT | PIs
 | 7 September   | tbc       | Engineering
 | 21 September  | 7-9am GMT | All + guest speakers
