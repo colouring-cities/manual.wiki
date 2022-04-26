@@ -9,12 +9,13 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * B:   International research partners, resources & CCRP protocols
 * C:   The need for integrated open databases for buildings stocks
 * D:   Colouring London prototype set-up: Methods, influences and overview
+* E:   Governance, key stakeholders, funding and maintenance model
 * E:   Data categories, choosing and structuring data
 * F:   Data capture and data quality
 * G:   Data ethics
 * H:   Interface development and multistakeholder engagement
 * I:   Technical architecture and technical requirements 
-* J:   Governance and funding model
+
 * K:   CCRP set-up and international testing. Summary of key findings 2020 to 2022
 * L:   Open data platforms as multipurpose tools
 * M0:  CCRP achievements & additional research collaborations
