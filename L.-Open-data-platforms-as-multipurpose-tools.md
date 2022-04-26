@@ -2,13 +2,19 @@
 Not yet active
 
 ## **Examples of open database value and open database applications**
-Colouring Cities' platforms are designed to be highly efficient and cost effective. In the first instance these operate as open databases able to be used in multiple applications by researchers and stakeholders,  and tested by CCRP partners as recorded by individual country platforms in Section M. Examples of stakeholders to whom data are applicable include:
+Colouring Cities' platforms are designed to be highly efficient and cost effective. In the first instance platforms operate as open databases providing comprehensive data at building level and city scale for multiple types of data relevant to researchers and stakeholders. Applications tested by CCRP academic partners are recorded by individual country platforms in Section M.
 
-* Academic researchers involved in research into: urban analytics, urban science, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, AI and machine learning and digital twins 
+Research areas and stakeholders to whom data are applicable include:
 
-* Local and central government departments involved in housing, planning, infrastructure, energy, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation. 
+* Academic researchers involved in research into: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins 
 
-* Construction industry/property specialists involved in the construction, design, retrofit, management, maintenance and sale of buildings
+* Local and central government departments involved in housing, planning, infrastructure, energy, sustainable cities, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation; 
+
+* Construction industry/property specialists involved in the construction, design, retrofit, management, maintenance and sale of buildings;
+
+* Third sector institutions (i.e.neither commercial nor public sector) involved in housing, energy, building design, construction, conservation and repair, planning, education, innovation in technology, sustainability, and community engagement in planning;
+
+* Communities including citizens, community groups and schools.  
 
 
 
