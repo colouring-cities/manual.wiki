@@ -2,9 +2,9 @@
 Not yet active
 
 ## **Examples of open database value and open database applications**
-Colouring Cities' platforms are designed to be cost effective and highly efficient. In the first instance platforms operate as open databases providing comprehensive data at building level and city scale for multiple types of data relevant to researchers and stakeholders. Data types are discussed in Section E. Applications tested by CCRP academic partners are recorded by individual country platforms in Section M.
+Colouring Cities' platforms are designed to be cost effective and highly efficient. In the first instance platforms operate as open databases providing comprehensive data at building level and city scale for multiple types of data relevant to stakeholders. Data types are discussed in Section E. Applications tested by CCRP academic partners are recorded by individual country platforms in Section M.
 
-Platforms are designed to be of relevance to, and to encourage expert input from:  
+Platforms are designed to be of relevance to, and to encourage expert input from the following stakeholder groups:  
 
 * Academic researchers involved in research into: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
 
@@ -17,9 +17,15 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Citizens and community planning groups using and maintaining buildings.  
 
 
+## **Examples of types of data captured and their application by stakeholders**
 
+* Use of current building characteristics to predict energy consumption
 
-
+* Use of current building characteristics to predict energy consumption
+* Use of current building characteristics to predict energy consumption
+* Use of current building characteristics to predict energy consumption
+* Use of current building characteristics to predict energy consumption
+* Use of current building characteristics to predict energy consumption
 
 
 
