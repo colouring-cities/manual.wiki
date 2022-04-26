@@ -17,7 +17,7 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Citizens and community planning groups using and maintaining buildings.  
 
 
-##**Examples of application by stakeholders of the 12 main categories of spatial data captured**
+## **Examples of application by stakeholders of the 12 main categories of spatial data captured**
 
 * Application of location data to allow stocks and other physical urban infrastructure components including streets and plots to be spatially analysed at granular level.
 * Use land use data Use of current building characteristics to improve the measurement of energy consumption
@@ -29,7 +29,7 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Use of time series data to identify locked in patterns and cycles and sustainable and unsustainable trajectories
 
 
-##**platforms as multipurpose data visualisation tools**
+## **platforms as multipurpose data visualisation tools**
 
 Using visualisation, platforms are also designed to: 
 
