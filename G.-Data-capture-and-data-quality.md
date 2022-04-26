@@ -41,7 +41,13 @@ Once maps are fully coloured in they Colouring Cities constant enrichment and up
 
 As noted above an unexpected degree of agreement on relevant data types for inclusion was noted during UK and international consultation. very few specific request for additional subcategories were made at this stage other than from the Historic England which asked for more detailed designation subcategories.  A notable limitation of the informality and ad hoc nature of the first stage consultation process was that consultation meetings were not recorded. This has meant that, though all consultees were/are credited on the platform,  recommendations leading to any category adjustments were not tracked. Methods to facilitate and improve recording of stakeholder input into category adjustments in future are outlined below
 
-
+The consultation method designed to build the collaborative maintenance network foundations involved the following: 
+•	identifying stakeholders; 
+•	understanding which categories and features were of particular interest of interest and why; 
+•	discussing how stakeholders thought the interface could be improved to help support their work and engage their specific audience/s; 
+•	requesting information on ideal data formats; 
+•	working out how stakeholders might best like to contribute (such as through the provision of bulk data, technical support, voluntary contributions from members, expert advice, launch venues, publicity or funding). 
+•	Developing a win–win scenario for each partner body (as successfully tested at the Building Exploratory.
 
 
 
