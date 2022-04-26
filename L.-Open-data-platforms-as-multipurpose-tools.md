@@ -4,9 +4,9 @@ Not yet active
 ## **Examples of open database value and open database applications**
 Colouring Cities' platforms are designed to be cost effective and highly efficient. In the first instance platforms operate as open databases providing comprehensive data at building level and city scale for multiple types of data relevant to researchers and stakeholders. Data types are discussed in Section E. Applications tested by CCRP academic partners are recorded by individual country platforms in Section M.
 
-Research areas and stakeholders to whom data are applicable include:
+Platforms are designed to be of relevance to, and to encourage expert input from:  
 
-* Academic researchers involved in research into: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins 
+* Academic researchers involved in research into: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
 
 * Local and central government departments and institutions involved in housing, planning, infrastructure, energy, sustainable cities, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation; 
 
