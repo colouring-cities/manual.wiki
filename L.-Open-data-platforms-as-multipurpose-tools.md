@@ -29,7 +29,7 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Use of time series data to identify locked in patterns and cycles and sustainable and unsustainable trajectories
 
 
-## **platforms as multipurpose data visualisation tools**
+## **Platforms as multipurpose data visualisation tools**
 
 Using visualisation, platforms are also designed to: 
 
