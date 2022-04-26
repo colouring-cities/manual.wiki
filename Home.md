@@ -10,13 +10,14 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * C:   The need for integrated open databases for buildings stocks
 * D:   Colouring London prototype set-up: Methods, influences and overview
 * E:   Data categories, choosing and structuring data
-* F:   Selecting and testing data capture methods. Data quality, coverage & updating
-* G:   Developing the open data ethics framework & choosing open data licences
-* H:   Technical architecture and technical requirements
-* I:   Designing the interface to facilitate multi-stakeholder engagement
-* J:   Developing a sustainable management and funding model & scaling up
+* F:   Data capture and data quality
+* G:   Data ethics
+* H:   Interface development and multistakeholder engagement
+* I:   Technical architecture and technical requirements 
+* J:   Governance and funding model
 * K:   CCRP set-up and international testing. Summary of key findings 2020 to 2022
-* L:   Platform enhancement: Complementary collaborative research
+* L:   Open data platforms as multipurpose tools
+* M0:  CCRP achievements & additional research collaborations
 * M1:  Colouring Australia
 * M2:  Colouring Bahrain
 * M3:  Colouring Britain
