@@ -1,9 +1,11 @@
 
 Not yet active
 
-* retrofit targeting
+Colouring Cities' platforms are designed to be highly efficient and cost effective, and operate not only as open databases but also as free tools designed to visualise the following to support sustainable development: 
 
-* planning application status tracking
+* Retrofit targeting
+
+* Planning application status tracking
 
 * developer performance tracking
 
