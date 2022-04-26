@@ -21,10 +21,10 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * M1:  Colouring Australia
 * M2:  Colouring Bahrain
 * M3:  Colouring Britain
-* M4:  Colouring Germany (Saxony/Dresden demo)
-* M5:  Colouring Greece (Athens demo)
-* M6:  Colouring Indonesia (Bandung demo)
-* M7:  Colouring Lebanon (Beirut demo)
+* M4:  Colouring Germany
+* M5:  Colouring Greece
+* M6:  Colouring Indonesia
+* M7:  Colouring Lebanon
 
 ### **Appendices**
 * N1. Appendix 1: Colouring London: References
