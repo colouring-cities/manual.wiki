@@ -29,9 +29,9 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Use of time series data to identify locked in patterns and cycles and sustainable and unsustainable trajectories
 
 
+## **platforms as multipurpose data visualisation tools""
 
-
-include  pages but also as free tools that to support the sustainable development of stocks and cities through the visualisation of data. Using visualisation, platforms are also designed to help: 
+Using visualisation, platforms are also designed to: 
 
 * Facilitate appropriate retrofit targeting, through typology geolocation
 
