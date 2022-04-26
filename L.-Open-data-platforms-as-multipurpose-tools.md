@@ -17,15 +17,17 @@ Platforms are designed to be of relevance to, and to encourage expert input from
 * Citizens and community planning groups using and maintaining buildings.  
 
 
-## **Examples of types of data captured and their application by stakeholders**
+## **Examples of application by stakeholders of the 12 main categories of spatial data captured**
 
-* Use of current building characteristics to predict energy consumption
+* Application of location data to allow stocks and other physical urban infrastructure components including streets and plots to be spatially analysed at granular level.
+* Use land use data Use of current building characteristics to improve the measurement of energy consumption
+* Use of current building characteristics  and planing to data to provide free context data for planning authorities and developers.
+* Use of demolition data to track material waste flows
+* Use of designation data to geolocate buildings classified as of particular public value/interest, and to pinpoint areas/sites where rates of change are permanently constrained and slowed.
+* Use of community data 
+* Use of lifespan data for typologies to identify vulnerabilities to improve accuracy of housing longevity/forecasting models
+* Use of time series data to identify locked in patterns and cycles and sustainable and unsustainable trajectories
 
-* Use of current building characteristics to predict energy consumption
-* Use of current building characteristics to predict energy consumption
-* Use of current building characteristics to predict energy consumption
-* Use of current building characteristics to predict energy consumption
-* Use of current building characteristics to predict energy consumption
 
 
 
