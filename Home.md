@@ -6,9 +6,9 @@ Please feel free to use text from the manual. Our only requirement is that you u
 ## **Contents/Sections**
 
 * A:   CCRP Overview and key research areas & questions
-* B:   International CCRP research partners, resources & CCRP protocols
+* B:   International research partners, resources & CCRP protocols
 * C:   The need for integrated open databases on buildings stocks
-* D:   Colouring London prototype set-up: Method influences and overview
+* D:   Colouring London prototype set-up: Methods,  influences and overview
 * E:   Choosing data categories, structuring data and consultation
 * F:   Selecting and testing data capture methods. Data quality, coverage & updating
 * G:   Developing the open data ethics framework & choosing open data licences
