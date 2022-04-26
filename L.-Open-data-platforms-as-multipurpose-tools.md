@@ -1,21 +1,35 @@
 
 Not yet active
 
-Colouring Cities' platforms are designed to be highly efficient and cost effective, and operate not only as open databases but also as free tools designed to visualise the following to support sustainable development: 
+## **Examples of open database value and open database applications**
+Colouring Cities' platforms are designed to be highly efficient and cost effective. In the first instance these operate as open databases able to be used in multiple applications by researchers and stakeholders,  and tested by CCRP partners as recorded by individual country platforms in Section M. Examples of stakeholders to whom data are applicable include:
 
-* Retrofit targeting
+* Academic researchers involved in research into: urban analytics, urban science, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, AI and machine learning and digital twins 
 
-* Planning application status tracking
+* Local and central government departments involved in housing, planning, infrastructure, energy, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation. 
 
-* developer performance tracking
+* Construction industry/property specialists involved in the construction, design, retrofit, management, maintenance and sale of buildings
 
-* energy monitoring, incentivising behaviour through visualisation
 
-* demolition/material waste flow tracking
 
-* heritage recording
 
-* community consultation
+
+
+
+
+include  pages but also as free tools that to support the sustainable development of stocks and cities through the visualisation of data. Using visualisation, platforms are also designed to help: 
+
+* Facilitate appropriate retrofit targeting, through typology geolocation
+
+* Incentivise behavioural change to reduce emissions using energy performance data 
+
+* Track rates material waste flows from stocks using demolition data
+
+* Track developer performance over time in terms of energy performance, and quality according to communities
+
+* Capture public views on unprotected heritage to be protected
+
+* Encourage interest in urban heritage and diversity and richness of urban areas at local, regional, national and intrenational level
 
 * building lifespan analysis and assessment of cohort survival rates
 
