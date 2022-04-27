@@ -11,7 +11,18 @@ Academic hosting is considered to be the most suitable governance model to overs
 
 Current difficulties in accessing building attribute data across countries demonstrates that specific drivers are needed for stakeholders to take on centralised management of open data platforms to support multistakeholder engagement. 
 
-The four main stakeholder groups are as follows:
+The five main stakeholder groups can be summarised follows:
+
+* Academic departments involved in research into one or more of the following area: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
+
+* Local and central government departments and institutions involved in housing, planning, infrastructure, energy, sustainable cities, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation; 
+
+* Construction industry/property specialists involved in the construction, design, retrofit, management, maintenance and sale of buildings;
+
+* Third sector institutions (i.e.neither commercial nor public sector) involved in housing, energy, building design, construction, conservation and repair, planning, education, innovation in technology, sustainability, and community engagement in planning;
+
+* Citizens and community planning groups using and maintaining buildings.  
+
 
 
 
