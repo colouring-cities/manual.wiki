@@ -36,7 +36,7 @@ the management of collaborative open data platforms at low cost
 * live capture of data to support emergency situations (as OSM)
 * open licences and open data protocols 
 
-The foundations are also interesting in terms of their financial model and the scale of fundraising they have achieved within 20 years. Wikimedia is particularly interesting in that it has has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity', andaims for a permanent model as does the CCRP. In addition to this Wikimedia raised $162 million in 2020/21 (compared to $80,000 when set up in 2003/4) and holds total assets for that year of $231 million, which exclude endowment figures.  Its annual expenditure for 2020/21 was £111 million (compared to $23,000 in 2003) (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics. 
+ 
 
 In 2019, the Colouring London prototype was named by the Open Data Institute, alongside Wikipedia and OSM, as a successful example of a collaborative maintenance initiative (https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/). Though at a far less developed stage, the ODI identified similarities in the approach used to develop the Colouring Cities prototype, specifically:
  
@@ -55,7 +55,11 @@ the open, collaborative model the CCRP model is in fact more closely aligned to 
 The key advantages identified in terms of academic hosting below:
 following Academic research institutions involved in building stock research have been chosen as platform hosts to maximise platform efficiency and data quality. These are permanent bodies involved in research for the public good; hold expert knowledge often across many relevant discipline, plan for the long-term; must adhere to ethical standards and accreditation protocols, and are overseen by national higher education authorities (e.g. see UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/). They possess the necessary infrastructure to manage platforms (including communications and funding application support) and are considered impartial and trustworthy bodies (add ref). They also promote rigour in research and understand that many different methods may have to be tested, and that this will take time. Initial testing of the academic governance model, first at University College London, and then at the Alan Turing Institute also indicates that national research institutions or consortia may be better placed to act as national hosts than individual universities as their role is to facilitate knowledge sharing. Collaboration within and between universities is also less likely to be impeded by competition for academic profile or grants. Academic emails are required to ensure research programme resources, and academic partner time, are accessed by approved academic collaborators and staff.
 
- 
+## **Funding and fundraising**
+The foundations are also interesting in terms of their financial model and the scale of fundraising they have achieved within 20 years. Wikimedia is particularly interesting in that it has has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity', andaims for a permanent model as does the CCRP. In addition to this Wikimedia raised $162 million in 2020/21 (compared to $80,000 when set up in 2003/4) and holds total assets for that year of $231 million, which exclude endowment figures.  Its annual expenditure for 2020/21 was £111 million (compared to $23,000 in 2003) (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics.
+
+
+
 
 
 ## **Choice of academic governance**
