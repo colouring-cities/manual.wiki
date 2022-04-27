@@ -35,9 +35,10 @@ Both Wikipedia and OSM have, through their collaborative maintenance model effec
 * Producing a meaningful and high-quality database
 * Making data more accessible in a way that can be useful to as many people as possible
  
-However The CCRP model is more closely aligned to Zooniverse, whose web portal is owned and managed by an alliance of US and UK institutions, and whose data are collected for used in scientific research.
+However CCRP model is in fact more closely aligned to the citizen science initiative Zooniverse, whose data are collected for used in scientific research.whose web portal is owned and managed by an alliance of US and UK institutions, and 
 
 
+## **Choice of academic governance**
 High quality software engineering (SE) is essential for platform success
 High quality software engineering teams are difficult to put together and to maintain
 Ongoing change of engineers on teams should be expected from the outset
