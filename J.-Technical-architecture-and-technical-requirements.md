@@ -136,13 +136,13 @@ Creative Commons (CC) licences provide flexibility for authors (and can include 
 
 ## **CCRP software engineering international group**
 * Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
-* Software engineering: Ed Chalstrey (Alan Turing Institute Research Engineering Group)
-* Colouring London prototype special projects: Mateuz Konieczny
-* Colouring Australia:
-* Colouring Lebanon/Beirut:
-* Colouring Bahrain:
-* Colouring Greece:
-* Colouring Indonesia:
+
+* Colouring Australia: ADD
+* Colouring Britain (prototype): Tom Russell; Ed Chalstrey (Alan Turing Institute Research Engineering Group)
+* Colouring Lebanon/Beirut: ADD
+* Colouring Bahrain: ADD
+* Colouring Greece: ADD
+* Colouring Indonesia: Currently being appointed 
  
 
 ## **Colouring Cities software engineering history 2016- present**
