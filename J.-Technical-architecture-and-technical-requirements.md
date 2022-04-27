@@ -11,13 +11,14 @@ This section describes technical set up and open licences and is written for bot
 
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
 
-The main language used is TypeScript, with Python scripts for some data preparation.
+The main language used is TypeScript, with Python scripts for some data preparation. ADD
 
 ## **CCRP demonstration platform set up requirements, stages and typical time frame**
-....
+ADD
 
 ## **Engineering skills required for platform set up and management**
 Colouring Cities Technical Requirements 
+ADD
 
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
@@ -55,7 +56,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 
 
 ## **Use of Colouring Cities domain name**
-Turing can provide citycountry.colouringcities.org at no cost as we own colouringcities.org already (purchased in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
+Turing can provide city or country.colouringcities.org at no cost as we own colouringcities.org already (purchased in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
 
 ## **Server and storage requirements**
 
@@ -111,13 +112,13 @@ A similar setup to the one described above on Azure would budget at around GBP 1
 
 Other cloud providers have very similar services for similar prices. 
 ## **Translation tools**
-....
+ADD
 
 ## **Backups and security**
-
+ADD
 
 ## **Anticipated ongoing technical costs**
-...,
+ADD
 
 ## **Open Licences**
 The process of granting open licences is essential to give users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. Recommendations for open data and open code licences were made in 2016 by Tom Russell. 
@@ -131,7 +132,7 @@ Copyright on Colouring London open code, released via GitHub, is shared among al
 Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.)). 
 
 ## Use of GitHub
-
+ADD
 
 
 ## **CCRP software engineering international group**
