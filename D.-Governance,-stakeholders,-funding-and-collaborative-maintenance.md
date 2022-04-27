@@ -6,12 +6,10 @@ The Colouring Cities Research Programme (CCRP) tests a new type of governance mo
 Governance of infrastructure data platforms is argued by Hagel to be the most the most important dimension of data sharing platforms as this _'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services/_ (ref). The World Economic Forum note that governance also offers '_the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour'_ and reinforce environmental and social sustainability standards for the purpose of reaching common goals' (WEF, 2020).  Mukhopadhyay and Bouwman note how defining protocols helps to translate governance and design requirements into concrete procedures and source code (cf. Mukhopadhyay and Bouwman, 2019). '_Protocols represent the specific roles of platform participants and their tasks, relations and decisions associated within each domain and between the domains of governance. They guide decisions towards achieving shared values and objectives. Protocols function as a common language for stakeholders to develop the platform without the need to become too technical. Low and no-code environments increase the adaptability of the platform and the integration of use cases'_ (Soto et al., 2015).  (See https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/).
 
 
-## **Choice of academic governance/platform hosting**
-Academic hosting is considered to be the most suitable governance model to oversee a step change in the scale, range and quality of open data on buildings/national stocks available. Alternative options are hosting by government, by third sector institutions or by open data foundations.   
+## **Choice of academic governance over governance by other types of stakeholder **
+Academic hosting is considered to be the most suitable governance model to oversee a step change in the scale, range and quality of open data on buildings/national stocks available. Hosting by other types of stakeholder is considered likely to be less efficient in providing the volume and quality of data required to meet specific sustainability goals and to answer the specific research questions asked by the Colouring Cities Research Programme as set out in Section A.
 
-Current difficulties in accessing building attribute data across countries demonstrates that specific drivers are needed for stakeholders to take on centralised management of open data platforms to support multistakeholder engagement. 
-
-The five main stakeholder groups can be summarised follows:
+Main CCRP beneficiaries/stakeholders have been identified as follows: 
 
 * Academic departments involved in research into one or more of the following area: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
 
@@ -21,7 +19,13 @@ The five main stakeholder groups can be summarised follows:
 
 * Third sector institutions (i.e.neither commercial nor public sector) involved in housing, energy, building design, construction, conservation and repair, planning, education, innovation in technology, sustainability, and community engagement in planning;
 
-* Citizens and community planning groups using and maintaining buildings.  
+* The Open knowledge movement encouraging sharing data across sectors and with citizens in line with specific protocols
+
+* Citizens and community groups using and maintaining buildings  
+
+Of these stakeholder groups, Academic governance of CCRP platforms is being tested over governance by other types of stakeholder group. Governance involves the ability to represent interest of all stakeholder groups. The goals and  requires management by an independent trusted, non-profit body, that has specialist skills in the built environment and who's goals are to improve the built environment for the public good. 
+
+ be required to maximise the potential for whole-of-society governance by a body set up an 
 
 
 
@@ -30,6 +34,12 @@ The five main stakeholder groups can be summarised follows:
 
 
 
+
+not considered able to to provide the   bof hosting by government, by third sector institutions or by open data foundations.   
+
+Current difficulties in accessing building attribute data across countries demonstrates that specific drivers are needed for stakeholders to take on centralised management of open data platforms to support multistakeholder engagement. 
+
+Fivemain stakeholder groups can be summarised follows
 Mechanisms cross departmental, and public sharing of data on stocks and infrastructure are either insufficient, or that significant impediments still exist to platform set up. A key problem with government departments is that they remain, commonly, heavily siloed with have remit/budgets requiring them focus on specific outputs relating to the stock. Cross departmental units, such as the Geospatial Commission in the UK are likely to focus on the promotion of data sharing and lifting of legislative barriers to this and are not suitable, or set up for platform management. Colouring Cities platforms need to be agile and experimental and free to explore and experiment over the long term and require hosts. They also need to be responsive to testing new applications, new collaborations and opportunities for diverse funding sources  
 
 Applications for the platform and for data held by it are extremely diverse as are stakeholder groups. Relevant public institutions involved architecture, planning, construction, engineering, surveying, housing, etc have too narrow a focus to run the multidisciplinary/cross sector platform, and also will be associated by the public with a specific area of expertise. that   and y and too closely associa identified with a single area of CCRP interest ed on too narrow an too focused on a single area of e[ertise Globally successful models for open data platforms collaboratively maintained by stakeholders and managed to high ethical standards, using open data licences and protocols, already exist. Two of the most successful are Wikipedia and OpenStreetMap (OSM). OSM has over 8 million users, and was set up as non-profit Foundation in 2006. It is a non-profit organisation run by a board of directors voted for by members. The Foundation is loosely managed with a board of directors and an advisory board. It oversees the OSM server, accepts and allocate donations, engages with working groups (https://wiki.osmfoundation.org/wiki/About). The Wikimedia Foundation, which has over 43 million English Wikipedia accounts, of which around 126,000 have made at least one edit during the last month, was established as a nonprofit in 2003, hosts 13 collaborative knowledge projects including Wikipedia. Like OSM it maintain servers, and also builds relevant software, and collects and distributes donations to collaborating groups. It actively seeks partnerships and has over 500 staff and contractors, as well as a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). 
