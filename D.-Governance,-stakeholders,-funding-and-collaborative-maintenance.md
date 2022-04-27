@@ -1,4 +1,4 @@
-Not yet active. Currently being edited by @polly64. 
+Page not yet active. Under construction 
 
 ## **Introduction**
 The Colouring Cities Research Programme (CCRP) tests an academic governance model for collaboratively managed open data platforms on building stocks. The CCRP model has been arrived at as a result of over seven years of experimentation with the Colouring London prototype platform (UK). It is managed from the UK by The Alan Turing Institute, in collaboration with international CCRP academic partners (see also section M).
