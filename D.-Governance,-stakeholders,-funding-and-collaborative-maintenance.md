@@ -35,7 +35,9 @@ Both Wikipedia and OSM have, through their collaborative maintenance model effec
 * Producing a meaningful and high-quality database
 * Making data more accessible in a way that can be useful to as many people as possible
  
-However CCRP model is in fact more closely aligned to the citizen science initiative Zooniverse, whose data are collected for used in scientific research.whose web portal is owned and managed by an alliance of US and UK institutions, and 
+Though many aspects of crowdsourcing used in OSM and Wikipedia are drawn from and the open, collaborative model the CCRP model is in fact more closely aligned to the citizen science initiative Zooniverse, where data are crowsourced for used in scientific research but where the web portal is owned and managed by an alliance of US and UK institutions. 
+
+ 
 
 
 ## **Choice of academic governance**
