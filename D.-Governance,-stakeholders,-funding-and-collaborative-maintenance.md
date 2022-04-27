@@ -9,11 +9,11 @@ Governance of infrastructure data platforms is argued by Hagel to be the most th
 ## **Choice of academic governance over governance by other types of stakeholder**
 Academic hosting is considered to be the most suitable governance model to oversee a step change in the scale, range and quality of open data on buildings/national stocks available. Hosting by other types of stakeholder is considered likely to be less efficient in providing the volume and quality of data required to meet specific sustainability goals and to answer the specific research questions asked by the Colouring Cities Research Programme as set out in Section A.
 
-Main CCRP beneficiaries/stakeholders have been identified as follows: 
+Main CCRP platform beneficiaries and stakeholders can be summarised as follows: 
 
 * Academic departments involved in research into one or more of the following area: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
 
-* Local and central government departments and institutions involved in housing, planning, infrastructure, energy, sustainable cities, heritage, urban vitality, health, education, community wellbeing, community engagement, improvements in information technology, innovation, property taxation; 
+* Local and central government departments and institutions involved in housing, planning, infrastructure, energy, sustainable cities, heritage, urban vitality, health, education, community well being, community engagement, improvements in information technology, innovation, property taxation; 
 
 * Construction industry/property specialists involved in the construction, design, retrofit, management, maintenance and sale of buildings;
 
