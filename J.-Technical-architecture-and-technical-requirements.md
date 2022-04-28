@@ -150,7 +150,7 @@ A long term ambition will be to develop a `Colouring-CityX` repository, which ne
 * Colouring Britain (prototype): Tom Russell; Ed Chalstrey (Alan Turing Institute Research Engineering Group)
 * Colouring Lebanon/Beirut: New appointment be confirmed once programme reactivated
 * Colouring Bahrain: Ali Naser
-* Colouring Germany: To be confirmed
+* Colouring Germany: Theodor Rieche
 * Colouring Greece: Yiorgos Panagiotopoulos
 * Colouring Indonesia: Currently being appointed 
  
