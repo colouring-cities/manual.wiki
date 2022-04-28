@@ -19,7 +19,7 @@ The main language used is TypeScript, with Python scripts for some data preparat
 Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
 
-* ## **CCRP Colouring platform ongoing anticipated maintenance costs/requirements**
+* ## **CCRP Colouring platform estimated ongoing annual maintenance costs/requirements**
 ADD
 
 * ## **Software engineering skills required for platform set up and management**
