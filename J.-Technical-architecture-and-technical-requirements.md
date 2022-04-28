@@ -19,11 +19,11 @@ The main language used is TypeScript, with Python scripts for some data preparat
 Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
 
-## **CCRP Colouring platform ongoing anticipated maintenance costs/requirements**
+* ## **CCRP Colouring platform ongoing anticipated maintenance costs/requirements**
 ADD
 
-## **Software engineering skills required for platform set up and management**
-Colouring Cities Technical Requirements 
+* ## **Software engineering skills required for platform set up and management**
+* Colouring Cities Technical Requirements 
 ADD
 
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
