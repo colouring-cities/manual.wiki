@@ -3,13 +3,20 @@ Not yet active. Currently being edited by @polly64.
 ## **Introduction**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative which tests an academic governance model for collaboratively managed open data platforms on building stocks. The CCRP model has been arrived at as a result of over six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and then at The Alan Turing Institute (UK's national institute for data science and AI) in discussion with CCRP academic partners. The CCRP is overseen by Turing, which also runs the Colouring London and Colouring Britain prototype platforms. It is managed in collaboration with research partners, within participating countries, who reproduce and co-work on open-source code and content, and independently run individual Colouring platforms in line with CCRP protocols (see Section B). 
 
-Open databases within Colouring platforms, form the main component of platforms, though other mechanisms are also built into platforms to help drive scientific research and behavioural change relating to stock and city sustainability. Databases are maintained using a highly successful collaborative maintenance model, tested over many years, at international level, by [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap](https://www.openstreetmap.org/). This involves crowdsourcing data, and for diverse stakeholders to add and verify specified types of data and/or data of their choice. The CCRP model also has similarities with the citizen science initiative [Zooniverse](https://www.zooniverse.org/about) in which data are crowdsourced to help solve specific problems in scientific research. 
+Open databases within Colouring platforms, form the main component of platforms, though other mechanisms are also built into platforms to help drive scientific research and behavioural change relating to stock and city sustainability. Databases are maintained using a highly successful collaborative maintenance model, tested over many years, at international level, by [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap](https://www.openstreetmap.org/). This involves crowdsourcing data, and for diverse stakeholders to add and verify specified types of data and/or data of their choice. The CCRP model also has similarities with the citizen science initiative [Zooniverse](https://www.zooniverse.org/about)in which data are crowdsourced to help solve specific problems in scientific research and volunteer contributions are converted in measurable results, which is also run by an academic consortium and where platform interfaces are also specifically designed to maximise inclusivity and diversity of participating audience groups. 
 
-The main differences between Colouring platforms and other types of data capture models is that it:
-* Combines a model crowdsourcing of data for use in scientific research with collaborative open database models 
-* Tests crowdsourcing of data alongside computational approaches to data capture to improve data quality and coverage through expert feedback loops
-* provides open-source code for platforms
-* Is run as an academic research programme designed to address research questions in a single area of research, the sustainability of the building stock, an area also of relevance to many other citizens in government, industry, the third sector and community as a whole. 
+The main differences between the CCRP and other citizen science and open database initiatives are that:  
+
+* Colouring platforms are designed to address issues and research questions in relation to a specific research goal - the provision of data on the composition, performance and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
+* The CCRP's primary task is to develop open-source code able to be tested and co-worked on by academic partners across countries to meet the above common goal
+* Colouring platforms are specifically designed to provide data types of relevance to academia, government, industry, the third sector and the community, to facilitate a whole-of-society-approach to meet this goal.
+* Colouring platforms operate as open databases but also as performance tracking, quality control, and open auditing tools;
+* Colouring platforms test crowdsourced data alongside computational approaches, to try to create feedback loops that improve both data coverage and quality.
+
+
+
+
+ 
 * Uses the platform to improve sustainable practice. 
 help drive behavioural change Is provides open-source code for platformsand encourages them to encourages combines the collaborative open database model with the model crowdsourcing of data for use in scientific researchis that a specific subject area is focused, that of the building stock, and that specific
 
