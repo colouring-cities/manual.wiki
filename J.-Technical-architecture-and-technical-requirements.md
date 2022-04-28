@@ -3,9 +3,9 @@ Semi active Editing in progress.
 This section describes technical set up and open licences and is written for both technical and non-technical users. 
 
 * ## Key links
-* [Documentation on setting up a development environment](https://github.com/colouring-cities/colouring-london/blob/master/docs/setup-dev-environment.md)
-* [Colouring London code repository](https://github.com/colouring-london/colouring-london/)
-* [Colouring Cities GitHub organisation](https://github.com/colouring-cities)
+* * [Documentation on setting up a development environment](https://github.com/colouring-cities/colouring-london/blob/master/docs/setup-dev-environment.md)
+* * [Colouring London code repository](https://github.com/colouring-london/colouring-london/)
+* * [Colouring Cities GitHub organisation](https://github.com/colouring-cities)
 
 * ## **Technical diagram and summary description**
 
