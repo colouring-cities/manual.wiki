@@ -16,11 +16,11 @@ Open databases form the main component of Colouring Cities' platfroms. Databases
 
 ![CCRP structure](https://user-images.githubusercontent.com/42236514/165682987-3bf94942-b160-405d-a5be-07f92f6c7a3c.JPG)
 
-The main difference between the CCRP and other citizen science and open data initiatives that involve crowdsourcing is that the CCRP's primary task is to develop open-source code for open data platforms able to be tested and co-worked on by academic partners across countries to help meet the specific goal of global sustainability goals, and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
+The main difference between the CCRP and other crowdsourcing initiatives is that the CCRP's primary task is to develop open-source code for open data platforms, able to be tested and co-worked on by academic partners across countries, to help meet the specific goal of global sustainability goals, and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
 
 * to facilitate a whole-of-society-approach to meet sustainability goals by both engaging, and providing data of relevance to, academia, government, industry, the third sector involved in the design, construction,management, maintenance, and research into building stock as well as citizens living in and using buildings.
-* help unpick problems within a specific area of research, the building stock, by collecting data and show how data can be used to improve building and area sustainability, quality, efficiency and resilience;
-* test methods of performance tracking, quality control, and open auditing tools, as well as as open databases, and also provide free educational resources and mechanisms (like OSM) to help capture data in emergency situations;
+* help unpick problems within a very specific area of research, relating to the building stock, by both collecting data and showing how data can be used to improve building and area sustainability, quality, efficiency and resilience;
+* test methods of using data visualisations to track performance over time, to quality control/improve quality, and to provide open auditing tools and (like OSM) to help capture data in emergency situations;
 * test crowdsourcing of data alongside computational approaches and live streaming, to develop feedback loops that optimise quality but also produce high quality training data to allow volume data to be generated in draft reading for checking by volunteer expert.
 * test methods of facilitating knowledge exchange between science, humanities and the arts, 
 * celebrate our collective knowledge and the way it can reveal, visually, the diversity, richness and beauty of our cities.
