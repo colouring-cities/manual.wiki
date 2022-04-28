@@ -20,12 +20,9 @@ Note to CCRP partner RSE teams: Please add any information here that could help 
 e.g. approx number of days required, key challenges etc.
 
 ## **CCRP Colouring platform estimated ongoing annual maintenance costs/requirements**
-ADD
+ADD (note as above)
 
 ## **Software engineering skills required for platform set up and management**
-* Colouring Cities Technical Requirements 
-ADD
-
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
 **Essential** 
