@@ -60,7 +60,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 * ## **Use of Colouring Cities domain name**
 Turing can provide city or country.colouringcities.org at no cost as we own colouringcities.org already (purchased in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
 
-## **Server and storage requirements**
+**## **Server and storage requirements****
 
 Cloud services suggested for running a Colouring Cities application. 
 
