@@ -8,8 +8,8 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * A:   CCRP Overview and key research areas & questions
 * B:   International research partners, resources & CCRP protocols
 * C:   The need for integrated open databases for buildings stocks
-* D:   Colouring London prototype set-up: Methods, influences and overview
-* E:   Governance, key stakeholders, funding and maintenance model
+* D:   Governance, funding and maintenance model
+* E:   Colouring London prototype set-up: Methods, influences and overview
 * F:   Data categories, choosing and structuring data
 * G:   Data capture and data quality
 * H:   Data ethics
