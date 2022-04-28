@@ -15,10 +15,14 @@ ADD description
 * ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. ADD
 
-## **CCRP demonstration platform set up requirements, stages and typical time frame**
+## **CCRP demonstration platform set up requirements**
+Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
+e.g. approx number of days required, key challenges etc.
+
+## **CCRP Colouring platform ongoing anticipated maintenance costs/requirements**
 ADD
 
-## **Engineering skills required for platform set up and management**
+## **Software engineering skills required for platform set up and management**
 Colouring Cities Technical Requirements 
 ADD
 
@@ -119,12 +123,6 @@ ADD
 
 * ## **Backups and security**
 ADD
-
-
-* ## **Demo platform set up**
-Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
-e.g. approx number of days required, key challenges etc.
-
 
 * ## **Anticipated ongoing technical costs**
 ADD
