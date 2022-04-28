@@ -10,7 +10,7 @@ This section describes technical set up and open licences and is written for bot
 * ## **Technical diagram and summary description**
 
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
-ADD dscription
+ADD description
 
 * ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. ADD
