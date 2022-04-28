@@ -143,7 +143,7 @@ A long term ambition will be to develop a `Colouring-CityX` repository, which ne
 ## **CCRP software engineering international group**
 * Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
 
-* Colouring Australia: Alireza Shamakhy
+* Colouring Australia: Alireza Shamakhy and Dr Henry Peterson
 * Colouring Britain (prototype): Tom Russell; Ed Chalstrey (Alan Turing Institute Research Engineering Group)
 * Colouring Lebanon/Beirut: New appointment be confirmed once programme reactivated
 * Colouring Bahrain: Ali Naser
