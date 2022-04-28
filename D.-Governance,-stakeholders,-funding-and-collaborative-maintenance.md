@@ -1,11 +1,25 @@
 Not yet active. Currently being edited by @polly64. 
 
 ## **Introduction**
-The Colouring Cities Research Programme (CCRP) is a scientific research initiative which tests an academic governance model for collaboratively managed open data platforms on building stocks. The CCRP model has been arrived at as a result of over six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and then at The Alan Turing Institute (UK's national institute for data science and AI) in discussion with CCRP academic partners. The CCRP is overseen by Turing, which also runs the Colouring London and Colouring Britain prototype platforms. It is managed in collaboration with research partners, within participating countries, who reproduce and co-work on open-source code and content, and independently run and maintain individual platforms in line with CCRP protocols (see Section B).
+The Colouring Cities Research Programme (CCRP) is a scientific research initiative which tests an academic governance model for collaboratively managed open data platforms on building stocks. The CCRP model has been arrived at as a result of over six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and then at The Alan Turing Institute (UK's national institute for data science and AI) in discussion with CCRP academic partners. The CCRP is overseen by Turing, which also runs the Colouring London and Colouring Britain prototype platforms. It is managed in collaboration with research partners, within participating countries, who reproduce and co-work on open-source code and content, and independently run individual Colouring platforms in line with CCRP protocols (see Section B). 
+
+Open databases within Colouring platforms, form the main component of platforms, though other mechanisms are also built into platforms to help drive scientific research and behavioural change relating to stock and city sustainability. Databases are maintained using a collaborative maintenance model, already successfully tested over many years, at international level, by Wikipedia and OpenStreetMap. This allows data to be crowdsourced and for diverse stakeholders to add and verify data of their choice. The CCRP model also has similarities with the citizen science initiative Zooniverse in which data are crowdsourced to help solve specific problems in scientific research. 
+
+The main differences between Colouring platforms and other types of data capture models is that it:
+* Combines a model crowdsourcing of data for use in scientific research with collaborative open database models 
+* Tests crowdsourcing of data alongside computational approaches to data capture to improve data quality and coverage through expert feedback loops
+* provides open-source code for platforms
+* Is run as an academic research programme designed to address research questions in a single area of research, the sustainability of the building stock, an area also of relevance to many other citizens in government, industry, the third sector and community as a whole. 
+* Uses the platform to improve sustainable practice. 
+help drive behavioural change Is provides open-source code for platformsand encourages them to encourages combines the collaborative open database model with the model crowdsourcing of data for use in scientific researchis that a specific subject area is focused, that of the building stock, and that specific
+
+![CCRP structure](https://user-images.githubusercontent.com/42236514/165682987-3bf94942-b160-405d-a5be-07f92f6c7a3c.JPG)
+
 
 Governance of infrastructure data platforms is argued by Hagel to be the most the most important dimension of data sharing platforms as this _'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services/_ (ref). The World Economic Forum note that governance also offers '_the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour'_ and reinforce environmental and social sustainability standards for the purpose of reaching common goals' (WEF, 2020).  
 
 Mukhopadhyay and Bouwman note how defining protocols helps to translate governance and design requirements into concrete procedures and source code (cf. Mukhopadhyay and Bouwman, 2019). '_Protocols represent the specific roles of platform participants and their tasks, relations and decisions associated within each domain and between the domains of governance. They guide decisions towards achieving shared values and objectives. Protocols function as a common language for stakeholders to develop the platform without the need to become too technical. Low and no-code environments increase the adaptability of the platform and the integration of use cases'_ (Soto et al., 2015).  
+
 
 (See also https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/).
 
