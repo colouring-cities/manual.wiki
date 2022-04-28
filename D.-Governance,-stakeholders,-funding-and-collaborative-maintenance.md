@@ -6,28 +6,31 @@ Governance of infrastructure data platforms is argued by Hagel to be the most th
 
 Mukhopadhyay and Bouwman note how defining protocols helps to translate governance and design requirements into concrete procedures and source code (cf. Mukhopadhyay and Bouwman, 2019). '_Protocols represent the specific roles of platform participants and their tasks, relations and decisions associated within each domain and between the domains of governance. They guide decisions towards achieving shared values and objectives. Protocols function as a common language for stakeholders to develop the platform without the need to become too technical. Low and no-code environments increase the adaptability of the platform and the integration of use cases'_ (Soto et al., 2015).  
 
-![CCRP structure](https://user-images.githubusercontent.com/42236514/165682987-3bf94942-b160-405d-a5be-07f92f6c7a3c.JPG)
+(See also https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/).
 
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative which tests an academic governance model for collaboratively managed open data platforms on building stocks. The CCRP model has been arrived at as a result of over six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and then at The Alan Turing Institute (UK's national institute for data science and AI) in discussion with CCRP academic partners. The CCRP is overseen by Turing, which also runs the Colouring London and Colouring Britain prototype platforms. It is managed in collaboration with academic research partners, based within participating countries, who reproduce and co-work on open-source code and platform design and content, and independently manage individual Colouring platforms in line with CCRP protocols (see Section B). 
 
 Open databases within Colouring platforms, form the main component of platforms, though other tools are built in to support stock monitoring and auditing. Databases are maintained using a collaborative maintenance model, which has been tested over many years at international level, and shown to be hugely successful, by [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap](https://www.openstreetmap.org/). The model involves crowdsourcing data from diverse audiences. The CCRP model also has similarities with the citizen science initiative [Zooniverse](https://www.zooniverse.org/about) in which data are crowdsourced to help solve specific problems in scientific research, and volunteer contributions are converted in measurable results. The CCRP, like Zooniverse is also run by an academic consortium and where platform interfaces are specifically designed to maximise inclusivity and diversity of participating audiences. 
 
-The main differences between the CCRP and other citizen science/crowdsourcing models is that:  
+![CCRP structure](https://user-images.githubusercontent.com/42236514/165682987-3bf94942-b160-405d-a5be-07f92f6c7a3c.JPG)
 
-* Colouring platforms are specifically designed to provide data types of relevance to academia, government, industry, the third sector and the community involved in the design, construction,management, maintenance, research into and use of the building stock, and to facilitate a whole-of-society-approach to meet global sustainability goals.
-* Colouring platforms are designed to unpick problems within a specific area of research, the building stock, and to both collect data and show how data can be used to improve its sustainability, quality, efficiency and resilience;
-* The CCRP's primary task is to develop open-source code for platforms able to be tested and co-worked on by academic partners across countries to meet the above common goal and increase the amount of data on stocks able to be shared for use in scientific research;
-* Colouring platforms are designed to operate as open databases and as performance tracking, quality control, and open auditing tools;
-* Colouring platforms test crowdsourced data alongside computational approaches and live streaming, to try to develop feedback loops that maximise granularity and geographic coverage and optimise quality.
-* Colouring platforms are specifically designed to integrate knowledge from science, humanities and the arts and to celebrate both our collective knowledge and the diversity and richness of our cities.
+The main differences between the CCRP and other citizen science and open data initiatives that involve crowdsourcing is that the CCRP's primary task is to develop open-source code for open data platforms able to be tested and co-worked on by academic partners across countries to meet the above common goal and increase the amount of data on stocks able to be shared for use in scientific research. Colouring platforms also differ in tat they are designed to: 
 
-
-
-
-
+* explore building stocks as complex dynamic systems and provide data types of relevance to academia, government, industry, the third sector and the community involved in the design, construction,management, maintenance, research into and use of the building stock
+* facilitate a whole-of-society-approach to meet global sustainability goals.
+* unpick problems within a specific area of research, the building stock, and to both collect data and show how data can be used to improve its sustainability, quality, efficiency and resilience;
+* operate as performance tracking, quality control, and open auditing tools, as well as open databases, educational resources and mechanisms (like OSM) able to help capture data in emergency situations;
+* test crowdsourcing of data alongside computational approaches and live streaming, to develop feedback loops that optimise quality but also produce high quality training data to allow volume data to be generated in draft reading for checking by volunteer expert.
+* identify methods of facilitating knowledge exchange between science, humanities and the arts, 
+* celebrate our collective knowledge and they way it can reveal, visually, the diversity, richness and beauty of our cities.
 
 
-(See also https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/).
+
+
+
+
+
+
 
 
 ## **Choice of academic governance over governance by other types of stakeholder**
