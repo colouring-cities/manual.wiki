@@ -160,7 +160,7 @@ Since the set up of the CCRP at Turing in 2020 work has increasingly involved co
 ## **CCRP Key findings in relation to sustaining high quality core software engineering expertise from Colouring London prototype development**
 
 * High quality software engineering (SE) is essential for platform success
-* High quality SE teams are difficult to put together and to maintain. 
+* Reliable, high quality SE teams are difficult to put together and to maintain. 
 * For CCRP PIs, SE team project management is likely to be the most time consuming and difficult aspect of project direction.
 * High quality software engineering is expensive
 * Very good freelance engineers often want to experiment with a range of projects. Money is also not a major incentive for engineers interested in open data to stay on projects and therefore additional funding is unlikely to solve the problem of SE knowledge loss. Ongoing change of SEs on CCRP teams should however be anticipated from the outset
