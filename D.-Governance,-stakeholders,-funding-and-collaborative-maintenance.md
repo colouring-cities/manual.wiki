@@ -22,7 +22,7 @@ The main differences between the CCRP and other citizen science and open data in
 * operate as performance tracking, quality control, and open auditing tools, as well as open databases, educational resources and mechanisms (like OSM) able to help capture data in emergency situations;
 * test crowdsourcing of data alongside computational approaches and live streaming, to develop feedback loops that optimise quality but also produce high quality training data to allow volume data to be generated in draft reading for checking by volunteer expert.
 * identify methods of facilitating knowledge exchange between science, humanities and the arts, 
-* celebrate our collective knowledge and they way it can reveal, visually, the diversity, richness and beauty of our cities.
+* celebrate our collective knowledge and the way it can reveal, visually, the diversity, richness and beauty of our cities.
 
 
 
