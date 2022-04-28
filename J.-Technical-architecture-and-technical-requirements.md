@@ -132,7 +132,10 @@ Copyright on Colouring London open code, released via GitHub, is shared among al
 Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.)). 
 
 ## Use of GitHub
-ADD
+
+We'd like to encourage collaboration amongst the codebases represented in https://github.com/colouring-cities
+
+A long term ambition will be to develop a `Colouring-CityX` repository, which new cities can easily use a starting point via creating a fork on GitHub. Current recommended best practice is to fork the [London repo](https://github.com/colouring-cities/colouring-london) instead, though this will require more development effort. Some teams have found it easier to copy parts of the code over to their new repo without creating a fork directly, but we'd like to encourage the use of forking in GitHub, as this will make it easier to merge newly added features from one city to another in future.
 
 
 ## **CCRP software engineering international group**
