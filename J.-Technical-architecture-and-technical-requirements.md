@@ -166,8 +166,7 @@ Since the set up of the CCRP at Turing in 2020 work has increasingly involved co
 * High quality SE teams are difficult to put together and to maintain. 
 * For CCRP PIs, SE team project management is likely to be the most time consuming and difficult aspect of project direction.
 * High quality software engineering is expensive
-* Ongoing change of engineers on teams should be expected from the outset
-* Very good freelance engineers often want to experiment with a range of projects. Money is also not a major incentive for engineers interested in open data to stay on projects and therefore additional funding is unlikely to solve the problem of SE knowledge loss.
+* Very good freelance engineers often want to experiment with a range of projects. Money is also not a major incentive for engineers interested in open data to stay on projects and therefore additional funding is unlikely to solve the problem of SE knowledge loss. Ongoing change of SEs on CCRP teams should however be anticipated from the outset
 * In house academic software engineering teams are a reliable source of high quality research software engineers but changing priorities of RSE teams over time should be anticipated in CCRP platform SE staffing strategies
 *  Interest in multidisciplinary collaboration, and very good communication skills, are vital as well as SE expertise. Not all engineers will be interested in finding ways to work on code with specialists working in the humanities and the arts, however ability and interest of engineers to collaborate across sectors and disciplines, and to find solutions to their data needs, is a unique element of the programme and key to platform success. 
 
