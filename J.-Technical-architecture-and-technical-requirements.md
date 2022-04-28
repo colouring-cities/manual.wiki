@@ -62,7 +62,7 @@ Turing can provide city or country.colouringcities.org at no cost as we own colo
 
 Cloud services suggested for running a Colouring Cities application. 
 
-Virtual Machines 
+### Virtual Machines 
 
 For Colouring London, we use Microsoft Azure and find that the “burstable” instances are cost-efficient because the site sees uneven usage and goes through relatively quiet periods. 
 
@@ -100,17 +100,18 @@ For live, we have a “production” virtual machine (B4ms).
 
     additional 256GB disk attached for local storage of backups and data extracts, before moving these to long-term blob storage 
 
-Blob Storage 
+### Blob Storage 
 
 Blob storage (Azure blob storage, Amazon S3 Simple Storage Service) is used for long-term storage of database backups and data extracts. This is a pay-what-you-use service with no need to specify storage space or bandwidth up front, and no practical limits on storage capacity (up to 5PiB).     
 
-Pricing 
+### Pricing 
 
 The pricing calculator is useful for estimates: https://azure.microsoft.com/en-gb/pricing/calculator/ 
 
 A similar setup to the one described above on Azure would budget at around GBP 150-200 per month. The virtual machines are the largest component of that cost – the smaller B2S instances should be sufficient to start with, and 40-60% discounts are available if you can commit to a contract for a year or three years. 
 
 Other cloud providers have very similar services for similar prices. 
+
 ## **Translation tools**
 ADD
 
@@ -141,11 +142,12 @@ A long term ambition will be to develop a `Colouring-CityX` repository, which ne
 ## **CCRP software engineering international group**
 * Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
 
-* Colouring Australia: ADD
+* Colouring Australia: Alireza Shamakhy
 * Colouring Britain (prototype): Tom Russell; Ed Chalstrey (Alan Turing Institute Research Engineering Group)
-* Colouring Lebanon/Beirut: ADD
-* Colouring Bahrain: ADD
-* Colouring Greece: ADD
+* Colouring Lebanon/Beirut: New appointment be confirmed once programme reactivated
+* Colouring Bahrain: Ali Naser
+* Colouring Germany: To be confirmed
+* Colouring Greece: Yiorgos Panagiotopoulos
 * Colouring Indonesia: Currently being appointed 
  
 
