@@ -29,7 +29,11 @@ Using visualisation, platforms are also designed to:
 
 * Track developer performance over time in terms of energy performance, and quality according to communities
 
-* Capture public views on unprotected heritage to be protected
+* Tracks loss of community assets over time
+
+* Captures data statistical data from users on perception of how well buildings work
+
+* Provides local communities a visual tool to allow communities to voice concerns re discarding of buildings of able to be used or adapted and reused by local communities 
 
 * Encourage interest in urban heritage and diversity and richness of urban areas at local, regional, national and intrenational level
 
