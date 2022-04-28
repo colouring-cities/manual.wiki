@@ -12,13 +12,14 @@ The Colouring Cities Research Programme (CCRP) is a scientific research initiati
 
 Open databases within Colouring platforms, form the main component of platforms, though other tools are built in to support stock monitoring and auditing. Databases are maintained using a collaborative maintenance model, which has been tested over many years at international level, and shown to be hugely successful, by [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap](https://www.openstreetmap.org/). The model involves crowdsourcing data from diverse audiences. The CCRP model also has similarities with the citizen science initiative [Zooniverse](https://www.zooniverse.org/about) in which data are crowdsourced to help solve specific problems in scientific research, and volunteer contributions are converted in measurable results. The CCRP, like Zooniverse is also run by an academic consortium and where platform interfaces are specifically designed to maximise inclusivity and diversity of participating audiences. 
 
-The main differences between the CCRP and other citizen science and open database initiatives are that:  
+The main differences between the CCRP and other citizen science/crowdsourcing models is that:  
 
-* Colouring platforms are designed to address issues and research questions in relation to a specific research goal - the provision of data on the composition, performance and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
-* The CCRP's primary task is to develop open-source code for platforms able to be tested and co-worked on by academic partners across countries to meet the above common goal and increase the amount of data on stocks able to be shared for use in scientific research;
 * Colouring platforms are specifically designed to provide data types of relevance to academia, government, industry, the third sector and the community involved in the design, construction,management, maintenance, research into and use of the building stock, and to facilitate a whole-of-society-approach to meet global sustainability goals.
+* Colouring platforms are designed to unpick problems within a specific area of research, the building stock, and to both collect data and show how data can be used to improve its sustainability, quality, efficiency and resilience;
+* The CCRP's primary task is to develop open-source code for platforms able to be tested and co-worked on by academic partners across countries to meet the above common goal and increase the amount of data on stocks able to be shared for use in scientific research;
 * Colouring platforms are designed to operate as open databases and as performance tracking, quality control, and open auditing tools;
 * Colouring platforms test crowdsourced data alongside computational approaches and live streaming, to try to develop feedback loops that maximise granularity and geographic coverage and optimise quality.
+* Colouring platforms are specifically designed to integrate knowledge from science, humanities and the arts and to celebrate both our collective knowledge and the diversity and richness of our cities.
 
 
 
