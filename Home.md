@@ -17,7 +17,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * J:   Technical architecture and technical requirements 
 * K:   CCRP set-up and international testing. Summary of key findings 2020 to 2022
 * L:   Open data platforms as multipurpose tools
-* M0:  CCRP achievements & additional research collaborations
+* M0:  CCRP summary achievements 2022 & additional research collaborations
 * M1:  Colouring Australia
 * M2:  Colouring Bahrain
 * M3:  Colouring Britain
