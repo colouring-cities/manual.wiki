@@ -21,10 +21,11 @@ Please feel free to use text from the manual. Our only requirement is that you u
 * M1:  Colouring Australia
 * M2:  Colouring Bahrain
 * M3:  Colouring Britain
-* M4:  Colouring Germany
-* M5:  Colouring Greece
-* M6:  Colouring Indonesia
-* M7:  Colouring Lebanon
+* M4:  Colouring Colombia
+* M5:  Colouring Germany
+* M6:  Colouring Greece
+* M7:  Colouring Indonesia
+* M8:  Colouring Lebanon
 
 ### **Appendices**
 * N1. Appendix 1: Colouring London: References
