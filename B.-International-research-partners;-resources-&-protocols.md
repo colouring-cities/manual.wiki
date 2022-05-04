@@ -119,7 +119,7 @@ These are meeting dates for 2022. 1 hour dedicated meetings are held for Colour 
 |---------------|-----------|----------------------
 | 20 April      | 7-8am GMT | PIs
 | 18 May        | 7-8am GMT | Engineering
-| tbc  June     | 7-8am GMT | PIs
+| 22 June       | 7-8am GMT | PIs
 | 10 August     | 7-8am GMT | PIs
 | 7 September   | tbc       | Engineering
 | 21 September  | 7-9am GMT | All + guest speakers
