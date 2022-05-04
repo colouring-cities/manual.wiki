@@ -16,15 +16,16 @@ Colouring Cities platforms, set up and managed by CCRP international partners, a
 
 CCRP platforms experiment with 50 types of spatial data relating to the composition, performance and dynamics of the building stock. Time series data, and building lifespan/survival data are also captured to help identify recurring/locked-in patterns and to improve accuracy in long-term forecasting models. Datasets are grouped within the 12 categories as shown below. Choice of data subcategories is based on scientific research needs, live platform testing, results of research collaborations, and stakeholder consultation. Decision to capture/release is also assessed against privacy and security concerns. Four methods of data capture are tested in platforms: bulk upload of open data (moderated by academic hosts), crowdsourcing at building level (checked by users/stakeholders), computational generation (in collaboration with academic research partners), and live streaming (from public sources). 
 
-![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/166806255-70c3283b-5461-41ec-aaec-5f8e3fde5970.JPG)
-
-
 The CCRP is designed to support individual academic institutions, and academia consortia, already involved in funded research into the building stock, to set up and test open data platforms in line with CCRP protocols (see Section B). Existing code, produced for Colouring London,  allows for demonstration platforms to be quickly and cheaply built. These can then able to employed to lever funds at country level, enabling interfaces to be scaled up and tailored to suit national geographies, and relevant stakeholders to begin to be engaged in collaboratively developing and maintaining the open database. As the number of national CCRP platforms grows and an increasing amount of data becomes available, CCRP partners will co-work on the spatial analysis of the data and exploit advanced computational techniques to explore underlying processes and patterns and test applications. Key to this process is multi-stakeholder expert input; from communities, academia, government, industry and the third sector. This is essential to generate the highest quality, most comprehensive datasets possible, and to verify and update these too. Wide consultation and diverse audience engagement is also need to ensure privacy and security issues- for platform users and building occupiers - are highlighted and addressed.  
 
 The CCRP tests a low cost, sustainable, efficient governance model. The illustration below shows the way in which multiple stakeholders are engaged. 
 
-![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/166805950-3a222406-04a7-469d-8022-0daf7b4fe9a5.JPG)
 
+![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/166806255-70c3283b-5461-41ec-aaec-5f8e3fde5970.JPG)
+
+
+
+![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/166805950-3a222406-04a7-469d-8022-0daf7b4fe9a5.JPG)
 The CCRP made up of a rapidly expanding group of international academic institutions interested in testing Colouring Cities' code and developing and managing platforms to support research at country or city level.  Current CCRP partners are: The University of New South Wales (Colouring Australia); The University of Bahrain (Colouring Bahrain); The American University of Beirut (Colouring Beirut); The Alan Turing Institute (Colouring Britain - prototype); The District University of Bogotá - Universidad Distrital - Francisco Jose de Caldas - (Colouring Colombia); The National Technical University of Athens (Colouring Greece); The Leibniz Institute for Ecological Urban and Regional Development (Colouring germany); King’s College London & Institut Teknologi Bandung (Colouring Indonesia). Please see Section M for individual country pages. We are also in discussion with The Colour Research Institute, China Academy of Art and academic institutions in Swizerland and Sweden.
 
 
