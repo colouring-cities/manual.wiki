@@ -26,6 +26,7 @@ Crowdsourcing of built environmental data to support scientific research was fir
 
 
 
+## **Collaborative maintenance **
 
 CCRP platforms differ from existing open databases,  collaboratively maintained platforms, and citizen science initiatives in that the CCRP's primary task is to develop open-source code for open data platforms on building stocks that help meet specific global sustainability goals. The are run as acaedmic research projects across countries , and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
 
