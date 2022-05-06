@@ -6,8 +6,8 @@ Please feel free to use text from the manual. Our only requirement is that you u
 ## **Contents/Sections**
 
 * A:   CCRP Overview and research questions
-* B:   International research partners, resources & CCRP protocols
-* C:   The need for integrated open databases for buildings stocks
+* B:   International research partners; resources & protocols
+* C:   Demand and data application
 * D:   Governance, funding and maintenance model
 * E:   Colouring London prototype set-up: Methods, influences and overview
 * F:   Data categories, choosing and structuring data
