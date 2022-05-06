@@ -5,7 +5,7 @@ Please feel free to use text from the manual. Our only requirement is that you u
 
 ## **Contents/Sections**
 
-* A:   CCRP Overview and key research areas & questions
+* A:   CCRP Overview and research questions
 * B:   International research partners, resources & CCRP protocols
 * C:   The need for integrated open databases for buildings stocks
 * D:   Governance, funding and maintenance model
