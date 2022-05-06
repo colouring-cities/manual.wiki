@@ -17,7 +17,8 @@ In order to enable CCRP partner institutions to focus on the technical managemen
 
 ## **Choice of governance model**
 
-The CCRP's academic governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and. since 2020, at The Alan Turing Institute (the UK's national institute for data science and AI) in discussion with CCRP academic partners. It continues to be tested and fine tuned. The CCRP is directed by Turing from London (UK), where prototype open-source code is being developed. The key challenge has been creating an efficient, effective, low cost model that allows for consistent testing across countries, helps drive innovation in data science relating to stocks, and engages diverse experts/ stakeholders in creating and maintaining high quality databases large enough for for AI approaches to be tested. Though should be emphasised that though database development and management across countries is a critical component of the programme, platforms are essentially designed to advance a specific area of research.  Governance models therefore must advance research goals as well as maximising platform accessibility, reproducibility, usefulness and quality.
+The CCRP's academic governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and. since 2020, at The Alan Turing Institute (the UK's national institute for data science and AI) in discussion with CCRP academic partners. It continues to be tested and fine tuned. The CCRP is directed by Turing from London (UK), where prototype open-source code is being developed. The key challenge has been creating an efficient, effective, low cost model that allows for consistent testing across countries, helps drive innovation in data science relating to stocks, and engages diverse experts/ stakeholders in creating and maintaining high quality databases large enough for for AI approaches to be tested. Though should be emphasised that though database development and management across countries is a critical component of the programme, platforms are essentially designed to advance a specific area of research.  Governance models therefore must advance research goals as well as maximising platform accessibility, reproducibility, usefulness and quality. 
+ The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management.
 
 Platform hosting by cademic institutions involved in building stock research his considered to be the most suitable type of governance to oversee the development of permanent CCRP open platforms designed to effect a step change in the scale, range and quality of open data on buildings, and national stocks. Hosting by other types of stakeholder is considered to be either unsuitable or much less efficient in providing the volume and quality of data needed to support sustainability goals and to answer CCRP research questions (as set out in Section A).
 
@@ -29,6 +30,33 @@ The CCRP tests a method of open platform development and maintenance that combin
 * iii) computational methods of data generation and verification to create feedback loops
 * iv)  incorporates live streaming and colour coding of planning application status
 * iv)  data capture in disaster situations (as commonly supported in relation to road networks by OSM status
+
+
+Of the above stakeholder groups, public institutions managed by academia, government and the third sector, or other formally constituted non-profit institutions such as open knowledge foundations were are considered potentially suitable in that they are structured to deliver projects for the public good. Government management is however - at least at present - seen as insufficiently agile to cope with the scale of experimentation required, nor does it have the capacity or drivers to harness and collate very diverse knowledge pools (relating to stock composition, performance and dynamics).  A key impediment for government departments, with oversight at national level,  is that their remit will requires them to have specific areas of focus of relevance e.g. managing heritage/protected assets; managing housing supply; managing and improving the planning system. Though cross departmental units do exist to  promote the use of spatial data to advance knowledge/data sharing,  examples such as the UK Geospatial Commission focus mainly on identifying and lifting legislative or other barriers to this. Other public institutions involved in architecture, planning, construction, engineering, surveying, housing, etc. were also found in the UK to have too narrow a focus to be suitable as hosts. The input of expert knowledge and data by government departments, the third sector, industry, and citizens is however vital in the development of effective  collaborative maintenance system by CCRP partners. 
+
+Colouring Cities platforms also need to be extremely agile and experimental and free to explore and experiment with platform design over long periods of time to optimise the model. Hosts also need to be able to offer continuity of management and see long-term investment in platforms as having clear benefits to them in terms of solving specific problems or meeting specific goals. Hosts also need to be able to facilitate multidisciplinary collaboration and be responsive to testing new applications, new collaborations and opportunities for diverse funding sources.  
+
+A governance model for open foundations considered suitable to address above issues option was considered alongside the academic host option. This type of model is used by globally successful collaborative maintenance models such as Wikipedia and OpenStreetMap. These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
+
+
+The Wikimedia Foundation manages over 43 million English Wikipedia accounts, of which c 126,000 made at least one edit during the last month. It was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). Both Wikipedia and OSM have, through their collaborative maintenance model effected a step change in access to open knowledge, and in opportunities for communities to contribute knowledge. Both use open software licences that maximise knowledge sharing.  Much can be learned from their development and maintenance and their successful use of crowdsouring techniques. This includes in relation to:
+
+* the operation of successful collaborative maintenance systems in open data platforms systems
+the management of collaborative open data platforms at low cost 
+* interface features to support crowdsourcing such as OSM edit history features
+* easy access for users of all ages and abilities (as Wikipedia)
+* live capture of data to support emergency situations (as OSM)
+* open licences and open data protocols 
+
+In 2019, the Colouring London prototype was named by the Open Data Institute, alongside Wikipedia and OSM, as a successful example of a collaborative maintenance initiative (https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/). Though at a far less developed stage, the ODI identified similarities in the approach used to develop the Colouring Cities prototype, specifically:
+ 
+* Establishing and nurture a community that collaborates continuously to solve a problem
+* Producing a meaningful and high-quality database
+* Making data more accessible in a way that can be useful to as many people as possible
+ 
+ough many aspects of crowdsourcing used in OSM and Wikipedia are drawn from and used to live capture data in emeregncy
+
+the open, collaborative model the CCRP model is in fact more closely aligned to the global citizen science initiative Zooniverse, where data are crowsourced for used in scientific research but where the web portal is owned and managed by an alliance of US and UK institutions. It has over a million contributors and describes itself as 'is the world’s largest and most popular platform for people-powered research' where volunteers come together to assist professional researchers. (https://www.zooniverse.org/about). The CCRP can also be described as citizen science project which also captures data to help answer specific scientific questions. However it differs from the Zooniverse model in a number of ways. Firstly in that the CCRP gathers expert knowledge in relation to a specific subject area - the building stocks and the physical urban tissue - ; secondly, that crowdsourcing is one of a number of data capture methods tested, and is used to create feedback loops that improve computational approaches; thirdly that the open data platform is designed to have additional capabilities e.g. to incentivise behavioural change in relation to energy use and material wastage, to assess risk, and to be  
 
 
 ## **Similarities and difference with existing collaborative maintained open data platforms**
@@ -43,7 +71,6 @@ CCRP platforms differ from existing open databases,  collaboratively maintained 
 * test crowdsourcing of data alongside computational approaches and live streaming, to develop feedback loops that optimise quality but also produce high quality training data to allow volume data to be generated in draft reading for checking by volunteer expert.
 * test methods of facilitating knowledge exchange between science, humanities and the arts, 
 * celebrate our collective knowledge and the way it can reveal, visually, the diversity, richness and beauty of our cities.
-
 
 
 ## **Funding**
@@ -63,51 +90,11 @@ The main beneficiaries and stakeholders of CCRP platforms are as follows:
 
 * Citizens and community groups using and maintaining buildings 
 
-## **Governance option considered** 
-
-Of the above stakeholder groups, public institutions managed by academia, government and the third sector, or other formally constituted non-profit institutions such as open knowledge foundations were are considered potentially suitable in that they are structured to deliver projects for the public good. Government management is however - at least at present - seen as insufficiently agile to cope with the scale of experimentation required, nor does it have the capacity or drivers to harness and collate very diverse knowledge pools (relating to stock composition, performance and dynamics).  A key impediment for government departments, with oversight at national level,  is that their remit will requires them to have specific areas of focus of relevance e.g. managing heritage/protected assets; managing housing supply; managing and improving the planning system. Though cross departmental units do exist to  promote the use of spatial data to advance knowledge/data sharing,  examples such as the UK Geospatial Commission focus mainly on identifying and lifting legislative or other barriers to this. Other public institutions involved in architecture, planning, construction, engineering, surveying, housing, etc. were also found in the UK to have too narrow a focus to be suitable as hosts. The input of expert knowledge and data by government departments, the third sector, industry, and citizens is however vital in the development of effective  collaborative maintenance system by CCRP partners. 
   
-Colouring Cities platforms also need to be extremely agile and experimental and free to explore and experiment with platform design over long periods of time to optimise the model. Hosts also need to be able to offer continuity of management and see long-term investment in platforms as having clear benefits to them in terms of solving specific problems or meeting specific goals. Hosts also need to be able to facilitate multidisciplinary collaboration and be responsive to testing new applications, new collaborations and opportunities for diverse funding sources.  
-
-A governance model for open foundations considered suitable to address above issues option was considered alongside the academic host option. This type of model is used by globally successful collaborative maintenance models such as Wikipedia and OpenStreetMap. These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
-
-
-The Wikimedia Foundation manages over 43 million English Wikipedia accounts, of which c 126,000 made at least one edit during the last month. It was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). Both Wikipedia and OSM have, through their collaborative maintenance model effected a step change in access to open knowledge, and in opportunities for communities to contribute knowledge. Both use open software licences that maximise knowledge sharing.  Much can be learned from their development and maintenance and their successful use of crowdsouring techniques. This includes in relation to:
-
-* the operation of successful collaborative maintenance systems in open data platforms systems
-the management of collaborative open data platforms at low cost 
-* interface features to support crowdsourcing such as OSM edit history features
-* easy access for users of all ages and abilities (as Wikipedia)
-* live capture of data to support emergency situations (as OSM)
-* open licences and open data protocols 
-
- 
-
-In 2019, the Colouring London prototype was named by the Open Data Institute, alongside Wikipedia and OSM, as a successful example of a collaborative maintenance initiative (https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/). Though at a far less developed stage, the ODI identified similarities in the approach used to develop the Colouring Cities prototype, specifically:
- 
-* Establishing and nurture a community that collaborates continuously to solve a problem
-* Producing a meaningful and high-quality database
-* Making data more accessible in a way that can be useful to as many people as possible
- 
-
-
-ough many aspects of crowdsourcing used in OSM and Wikipedia are drawn from and used to live capture data in emeregncy
-
-the open, collaborative model the CCRP model is in fact more closely aligned to the global citizen science initiative Zooniverse, where data are crowsourced for used in scientific research but where the web portal is owned and managed by an alliance of US and UK institutions. It has over a million contributors and describes itself as 'is the world’s largest and most popular platform for people-powered research' where volunteers come together to assist professional researchers. (https://www.zooniverse.org/about). The CCRP can also be described as citizen science project which also captures data to help answer specific scientific questions. However it differs from the Zooniverse model in a number of ways. Firstly in that the CCRP gathers expert knowledge in relation to a specific subject area - the building stocks and the physical urban tissue - ; secondly, that crowdsourcing is one of a number of data capture methods tested, and is used to create feedback loops that improve computational approaches; thirdly that the open data platform is designed to have additional capabilities e.g. to incentivise behavioural change in relation to energy use and material wastage, to assess risk, and to be  
-
-## **Key advantages of academic governance**
-
-The key advantages identified in terms of academic hosting below:
-following Academic research institutions involved in building stock research have been chosen as platform hosts to maximise platform efficiency and data quality. These are permanent bodies involved in research for the public good; hold expert knowledge often across many relevant discipline, plan for the long-term; must adhere to ethical standards and accreditation protocols, and are overseen by national higher education authorities (e.g. see UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/). They possess the necessary infrastructure to manage platforms (including communications and funding application support) and are considered impartial and trustworthy bodies (add ref). They also promote rigour in research and understand that many different methods may have to be tested, and that this will take time. Initial testing of the academic governance model, first at University College London, and then at the Alan Turing Institute also indicates that national research institutions or consortia may be better placed to act as national hosts than individual universities as their role is to facilitate knowledge sharing. Collaboration within and between universities is also less likely to be impeded by competition for academic profile or grants. Academic emails are required to ensure research programme resources, and academic partner time, are accessed by approved academic collaborators and staff.
-
-## **Funding and fundraising**
 The foundations are also interesting in terms of their financial model and the scale of fundraising they have achieved within 20 years. Wikimedia is particularly interesting in that it has has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity', andaims for a permanent model as does the CCRP. In addition to this Wikimedia raised $162 million in 2020/21 (compared to $80,000 when set up in 2003/4) and holds total assets for that year of $231 million, which exclude endowment figures.  Its annual expenditure for 2020/21 was £111 million (compared to $23,000 in 2003) (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics.
 
 
-
-
-
-## **Choice of academic governance**
+## **Software engineering management**
 High quality software engineering (SE) is essential for platform success
 High quality software engineering teams are difficult to put together and to maintain
 Ongoing change of engineers on teams should be expected from the outset
@@ -123,18 +110,8 @@ A job spec is provided for CCRP partners clearly explaining range of technical a
 CCRP partners are advised to encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas, within platforms, alongside other tasks;
 Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
- 
 
-The CCRP is open to registered public research institutions/universities (or national consortia of these) dedicated to advancing knowledge on the sustainability of the building stock. Only one research institution or one consortia of research institutions is able to be represented on the CCRP per country. Research institutions are ideal partners and platform hosts as are they possess expertise in not just one but a range of fields relating to the building stock and platform design/maintenance (e.g. housing, geography, heritage, planning, energy and architecture, software engineering, design)trusted and impartial; understand and accept the need for an incremental, trial and error approach, and that methods have to be rigorously tested over time; ;  are able to work across disciplines; are permanent bodies able to plan for the very long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (e.g. UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/); possess necessary infrastructure (such as communications and funding application support); prioritise the common good. Initial testing of this governance model, first at University College London, and then at the Alan Turing Institute also indicated that national research institutions may be better placed to act as national hosts than universities as they are set up to facilitate knowledge sharing across academic bodies, and as collaboration is less likely to be impeded by inter, and intra university competition for profile and grants. 
-
-
-  
-
-
-
-
-
-CCRP has been set up, and is run, by the Alan Turing Institute in the UK. The Institute was set up by the UK government in 2015 as the UK national institute for data science, and became the Uk's  National Institute for Data Science and Artificial Intelligence in 2017.  https://www.turing.ac.uk/about-us. The CCRP is managed under Turing's Urban Analytics Programme. It is currently funded by a UK AI and Science for Government (ASG) grant which covers management of the international programme and development and testing of the Colouring London and Colouring Britain prototypes (see also Colouring Britain).  
+The CCRP is managed under Turing's Urban Analytics Programme. It is currently funded by a UK AI and Science for Government (ASG) grant which covers management of the international programme and development and testing of the Colouring London and Colouring Britain prototypes (see also Colouring Britain).  
 
 
 
@@ -148,7 +125,6 @@ A number of ways of collaborative working are explored in the Colouring Cities R
 
 
 
-It also addresses Governance , design, protocols and use cases, implemntation. The aim has been to try and find ways of generating the highest quality platforms possible, with the widest possible range of uses to the largest number of stakeholders possible, at the lowest cost and with the simplest management.
 
 
 
@@ -390,12 +366,7 @@ v) The press.
 •	Ring 5 - Partnership with other built environment stakeholders/data owners ranging from residents (not involved in HES work), schools, and other built environment professionals, to housing providers, insurance and mortgage brokers. These groups have been identified as potential dontaors and manegers of data but are considered less reliable than the HES having moe interest in individual interest rather than collective good.
 
 
- For Colouring Britain (add chapter  ref) current national partners include Ordnance Survey, Historic England, The Royal Institution of Chartered Surveyors (RICS), The Royal Institute of British Architects (RIBA), The British Geological Survey (BGS), The Building Research Establishment Trust (BRE), The Ministry of Housing, Communities and Local Government (MHCLG), The Centre for Digital Built Britain (University Of Cambridge), Loughborough University, Liverpool University, University of Oxford, University College London, the Wildlife Trust, The Royal Society of Arts, the National Library of Scotland, Yale University Press, The Institute of Historical Research, The Georgian Group, Victorian Society, The 20th century Society, The Association for Studies in the Conservation of Historic Buildings (ASCHB), The Institute of Historic Building Conservation (IHBC) and the Open Data Institute. 
 
-
-
-## **Relevant links**
-Platform not yet activated see Colouring London for model (https://colouringlondon.org/)
 
 
 
