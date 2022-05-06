@@ -19,7 +19,9 @@ In order to enable CCRP partner institutions to focus on the technical managemen
 
 The CCRP's academic governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and. since 2020, at The Alan Turing Institute (the UK's national institute for data science and AI) in discussion with CCRP academic partners. It continues to be tested and fine tuned. The CCRP is directed by Turing from London (UK), where prototype open-source code is being developed. The key challenge has been creating an efficient, effective, low cost model that allows for consistent testing across countries, helps drive innovation in data science relating to stocks, and engages diverse experts/ stakeholders in creating and maintaining high quality databases large enough for for AI approaches to be tested. Though should be emphasised that though database development and management across countries is a critical component of the programme, platforms are essentially designed to advance a specific area of research.  Governance models therefore must advance research goals as well as maximising platform accessibility, reproducibility, usefulness and quality.
 
-Academic institutions involved in building stock research have been identified as the most appropriate bodies to oversee the development of permanent CCRP open platforms for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
+Platform hosting by cademic institutions involved in building stock research his considered to be the most suitable type of governance to oversee the development of permanent CCRP open platforms designed to effect a step change in the scale, range and quality of open data on buildings, and national stocks. Hosting by other types of stakeholder is considered to be either unsuitable or much less efficient in providing the volume and quality of data needed to support sustainability goals and to answer CCRP research questions (as set out in Section A).
+
+Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
 
 The CCRP tests a method of open platform development and maintenance that combines:
 * i)   an academic governance and data coordination model _with_
@@ -27,11 +29,6 @@ The CCRP tests a method of open platform development and maintenance that combin
 * iii) computational methods of data generation and verification to create feedback loops
 * iv)  incorporates live streaming and colour coding of planning application status
 * iv)  data capture in disaster situations (as commonly supported in relation to road networks by OSM status
-
-
-
-, involving the checking, adding and enriching of datasets through crowdsourcing, with the use of computational approaches allowing datasets to be updated automatically at scale.
-
 
 
 ## **Similarities and difference with existing collaborative maintained open data platforms**
@@ -49,15 +46,8 @@ CCRP platforms differ from existing open databases,  collaboratively maintained 
 
 
 
-
-
-
-
-
-
-
-## **Choice of academic governance over governance by other types of stakeholder**
-Academic hosting is considered to be the most suitable type of governance to run the  initiative designed  to effect a step change in the scale, range and quality of open data on buildings, and national stocks. Hosting by other types of stakeholder is considered to be either unsuitable or much less efficient in providing the volume and quality of data needed to support sustainability goals and to answer CCRP research questions (as set out in Section A).
+## **Funding**
+The stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Demand and examples of applications for granular, comprehensive data - on the composition, performance and dynamic behaviour of stocks
 
 The main beneficiaries and stakeholders of CCRP platforms are as follows: 
 
@@ -137,17 +127,10 @@ Following requests from CCRP partners, Turing is currently trying to put in plac
 
 The CCRP is open to registered public research institutions/universities (or national consortia of these) dedicated to advancing knowledge on the sustainability of the building stock. Only one research institution or one consortia of research institutions is able to be represented on the CCRP per country. Research institutions are ideal partners and platform hosts as are they possess expertise in not just one but a range of fields relating to the building stock and platform design/maintenance (e.g. housing, geography, heritage, planning, energy and architecture, software engineering, design)trusted and impartial; understand and accept the need for an incremental, trial and error approach, and that methods have to be rigorously tested over time; ;  are able to work across disciplines; are permanent bodies able to plan for the very long-term; must adhere to ethical standards and accreditation protocols overseen by national higher education authorities; (e.g. UK Research Integrity Office http://ukrio.org/publications/checklist-for-researchers/); possess necessary infrastructure (such as communications and funding application support); prioritise the common good. Initial testing of this governance model, first at University College London, and then at the Alan Turing Institute also indicated that national research institutions may be better placed to act as national hosts than universities as they are set up to facilitate knowledge sharing across academic bodies, and as collaboration is less likely to be impeded by inter, and intra university competition for profile and grants. 
 
-Both OSM and Wikipedia are run by for-profit foundations with strong ethical frameworks, though issues relating to lack of diversity of editors have been raised (ref). Each is collaboratively maintained, meaning that data added through crowdsourcing, and improved and updated by multiple agencies and individuals for the public good (ODI). In parallel, citizen science initiatives, such as Zooniverse, have also grown out of the open data movement. These encourage citizens to engage in problems solving and data contribution relating to scientific research (add ref). 
-
-
-The governance model involves the reproduction of Colouring Cities open-source platform code (held within the GitHub repository), developed at the Alan Turing Institute, and the management of platforms by international academic partners. Code can be easily forked for rapid and low cost set up of demonstration platforms, supported by Turing. These are then used as consultation tools to engage and interest diverse built environment stakeholders in contributing data and funding. Platforms are then be (easily) scaled to regional or national level, provided building footprints are available, as and when required. Built-in strategies for low cost academic management, collaborative maintenance with stakeholders, and attraction of r&d funding is discussed further below. 
 
   
 
 
-
-## **Governance model: International level**
-The CCRP tests a specific type of governance model for low cost, open data platforms on national building stocks, managed by an informal consortia of international academic hosts (See also Section B). These platforms are collaboratively maintained with stakeholders, but double as research tools that support knowledge  and data exchange across countries on stock quality, efficiency sustainability and that facilitate collaborative international research work. The stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Demand and examples of applications for granular, comprehensive data - on the composition, performance and dynamic behaviour of stocks- required to support sustainable development - is discussed in Section C. 
 
 
 
