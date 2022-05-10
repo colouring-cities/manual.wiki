@@ -14,13 +14,13 @@ The Colouring Cities Research Programme (CCRP) is a scientific research initiati
 
 The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute, the UK's national institute for data science and AI, in discussion with CCRP academic partners. It continues to be tested and fine tuned. The CCRP is co-ordinated from Turing, which oversees  open-source code development and release, and manages international partner engagement, CCRP protocols and CCRP data ethics policies, resource and meeting access, the CCRP portal (due for release 2022), joint publications and grants, and CCRP open-source code and its Wiki/open manual. 
 
-The key governance challenges have been: identifying methods of overseeing and funding the developing high quality open data platforms on stocks relevant to diverse stakeholders and of maximising their accessibility, reproducibility, usefulness and quality; providing a robust structure that allows for testing and improvement of open-source code across countries and of recording this process; to find ways of running platforms in the most efficient cost effective way as possible and to maximise the potential of open platform being able adjusted and improved and built on, in perpetuity; to promote the highest ethical standards in relation to the use of building attribute data; ensuring data collected advance CCRP research goals including accelerating the scale and quality of data available for use in data science and AI and into thethe stock as a complex dynamic system. 
+The key governance challenges have been: identifying methods of overseeing and funding the developing high quality open data platforms on stocks relevant to diverse stakeholders and of maximising their accessibility, reproducibility, usefulness and quality; providing a robust structure that allows for testing and improvement of open-source code across countries and of recording this process; to find ways of running platforms in the most efficient cost effective way as possible and to maximise the potential of open platform being able adjusted and improved and built on, in perpetuity; to promote the highest ethical standards in relation to the use of building attribute data; ensuring data collected advance CCRP research goals including accelerating the scale and quality of data available for use in data science and AI and into the stock as a complex dynamic system. 
 
-These challenges mean that governing bodies managing platforms must be:
-* trusted with high ethical standards
-* sufficient drivers to CCRP research goals
-* specialist research expertise 
-* capacity to consider oversight of permanent open data platforms
+These challenges mean that governing organisations managing platforms must:
+* be trusted and respected organisations  with high ethical standards
+* possess sufficient drivers and expertise to meet the CCRP's research goals
+* have access to, and to interested in accessing specialist knowledge across disciplines on stocks 
+* have the capacity to manage platforms at national level and access (see CCRP  internal or external funding where required 
 * capacity to work across countries, and interest in international collaboration
 * understanding of the value engaging diverse stakeholders not necessarily directly involved with the body's specific area of expertise.
 
