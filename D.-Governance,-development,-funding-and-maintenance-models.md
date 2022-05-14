@@ -71,7 +71,7 @@ CCRP international partners are responsible for reproducing and testing Colourin
 For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
 
 CCRP partners are responsible for:
-* setting up demo models for stakeholder enagagement and funding
+* setting up demo models for stakeholder engagement and funding
 * funding and managing national platforms 
 * developing platforms as permanent low cost open national resources
 * engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
