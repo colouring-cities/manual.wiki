@@ -42,22 +42,24 @@ Facilities and research capabilities to experiment with and test agile, low cost
 
 Public institutions involved in specific aspects of the stock are unsuitable in that their remit will only relate to a specific areas of research, and are unlikely of the stock and will be unable owing to their remit to 
 
-**Governance model structure. CCRP oversight The Alan Turing Institute**
-Turing, oversees:
+
+## **Governance model structure. Roles and responsibilities**
+
+The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
 *   prototype development (Colouring London/Colouring Britain programme)
 *   international partner engagement
-* CCRP protocols
-* CCRP data ethics policies, resource
-* CCRP meeting access, 
-* CCRP portal (due for release 2022)
-* joint publications
-* joint grants applications
-* CCRP GitHub Wiki/open manual. The specific value of oversight at the Alan Turing Institute is that  It continues to be tested and fine tuned in discussion with CCRP international partners. 
-
-
+*   CCRP protocols
+*   CCRP data ethics policies, resource
+*   CCRP meeting access, 
+*   CCRP portal (due for release 2022)
+*   joint publications
+*   joint grants applications
+*   CCRP GitHub Wiki/open manual. The specific value of oversight at the Alan Turing Institute is that  It continues to be tested and fine tuned in discussion with CCRP international partners. 
 
 Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
+
+
 
 
 
