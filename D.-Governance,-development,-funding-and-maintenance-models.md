@@ -8,14 +8,15 @@ Mukhopadhyay and Bouwman note how defining protocols helps to translate governan
 
 
 ## **Summary description of governance model**
-The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. CCRP membership, and management of national CCRP platforms, is open to international academic institutions, or consortia of institutions within countries, registered with national regulatory bodies responsible for higher education. One research institution or consortia may be represented on the CCRP, per country. Academic partners must be experts in one or more aspects of the design, planning, construction, policy, management, conservation, capacity for adaptation, retrofit and energy performance, operation, lifespan, or history of buildings. The roles of participants in CCRP programmes are illustrated and explained below. 
+The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
+
+CCRP membership is open to international academic institutions, or consortia of institutions within countries. These must be registered with national regulatory bodies responsible for setting and monitoring research standardard and ethical behaviour. Only one research institution or research consortium may be represented on the CCRP, per country. Academic partners must be experts in one or more aspects of the building stock of the country represented  e.g. in relation to its design, planning, construction, policy, management, conservation, capacity for adaptation, retrofit and energy performance, operation, lifespan, or history of national building stock. CCRP partners are responsible for setting up, managing and funding the technical maintenance and development of country level platforms, with support where applicable from the international CCRP group, for national stakeholders. Stakeholder groups whether in academia, government, industry, the third sector can then add to or draw from the database at a time, at no cost and in a way that suits their specific programme of research and their knowledge base. Public institutions are also encouraged to provide support for data upload by regional or specialist groups. Visualisation of spatial data at national/regional, local and building level then allows gaps in knowledge to be addressed. Interface features including edit histories and source information boxes credit participant encouraging them, also through the use of colour, to add and verify more  
 
 ![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/168284650-65d30c86-cc5b-4692-b8aa-b0647ccd8c26.JPG)
 
-
-The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute, the UK's national institute for data science and AI, in discussion with CCRP academic partners. It continues to be tested and fine tuned. The CCRP is co-ordinated from Turing, which oversees  open-source code development and release, and manages international partner engagement, CCRP protocols and CCRP data ethics policies, resource and meeting access, the CCRP portal (due for release 2022), joint publications and grants, and CCRP open-source code and its Wiki/open manual. 
-
 The key governance challenges have been: identifying methods of overseeing and funding the developing high quality open data platforms on stocks relevant to diverse stakeholders and of maximising their accessibility, reproducibility, usefulness and quality; providing a robust structure that allows for testing and improvement of open-source code across countries and of recording this process; to find ways of running platforms in the most efficient cost effective way as possible and to maximise the potential of open platform being able adjusted and improved and built on, in perpetuity; to promote the highest ethical standards in relation to the use of building attribute data; ensuring data collected advance CCRP research goals including accelerating the scale and quality of data available for use in data science and AI and into the stock as a complex dynamic system. 
+
+The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute, the UK's national institute for data science and AI, in discussion with CCRP academic partners. It continues to be tested and fine tuned. 
 
 These challenges mean that governing organisations managing platforms must:
 * be trusted and respected organisations with high ethical standards able to both adhere to and co-develop protocols 
@@ -31,6 +32,17 @@ Owing these specific requirements, an academic governance model, involving resea
 Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
 
 
+The CCRP is co-ordinated from Turing, which oversees:
+*   open-source code development and release
+*   prototype development (Colouring London/Colouring Britain programme)
+*   international partner engagement
+* CCRP protocols
+* CCRP data ethics policies, resource
+* CCRP meeting access, 
+* CCRP portal (due for release 2022)
+* joint publications
+* joint grants applications
+* CCRP GitHub Wiki/open manual.
 ##Governance model description, roles and benefits
 
 The CCRP governance model is a low cost model which relies on the ongoing involvement of a range of participants, each with specific responsibilities.  The model can only function successfully where participants feel that benefits of engagement in the Colouring Cities research Programme are greater than or equal to effort or cost put in by them.  
