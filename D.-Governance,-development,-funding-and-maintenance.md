@@ -23,20 +23,18 @@ CCRP membership is open to international academic institutions, or consortia of 
 ![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/168284650-65d30c86-cc5b-4692-b8aa-b0647ccd8c26.JPG)
 
 ## **Choice of academic governance over other governance types**
-The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute.
+The governance model has been arrived at following six years of experimentation with Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. To meet governance challenges, identified, above specific criteria were identified for choice of national platform hosts.
 
-Governance challenges have meant that governing organisations managing platforms at national level must be able to meet certain criteria:
-
-These are that the organisation must be: 
-* a public body that is accountable to high levels of public scrutiny and expected to meet high ethical standards
+It was concluded that hosts needed to be: 
+* trusted public bodies subject to high levels of public scrutiny, and required to meet high ethical standards
 * possess sufficient drivers and expertise to meet the CCRP's research goals
-* have access to, and to interested in accessing specialist knowledge across disciplines on stocks 
+* have access to, and be interested in accessing, specialist knowledge across disciplines on stocks 
 * have the capacity to manage platforms at national level as permanent resources (and access internal or external funding where required) 
 * have the capacity, and drivers, to work across countries
 * understand of the value of, and are sufficiently trusted, to engage diverse stakeholders in government, industry, the third sector, and the community
 * have the capacity and interest to test diverse data capture approaches, including crowdsourcing and computational approaches to effect a step change in the scale, range and quality of open data on buildings, and national stocks for use in the scientific analysis of cities.
 
-Owing these specific requirements, an academic governance model, that involves research institutions already involved in building stock research and data analysis has been identified as the most suitable option to be tested.  Alternative governance models involving government, industry, or the third sector - which includes Open Foundation models such as those or the corporate sector have also been assessed against the criteria. Government governance models are considered unsuitable for countries such as the UK where cross departmental data sharing on the stock is limited, where historically limited progress has been made in joining up departmental resources and expertise relating to housing supply and quality, construction, energy reduction, conservation and planning (see also Section N), and where experimental work of the type undertaken within the CCRP is likely to be outsourced. 
+Owing these specific requirements, an academic governance model, that involves research institutions already involved in building stock research and data analysis has been identified as the most suitable option to be tested over government, industry, or the third sector - which includes Open Foundation models such as those or the corporate sector have also been assessed against the criteria. Government governance models are considered unsuitable for countries such as the UK where cross departmental data sharing on the stock is limited, where historically limited progress has been made in joining up departmental resources and expertise relating to housing supply and quality, construction, energy reduction, conservation and planning (see also Section N), and where experimental work of the type undertaken within the CCRP is likely to be outsourced. 
 
 Facilities and research capabilities to experiment with and test agile, low cost platform models are critical. Though these are available within the commercial sector, issues of public trust are seen as major barriers to successful platform development. Commercial bodies involved in spatial data provision do not for example have clear incentivises to minimise personal data collection or to allocate considerable research time to developing features, as the CCRP does, to identify as far is as possible, any negative implications of data collection for platform users and building occupiers and to adjust the platform accordingly. CCRP platforms are also designs as low costs models able to be adapted to suit national needs and are not designed to generate funds other than those used directly to advance public focused research goals.
 
