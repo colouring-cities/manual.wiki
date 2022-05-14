@@ -51,7 +51,7 @@ Once CCRP partners have set up national Colouring Cities demonstration platforms
 
 ## **Governance model structure. Roles and responsibilities**
 
-**CCRP international programme oversight and management**
+###  **CCRP international programme oversight and management**
 The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
 *   prototype development (Colouring London/Colouring Britain programme)
@@ -64,14 +64,14 @@ The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   joint grants applications
 *   CCRP GitHub Wiki/open manual. The specific value of oversight at the Alan Turing Institute is that  It continues to be tested and fine tuned in discussion with CCRP international partners. 
 
-**National CCRP partners** 
+### **National CCRP partners** 
 Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
 
 CCRP international partners are responsible for reproducing and testing Colouring Cities' open-source code at national level, and co-working in such a way as to advance CCRP goals of improving quality, sustainability, efficiency and resilience in the building stock. Partners are also responsible for managing and funding their national Colouring platforms, providing access to captured data, for the technical maintenance of platforms, for maintaining high data ethics standards and for advancing [research goals](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions/_edit), and for legal oversight and is the responsibility of individual academic partners.  . Each CCRP partner is required to sign up to a set of [protocols](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). These include requirements in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, thoughtful and generous spirited collaborations to advance research goals.  National platforms are designed to be run at low-cost and to be maintained by small CCRP technical teams which in turn are supported by the international CCRP partnership (see also 'Funding' below). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
 For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
 
 CCRP partners are responsible for:
-* setting up demo models for stakeholder enaggement and funding
+* setting up demo models for stakeholder enagagement and funding
 * funding and managing national platforms 
 * developing platforms as permanent low cost open national resources
 * engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
