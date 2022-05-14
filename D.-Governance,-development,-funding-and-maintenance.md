@@ -52,7 +52,7 @@ Once CCRP partners have set up national Colouring Cities demonstration platforms
 ###  **CCRP international programme oversight and management**
 The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
-*   prototype development (Colouring London/Colouring Britain programme)
+*   maintaining and developing the prototype and testing new features and data capture methods (Colouring London/Colouring Britain programme)
 *   international partner engagement
 *   CCRP protocols
 *   CCRP data ethics policies, resource
@@ -69,8 +69,8 @@ CCRP international partners are responsible for reproducing and testing Colourin
 For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
 
 CCRP partners are responsible for:
-* setting up demo models for stakeholder engagement and funding
-* funding and managing national platforms 
+* setting up demo models using CCRP open-source code, and securing comprehensive national open building footprints for integration  
+* funding and managing national platforms and all liabilities relating to them
 * developing platforms as permanent low cost open national resources
 * engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
 * adhering to CCRP protocols
