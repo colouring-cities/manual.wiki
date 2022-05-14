@@ -22,8 +22,10 @@ CCRP membership is open to international academic institutions, or consortia of 
 
 ![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/168284650-65d30c86-cc5b-4692-b8aa-b0647ccd8c26.JPG)
 
-## **Choice of academic hosts for platforms**
-The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute. It continues to be tested and fine tuned in discussion with CCRP international partners. Governance challenges have meant that governing organisations managing platforms at national level must be able to meet certain criteria:
+## **Choice of academic governance over other governance types**
+The governance model has been arrived at as a result of six years of experimentation using the Colouring London prototype platform (UK), first at the Centre for Advanced Spatial Analysis, University College London, and, since 2020, at The Alan Turing Institute.
+
+Governance challenges have meant that governing organisations managing platforms at national level must be able to meet certain criteria:
 
 These are that the organisation must be: 
 * a public body that is accountable to high levels of public scrutiny and expected to meet high ethical standards
@@ -31,15 +33,17 @@ These are that the organisation must be:
 * have access to, and to interested in accessing specialist knowledge across disciplines on stocks 
 * have the capacity to manage platforms at national level as permanent resources (and access internal or external funding where required) 
 * have the capacity, and drivers, to work across countries
-* understand of the value engaging diverse stakeholders
+* understand of the value of, and are sufficiently trusted, to engage diverse stakeholders in government, industry, the third sector, and the community
 * have the capacity and interest to test diverse data capture approaches, including crowdsourcing and computational approaches to effect a step change in the scale, range and quality of open data on buildings, and national stocks for use in the scientific analysis of cities.
 
-Owing these specific requirements, an academic governance model, that involves research institutions already involved in building stock research and data analysis is considered the most suitable option. Alternative governance models involving government, industry, or the third sector - which includes Open Foundation models such as those or the corporate sector have been assessed but are considered unsuitable to meet all criteria. In particular 
+Owing these specific requirements, an academic governance model, that involves research institutions already involved in building stock research and data analysis has been identified as the most suitable option to be tested.  Alternative governance models involving government, industry, or the third sector - which includes Open Foundation models such as those or the corporate sector have also been assessed against the criteria. Government governance models are considered unsuitable for countries such as the UK where cross departmental data sharing on the stock is limited, where historically limited progress has been made in joining up departmental resources and expertise relating to housing supply and quality, construction, energy reduction, conservation and planning (see also Section N), and where experimental work of the type undertaken within the CCRP is likely to be outsourced. 
 
-Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
+Facilities and research capabilities to experiment with and test agile, low cost platform models are critical. Though these are available within the commercial sector, issues of public trust are seen as major barriers to successful platform development. Commercial bodies involved in spatial data provision do not for example have clear incentivises to minimise personal data collection or to allocate considerable research time to developing features, as the CCRP does, to identify as far is as possible, any negative implications of data collection for platform users and building occupiers and to adjust the platform accordingly. CCRP platforms are also designs as low costs models able to be adapted to suit national needs and are not designed to generate funds other than those used directly to advance public focused research goals.
 
+Public institutions involved in specific aspects of the stock are unsuitable in that their remit will only relate to a specific areas of research, and are unlikely of the stock and will be unable owing to their remit to 
 
-The CCRP is co-ordinated from Turing, which oversees:
+**Governance model structure. CCRP oversight The Alan Turing Institute**
+Turing, oversees:
 *   open-source code development and release
 *   prototype development (Colouring London/Colouring Britain programme)
 *   international partner engagement
@@ -49,7 +53,14 @@ The CCRP is co-ordinated from Turing, which oversees:
 * CCRP portal (due for release 2022)
 * joint publications
 * joint grants applications
-* CCRP GitHub Wiki/open manual.
+* CCRP GitHub Wiki/open manual. The specific value of oversight at the Alan Turing Institute is that  It continues to be tested and fine tuned in discussion with CCRP international partners. 
+
+
+
+Specialist academic departments have been identified as the most appropriate bodies for the following reasons: they are set up specifically to undertake research for the public good; they are considered to be impartial and trustworthy bodies; they are plan for the long-term and are thus ideally placed to understand the value of permanent open databases; they contain specialist departments with expert knowledge on stocks; funded programmes will already be underway in departments involved in building research; as data captured will be relevant to advancing research in many very different areas (e.g. housing, health, planning, urban vitality, tourism, conservation etc.) and applications for research grants in these areas - necessary drivers already exist for CCRP hosts to create networks able to support long-term enrichment, updating and maintenance of platforms. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions also possess the necessary communications infrastructure to manage large-scale interest international platforms . They promote rigour in research and, critically, understand that many different methods may have to be tested to reach meaningful and reliable conclusions, and that this is likely to take time.
+
+
+
 ##Governance model description, roles and benefits
 
 The CCRP governance model is a low cost model which relies on the ongoing involvement of a range of participants, each with specific responsibilities.  The model can only function successfully where participants feel that benefits of engagement in the Colouring Cities research Programme are greater than or equal to effort or cost put in by them.  
