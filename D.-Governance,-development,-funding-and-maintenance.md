@@ -52,10 +52,7 @@ In terms of the third sector, the remit of many relevant public institutions is 
 
 ## **Development strategy summary**
 
-The CCRP tests
-* i)   an academic governance and data coordination model _with_
-* ii)  a tried and tested 'collaborative maintenance' approach - crowdsourcing and open bulk upload (see Wikipedia/OpenStreetMap) _with_
-* iii) computational methods of data generation and verification to create feedback loops
+The CCRP combines a low, cost academic, research driven governance model, with a tried and tested methods of developing collaboratively maintained open databases with stakeholders, and then uses AI and machine learning to enhance databases through understanding relationships between building attributes and underlying spatial patterns.
 
 Key features of the CCRP's development strategy are that for both the CCRP and individual CCRP platforms:
 *  development is collaborative
