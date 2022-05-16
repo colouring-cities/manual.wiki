@@ -8,13 +8,13 @@ Mukhopadhyay and Bouwman note how defining protocols helps to translate governan
 
 
 ## **Summary of key governance design challenges**
-The key governance challenges for the CCRP, at international and national level are:
-* to create a governance model able to provide oversight of high quality, national open data platforms about building stocks, and sustain these in perpetuity to ensure knowledge and data captured by them is not lost
-* to create a model that enables national stakeholders to independently, voluntarily and without charge, collectively contribute diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to a central database to support sustainability, quality, efficiency and resilience of cities and building stocks
-* to maintain the highest standards of platform oversight and data ethics, and to produce data of the highest quality and greatest volume possible
-* to enable co-working across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and open data, minimise management costs and maximise research outputs and societal benefits
+The key governance challenges for the CCRP, at  both international and national level, are:
+* to create a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks, able to be built on and sustained in perpetuity
+* to coordinate the set-up of a network of collaboratively maintained, independently run, interoperable, national open databases that enable national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience
+* to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible
+* to enable co-working across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and open data to minimise management costs and maximise research outputs and societal benefits
 * to develop research partnerships across countries to support large-scale data generation and analysis and to advance use of data with AI and machine learning approaches 
-* to create a low cost, affordable model able to be reproduced and sustained by countries of diverse economic means
+* to create a low cost, able to be reproduced and sustained by countries of diverse economic means
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
