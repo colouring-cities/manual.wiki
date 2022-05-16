@@ -7,14 +7,15 @@ Governance of infrastructure data platforms is argued by Hagel to be the most im
 Mukhopadhyay and Bouwman note how defining protocols helps to translate governance and design requirements into concrete procedures and source code (cf. Mukhopadhyay and Bouwman, 2019). '_Protocols represent the specific roles of platform participants and their tasks, relations and decisions associated within each domain and between the domains of governance. They guide decisions towards achieving shared values and objectives. Protocols function as a common language for stakeholders to develop the platform without the need to become too technical. Low and no-code environments increase the adaptability of the platform and the integration of use cases'_ (Soto et al., 2015). [See Bühler et al. 2021](https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/). 
 
 
-## **Summary of key governance design challenges**
-The key governance challenges for the CCRP, at  both international and national level, are:
+## **Summary of key CCRP governance challenges**
+The key governance challenges for the CCRP are:
 * to create a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks, able to be built on and sustained in perpetuity
-* to coordinate the set-up of a network of collaboratively maintained, independently run, interoperable, national open databases that enable national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience
+* to manage the set-up of a network of collaboratively maintained, independently run, interoperable, national open databases that enable national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience
 * to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible
-* to enable co-working across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and open data to minimise management costs and maximise research outputs and societal benefits
+* to coordinate co-working and knowledge and data sharing across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and data, to minimise management costs,  and to maximise research outputs and societal benefits
 * to develop research partnerships across countries to support large-scale data generation and analysis and to advance use of data with AI and machine learning approaches 
-* to create a low cost, able to be reproduced and sustained by countries of diverse economic means
+* to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
+
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
