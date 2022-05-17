@@ -67,8 +67,14 @@ Key features of the CCRP's development strategy are that for both the CCRP and i
 *  development is collaborative
 *  development is incremental
 *  development is ethical and must look to improve standards of data ethics
-*  development must create a step change in the quality, scale and accessibility of building stock data, for the public good
-*  development must create a step change in the speed with which sustainable and unsustainable trajectories can be identified within national building stocks. 
+*  development must show evidence of a step change occurring  in the quality, scale and accessibility of building stock data, for the public good by 2024
+*  development must result in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
+
+_Editing note- add strategy summary for each item below_
+* long term maintenance platform/ensuring knowledge/data are not lost owing to lack of funding, insufficient expertise, change priorities of hosts
+* risks to security of platform users and building owner/occupiers through data capture, release and applications
+* liability for issues relating to data inaccuracy
+* loss of trust in CCRP through poor platform hosting
 
 The CCRP does not approach institutions unless suitable departments are known of or have been recommended. The programme is designed to develop organically and to be self filtering.  Departments involved in research into the building stock, able to set up demonstration platforms and begin stakeholder engagement, and to find funds or help-in kind to kick start this process, offer evidence of the imagination, energy, skills and commitment necessary to become effective CCRP country or consortia leads and to advance and sustain CCRP platforms and research programme. CCRP protocols are set out in Section B. Though partners may relinquish the Colouring Cities name/logo and resource access and leave the international partnership any time, advantage of partnership membership are designed to far outweigh benefits of use of open code outside the academic programme (see Section B).
  
