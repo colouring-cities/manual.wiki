@@ -103,7 +103,7 @@ These relate to:
 - Federation
 - Curation
 - Evolution 
-![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/)
+![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/; https://digitaltwinhub.co.uk/about/the-gemini-papers/
 
 ### 7. **The Locus Charter**
 **Subject area**: Geospatial data
