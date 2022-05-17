@@ -51,6 +51,12 @@ Though in the commercial sector, necessary technical capabilities and funding ex
 
 In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
 
+## **Key governance risks identified**
+* long term maintenance issues/ensuring knoweldge/data are not lost (e.g. lack of funding/ sufficient 
+* risks to security of platform users and building owner/occupiers through data capture, release and applications
+* liability for issues relating to data inaccuracy
+
+
 ## **Development strategy summary**
 
 The CCRP combines a low, cost academic, research driven governance model, with a tried and tested methods of developing collaboratively maintained open databases with stakeholders, and then uses AI and machine learning to enhance databases through understanding relationships between building attributes and underlying spatial patterns.
