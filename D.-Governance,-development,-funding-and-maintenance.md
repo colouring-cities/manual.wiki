@@ -16,6 +16,11 @@ The key governance challenges for the CCRP are:
 * to develop research partnerships across countries to support large-scale data generation and analysis and to advance use of data with AI and machine learning approaches 
 * to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
 
+## **Key governance risks identified**
+* long term maintenance platform/ensuring knowledge/data are not lost owing to lack of funding, insufficient expertise, change priorities of hosts
+* risks to security of platform users and building owner/occupiers through data capture, release and applications
+* liability for issues relating to data inaccuracy
+* loss of trust in CCRP through poor platform hosting
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
@@ -51,10 +56,7 @@ Though in the commercial sector, necessary technical capabilities and funding ex
 
 In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
 
-## **Key governance risks identified**
-* long term maintenance issues/ensuring knoweldge/data are not lost (e.g. lack of funding/ sufficient 
-* risks to security of platform users and building owner/occupiers through data capture, release and applications
-* liability for issues relating to data inaccuracy
+
 
 
 ## **Development strategy summary**
