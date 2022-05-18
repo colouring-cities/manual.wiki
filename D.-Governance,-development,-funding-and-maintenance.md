@@ -158,9 +158,9 @@ Stakeholders from industry, the third sector and the community are also encourag
 
 ## **Funding**
 
-As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is also a major emissions now, and in the future, significant opportunities exist to tap into a diverse array of funding streams, from funding sources wishing to improve access to granular, comprehensive data on the composition, performance and dynamic behaviour of stocks, and from organisations needing to accelerate the application of AI and machine learning to urban problems, and to meet net zero targets.
+The CCRP is managed under Turing's Urban Analytics Programme. It is currently funded by a UK AI and Science for Government (ASG) grant which covers management of the international programme and development and testing of the Colouring London and Colouring Britain prototypes (see also Colouring Britain). 
 
-Colouring London’s funding strategy follows an approach tested and successfully applied at the Building Exploratory, in which diverse funding streams are able to be accessed owing to the diversity of issues addressed. This strategy also helps to increase project sustainability (Morphet and Morphet issue 6) by avoiding reliance on a limited number of competitive grant calls.
+As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is also a major emissions now, and in the future, significant opportunities exist for CCRP partners to tap into a diverse array of funding streams, from funding sources wishing to improve access to granular, comprehensive data on the composition, performance and dynamic behaviour of stocks, and from organisations needing to accelerate the application of AI and machine learning to urban problems, and to meet net zero targets.
 
 Potential sources of funding for CCRP platform maintenance and development include: 
 
@@ -178,14 +178,13 @@ Potential sources of funding for CCRP platform maintenance and development inclu
 
 (The Wikimedia foundation model is particularly interesting in terms of the scale of funding secured within 20 years.  Wikimedia has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. . In addition to this Wikimedia raised $162 million in 2020/21 (compared to $80,000 when set up in 2003/4) and holds total assets for that year of $231 million, which exclude endowment figures.  Its annual expenditure for 2020/21 was £111 million (compared to $23,000 in 2003) (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
  
-It is anticipated that fundraising will become easier as the platform and its ecosystem become more developed. The current strategy is to keep the team small and agile (at 1.5 FTE), retain team expertise for as long as possible, and maximise help-in-kind through international partnerships for which code, manuals and general advice is provided for free. The target for help-in-kind to grant ratio is 3:1. Over £900,000 has been secured to date, mainly for the Colouring London prototype. Demnstrationunding has also been secured by five CCRP partners:  international Colouring Cities Research Programme partners, as discussed in Section M0
 
+Colouring London’s funding strategy follows an approach tested and successfully applied at the Building Exploratory, in which diverse funding streams are able to be accessed owing to the diversity of issues addressed. This strategy also helps to increase project sustainability (Morphet and Morphet issue 6) by avoiding reliance on a limited number of competitive grant calls.
+
+Fundraising for Colouring London/Colouring Britain has become considerably easier as the platform and its ecosystem become more developed. The current strategy is to keep the team small and agile (at 1.5 FTE), retain team expertise for as long as possible, and maximise help-in-kind through international partnerships for which code, manuals and general advice is provided for free. The target for help-in-kind to grant ratio is 3:1. Over £900,000 has been secured to date, mainly for the Colouring London prototype. Demnstrationunding has also been secured by five CCRP partners:  international Colouring Cities Research Programme partners, as discussed in Section M0. ADD CCRP partners are advised to set up low cost demos as quickly as possible using CCRP open code and to use these, along with promotion of inclusion on the CCRP to drive incoming funds and stakeholder interest. As more data are added, the platform will increase its relevance to stakeholders 
 
 One of the most difficult aspects of set-up has been finding funding and retaining exceptional software engineers committed to Colouring London’s goals and able to add to discussion on all aspects of platform design, including code reproducibility and dissemination, data ethics, open-data community engagement, user experience, data quality and data generation. This issue has also been in part addressed by agreeing highly flexible and supportive working arrangements for the exceptional engineers the project has been fortunate enough to work with. Such flexibility is seen as essential, as high-quality engineers, it was realised, will always be offered other well-paid and interesting opportunities that they might wish to work on simultaneously, and they might also want to experiment with their own work. For those interested in a public project such as Colouring London, money is also unlikely to act as a primary motivator. The project therefore makes it as easy as possible for core members wishing to work on other projects – or needing to deal with childcare arrangements or to leave temporarily and return at a later date – to continue to work on Colouring London afterwards. Experimentation and innovation in specific areas of interest is also encouraged. This approach has been found to prevent knowledge loss (experienced at the Building Exploratory) and has allowed team members to work efficiently, effectively and happily in a way that suits individual needs. Working through GitHub has also allowed step-by-step collaborative design to be recorded and for these records to be made publicly available. 
 This problem of future access to high-quality software engineering support has been addressed by the move to ATI, which, as the national institute for data science and AI, possesses outstanding engineering expertise. A huge step forward has been the recent offer of voluntary support from members of ATI’s engineering team. The project has also been very fortunate in that former team members appointed on short contracts have continued to offer voluntarily advice. 
-(In July 2021 the strategy was shown to be successful Colouring Cities was awarded over £150,000 in core funding from the Alan Turing Institute to continue its research and development work through 2022. This includes software engineering support from ATI engineering). 
-
-
 
 ## **Software engineering management**
 High quality software engineering (SE) is essential for platform success
@@ -204,41 +203,12 @@ CCRP partners are advised to encourage engineers to identify areas of particular
 Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
 
-The CCRP is managed under Turing's Urban Analytics Programme. It is currently funded by a UK AI and Science for Government (ASG) grant which covers management of the international programme and development and testing of the Colouring London and Colouring Britain prototypes (see also Colouring Britain).  
-
-
-
-A number of ways of collaborative working are explored in the Colouring Cities Research Programme to help enhance platform design and improve knowledge/data sharing. These are:
-* Collaborative working across sectors, disciplines, across science, humanities, and the arts, and local communities (See Section I) 
-* Collaborative development and maintenance of building attribute databases/platforms by stakeholders (See Sections E, F & I)
-* Collaborative working on Colouring Cities platform code and feature recommendation, by CCRP international partners (see Section K) 
-* Collaborative development on specific Colouring London prototype features or datasets with other international/national partners
-* Collaborative development on individual international models with other international/national partners 
-
-
-
-
-
-
-
  
 
-## National platform management.
-In Section B of the Manual, reasons are discussed for the choice of academic institutions, and ideally national research institutions, as CCRP platform management hosts. As part of the international programme, researchers across participating countries work together to adapt and co-work on prototype code, to  
 
-Each CCRP partner is responsible for:
-*  Liaison/co-working with international CCRP research group
-*  Securing funding for, and managing CCRP city model/demonstration model platform setup and development
-*  Securing funding for, and managing CCRP regional/national model setup and development 
-*  Technical oversight
-*  Translation
-*  Integration of main data categories and relevant subcategories (see Section E)
-*  Integration of different data capture methods and feedback loops and verification/data accuracy features (see Section F)
-*  Open license/accessibility oversight
-*  Data security,user privacy oversight
-*  User feedback management on platform operation
-*  Research paper coordination with CCRP/Alan Turing Institute
-*  Joint CCRP funding applications
+
+
+
 
 The national management model being tested for Colouring Britain looks at whether research into methods of harnessing knowledge and skills of stakeholders to maximise data quality can be managed at regional level by individual research institutions or regional research consortia working with regional government/other regional bodies. The model offers regional partners a ready-to-go, managed platform to allow them to develop local partnerships and to add and share the most accurate and comprehensive data possible at regional level at their own pace. This model, and the visual nature of platforms, also facilitates friendly competition between regions to colour in their polygons on the national map, as well as  promoting collaborative work and sharing of methods through the Showcase and Research collaboration (proposed_ pages on the national platform.
 
