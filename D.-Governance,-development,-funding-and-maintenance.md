@@ -57,12 +57,27 @@ Government, commercial and third sector models governance models are not tested 
 
 Though in the commercial sector, necessary technical capabilities and funding exist, along with opportunities for experimentation and innovation,  issues of public trust are seen likely to inhibit knowledge sharing. Commercial parties also have no incentive, unlike governments, to meet CCRP goals. Those currently involved in spatial data capture and visualisation also at have limited incentivises to advance the data ethics agenda. Though much innovation with geospatial data has been driven by this sector it is also important to remember that rights to use data may be changed or removed at any time, as in the case of access to Google streetview imagery for research purposes.  CCRP platforms are also not designed to generate funds other than those used directly to advance the CCRP's public focused research goals.
 
-In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
+In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. 
+
+ These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
+
+The Wikimedia Foundation manages over 43 million English Wikipedia accounts, of which c 126,000 made at least one edit during the last month. It was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). Both Wikipedia and OSM have, through their collaborative maintenance model effected a step change in access to open knowledge, and in opportunities for communities to contribute knowledge. Both use open software licences that maximise knowledge sharing.  Much can be learned from their development and maintenance and their successful use of crowdsouring techniques. This includes in relation to:
+
+* the operation of successful collaborative maintenance systems in open data platforms systems
+the management of collaborative open data platforms at low cost 
+* interface features to support crowdsourcing such as OSM edit history features
+* easy access for users of all ages and abilities (as Wikipedia)
+* live capture of data to support emergency situations (as OSM)
+* open licences and open data protocols 
+
+Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
+
+
 
 
 ## **Development strategy summary**
 
-The CCRP combines a low cost, research driven governance model, supported by the infrastructure, expert networks and ethical framework provided by academia, with a tried and tested model for open databases collaboratively maintained by expert stakeholders. At the same time, computational approaches are tested to rapidly increase open data availability by inferring building characteristics from attribute data available. The development strategy also includes the oversight and development of CCRP international research networks analysing volume data on stocks captured across countries.
+The CCRP combines a low cost, research driven governance model, supported by the infrastructure, expert networks and ethical framework provided by academia, with a tried and tested model for open databases collaboratively maintained by expert stakeholders. At the same time, computational approaches are tested to rapidly increase open data availability by inferring building characteristics from attribute data available. The development strategy also includes the oversight and development of CCRP international research networks analysing volume data on stocks captured across countries and the development of platforms as live auditing, disaster management and performance tracking tools.
 
 Key features of the CCRP's development strategy are that for both the CCRP and individual CCRP platforms:
 *  development is collaborative
@@ -81,7 +96,22 @@ Once CCRP partners have set up national Colouring Cities platforms, their main C
 
 Several models for hubs are being tested to assess the most efficient and effective model for increasing the quality and amount of data on stocks provided by platforms, and access to it. In Colouring Australia academic a more formal model for centrally coordinated academic hubs is being coordinated centrally for a number of major cities, by the University of New South Wales (the CCRP partner for Australia), as part of a national housing programme. In the UK, the Alan Turing Institute, is more informal model in which public institutions coordinating data upload can apply to be named on the platform as major contributors, and may benefit from help-in-kind, but run hubs entirely independently. In the latter case centralised funding is avoided and data responsibility distributed as widely possible to increase system resilience and minimise risk by keeping core management costs/time as low as possible. In the latter case CCRP platform hosts are only responsible for recording the evolution of these networks within their Wiki pages and ensuring public institutions are named and thanked on the platform. 
 
-This flexible research framework, is designed to be built incrementally, by trial and error,  and is considered vital to create effective, trustworthy, collaborative maintenance systems able to generate, in perpetuity, data of the highest quality, and greatest volume, openness and relevance possible. 
+
+## **Similarities and difference with existing collaborative maintained open data platforms**
+
+Crowdsourcing of built environmental data to support scientific research was first successfully tested in Britain in the 1930s, when data on land use capture by schools, was collated  by the London School of Economics, to create Britain's first [land use survey](https://digimap.edina.ac.uk/webhelp/environment/data_information/dudleystamp.htm). Over the past twenty years the popularity of online crowdsourcing has led to the development of globally successful crowdsourcing platforms and databases, such the free encyclopedia [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap] the free mapping platform (https://www.openstreetmap.org/). The CCRP buildings builds on learning from these collaborative maintenance models, run by non-profit foundations, and from citizen science platforms such as [Zooniverse](https://www.zooniverse.org/about), run by an academic consortium, in which data are crowdsourced to help solve specific problems in scientific research, volunteer contributions are converted to measurable results, and platform interfaces specifically designed to maximise inclusivity and diversity of participating audiences. During the same time advances in computers and in computational approaches including artificial Intelligence and machine learning have also begun to offer new opportunities in terms of the construction, maintenance, enrichment and application of vast databases at relatively low cost. 
+
+CCRP platforms differ from existing open databases,  collaboratively maintained platforms, and citizen science initiatives in that the CCRP's primary task is to develop open-source code for open data platforms on building stocks that help meet specific global sustainability goals. The are run as acaedmic research projects across countries , and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
+In 2019, the Colouring London prototype was named by the Open Data Institute, alongside Wikipedia and OSM, as a successful example of a collaborative maintenance initiative (https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/). Though at a far less developed stage, the ODI identified similarities in the approach used to develop the Colouring Cities prototype, specifically:
+ 
+* Establishing and nurture a community that collaborates continuously to solve a problem
+* Producing a meaningful and high-quality database
+* Making data more accessible in a way that can be useful to as many people as possible
+
+This flexible research framework, is designed to be built incrementally, by trial and error,  and is considered vital to create effective, trustworthy, collaborative maintenance systems able to generate, in perpetuity, data of the highest quality, and greatest volume, openness and relevance possible.
+
+the open, collaborative model the CCRP model is in fact more closely aligned to the global citizen science initiative Zooniverse, where data are crowsourced for used in scientific research but where the web portal is owned and managed by an alliance of US and UK institutions. It has over a million contributors and describes itself as 'is the world’s largest and most popular platform for people-powered research' where volunteers come together to assist professional researchers. (https://www.zooniverse.org/about). The CCRP can also be described as citizen science project which also captures data to help answer specific scientific questions. However it differs from the Zooniverse model in a number of ways. Firstly in that the CCRP gathers expert knowledge in relation to a specific subject area - the building stocks and the physical urban tissue - ; secondly, that crowdsourcing is one of a number of data capture methods tested, and is used to create feedback loops that improve computational approaches; thirdly that the open data platform is designed to have additional capabilities e.g. to incentivise behavioural change in relation to energy use and material wastage, to assess risk, and to be  
+ 
 
 ## **Governance model structure. Roles and responsibilities**
 
@@ -114,65 +144,30 @@ CCRP partners are responsible for
 * running platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time
 *   Crediting and thanking national collaborators 
 
-## **Stakeholders within public institutions**
+### **Stakeholders within public institutions**
 * to support and encourage those with expert knowledge to add data to CCRP platforms
 * to use data collected to enhance research
 
-## **Stakeholders outside public institutions**
+### **Stakeholders outside public institutions**
 Stakeholders from industry, the third sector and the community are also encouraged to 
-* Add to and enrich datasets
+* Add to and enrich datasets directly
 * Verify data
 * Fill in gaps on maps
-* View and use the platform as a free data canvas on which to co-work
+* View and use the platform as a free data canvas on which to co-work with parties interested in specific datasets, locations
+* Use live planning and community tools to provide information on building quality, and on proposed planning applications
 * Download and use data
 
 
+## Funding
 
 
 
 
-
-
-
-
-The CCRP tests a method of open platform development and maintenance that combines:
-
-* iv)  incorporates live streaming and colour coding of planning application status
-* iv)  data capture in disaster situations (as commonly supported in relation to road networks by OSM status
-
-
-O
-
-Colouring Cities platforms also need to be extremely agile and experimental and free to explore and experiment with platform design over long periods of time to optimise the model.   
-
-A governance model for open foundations considered suitable to address above issues option was considered alongside the academic host option. This type of model is used by globally successful collaborative maintenance models such as Wikipedia and OpenStreetMap. These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
-
-
-The Wikimedia Foundation manages over 43 million English Wikipedia accounts, of which c 126,000 made at least one edit during the last month. It was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). Both Wikipedia and OSM have, through their collaborative maintenance model effected a step change in access to open knowledge, and in opportunities for communities to contribute knowledge. Both use open software licences that maximise knowledge sharing.  Much can be learned from their development and maintenance and their successful use of crowdsouring techniques. This includes in relation to:
-
-* the operation of successful collaborative maintenance systems in open data platforms systems
-the management of collaborative open data platforms at low cost 
-* interface features to support crowdsourcing such as OSM edit history features
-* easy access for users of all ages and abilities (as Wikipedia)
-* live capture of data to support emergency situations (as OSM)
-* open licences and open data protocols 
-
-In 2019, the Colouring London prototype was named by the Open Data Institute, alongside Wikipedia and OSM, as a successful example of a collaborative maintenance initiative (https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/). Though at a far less developed stage, the ODI identified similarities in the approach used to develop the Colouring Cities prototype, specifically:
- 
-* Establishing and nurture a community that collaborates continuously to solve a problem
-* Producing a meaningful and high-quality database
-* Making data more accessible in a way that can be useful to as many people as possible
  
 ough many aspects of crowdsourcing used in OSM and Wikipedia are drawn from and used to live capture data in emeregncy
 
-the open, collaborative model the CCRP model is in fact more closely aligned to the global citizen science initiative Zooniverse, where data are crowsourced for used in scientific research but where the web portal is owned and managed by an alliance of US and UK institutions. It has over a million contributors and describes itself as 'is the world’s largest and most popular platform for people-powered research' where volunteers come together to assist professional researchers. (https://www.zooniverse.org/about). The CCRP can also be described as citizen science project which also captures data to help answer specific scientific questions. However it differs from the Zooniverse model in a number of ways. Firstly in that the CCRP gathers expert knowledge in relation to a specific subject area - the building stocks and the physical urban tissue - ; secondly, that crowdsourcing is one of a number of data capture methods tested, and is used to create feedback loops that improve computational approaches; thirdly that the open data platform is designed to have additional capabilities e.g. to incentivise behavioural change in relation to energy use and material wastage, to assess risk, and to be  
 
 
-## **Similarities and difference with existing collaborative maintained open data platforms**
-
-Crowdsourcing of built environmental data to support scientific research was first successfully tested in Britain in the 1930s, when data on land use capture by schools, was collated  by the London School of Economics, to create Britain's first [land use survey](https://digimap.edina.ac.uk/webhelp/environment/data_information/dudleystamp.htm). Over the past twenty years the popularity of online crowdsourcing has led to the development of globally successful crowdsourcing platforms and databases, such the free encyclopedia [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap] the free mapping platform (https://www.openstreetmap.org/). The CCRP buildings builds on learning from these collaborative maintenance models, run by non-profit foundations, and from citizen science platforms such as [Zooniverse](https://www.zooniverse.org/about), run by an academic consortium, in which data are crowdsourced to help solve specific problems in scientific research, volunteer contributions are converted to measurable results, and platform interfaces specifically designed to maximise inclusivity and diversity of participating audiences. During the same time advances in computers and in computational approaches including artificial Intelligence and machine learning have also begun to offer new opportunities in terms of the construction, maintenance, enrichment and application of vast databases at relatively low cost. 
-
-CCRP platforms differ from existing open databases,  collaboratively maintained platforms, and citizen science initiatives in that the CCRP's primary task is to develop open-source code for open data platforms on building stocks that help meet specific global sustainability goals. The are run as acaedmic research projects across countries , and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
 
 * to facilitate a whole-of-society-approach to meet sustainability goals by both engaging, and providing data of relevance to, academia, government, industry, the third sector involved in the design, construction,management, maintenance, and research into building stock as well as citizens living in and using buildings.
 * help unpick problems within a very specific area of research, relating to the building stock, by both collecting data and showing how data can be used to improve building and area sustainability, quality, efficiency and resilience;
@@ -183,7 +178,8 @@ CCRP platforms differ from existing open databases,  collaboratively maintained 
 
 
 ## **Funding**
-The stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Demand and examples of applications for granular, comprehensive data - on the composition, performance and dynamic behaviour of stocks
+
+As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Demand and examples of applications for granular, comprehensive data - on the composition, performance and dynamic behaviour of stocks
 
 The main beneficiaries and stakeholders of CCRP platforms are as follows: 
 
