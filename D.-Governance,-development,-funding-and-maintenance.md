@@ -109,7 +109,7 @@ CCRP partners are responsible for:
 * co-working on papers and joint funding bids
 * to run platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time.
 
-Draft notes bellow - 
+Draft notes below being edited- 
 These include requirements   National platforms are designed to be run at low-cost and to be maintained by small CCRP technical teams which in turn are supported by the international CCRP partnership (see also 'Funding' below). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
 For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
 
