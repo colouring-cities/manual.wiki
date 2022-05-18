@@ -85,7 +85,7 @@ Once CCRP partners have set up national Colouring Cities platforms, their main C
 ###  **CCRP international programme oversight and management**
 The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
-*   maintainance and development of the Colouring London and Colouring Britain prototypes. 
+*   maintenance and development of the Colouring London and Colouring Britain prototypes. 
 * Testing new features and data capture methods including exprimentation with computational approaches
 *   international partner engagement
 *   CCRP protocol drafting
@@ -95,24 +95,24 @@ The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   CCRP Alan Turing Institute webpage
 *   Co-ordination of joint publications
 *   Co-ordination of joint grants applications
-*   CCRP GitHub Wiki/open manual. The specific value of oversight at the Alan Turing Institute is that  It continues to be tested and fine tuned in discussion with CCRP international partners. 
+*   CCRP GitHub Wiki/open manual. 
 
-### **International CCRP partners** 
-CCRP international partners are responsible for:
-Meeting platform protocols relating to
-*  reproducing and testing Colouring Cities' open-source code at national level, and co-working in such a way as to advance CCRP goals of improving quality, sustainability, efficiency and resilience in the building stock. 
-managing and funding their national Colouring platforms, providing access to captured data, for the technical maintenance of platforms, for maintaining high data ethics standards and for advancing [research goals](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions/_edit), and for legal oversight and is the responsibility of individual academic partners.  . Each CCRP partner is required to sign up to a set of [protocols](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). These include requirements in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, thoughtful and generous spirited collaborations to advance research goals.  National platforms are designed to be run at low-cost and to be maintained by small CCRP technical teams which in turn are supported by the international CCRP partnership (see also 'Funding' below). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
-For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
-
+### **International CCRP partners/Colouring Cities platform hosts** 
 CCRP partners are responsible for:
 * setting up demo models using CCRP open-source code, and securing comprehensive national open building footprints for integration  
-* funding and managing national platforms and all liabilities relating to them
+* funding and managing national open data platforms and all liabilities relating to them
 * developing platforms as permanent low cost open national resources
 * engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
-* adhering to CCRP protocols
+* adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards.
 * advancing research questions through capture and analysis of high quality, volume data
 * knowledge sharing across countries on technical and research issues
 * co-working on papers and joint funding bids
+* to run platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time.
+
+Draft notes bellow - 
+These include requirements   National platforms are designed to be run at low-cost and to be maintained by small CCRP technical teams which in turn are supported by the international CCRP partnership (see also 'Funding' below). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
+For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
+
 
 **Stakeholder engagement and co-ordination at national, regional and local level**
 The CCRP governance model is a low cost model which relies on the ongoing involvement of a range of participants, each with specific responsibilities.  The model can only function successfully where participants feel that benefits of engagement in the Colouring Cities research Programme are greater than or equal to effort or cost put in by them.  
