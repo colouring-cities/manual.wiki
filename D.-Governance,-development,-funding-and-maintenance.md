@@ -17,13 +17,13 @@ The key governance challenges for the CCRP are:
 * to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
 
 ## **Key governance risks identified and risk mitigation strategies**
-Key risks identified are as follows:
-* issues with sustaining platforms in the long-term and collapse of databases through lack of funding, insufficient expertise, change of priorities of host institutions
-* potential security and privacy issues for building owner/occupiers owing to geospatial data capture and release at building level
+Key risks identified relate to:
+* sustaining platforms in the long-term and collapse of databases through lack of funding, insufficient expertise, change of priorities of host institutions
+* security and privacy of building owner/occupiers 
 * potential liability for platform hosts relating to data inaccuracy
 * loss of trust in CCRP through poor platform hosting
 
-Risks mitigation strategies include choice of academic instititons departments as CCRP international platfom hosts, prioritisation of data ethics and trust in CCRP governance, clear disclaimers regarding responsibility for data accuracy and focus on the development of mechanisms to allow users to assess the quality of data themselves, and clear protocols to which CCRP partners are required to sign up to. 
+Risks mitigation strategies include choice of academic institutions as CCRP platform hosts, prioritisation of data ethics and trust in the CCRP academic governance model, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. 
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
