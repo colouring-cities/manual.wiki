@@ -13,7 +13,7 @@ This section describes technical set up and open licences and is written for bot
 ADD description
 
 ## **Languages**
-The main language used is TypeScript, with Python scripts for some data preparation. ADD
+The main language used is TypeScript, with Python scripts for some data preparation. The database uses PostgreSQL and repository also contains various SQL scripts used for setup.
 
 ## **CCRP demonstration platform set up requirements**
 Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
