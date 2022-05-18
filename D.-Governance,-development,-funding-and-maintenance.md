@@ -81,10 +81,13 @@ Key features of the CCRP's development strategy are that for both the CCRP and i
 *  development is collaborative
 *  responsibilities are shared, and efforts credited in such a way, that all parties feel their return is equal to or greater than their input 
 *  development is incremental
-* development is live, and transparent wherever possible
+*  development requires support from trusted bodies. Logo provision at an early stage from public institutions, which operate as trust marks, are extremely important aids to securing stakeholder, trust interest and funding, especially at the first development stage
+*  development is live, and transparent wherever possible
 *  development improves standards of data ethics
 *  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
 *  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
+
+In some ways however this has allowed for a much greater exchange of ideas and identification by team members of their particular area of interest, or also importantly not of interest, and methods of working.l   
 
 The CCRP does not approach institutions unless suitable departments are known of or have been recommended. Application for membership is made to the Alan Turing Institute by departments following informal discussions. Departments must commit to CCRP protocols and provide evidence of public research institution status. They must also provide evidence of multidisciplinary expertise and of the relevance of their work to CCRP research goals. Once this is provided then they receive access to CCRP resources provided by Turing and become members of the international group (see also Section B). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
 
@@ -271,8 +274,7 @@ One of the most challenging aspects of coordination of the work was to secure an
 Add information on team sustainability from Chapter 8 below including need to move to Turing and shortage of software engineering support – wider issue needs to be addressed. Also that incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
 Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
 
-Development and testing of features has in fact been exceptionally slow owing yo the inability to gauge the amount of software engineering  time required for each feature’s development, and the erratic nature of input over the years.  In some ways however this has allowed for a much greater exchange of ideas and identification by team members of their particular area of interest, or also importantly not of interest, and methods of working. Highlighted acute problems in this area likely to found by all international teams. 
-Betweeb July 2021 and September 2022 individual work has been undertaken with core members of the Colouring London team resulting in current proposals being drawn up for further collaborative work with Historic England and new work with Lough University anf the University of Oxford.     
+
 
 . 
 
