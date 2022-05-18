@@ -90,20 +90,20 @@ This flexible research framework, is designed to be built incrementally, by tria
 The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
 *   maintenance and development of the Colouring London and Colouring Britain prototypes. 
-* Testing new features and data capture methods including exprimentation with computational approaches
+*   testing new features and data capture methods including exprimentation with computational approaches
 *   international partner engagement
 *   CCRP protocol drafting
 *   CCRP data ethics policies
 *   CCRP meeting access, 
 *   CCRP portal set up and maintenance (due for release 2022)
 *   CCRP Alan Turing Institute webpage
-*   Co-ordination of joint publications
-*   Co-ordination of joint grants applications
+*   co-ordination of joint publications
+*   co-ordination of joint grants applications
 *   CCRP GitHub Wiki/open manual
-*   Crediting and thanking international collaborators 
+*   crediting and thanking international collaborators 
 
-### **International CCRP partners/Colouring Cities platform hosts** 
-CCRP partners are responsible for:
+### **International CCRP partners/Colouring Cities platform hosting** 
+CCRP partners are responsible for
 * setting up demo models using CCRP open-source code, and securing comprehensive national open building footprints for integration  
 * funding and managing national open data platforms and all liabilities relating to them
 * developing platforms as permanent low cost open national resources
@@ -115,8 +115,8 @@ CCRP partners are responsible for:
 * running platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time
 *   Crediting and thanking national collaborators 
 
-## **Stakeholder engagement and co-ordination at national, regional and local level**
-The CCRP governance model is a low cost model which relies on the ongoing involvement of a range of participants, each with specific responsibilities.  The model can only function successfully where participants feel that benefits of engagement in the Colouring Cities research Programme are greater than or equal to effort or cost put in by them. Stakeholders from industry, government and third sector, and local communities and community groups working at street and building level are able to add, enrich, verify and update data. This however relies, as for regional hubs, however onthe value of engagement/data generation/data access greater than the cost of time on data upload. 
+## **Stakeholders outside public institutions**
+
 
 
 
