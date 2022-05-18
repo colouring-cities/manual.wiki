@@ -17,9 +17,9 @@ The key governance challenges for the CCRP are:
 * to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
 
 ## **Key governance risks identified**
-* long term maintenance platform/ensuring knowledge/data are not lost owing to lack of funding, insufficient expertise, change priorities of hosts
-* risks to security of platform users and building owner/occupiers through data capture, release and applications
-* liability for issues relating to data inaccuracy
+* problems with sustaining platform in the long-term, and need to ensure knowledge/data captured are not lost owing to lack of funding, insufficient expertise, change of priorities of host institutions
+* increased security and privacy issues for building owner/occupiers owing to data capture and release at building level
+* potential liability for platform hosts relating to data inaccuracy unless disclaimers are included
 * loss of trust in CCRP through poor platform hosting
 
 ## **Summary description of CRRP governance model**
@@ -48,7 +48,7 @@ The CCRP governance model has been arrived at following six years of experimenta
 * have the capacity and interest to test diverse data capture approaches, including crowdsourcing and computational approaches to effect a step change in the scale, range and quality of open data on buildings, and national stocks for use in the scientific analysis of cities.
 * agree to a set of of protocols designed to suit CCRP research goals.
 
-Owing to these specific requirements, academic governance - involving institutions already researching into the building stock and requiring increased data access - has been identified as the most suitable model to be tested. Academic instituitions are particularly suited as CCRP coordinator and platform hosts in that they are set up to undertake research in relevant areas for the public good; they are considered to be impartial and trustworthy bodies; plan for the long-term and are thus ideally placed to understand the value of permanent open databases; hold specialist knowledge; are currently involved in funded programmes which require progress into stock sustainability to be made. These provide necessary drivers for the set up and maintenance of platforms and their use as research and teaching  resources and tools. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions are also likely possess the necessary communications and funding infrastructure to manage national platforms, and are set up to promote knowledge exchange and advancement regardless of geographic boundaries. Critically, understanding exists that many different methods will have to be tested to reach research goals, that this needs to be done building on the knowledge of others, over time, and the platforms need to be maintained in perpetuity regardless of changes in policy focus and budget allocation. 
+Owing to these specific requirements, academic governance - involving institutions already researching into the building stock and requiring increased data access - has been identified as the most suitable model to be tested. Academic institutions are particularly suited as CCRP coordinator and platform hosts in that they are set up to undertake research in relevant areas for the public good; they are considered to be impartial and trustworthy bodies; plan for the long-term and are thus ideally placed to understand the value of permanent open databases; hold specialist knowledge; are currently involved in funded programmes which require progress into stock sustainability to be made. These provide necessary drivers for the set up and maintenance of platforms and their use as research and teaching  resources and tools. Public research institutions must also adhere to ethical standards and accreditation protocols overseen by national higher education authorities. Research institutions are also likely possess the necessary communications and funding infrastructure to manage national platforms, and are set up to promote knowledge exchange and advancement regardless of geographic boundaries. Critically, understanding exists that many different methods will have to be tested to reach research goals, that this needs to be done building on the knowledge of others, over time, and the platforms need to be maintained in perpetuity regardless of changes in policy focus and budget allocation. 
 
 Government, commercial and third sector models governance models are not tested for the following reasons. National government governance is considered unsuitable for highly experimental, agile platforms operating as live research projects. Platforms must also be free from political influence. In countries such as the UK, sharing of building level data the stock between government departments themselves continues to be limited, with slow progress made towards required cross sector data sharing despite the urgency to meet net zero goals. 
 
@@ -57,18 +57,16 @@ Though in the commercial sector, necessary technical capabilities and funding ex
 In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
 
 
-
-
 ## **Development strategy summary**
 
-The CCRP combines a low, cost academic, research driven governance model, with a tried and tested methods of developing collaboratively maintained open databases with stakeholders, and then uses AI and machine learning to enhance databases through understanding relationships between building attributes and underlying spatial patterns.
+The CCRP combines a low cost, research driven governance model, supported by the infrastructure, expert networks and ethical framework provided by academia, with a tried and tested model for open databases collaboratively maintained by expert stakeholders. At the same time, computational approaches are tested to rapidly increase open data availability by inferring building characteristics from attribute data available. The development strategy also includes the oversight and development of CCRP international research networks analysing volume data on stocks captured across countries.
 
 Key features of the CCRP's development strategy are that for both the CCRP and individual CCRP platforms:
 *  development is collaborative
 *  development is incremental
-*  development is ethical and must look to improve standards of data ethics
-*  development must show evidence of a step change occurring  in the quality, scale and accessibility of building stock data, for the public good by 2024
-*  development must result in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
+*  development improves standards of data ethics
+*  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
+*  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
 
 _Editing note- add strategy summary for each item below_
 * long term maintenance platform/ensuring knowledge/data are not lost owing to lack of funding, insufficient expertise, change priorities of hosts
