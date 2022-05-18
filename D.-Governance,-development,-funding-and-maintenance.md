@@ -59,7 +59,7 @@ Though in the commercial sector, necessary technical capabilities and funding ex
 
 In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. 
 
- These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
+These globally successful open data models, collaboratively maintained by stakeholders are both run by non-profit foundations. OSM  has been described as a Wikipedia of maps, but describes itself as a collaborative project to create a free editable geographic database of the world (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members. The OSM Foundation is loosely managed with a board of directors and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). OpenStreetMap has become an essential part of the world’s technology infrastructure. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction “As the data becomes more valuable and is used for an ever-increasing list of projects, the integrity of the information has to be almost perfect. These companies need to make sure there’s a good map of the places they want to expand in, and nobody else is offering that, so they’ve decided to fill it in themselves. Between 2015 and 2018, the number of features — including roads, buildings, and all other points of interest — these corporate editors added to or changed grew from 1,703,107 to 9,925,463.
 
 The Wikimedia Foundation manages over 43 million English Wikipedia accounts, of which c 126,000 made at least one edit during the last month. It was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). Both Wikipedia and OSM have, through their collaborative maintenance model effected a step change in access to open knowledge, and in opportunities for communities to contribute knowledge. Both use open software licences that maximise knowledge sharing.  Much can be learned from their development and maintenance and their successful use of crowdsouring techniques. This includes in relation to:
 
@@ -71,8 +71,6 @@ the management of collaborative open data platforms at low cost
 * open licences and open data protocols 
 
 Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; particularly [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. 
-
-
 
 
 ## **Development strategy summary**
@@ -158,30 +156,11 @@ Stakeholders from industry, the third sector and the community are also encourag
 * Download and use data
 
 
-## Funding
-
-
-
-
- 
-ough many aspects of crowdsourcing used in OSM and Wikipedia are drawn from and used to live capture data in emeregncy
-
-
-
-
-* to facilitate a whole-of-society-approach to meet sustainability goals by both engaging, and providing data of relevance to, academia, government, industry, the third sector involved in the design, construction,management, maintenance, and research into building stock as well as citizens living in and using buildings.
-* help unpick problems within a very specific area of research, relating to the building stock, by both collecting data and showing how data can be used to improve building and area sustainability, quality, efficiency and resilience;
-* test methods of using data visualisations to track performance over time, to quality control/improve quality, and to provide open auditing tools and (like OSM) to help capture data in emergency situations;
-* test crowdsourcing of data alongside computational approaches and live streaming, to develop feedback loops that optimise quality but also produce high quality training data to allow volume data to be generated in draft reading for checking by volunteer expert.
-* test methods of facilitating knowledge exchange between science, humanities and the arts, 
-* celebrate our collective knowledge and the way it can reveal, visually, the diversity, richness and beauty of our cities.
-
-
 ## **Funding**
 
-As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is known to be an area where significant opportunities to reduce emissions now, and in the future, lie. Demand and examples of applications for granular, comprehensive data - on the composition, performance and dynamic behaviour of stocks
+As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is also a major emissions now, and in the future, significant opportunities exist to tap into a diverse array of funding streams, from funding sources wishing to improve access to granular, comprehensive data on the composition, performance and dynamic behaviour of stocks, and from organisations needing to accelerate the application of AI and machine learning to urban problems, and to meet net zero targets.
 
-The main beneficiaries and stakeholders of CCRP platforms are as follows: 
+Potential sources of funding for CCRP platform and related public engagement and research initiatives include: 
 
 * Academic institutions/departments involved in research into one or more of the following area: urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, urban morphology, architecture, housing, planning conservation and heritage, historical research, sustainable cities, risk assessment, disaster management geography, geology, AI and machine learning and digital twins, colour and graphic design. 
 
