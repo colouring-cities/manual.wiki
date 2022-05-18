@@ -74,7 +74,6 @@ Key features of the CCRP's development strategy are that for both the CCRP and i
 
 The CCRP does not approach institutions unless suitable departments are known of or have been recommended. Application for membership is made to the Alan Turing Institute by departments following informal discussions. Departments must commit to CCRP protocols and provide evidence of public research institution status. They must also provide evidence of multidisciplinary expertise and of the relevance of their work to CCRP research goals. Once this is provided then they receive access to CCRP resources provided by Turing and become members of the international group (see also Section B). Initial testing of the academic governance model at UCL and the Alan Turing Institute has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts, than individual universities, owing to their involvement in facilitating knowledge sharing. Interdepartmental and inter university competition is also minimised. 
 
-
 The programme is designed to develop organically and to be self filtering.  Departments involved in research into the building stock, able to set up demonstration platforms and begin stakeholder engagement, and to find funds or help-in kind to kick start this process, 
 will, through this process it is considered, demonstrate requisite imagination, energy, skills and commitment necessary to become effective CCRP country or consortia Colouring Cities platform leads, and also, importantly, to advance and sustain CCRP platforms and research programmes. Though partners may step down from the international partnership any time and use Colouring Cities open code to run open data programmes they may no longer use the Colouring Cities branding or access CCRP resources. Hosts also need to be able to offer continuity of management and see long-term investment in platforms as having clear benefits to them in terms of solving specific problems or meeting specific goals. Hosts also need to be able to facilitate multidisciplinary collaboration and be responsive to testing new applications, new collaborations and opportunities for diverse funding sources. Advantages of CCRP membership must be viewed by partners as far outweighing benefits of use of Colouring Cities open-code outside the academic programme. For CCRP platform set up and long-term management to be worth it for international academic partners, benefits with regard to research advancement through greater data access, increase in international research collaboration, increase international profile, and access to funding able to support research goals must be equal to greater than time and funding invested. 
  
@@ -115,14 +114,20 @@ CCRP partners are responsible for
 * running platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time
 *   Crediting and thanking national collaborators 
 
+## **Stakeholders within public institutions**
+* to support and encourage those with expert knowledge to add data to CCRP platforms
+* to use data collected to enhance research
+
 ## **Stakeholders outside public institutions**
+Stakeholders from industry, the third sector and the community are also encouraged to 
+* Add to and enrich datasets
+* Verify data
+* Fill in gaps on maps
+* View and use the platform as a free data canvas on which to co-work
+* Download and use data
 
 
 
-
-
-
-**National and regional Regional academic networks**:
 
 
 
