@@ -141,8 +141,10 @@ We'd like to encourage collaboration amongst the codebases represented in https:
 A long term ambition will be to develop a `Colouring-CityX` repository, which new cities can easily use a starting point via creating a fork on GitHub. Current recommended best practice is to fork the [London repo](https://github.com/colouring-cities/colouring-london) instead, though this will require more development effort. Some teams have found it easier to copy parts of the code over to their new repo without creating a fork directly, but we'd like to encourage the use of forking in GitHub, as this will make it easier to merge newly added features from one city to another in future.
 
 ## **CCRP software engineering international group**
-* Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
 
+Regular meetings are run with CCRP international RSE teams coordinated by Turing and the University of Oxford. These are designed to support platform set up and to enable skills and ideas to be shared, and technical problems, which may also often be similar for many partners, to be solved collaboratively. Meetings also help increase SE team efficiency and reduce overall platform maintenance and development costs;
+
+* Technical Lead: Tom Russell (Alan Turing Institute, University of Oxford)
 * Colouring Australia: Alireza Shamakhy and Dr Henry Peterson (UNSW)
 * Colouring Britain (prototype): Tom Russell; Ed Chalstrey (Alan Turing Institute Research Engineering Group)
 * Colouring Lebanon/Beirut: New appointment be confirmed once programme reactivated
@@ -150,6 +152,8 @@ A long term ambition will be to develop a `Colouring-CityX` repository, which ne
 * Colouring Germany: Theodor Rieche(IOER)
 * Colouring Greece: Yiorgos Panagiotopoulos (NTUA)
 * Colouring Indonesia: Currently being appointed 
+
+
  
 
 ## **Colouring Cities software engineering history 2016- present**
@@ -158,6 +162,14 @@ Technical architecture for Colouring London was set up by Tom Russell in 2017 (f
 Since the set up of the CCRP at Turing in 2020 work has increasingly involved collaboration with CCRP international software engineering teams. ADD
 
 ## **CCRP Key findings in relation to sustaining high quality core software engineering expertise from Colouring London prototype development**
+
+Collaboration with academics in computer science departments within CCRP host institutions, or with specialist SE research institutions within countries, is recommended to allow for as much research software engineering (RSE) continuity as possible. This approach also allows as much project funding as possible to be fed directly into research; Appointment of RSEs as staff within academic teams, is strongly recommended over commercial support to maximise the potential for  continuity, facilitate SE management, support knowledge retention and reuse, open knowledge sharing, and advance research goals.
+
+
+A job spec is provided for CCRP partners clearly explaining range of technical and non technical skills required (Non-technical skill include reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims, interest in multidisciplinary work, open data and the interest in the sustainability agenda (see also above);
+CCRP partners are advised to encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas, within platforms, alongside other tasks;
+Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
+2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
 
 * High quality software engineering (SE) is essential for platform success
 * Reliable, high quality SE teams are difficult to put together and to maintain. 
