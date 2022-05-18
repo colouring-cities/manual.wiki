@@ -81,6 +81,7 @@ Key features of the CCRP's development strategy are that for both the CCRP and i
 *  development is collaborative
 *  responsibilities are shared, and efforts credited in such a way, that all parties feel their return is equal to or greater than their input 
 *  development is incremental
+* development is live, and transparent wherever possible
 *  development improves standards of data ethics
 *  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
 *  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
@@ -273,30 +274,9 @@ Current consolidation work is involving training up new team members, altering f
 Development and testing of features has in fact been exceptionally slow owing yo the inability to gauge the amount of software engineering  time required for each feature’s development, and the erratic nature of input over the years.  In some ways however this has allowed for a much greater exchange of ideas and identification by team members of their particular area of interest, or also importantly not of interest, and methods of working. Highlighted acute problems in this area likely to found by all international teams. 
 Betweeb July 2021 and September 2022 individual work has been undertaken with core members of the Colouring London team resulting in current proposals being drawn up for further collaborative work with Historic England and new work with Lough University anf the University of Oxford.     
 
-
-Problems with live working – long delays, lack of progress, can be viewed as , inability of users to understand what is completed and what doe for completion. Need to increase number oif provisons,
-
-Constructive discussion- limited manpower unable to encourage oversee online discussion as did not have sufficient funds to oversee and, critically, to manage expectation. 
-
-OS offer has meant that a new approach to platform management is now able to be considered. This opens up possibilities for the core Turing team to focus on the management of:
--	the main Colouring Britain site including licensing agreement for footprints and their visualisation and firewalling;
--	national content development, partner consultation and related  code development and adjustment;
--	improvement of user interface;
--	live streaming of planning data;
--	addition of layers ranging from flood data to historical maps
--	international partnerships and rollout, data sharing and co-working on code as part of the CCRP
--	3D/4D work
--	Research into volume provision through inference
--	Verification/data quality standards/consistency
--	Ethics
--	Integration with scientific analysis infrastructure work- data capture, analysis, modelling simulation etc 
--	National/international grants
+. 
 
 
-
-
-## **Open building footprint source**
-By special agreement with Ordnance Survey (Britain's national mapping agency) for use of OS MasterMap building polygons. Highest quality footprints available for Britain. Ongoing updating. Historical footprints also available in 20 year increments for many areas of Britain, as raster sheets. from c 1870. Vectorised footprints available from 1990s as OS Landline and then from 2004 as OS MasterMap. 
 
 
 
