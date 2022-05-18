@@ -16,14 +16,18 @@ The key governance challenges for the CCRP are:
 * to develop research partnerships across countries to support large-scale data generation and analysis and to advance use of data with AI and machine learning approaches 
 * to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
 
-## **Key governance risks identified and risk mitigation strategies**
-Key risks identified relate to:
-* sustaining platforms in the long-term and collapse of databases through lack of funding, insufficient expertise, change of priorities of host institutions
+## **Potential governance risks identified and risk mitigation strategies**
+Key risks identified during the development of the Colouring London prototype were as follows:
+* sustaining platforms in the long-term and potential collapse of databases through oversized management teams
+* lack of understanding of the importance of cross sector/disciplinary working required to maintain and high quality platforms at low cost
+Change of priorities of host institutions
+* Limited or intermittent access to high quality software engineering input
 * security and privacy of building owner/occupiers 
 * potential liability for platform hosts relating to data inaccuracy
 * loss of trust in CCRP through poor platform hosting
 
-Risks mitigation strategies include choice of academic institutions as CCRP platform hosts, prioritisation of data ethics and trust in the CCRP academic governance model, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. 
+Risks mitigation strategies include choice of academic institutions as CCRP platform hosts, collaboration with research software engineering teams over freelance engineers, prioritisation of data ethics and trust in the CCRP academic governance model, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. Incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
+Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock to support specific research goals. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
@@ -269,10 +273,7 @@ For the Colouring Cities core team, and for reproduction teams as part of the It
 
 
 
-Sustaining a team
-One of the most challenging aspects of coordination of the work was to secure and maintain the software engineering team. Issues identified below are seen to be likely to affect all Colouring London Research Partner teams.
-Add information on team sustainability from Chapter 8 below including need to move to Turing and shortage of software engineering support – wider issue needs to be addressed. Also that incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
-Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
+
 
 
 
