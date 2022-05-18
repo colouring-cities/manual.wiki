@@ -154,18 +154,20 @@ Regular meetings are run with CCRP international RSE teams coordinated by Turing
 * Colouring Indonesia: Currently being appointed 
 
 
-## **CCRP Key findings and recommendations in relation to sustaining high quality core software engineering expertise from Colouring London prototype development**
-**Key findings**
+## **CCRP Key findings and recommendations in relation to sustaining high quality core software engineering expertise 
+
+**Key findings from Colouring London prototype development 2016-2022**
 * High quality software engineering (SE) is essential for platform success
 * Reliable, high quality SE teams are difficult to put together and to maintain. 
 * For CCRP PIs, SE team project management is likely to be the most time consuming and difficult aspect of project direction.
 * High quality software engineering is expensive
 * Very good freelance engineers often want to experiment with a range of projects. Money is also not a major incentive for engineers interested in open data to stay on projects and therefore additional funding is unlikely to solve the problem of SE knowledge loss. Ongoing change of SEs on CCRP teams is likely to occur regardless of the improvements in the cope and impact of the project.
 * In house academic software engineering teams are a reliable source of high quality research software engineers but changing priorities of RSE teams over time should be anticipated in CCRP platform SE staffing strategies
-*  Interest in multidisciplinary collaboration, and very good communication skills, are vital as well as SE expertise. Not all engineers will be interested in finding ways to work on code with specialists working in the humanities and the arts, however ability and interest of engineers to collaborate across sectors and disciplines, and to find solutions to their data needs, is a unique element of the programme and key to platform success. 
+*  Interest in multidisciplinary collaboration, and very good communication skills, are vital as well as SE expertise. Not all engineers will be interested in finding ways to work on code with specialists working in the humanities and the arts, however ability and interest of engineers to collaborate across sectors and disciplines, and to find solutions to their data needs, is a unique element of the programme and key to platform success.
+* Software engineering support is not only required for platform set up and development but also for experimentation with computational approaches using inferences. 
 
 **Recommendations**
-Collaboration with academics in computer science departments within CCRP host institutions, or with specialist SE research institutions within countries, is recommended to allow for as much research software engineering (RSE) continuity as possible. This approach also allows as much project funding as possible to be fed directly into research; Appointment of RSEs as staff within academic teams, is strongly recommended over commercial support to maximise the potential for  continuity, facilitate SE management, support knowledge retention and reuse, open knowledge sharing, and advance research goals.
+Appointment and retention of research software engineering support needs to be prioriitised. Appointment of Research sofware engineers, i.e. those working within research teams is strongly recommended over commercial support to maximise continuity and retain knowledge and advance research goals, and minimise costs of admin time appointing new engineers ad getting them up to speed. This approach also allows as much project funding as possible to be fed directly into research;
 
 Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
