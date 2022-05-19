@@ -42,7 +42,6 @@ CCRP partners are responsible for setting up, managing and funding the technical
 
 In this way stakeholders in academia, government, industry, the third sector, and communities can add to or draw from the free database at a time and in a way that suits their specific interest or programme of research. As in other collaborative maintenance models, such as Wikipedia and OpenStreetMap, the more data stakeholders put in, and the more sources and verifications included, the more useful the database becomes and greater the incentive for individual sectors to continue to improve, maintain and monitor the quality and coverage of specific types of dataset. The CCRP however differs fundamentally from these open databases, not only that it operates as an academic research programme, looking to answer specific research questions, but also that it is designed to create and support feedback loops. This involves data uploaded by experts being used as training data to enable computational approaches to large-scale data generation to be experimented with. Once generated these are uploaded and visualised for verification and enrichment by the expert crowd at regional/local level. This in turn enriches and improve both the database and the training data.  Distribution of responsibilities for the capture, generation, visualisation and release of data in this way is designed to both maximise efficiency, and to produce the highest quality data on the building stock at the greatest granularity, geographic coverage, and speed possible.  
 
-
 ## **Choice of academic governance over other governance models**
 The CCRP governance model has been arrived at following six years of experimentation with the Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. Since 2020 it has also been influenced by the CCRP international partnership. To meet the governance challenges it has been concluded that national CCRP platform hosts need to: 
  
@@ -62,7 +61,7 @@ Owing to these specific requirements, academic governance - involving institutio
 
 Government, commercial and third sector models governance models are not tested for the following reasons. National government governance is considered unsuitable for highly experimental, agile platforms operating as live research projects. Platforms must also be free from political influence. In countries such as the UK, sharing of building level data the stock between government departments themselves continues to be limited, with slow progress made towards required cross sector data sharing despite the urgency to meet net zero goals. 
 
-Though in the commercial sector, necessary technical capabilities and funding exist, along with opportunities for experimentation and innovation,  issues of public trust are seen likely to inhibit knowledge sharing. Commercial parties also have no incentive, unlike governments, to meet CCRP goals. Those currently involved in spatial data capture and visualisation also at have limited incentivises to advance the data ethics agenda. Though much innovation with geospatial data has been driven by this sector it is also important to remember that rights to use data may be changed or removed at any time, as in the case of access to Google streetview imagery for research purposes.  CCRP platforms are also not designed to generate funds other than those used directly to advance the CCRP's public focused research goals.
+Though in the commercial sector, necessary technical capabilities and funding exist, along with opportunities for experimentation and innovation,  issues of public trust are seen likely to inhibit knowledge sharing. Commercial parties also have no incentive, unlike governments, to meet CCRP goals. Those currently involved in spatial data capture and visualisation also at have limited incentivises to advance the data ethics agenda. Though much innovation with geospatial data has been driven by this sector it is also important to remember that rights to use data may be changed or removed at any time, as in the case of access to Google Streetview imagery for research purposes.  CCRP platforms are also not designed to generate funds other than those used directly to advance the CCRP's public focused research goals.
 
 In terms of the third sector, the remit of many relevant public institutions is likely to be too limited in scope and are considered unlikely to be able to access necessary infrastructure and level of software engineering skills required, or develop necessary research collaborations, to both maintain national platforms and to analyse data using computational techniques. This issue also applies to open database 'Foundation' governance models which are used in both OSM and Wikipedia, and which provide examples of globally successful crowdsourcing initiatives and collaboratively maintained databases. 
 
@@ -81,7 +80,6 @@ Citizen science initiatives are also relevant in that these also use crowdsource
 
 
 ## **Development strategy summary**
-
 The CCRP combines a low cost, research driven governance model, supported by the infrastructure, expert networks and ethical framework provided by academia, with a tried and tested model for open databases collaboratively maintained by expert stakeholders. At the same time, computational approaches are tested to rapidly increase open data availability by inferring building characteristics from attribute data available. The development strategy also includes the oversight and development of CCRP international research networks analysing volume data on stocks captured across countries and the development of platforms as live auditing, disaster management and performance tracking tools.
 
 Key features of the CCRP's development strategy are that for both the CCRP and individual CCRP platforms:
@@ -107,7 +105,6 @@ Several models for hubs are being tested to assess the most efficient and effect
 
 
 ## **Similarities and difference with existing collaborative maintained open data platforms**
-
 Crowdsourcing of built environmental data to support scientific research was first successfully tested in Britain in the 1930s, when data on land use capture by schools, was collated  by the London School of Economics, to create Britain's first [land use survey](https://digimap.edina.ac.uk/webhelp/environment/data_information/dudleystamp.htm). Over the past twenty years the popularity of online crowdsourcing has led to the development of globally successful crowdsourcing platforms and databases, such the free encyclopedia [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap] the free mapping platform (https://www.openstreetmap.org/). The CCRP buildings builds on learning from these collaborative maintenance models, run by non-profit foundations, and from citizen science platforms such as [Zooniverse](https://www.zooniverse.org/about), run by an academic consortium, in which data are crowdsourced to help solve specific problems in scientific research, volunteer contributions are converted to measurable results, and platform interfaces specifically designed to maximise inclusivity and diversity of participating audiences. During the same time advances in computers and in computational approaches including artificial Intelligence and machine learning have also begun to offer new opportunities in terms of the construction, maintenance, enrichment and application of vast databases at relatively low cost. 
 
 CCRP platforms differ from existing open databases,  collaboratively maintained platforms, and citizen science initiatives in that the CCRP's primary task is to develop open-source code for open data platforms on building stocks that help meet specific global sustainability goals. The are run as acaedmic research projects across countries , and to collect data to increase understanding of the stock as a complex dynamic system. Colouring platforms also differ in that they are designed to: 
@@ -123,7 +120,6 @@ the open, collaborative model the CCRP model is in fact more closely aligned to 
  
 
 ## **Governance model structure. Roles and responsibilities**
-
 ###  **CCRP international programme oversight and management**
 The Alan Turing Institute manages the CCRP and oversees the following areas:
 *   open-source code development and release
@@ -168,13 +164,11 @@ Stakeholders from industry, the third sector and the community are also encourag
 
 
 ## **Funding**
-
 The CCRP is managed under Turing's Urban Analytics Programme. It is currently funded by a UK AI and Science for Government (ASG) grant which covers management of the international programme and development and testing of the Colouring London and Colouring Britain prototypes (see also Colouring Britain). Sources of funding for each country's platform can be found on individual country pages.
 
 As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is also a major emissions now, and in the future, significant opportunities exist for CCRP partners to tap into a diverse array of funding streams, from funding sources wishing to improve access to granular, comprehensive data on the composition, performance and dynamic behaviour of stocks, and from organisations needing to accelerate the application of AI and machine learning to urban problems, and to meet net zero targets.
 
 Potential sources of funding for CCRP platform maintenance and development include: 
-
 * Academic grants (existing and new) won in relation to research into one or more of the following area: open data, urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, housing, planning conservation and heritage, sustainable cities, risk assessment, disaster management, AI and machine learning, digital twins
 
 * Research innovation grants for open data systems, opening opportunities for the use AI in urban problem solving (socio-economic/environmental), and public engagement in sustainable city development
@@ -188,7 +182,6 @@ Potential sources of funding for CCRP platform maintenance and development inclu
 * The public- if set up for up for a charitable arm is explored.
 
 (The Wikimedia foundation model is particularly interesting in terms of the scale of funding secured within 20 years.  Wikimedia has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. . In addition to this Wikimedia raised $162 million in 2020/21 (compared to $80,000 when set up in 2003/4) and holds total assets for that year of $231 million, which exclude endowment figures.  Its annual expenditure for 2020/21 was £111 million (compared to $23,000 in 2003) (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
- 
 
 Colouring London’s funding strategy follows an approach tested and successfully applied at the Building Exploratory, in which diverse funding streams are able to be accessed owing to the diversity of issues addressed. This strategy also helps to increase project sustainability (Morphet and Morphet issue 6) by avoiding reliance on a limited number of competitive grant calls.
 
