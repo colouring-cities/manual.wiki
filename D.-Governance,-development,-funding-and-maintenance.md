@@ -94,7 +94,7 @@ In 2019 the Colouring London prototype was named by the Open Data Institute as a
 
 Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge to advance specific areas of scientific research; of particular relevance is [Zooniverse](https://www.zooniverse.org/) which is overseen by an academic consortium. Though Colouring platforms differs in many ways, including it that they involve subject specific open databases which doubles as a performance tracking, auditing tool, and tests automated data capture methods as well as crowdsourcing), they have similarities in terms of academic governance, the involvement of multiple research institutions, and the goal to harness public/stakeholder knowledge to advance scientific research.
 
-## **Governance model structure. Roles and responsibilities**
+## **Roles and responsibilities**
 Roles and responsibilities within the CCRP are as follows:
 
 ###  **CCRP international programme oversight and management**
