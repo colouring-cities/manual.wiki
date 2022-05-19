@@ -9,7 +9,8 @@ Mukhopadhyay and Bouwman note how defining protocols helps to translate governan
 
 ## **Summary of key CCRP governance challenges**
 The key governance challenges for the CCRP are:
-* to create a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks, able to be built on and sustained in perpetuity
+* to create a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks, to be built on and sustained in perpetuity
+* to secure access to the most comprehensive, regularly updated building footprint data of the highest quality, ideally from individual countries' national mapping agencies. These provide not only the crucial spatial filing cabinet that allow data at building level, for stocks as a whole, to be captured, collated, visualised and analysed, but also provides a critical source of information on building form necessary to sustainable city research. 
 * to manage the set-up of a network of collaboratively maintained, independently run, interoperable, national open databases that enable national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience
 * to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible
 * to coordinate co-working and knowledge and data sharing across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and data, to minimise management costs,  and to maximise research outputs and societal benefits
