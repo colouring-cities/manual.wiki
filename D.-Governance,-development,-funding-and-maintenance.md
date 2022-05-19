@@ -26,10 +26,27 @@ Keys potential risks in terms of addressing the above challenges identified duri
 * Limited or intermittent access to high quality software engineering input
 * Failure to prioritise data ethics and the security and privacy of building owner/occupiers 
 * failure to provide adequate information on platforms to protect platform hosts or contributors from liability in the terms of issues with data inaccuracy
+* failure to generate sufficient large quantities of data to allow computational approaches to be exploited by research bodies in urban problem solving 
 * loss of trust in the CCRP through poor platform hosting by specific countries
 
-Risks mitigation strategies: include choice of academic institutions as CCRP platform hosts, collaboration with research software engineering teams over freelance engineers, prioritisation of data ethics and trust in the CCRP academic governance model, prioritisation of open footprint negotiation with national mapping agencies, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. Incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
-Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
+Core risks mitigation strategies, further discussed below, include: 
+* choice of academic institutions as CCRP platform hosts responsible for technical maintenance, experimental development and demonstration of value of data in diverse research contexts; 
+* prioritisation of open footprint negotiation with national mapping agencies; 
+* development of methods that enable open databases to be built on in perpetuity (as for example Wikimedia model); 
+* collaboration with research software engineering teams over freelance engineers; 
+* development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
+* prioritisation of data ethics and trust in the CCRP academic governance model
+* clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment and clear protocols to which CCRP partners are required to sign up to
+* incremental, experimental working, learning from trial and error, to improve platforms and data quality on an ongoing basis
+* sharing of knowledge of and needs across countries through research partnerships to maximise inclusivity, efficiency and relevance and build resilience.
+*  development is collaborative
+*  responsibilities are shared, and efforts credited in such a way, that all parties feel their return is equal to or greater than their input 
+*  development is incremental
+*  development requires support from trusted bodies. Logo provision at an early stage from public institutions, which operate as trust marks, are extremely important aids to securing stakeholder, trust interest and funding, especially at the first development stage
+*  development is live, and transparent wherever possible
+*  development improves standards of data ethics
+*  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
+*  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock to support specific research goals. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
@@ -111,33 +128,32 @@ CCRP partners are responsible for
 * knowledge sharing across countries on technical and research issues
 * co-working on papers and joint funding bids
 * running platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time
-*   Crediting and thanking national collaborators 
+* Coordinate upload of large-scale open datasets contributed via CCRP national platform data portals
+* Crediting and thanking national collaborators 
 
 ### **Stakeholders within public institutions**
-* to support and encourage those with expert knowledge to add data to CCRP platforms
-* to use data collected to enhance research
+Public institution stakeholders are encouraged to,  in their own time, where it is of interest/benefits them, to:
+* Support and encourage those with expert knowledge to add data to CCRP platforms
+* Enrich and verify datasets
+* Recommend new datasets for inclusion and data formats/standards for specific data types
+* Contribute large-scale open dataset via the moderated CCRP data portals
+* Demonstrate data applications
 
 ### **Stakeholders outside public institutions**
-Stakeholders from industry, the third sector and the community are also encouraged to 
-* Add to and enrich datasets directly
+Stakeholders from industry, the third sector and the community are also encouraged, , in their own time, where it is of interest/benefits them to: 
+* Add to and enrich datasets directly at building level
 * Verify data
 * Fill in gaps on maps
 * View and use the platform as a free data canvas on which to co-work with parties interested in specific datasets, locations
 * Use live planning and community tools to provide information on building quality, and on proposed planning applications
+* Contribute large-scale open dataset via the moderated CCRP data portals
 * Download and use data
 
 ## **Development strategy summary**
 The CCRP combines a low cost, research driven governance model, supported by the infrastructure, expert networks and ethical framework provided by academia, with a tried and tested model for open databases collaboratively maintained by expert stakeholders. At the same time, computational approaches are tested to rapidly increase open data availability by inferring building characteristics from attribute data available. The development strategy also includes the oversight and development of CCRP international research networks analysing volume data on stocks captured across countries and the development of platforms as live auditing, disaster management and performance tracking tools.
 
 Key features of the CCRP's development strategy are that for both the CCRP and individual CCRP platforms:
-*  development is collaborative
-*  responsibilities are shared, and efforts credited in such a way, that all parties feel their return is equal to or greater than their input 
-*  development is incremental
-*  development requires support from trusted bodies. Logo provision at an early stage from public institutions, which operate as trust marks, are extremely important aids to securing stakeholder, trust interest and funding, especially at the first development stage
-*  development is live, and transparent wherever possible
-*  development improves standards of data ethics
-*  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
-*  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections.
+.
 
 In some ways however this has allowed for a much greater exchange of ideas and identification by team members of their particular area of interest, or also importantly not of interest, and methods of working.l   
 
