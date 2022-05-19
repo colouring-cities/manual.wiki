@@ -19,6 +19,7 @@ The key governance challenges for the CCRP are:
 
 ## **Potential governance risks identified and risk mitigation strategies**
 Key risks identified during the development of the Colouring London prototype were as follows:
+* Failure to gain and sustain access to comprehensive, good quality, regularly updated, building footprint data
 * sustaining platforms in the long-term and potential collapse of databases through oversized management teams
 * lack of understanding of the importance of cross sector/disciplinary working required to maintain and high quality platforms at low cost
 Change of priorities of host institutions
@@ -27,7 +28,7 @@ Change of priorities of host institutions
 * potential liability for platform hosts relating to data inaccuracy
 * loss of trust in CCRP through poor platform hosting
 
-Risks mitigation strategies include choice of academic institutions as CCRP platform hosts, collaboration with research software engineering teams over freelance engineers, prioritisation of data ethics and trust in the CCRP academic governance model, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. Incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
+Risks mitigation strategies include choice of academic institutions as CCRP platform hosts, collaboration with research software engineering teams over freelance engineers, prioritisation of data ethics and trust in the CCRP academic governance model, prioritisation of open footprint negotiation with national mapping agencies, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. Incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
 Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
 
 ## **Summary description of CRRP governance model**
