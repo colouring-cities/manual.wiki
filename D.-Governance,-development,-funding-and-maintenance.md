@@ -104,7 +104,6 @@ Once CCRP partners have set up national Colouring Cities platforms, their main C
 
 Several models for hubs are being tested to assess the most efficient and effective model for increasing the quality and amount of data on stocks provided by platforms, and access to it. In Colouring Australia academic a more formal model for centrally coordinated academic hubs is being coordinated centrally for a number of major cities, by the University of New South Wales (the CCRP partner for Australia), as part of a national housing programme. In the UK, the Alan Turing Institute, is more informal model in which public institutions coordinating data upload can apply to be named on the platform as major contributors, and may benefit from help-in-kind, but run hubs entirely independently. In the latter case centralised funding is avoided and data responsibility distributed as widely possible to increase system resilience and minimise risk by keeping core management costs/time as low as possible. In the latter case CCRP platform hosts are only responsible for recording the evolution of these networks within their Wiki pages and ensuring public institutions are named and thanked on the platform. 
 
-
 ## **Similarities and difference with existing collaborative maintained open data platforms**
 Crowdsourcing of built environmental data to support scientific research was first successfully tested in Britain in the 1930s, when data on land use capture by schools, was collated  by the London School of Economics, to create Britain's first [land use survey](https://digimap.edina.ac.uk/webhelp/environment/data_information/dudleystamp.htm). Over the past twenty years the popularity of online crowdsourcing has led to the development of globally successful crowdsourcing platforms and databases, such the free encyclopedia [Wikipedia](https://www.wikipedia.org/) and [OpenStreetMap] the free mapping platform (https://www.openstreetmap.org/). The CCRP buildings builds on learning from these collaborative maintenance models, run by non-profit foundations, and from citizen science platforms such as [Zooniverse](https://www.zooniverse.org/about), run by an academic consortium, in which data are crowdsourced to help solve specific problems in scientific research, volunteer contributions are converted to measurable results, and platform interfaces specifically designed to maximise inclusivity and diversity of participating audiences. During the same time advances in computers and in computational approaches including artificial Intelligence and machine learning have also begun to offer new opportunities in terms of the construction, maintenance, enrichment and application of vast databases at relatively low cost. 
 
@@ -139,7 +138,8 @@ The Alan Turing Institute manages the CCRP and oversees the following areas:
 
 ### **International CCRP partners/Colouring Cities platform hosting** 
 CCRP partners are responsible for
-* setting up demo models using CCRP open-source code, and securing comprehensive national open building footprints for integration  
+* securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
+* setting up demo models using CCRP open-source code  
 * funding and managing national open data platforms and all liabilities relating to them
 * developing platforms as permanent low cost open national resources
 * engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
