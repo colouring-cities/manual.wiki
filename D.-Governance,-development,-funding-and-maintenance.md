@@ -30,23 +30,20 @@ Keys potential risks in terms of addressing the above challenges identified duri
 * loss of trust in the CCRP through poor platform hosting by specific countries
 
 Core risks mitigation strategies, further discussed below, include: 
-* choice of academic institutions as CCRP platform hosts responsible for technical maintenance, experimental development and demonstration of value of data in diverse research contexts; 
+* choice of trusted public academic institutions as CCRP platform hosts responsible for technical maintenance, experimental development and demonstration of value of data in diverse research contexts; 
+*  endorsement of host institution through logo provision from public institutions, which operate as trust marks, - important aids to securing stakeholder, trust interest and funding, especially at the first development stage
 * prioritisation of open footprint negotiation with national mapping agencies; 
 * development of methods that enable open databases to be built on in perpetuity (as for example Wikimedia model); 
 * collaboration with research software engineering teams over freelance engineers; 
 * development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
-* prioritisation of data ethics and trust in the CCRP academic governance model
+*  sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
+* prioritisation of improving data ethics standards, transparency and live development wherever possible
 * clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment and clear protocols to which CCRP partners are required to sign up to
 * incremental, experimental working, learning from trial and error, to improve platforms and data quality on an ongoing basis
 * sharing of knowledge of and needs across countries through research partnerships to maximise inclusivity, efficiency and relevance and build resilience.
-*  development is collaborative
-*  responsibilities are shared, and efforts credited in such a way, that all parties feel their return is equal to or greater than their input 
-*  development is incremental
-*  development requires support from trusted bodies. Logo provision at an early stage from public institutions, which operate as trust marks, are extremely important aids to securing stakeholder, trust interest and funding, especially at the first development stage
-*  development is live, and transparent wherever possible
-*  development improves standards of data ethics
-*  development shows evidence of a step change occurring in the quality, scale and accessibility of building stock data, for the public good by 2024
-*  development results in concrete outputs regarding identification of sustainable and unsustainable trajectories in relation to national building stocks with findings accessible released via academic publications and the CCRP showcase sections
+* clear simple, inclusive e design accessible to diverse audiences
+* provision of clear indicators that development has the potential to create step change occurring in the quality, scale and accessibility of building stock data, for the public good
+* provision of clear indicators of relevance of data in meeting specified research goals.
 
 ## **Summary description of CRRP governance model**
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock to support specific research goals. The CCRP is managed by the Alan Turing Institute, the UK's national institute for data science and AI, which provides programme oversight and resources and co-ordinates technical and research collaborations at international level. 
