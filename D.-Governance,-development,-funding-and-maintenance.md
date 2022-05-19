@@ -8,25 +8,25 @@ Mukhopadhyay and Bouwman note how defining protocols helps to translate governan
 
 
 ## **Summary of key CCRP governance challenges**
-The key governance challenges for the CCRP are:
-* to create a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks, to be built on and sustained in perpetuity
-* to secure access to the most comprehensive, regularly updated building footprint data of the highest quality, ideally from individual countries' national mapping agencies. These provide not only the crucial spatial filing cabinet that allow data at building level, for stocks as a whole, to be captured, collated, visualised and analysed, but also provides a critical source of information on building form necessary to sustainable city research. 
-* to manage the set-up of a network of collaboratively maintained, independently run, interoperable, national open databases that enable national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience
-* to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible
-* to coordinate co-working and knowledge and data sharing across countries to maximise accessibility, reproducibility, usefulness and quality of open platform code and data, to minimise management costs,  and to maximise research outputs and societal benefits
-* to develop research partnerships across countries to support large-scale data generation and analysis and to advance use of data with AI and machine learning approaches 
-* to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts.
+The key governance challenges for the Colouring Cities Research Programme are:
+* to create  a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks able to operate as open, permanent, constantly evolving, high quality public resources;
+* to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts;
+* to secure and sustain access to the most comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred; 
+* to create and support collaboratively maintained systems that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
+* to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible;
+* to coordinate co-working on platform code, and knowledge and data sharing across countries, to maximise accessibility, reproducibility, usefulness and quality of open platform code and data, to minimise management costs,  and to maximise research outputs and societal benefits;
+* to develop research partnerships across CCRP partner countries to test AI and machine learning approaches using captured data. 
 
 ## **Potential governance risks identified and risk mitigation strategies**
-Key risks identified during the development of the Colouring London prototype were as follows:
-* Failure to gain and sustain access to comprehensive, good quality, regularly updated, building footprint data
-* sustaining platforms in the long-term and potential collapse of databases through oversized management teams
-* lack of understanding of the importance of cross sector/disciplinary working required to maintain and high quality platforms at low cost
-Change of priorities of host institutions
+Keys potential risks in terms of addressing the above challenges identified during the development of the Colouring London prototype include:
+* failure to gain and sustain access to comprehensive, good quality, regularly updated, building footprint data which forms the main component of Colouring Cities platforms;
+* failure to  find sufficient funding to sustain platforms in the long-term and potential collapse of databases owing to early rapid expansion and reliance on costly, unnecessarily, centralised development teams;
+* lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders required to maintain and high quality platforms at low cost and to improve platform quality and resilience;
+* Change of priorities of institutions hosting national platforms;
 * Limited or intermittent access to high quality software engineering input
-* security and privacy of building owner/occupiers 
-* potential liability for platform hosts relating to data inaccuracy
-* loss of trust in CCRP through poor platform hosting
+* Failure to prioritise data ethics and the security and privacy of building owner/occupiers 
+* failure to provide adequate information on platforms to protect platform hosts or contributors from liability in the terms of issues with data inaccuracy
+* loss of trust in the CCRP through poor platform hosting by specific countries
 
 Risks mitigation strategies: include choice of academic institutions as CCRP platform hosts, collaboration with research software engineering teams over freelance engineers, prioritisation of data ethics and trust in the CCRP academic governance model, prioritisation of open footprint negotiation with national mapping agencies, clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment, and clear protocols to which CCRP partners are required to sign up to. Incremental work close relationships and sharing of knowledge building on to maximise efficiency methods to ensure not wasted. Need for engineers to be interested problem solving relating to stock owing to complex time consuming nature of generating categories and testing iterations which could not be coded by author. Lead to repetitive work. 
 Current consolidation work is involving training up new team members, altering flexible working, consolidating applying for grants with academic institutions  for which software engineers also work to help consolidate/maintain teams.
