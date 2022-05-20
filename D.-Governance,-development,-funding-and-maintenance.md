@@ -15,6 +15,8 @@ The key governance challenges for the Colouring Cities Research Programme (CCRP)
 * overseeing the development of a collaborative maintenance systems at national level that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and collectively contribute and access diverse knowledge and data 
 * maintaining high standards of data ethics and trust across platforms;
 
+![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
+
 ## **Specific governance risks identified and risk mitigation strategies**
 The most significant potential risks associated with the project have been identified as:
 * loss of trust in the CCRP through poor platform hosting by individual countries
