@@ -93,7 +93,7 @@ Both Wikipedia and OSM have, through their collaborative maintenance models and 
 
 OSM is a collaborative project designed to create a free editable geographic database of the world. (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap). It has over 8 million users, and was set up as non-profit Foundation in 2006. It is run by a board of directors who are voted in by OSM members and an advisory board. Its main role is to oversee the OSM server, accept and allocate donations, and engages with working groups (https://wiki.osmfoundation.org/wiki/About). Bloomberg news has noted that as OSM has become an essential part of the world’s technology infrastructure. Between 2015 and 2018, the number of features edited by corporate editors grew from 1,703,107 to 9,925,463, and that unmanaged and increasing corporate engagement is causing concern that see the independence of OSM to be critical to its value and success. https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction. The Wikimedia Foundation was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. Like the OSM Foundation, its role is maintain servers, builds relevant software, and collects and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). 
 
- Key learning from collocative maintenance models includes:
+ Key learning from collaborative maintenance models includes:
 
 * the operation of successful collaborative maintenance systems in open data platforms systems (OSM/Wikipedia) 
 * the management of open data platforms at low cost (OSM/Wikipedia)  
