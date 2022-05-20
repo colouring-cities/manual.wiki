@@ -7,38 +7,37 @@ Governance of infrastructure data platforms is argued by Hagel to be the most im
 Bühler et al. also records findings regarding the importance of protocols from a number of studies. They identify how protocols helps to translate governance and design requirements into concrete procedures and source code; represent the specific roles and tasks of platform participants; describe relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives, function as a common language for stakeholders, and help, though non-technical descriptions of operation increase user/stakeholder engagement (ibid). 
 
 ## **Summary of key CCRP governance challenges**
-The key governance challenges for the Colouring Cities Research Programme have been identified, through the development of the Colouring Cities prototype, as:
-* setting up a low cost governance model for CCRP oversight able to support CCRP rollout and testing, and international collaboration;
-* developing a low cost governance model for individual country's platforms allowing oversight of development of high quality, national open databases on stocks that also operate as monitoring and research tools;
-* producing a sustainable model for platforms, for countries of diverse economic means, working within diverse political contexts;
+The key governance challenges for the Colouring Cities Research Programme (CCRP) have been identified, through the development of the Colouring Cities prototype, as:
+* setting up a low cost governance model for CCRP oversight able to support CCRP platform rollout and testing, and manage international research partnerships that use volume data captured to advance CCRP research goals.
+* developing a low cost governance model for individual country's platforms with the capability to provide high quality technical oversight for Colouring Cities platforms and to also these platforms as monitoring and research tools;
+* sustaining platforms within countries of diverse economic means, and within diverse political contexts;
 * securing and sustaining access to comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and provide information on building form from which building attributes may be inferred; 
-* overseeing the development of collaboratively maintained systems at national level that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
-* maintaining high standards of data ethics across platforms;
-* facilitating knowledge and data sharing across countries, to maximise accessibility, reproducibility, usefulness and quality of open platform code and data,and to minimise management costs; producing not just high quality quality data for this but very large amounts of data too;
-* overseeing the development of research partnerships across CCRP partner countries to test AI and machine learning approaches using captured data, to generate significant research outputs and societal benefits. 
+* overseeing the development of a collaborative maintenance systems at national level that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and collectively contribute and access diverse knowledge and data 
+* maintaining high standards of data ethics and trust across platforms;
 
-## **Potential governance risks identified and risk mitigation strategies**
+## **Specific governance risks identified and risk mitigation strategies**
 The most significant potential risks associated with the project have been identified as:
 * loss of trust in the CCRP through poor platform hosting by individual countries
 * change of priorities of institutions hosting national platforms;
-* failure to access necessary footprint data - which needed to be comprehensive, good quality, verified and regularly updated;
-* failure to develop sufficiently diverse funding streams to sustain platforms in the long term; potential collapse of databases owing to early rapid expansion and reliance on costly, unnecessarily, centralised development teams;
+* failure to access adequate footprint data;
+* failure to develop sufficiently diverse funding streams to sustain platforms in the long term; 
+* potential collapse of databases owing to early rapid expansion and reliance on maintenance of costly, unnecessarily large, centralised development teams;
 * lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders to set up the self managing collaborative maintenance system -essential required to maintain high quality platforms at low cost and to optimise platform quality and resilience;
-* failure to supplement crowdsourcing with automated data capture methods to produce very large scale datasets of interest to multiple audiences;
+* failure to supplement crowdsourcing with automated data capture methods required to produce large scale datasets of a scale and quality sufficient to attract and engage expert stakeholders in maintaining and enriching relevant datasets;
 * limited or intermittent access to high quality software engineering input
 * failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust
 * failure to provide adequate information on platforms to protect platform hosts or contributors from liability in terms of issues with data inaccuracy
 
 Risks mitigation strategies include: 
 * choice of trusted public academic institutions as CCRP platform hosts responsible for technical maintenance, experimental development and demonstration of value of data in diverse research contexts; 
-tightly branded research programme with clear protocols
+* tightly branded research programme with clear protocols
 *  endorsement of CCRP and host institution within countries using relevant public institution logos which operate as trust marks, - important aids to securing stakeholder engagement, and funding, especially in the first development stage
 * prioritisation of open footprint negotiation with national mapping agencies, and securing of agreements to use footprints as data filing cabinets even if not to fully release footprint data (as in Uk model); 
 * development of methods that enable open databases to be built on in perpetuity (as for example Wikimedia model); 
 * collaboration with research software engineering teams over freelance engineers; 
 * development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
 *  sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
-* prioritisation of improving data ethics standards, transparency and live development wherever possible
+* prioritisation of data ethics, and transparency and live development wherever possible
 * clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment and clear protocols to which CCRP partners are required to sign up to
 * incremental, experimental working, learning from trial and error, to improve platforms and data quality on an ongoing basis
 * sharing of knowledge of and needs across countries through research partnerships to maximise inclusivity, efficiency and relevance and build resilience.
