@@ -4,7 +4,7 @@ _**Under construction**_ Currently being edited by @polly64.
 
 Governance of infrastructure data platforms is argued by Hagel to be the most important dimension of data sharing platforms as this _'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services/_[Bühler et al. 2021] https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/). The World Economic Forum note that governance also offers '_the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour'_ and reinforce environmental and social sustainability standards for the purpose of reaching common goals' (ibid).  
 
-Bühler et al. also records findings regarding the importance of protocols from a number of studies. They identify how protocols helps to translate governance and design requirements into concrete procedures and source code; represent the specific roles and tasks of platform participants; describe relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives, function as a common language for stakeholders, and help, though non-technical descriptions of operation increase user/stakeholder engagement (ibid).' 
+Bühler et al. also records findings regarding the importance of protocols from a number of studies. They identify how protocols helps to translate governance and design requirements into concrete procedures and source code; represent the specific roles and tasks of platform participants; describe relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives, function as a common language for stakeholders, and help, though non-technical descriptions of operation increase user/stakeholder engagement (ibid)'. 
 
 ## **Summary of key CCRP governance challenges**
 The key governance challenges for the Colouring Cities Research Programme have been identified, through the development of the Colouring Cities prototype, as:
@@ -21,7 +21,7 @@ The key governance challenges for the Colouring Cities Research Programme have b
 The most significant potential risks associated with the project have been identified as:
 * loss of trust in the CCRP through poor platform hosting by individual countries
 * change of priorities of institutions hosting national platforms;
-* failure to access to footprint data that are comprehensive, good quality, verified and regularly updated;
+* failure to access necessary footprint data - which needed to be comprehensive, good quality, verified and regularly updated;
 * failure to develop sufficiently diverse funding streams to sustain platforms in the long term; potential collapse of databases owing to early rapid expansion and reliance on costly, unnecessarily, centralised development teams;
 * lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders to set up the self managing collaborative maintenance system -essential required to maintain high quality platforms at low cost and to optimise platform quality and resilience;
 * failure to supplement crowdsourcing with automated data capture methods to produce very large scale datasets of interest to multiple audiences;
@@ -29,12 +29,11 @@ The most significant potential risks associated with the project have been ident
 * failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust
 * failure to provide adequate information on platforms to protect platform hosts or contributors from liability in terms of issues with data inaccuracy
 
-
-Core risks mitigation strategies, further discussed below, include: 
+Risks mitigation strategies include: 
 * choice of trusted public academic institutions as CCRP platform hosts responsible for technical maintenance, experimental development and demonstration of value of data in diverse research contexts; 
 tightly branded research programme with clear protocols
 *  endorsement of CCRP and host institution within countries using relevant public institution logos which operate as trust marks, - important aids to securing stakeholder engagement, and funding, especially in the first development stage
-* prioritisation of open footprint negotiation with national mapping agencies; 
+* prioritisation of open footprint negotiation with national mapping agencies, and securing of agreements to use footprints as data filing cabinets even if not to fully release footprint data (as in Uk model); 
 * development of methods that enable open databases to be built on in perpetuity (as for example Wikimedia model); 
 * collaboration with research software engineering teams over freelance engineers; 
 * development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
