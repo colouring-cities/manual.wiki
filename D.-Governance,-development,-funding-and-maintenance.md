@@ -4,30 +4,29 @@ _**Under construction**_ Currently being edited by @polly64.
 
 Governance of infrastructure data platforms is argued by Hagel to be the most important dimension of data sharing platforms as this _'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services/_[Bühler et al. 2021] https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/). The World Economic Forum note that governance also offers '_the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour'_ and reinforce environmental and social sustainability standards for the purpose of reaching common goals' (ibid).  
 
-Bühler et al. also records findings regarding the importance of protocols from a number of studies. They identify how protocols helps to translate governance and design requirements into concrete procedures and source code; represent the specific roles and tasks of platform participants; describe relations and decisions associated within specific areas of governance; guide decisions towards achieving shared values and objectives, function as a common language for stakeholders, and help, though  increase the adaptability of the platforms and the integration of use cases'. 
-
-
+Bühler et al. also records findings regarding the importance of protocols from a number of studies. They identify how protocols helps to translate governance and design requirements into concrete procedures and source code; represent the specific roles and tasks of platform participants; describe relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives, function as a common language for stakeholders, and help, though non-technical descriptions of operation increase user/stakeholder engagement(ibid).' 
 
 
 ## **Summary of key CCRP governance challenges**
-The key governance challenges for the Colouring Cities Research Programme are:
-* to create  a low cost governance model with the capacity to oversee the development of high quality, national open data platforms about building stocks able to operate as open, permanent, constantly evolving, high quality public resources;
-* to produce a low cost open model for platforms, able to be reproduced and sustained by countries of diverse economic, means and to operate in diverse political contexts;
-* to secure and sustain access to the most comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred; 
-* to create and support collaboratively maintained systems that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
-* to maintain the highest standards of data ethics across platforms and, and to produce data of the highest quality and greatest volume possible;
-* to coordinate co-working on platform code, and knowledge and data sharing across countries, to maximise accessibility, reproducibility, usefulness and quality of open platform code and data, to minimise management costs,  and to maximise research outputs and societal benefits;
-* to develop research partnerships across CCRP partner countries to test AI and machine learning approaches using captured data. 
+The key governance challenges for the Colouring Cities Research Programme have been identified, through the development of the Colouring Cities prototype, as:
+* setting up a low cost governance model that support CCRP rollout and testing
+* developing a low cost governance model for individual countries allowing oversight of development of high quality, national open data platforms about building stocks that also operate as monitoring and research tools;
+* producing a sustainable model for reproducible open-source code platforms for countries of diverse economic means, working within diverse political contexts;
+* securing and sustaining access to the most comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and provide information on building form from which building attributes may be inferred; 
+* creating collaboratively maintained systems that allow national stakeholders (from academia, government, industry, the third sector, and communities), to independently, voluntarily and without charge, collectively contribute and access diverse knowledge and data relating to the structural composition, performance/quality, and dynamics of the building stock to improve its sustainability, quality, efficiency and resilience;
+* maintaining high standards of data ethics across platforms and producing not just high quality quality data but very large amounts of data, in a short time period, too;
+* facilitating knowledge and data sharing across countries, to maximise accessibility, reproducibility, usefulness and quality of open platform code and data,and to minimise management costs;
+* overseeing the development of research partnerships across CCRP partner countries to test AI and machine learning approaches using captured data, to generate significant research outputs and societal benefits. 
 
 ## **Potential governance risks identified and risk mitigation strategies**
-Keys potential risks in terms of addressing the above challenges identified during the development of the Colouring London prototype include:
+The most significant potential risks associated with the project have been identified as:
 * failure to gain and sustain access to comprehensive, good quality, regularly updated, building footprint data which forms the main component of Colouring Cities platforms;
-* failure to  find sufficient funding to sustain platforms in the long-term and potential collapse of databases owing to early rapid expansion and reliance on costly, unnecessarily, centralised development teams;
-* lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders required to maintain and high quality platforms at low cost and to improve platform quality and resilience;
-* Change of priorities of institutions hosting national platforms;
-* Limited or intermittent access to high quality software engineering input
-* Failure to prioritise data ethics and the security and privacy of building owner/occupiers 
-* failure to provide adequate information on platforms to protect platform hosts or contributors from liability in the terms of issues with data inaccuracy
+* failure to  find sufficient funding to sustain platforms in the short and long term and potential collapse of databases owing to early rapid expansion and reliance on costly, unnecessarily, centralised development teams;
+* lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders to set up the self managing collaborative maintenance system -essential required to maintain high quality platforms at low cost and to improve platform quality and resilience;
+* change of priorities of institutions hosting national platforms;
+* limited or intermittent access to high quality software engineering input
+* failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust
+* failure to provide adequate information on platforms to protect platform hosts or contributors from liability in terms of issues with data inaccuracy
 * failure to generate sufficient large quantities of data to allow computational approaches to be exploited by research bodies in urban problem solving 
 * loss of trust in the CCRP through poor platform hosting by specific countries
 
