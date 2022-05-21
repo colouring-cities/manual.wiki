@@ -52,7 +52,7 @@ Key potential risks to effective delivery of the CCRP model are:
 
 ## **Risk mitigation strategies** 
 ### Risk mitigation strategies in relation to CCRP oversight are as follows:
-* Development of a flexible, low cost CCRP oversight model allowing other research institutions to easily undertake international hosting if required;
+* Development of a flexible, low cost CCRP oversight model allowing other research institutions to easily undertake international hosting if required; distribution of responsibility for platform management and quality to academic partners within countries;
 * Prioritisation of platform accessibility, inclusivity, reproducibility, relevance, quality, and data ethics in prototype design;
 * Selection of trusted public research institution to provide platform oversight in countries;
 * Selection of trusted public academic institutions only, to become CCRP platform hosts, responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
@@ -79,7 +79,6 @@ Key potential risks to effective delivery of the CCRP model are:
 * provision of clear indicators that development has the potential to create step change occurring in the quality, scale and accessibility of building stock data, for the public good
 * provision of clear indicators of relevance of data in meeting specified research goals.
 * Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goalsEndorsement of CCRP and host institution within countries using relevant public institution logos which operate as trust marks, - important aids to securing stakeholder engagement, and funding, especially in the first development stage
-
 
 
 ## **Choice of academic governance over other governance types, and collaborative maintenance models**
