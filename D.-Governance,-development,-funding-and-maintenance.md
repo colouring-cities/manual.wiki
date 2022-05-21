@@ -30,30 +30,31 @@ The key governance challenges for the Colouring Cities Research Programme (CCRP)
 * Developing a flexible governance model for Colouring Cities platforms, capable of providing high quality technical and research oversight for national open databases on their building stock, and for integrated monitoring tools;
 * Designing the programme in a way that ensures countries of diverse economic means, and diverse political contexts may participate, and be supported;
 * Ensuring platform partners understand the importance not only of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
-* Maintaining high standards of data ethics and trust within and across platforms.
+* Maintaining high standards of data ethics across platforms;
+* Differentiating between the CCRP and other platforms that may be set up using CCRP open-source code.
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
 
 ## **Specific governance risks identified and risk mitigation strategies**
-Key potential risks to delivery of the CCRP model are:
+Key potential risks to effective delivery of the CCRP model are:
 * Inadequate expert knowledge on stocks and software engineering requirements to provide CCRP oversight or produce high quality national platforms; 
+* Limited or unreliable access to high quality software engineering input
 * Loss of trust in the CCRP as a whole owing poor platform hosting by individual countries;
-* Loss of trust in Colouring Cities open code owing to negative application outside the CCRP programme; 
+* Loss of trust in the CCRP owing to negative applications of code outside the CCRP programme; 
 * Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
 * Potential collapse of databases owing to early rapid expansion and reliance on maintenance of costly, unnecessarily large, centralised development teams;
-* Failure of individual countries to access sufficiently comprehensive or accurate footprint data to enable spatial data to be captured, collated and visualised, and see updating as a priority for maintaining database quality;
-* Failure to develop sufficiently diverse funding streams to sustain platforms in the long term; 
+* Failure of CCRP partners to access comprehensive, high quality footprint data to enable spatial data to, ultimately, be captured, collated and visualised at national scale, and/or to see updating as a priority for maintaining database quality;
 * Lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders to set up the self managing collaborative maintenance system-essential required to maintain high quality platforms at low cost and to optimise platform quality and resilience;
 * Failure to supplement crowdsourcing with automated data capture methods required to produce large scale datasets of a scale and quality sufficient to attract and engage expert stakeholders in maintaining and enriching relevant datasets;
-* Limited or unreliable access to high quality software engineering input
-* Failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust
-* Failure to provide adequate information on platforms to protect platform hosts or contributors from liability in terms of issues with data inaccuracy
+* Failure to develop sufficiently diverse funding streams to sustain platforms in the long term; 
+* Failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust in individual platforms;
+* Failure to provide adequate information on platform interfaces to protect platform hosts or contributors from liability in terms of issues with data inaccuracy, openness and use.
 
 ## **Risk mitigation strategies** 
-### In relation to CCRP oversight:
+### Risk mitigation strategies in relation to CCRP oversight are as follows:
+* Development of a flexible, low cost CCRP oversight model allowing other research institutions to easily undertake international hosting if required;
 * Prioritisation of platform accessibility, inclusivity, reproducibility, relevance, quality, and data ethics in prototype design;
-* Selection of trusted, respected research institution to provide CCRP oversight;
-* Development of flexible, low cost oversight model allowing other research institutions to undertake hosting if required in the longer term; 
+* Selection of trusted public research institution to provide platform oversight in countries;
 * Selection of trusted public academic institutions only, to become CCRP platform hosts, responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
 * Clear protocols and clear ethical guidelines. Academic hosts (relevant hosting department heads) are required to commit to CCRP protocols and to set up demonstration platforms using CCRP open-source code, at their own cost, and to provide links to confirm public institution status;
 * Self filtering process: Academic hosts are required to set up demonstration models using CCRP open-source code, as well as manage platforms at their own cost;
