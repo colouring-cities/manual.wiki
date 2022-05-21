@@ -44,7 +44,7 @@ Key potential risks to delivery of the CCRP model are:
 * Coordination of collaborative working between Principal Investigators/research leads across countries to maximise knowledge and data sharing, and research outputs to advance research goals
 * Coordination of collaboration between software engineering teams across countries to share knowledge ad support collective problem solving and to minimise engineering costs and maximise continuity of engineering support across countries;
 * Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
-* Transparency in relation to CCRP governance, funding and outputs. 
+* Transparency in relation to CCRP governance, funding and outputs, through the platform and CCRP GitHub Wiki. 
 
 ### In relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement  with national mapping agencies to access building footprints for use data filing cabinets (even if initial permission is not given to to release footprints themselves as in UK model), and of updating strategy as demolition/change occurs; 
