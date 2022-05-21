@@ -8,11 +8,11 @@ Bühler et al. also state the importance of protocols which: help to translate g
 
 ## **Summary of key CCRP governance challenges**
 The key governance challenges for the Colouring Cities Research Programme (CCRP), identified through the development of the Colouring Cities prototype, are as follows:
-* setting up a low cost, flexible governance model for CCRP oversight able to support CCRP platform rollout and testing, and managing international skills sharing, and research partnership development, to advance CCRP research goals.
-* developing a flexible low cost governance, and technical oversight model for individual country's able, able to support the Colouring Cities open database/platform set-up and management, and to also run platforms as monitoring and research tools;
-* designing the programme to ensure countries of diverse economic means, and diverse political contexts are able to engage/be supported;
-* securing and sustaining access to comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and provide information on building form from which building attributes may be inferred; 
-* overseeing the development of collaborative maintenance systems within individual countries, that allow national stakeholders from academia, government, industry, the third sector, and communities, to independently, voluntarily and collectively contribute and access diverse knowledge and data;
+* Setting up a low cost, flexible governance model for CCRP oversight able to support CCRP platform rollout and testing, and managing international skills sharing, and research partnership development, to advance CCRP research goals.
+* Developing a flexible low cost governance, and technical oversight model for individual country's able, able to support Colouring Cities open platform set-up and management, and to also run platforms in perpetuity, as open databases and research and monitoring tools;
+* Designing the programme to ensure countries of diverse economic means, and diverse political contexts are able to engage/be supported;
+* Securing and sustaining access to comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and provide information on building form from which building attributes may be inferred; 
+* Overseeing the development of collaborative maintenance systems within individual countries, that allow national stakeholders from academia, government, industry, the third sector, and communities, to independently, voluntarily and collectively contribute and access diverse knowledge and data;
 * maintaining high standards of data ethics and trust within and across platforms.
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
