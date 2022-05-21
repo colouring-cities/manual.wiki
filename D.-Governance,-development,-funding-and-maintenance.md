@@ -27,18 +27,18 @@ The collaborative maintenance model for Colouring Cities databases, builds on th
 ## **Summary of key CCRP governance challenges**
 The key governance challenges for the Colouring Cities Research Programme (CCRP), identified through the development of the Colouring Cities prototype (2016-22), are as follows:
 * Creating a flexible governance model for CCRP oversight, able to support CCRP platform rollout and testing, manage international skills sharing, and research partnership development, and advance CCRP research goals at low cost.
-* Developing a flexible governance model for CCRP platforms, capable of providing technical and research oversight for national open databases on their building stock, that integrate monitoring and research tools;
-* Designing the programme to be inclusive and to ensure countries of diverse economic means, and diverse political contexts are able to engage/be supported;
-* Ensuring platform partners understand the importance of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies/r equivalent. These are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred; 
-* Overseeing the development of collaborative maintenance systems within individual countries, that allow national stakeholders from academia, government, industry, the third sector, and communities, to independently, voluntarily and collectively contribute and access diverse knowledge and data;
+* Developing a flexible governance model for Colouring Cities platforms, capable of providing high quality technical and research oversight for national open databases on their building stock, and for integrated monitoring tools;
+* Designing the programme in a way that ensures countries of diverse economic means, and diverse political contexts may participate, and be supported;
+* Ensuring platform partners understand the importance not only of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
 * Maintaining high standards of data ethics and trust within and across platforms.
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
 
 ## **Specific governance risks identified and risk mitigation strategies**
 Key potential risks to delivery of the CCRP model are:
-* Inadequate expert knowledge on stocks and software engineering requirements to provide CCRP oversight or produce high quality national platforms 
-* Loss of trust in the CCRP by poor hosting by individual countries
+* Inadequate expert knowledge on stocks and software engineering requirements to provide CCRP oversight or produce high quality national platforms; 
+* Loss of trust in the CCRP as a whole owing poor platform hosting by individual countries;
+* Loss of trust in Colouring Cities open code owing to negative application outside the CCRP programme; 
 * Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
 * Potential collapse of databases owing to early rapid expansion and reliance on maintenance of costly, unnecessarily large, centralised development teams;
 * Failure of individual countries to access sufficiently comprehensive or accurate footprint data to enable spatial data to be captured, collated and visualised, and see updating as a priority for maintaining database quality;
