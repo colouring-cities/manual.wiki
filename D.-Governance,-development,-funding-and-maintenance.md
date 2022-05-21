@@ -13,17 +13,17 @@ The key governance challenges for the Colouring Cities Research Programme (CCRP)
 * Designing the programme to ensure countries of diverse economic means, and diverse political contexts are able to engage/be supported;
 * Securing and sustaining access to comprehensive, regularly updated free/open building footprint data of the highest quality possibly, from national mapping agencies. These are crucial as they operate as spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and provide information on building form from which building attributes may be inferred; 
 * Overseeing the development of collaborative maintenance systems within individual countries, that allow national stakeholders from academia, government, industry, the third sector, and communities, to independently, voluntarily and collectively contribute and access diverse knowledge and data;
-* maintaining high standards of data ethics and trust within and across platforms.
+* Maintaining high standards of data ethics and trust within and across platforms.
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
 
 ## **Specific governance risks identified and risk mitigation strategies**
 Key potential risks to delivery of the CCRP model are:
-* Inadequate expert knowledge on stocks and software engineering requirements to host the international and or/national programmes 
+* Inadequate expert knowledge on stocks and software engineering requirements to provide CCRP oversight or produce high quality national platforms 
 * Loss of trust in the CCRP by poor hosting by individual countries
-* Change of priorities of CCRP platform hosts;
-* Failure to access sufficiently comprehensive or accurate footprint data and see this as a priority, and to regularly update footprints;
+* Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
 * Potential collapse of databases owing to early rapid expansion and reliance on maintenance of costly, unnecessarily large, centralised development teams;
+* Failure of individual countries to access sufficiently comprehensive or accurate footprint data to enable spatial data to be captured, collated and visualised, and see updating as a priority for maintaining database quality;
 * Failure to develop sufficiently diverse funding streams to sustain platforms in the long term; 
 * Lack of understanding of the importance of incremental, cross sector/disciplinary working with stakeholders to set up the self managing collaborative maintenance system-essential required to maintain high quality platforms at low cost and to optimise platform quality and resilience;
 * Failure to supplement crowdsourcing with automated data capture methods required to produce large scale datasets of a scale and quality sufficient to attract and engage expert stakeholders in maintaining and enriching relevant datasets;
