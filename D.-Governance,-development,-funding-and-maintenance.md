@@ -39,14 +39,15 @@ Key potential risks to delivery of the CCRP model are:
 *  Clear protocols and research goals. Academic hosts (relevant hosting department heads) are required to confirm commitment to CCRP protocols and research goals and to provide links to confirm public institution status;
 * Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
 * Coordination of collaborative working between Principal Investigators/research leads across countries to maximise knowledge and data sharing, and research outputs to advance research goals
-* Coordination of collaboration between software engineering teams across countries to share knowledge ad support collective problem solving and to minimise engineering costs and maximise continuity of engineering support across countries.
+* Coordination of collaboration between software engineering teams across countries to share knowledge ad support collective problem solving and to minimise engineering costs and maximise continuity of engineering support across countries;
+* Clear accreditation of academic partners, and ongoing Programme monitoring to ensure the value of CCRP membership are seen as greater than or equal to the value of individual country contributions. 
 
 ### In relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement  with national mapping agencies to access building footprints for use data filing cabinets (even if initial permission is not given to to release footprints themselves as in UK model), and of updating strategy as demolition/change occurs; 
-* Clearly defined aspiration for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries perpetuity (see also Wikimedia model discussion below); 
+* A clearly defined objective for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity (see also Wikimedia model discussion below); 
 * Collaboration with the highest possible quality academic software engineering teams/departments within countries to maximise and ensure quality/continuity and to encourage sharing of software engineering skills across universities for the benefit of them all; 
-* development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
-*  sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
+* Development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
+* Sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
 * prioritisation of data ethics, and transparency and live development wherever possible
 * clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment and clear protocols to which CCRP partners are required to sign up to
 * incremental, experimental working, learning from trial and error, to improve platforms and data quality on an ongoing basis
