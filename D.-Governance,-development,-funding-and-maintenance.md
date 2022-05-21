@@ -31,19 +31,20 @@ Key potential risks to delivery of the CCRP model are:
 * Failure to prioritise data ethics and the security and privacy of building owner/occupiers resulting in security breaches and loss of trust
 * Failure to provide adequate information on platforms to protect platform hosts or contributors from liability in terms of issues with data inaccuracy
 
-## **Primary risk mitigation strategies** 
+## **Risk mitigation strategies** 
 ### In relation to CCRP oversight:
 * Selection of trusted, respected research institution able to provide CCRP oversight plus development of flexible, low cost oversight model allowing other research institutions to undertake hosting if required in the longer term; 
 * Tightly branded research programme offering unique resources that support and encourage academic host involvement; 
-* Selection of trusted public academic institutions only, to become CCRP platform hosts, responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts. 
-*  Clear protocols and research goals. Academic hosts (relevant hosting department heads) are required to confirm commitment to CCRP protocols and research goals and to provide links to confirm public institution status.
-* Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals
+* Selection of trusted public academic institutions only, to become CCRP platform hosts, responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
+*  Clear protocols and research goals. Academic hosts (relevant hosting department heads) are required to confirm commitment to CCRP protocols and research goals and to provide links to confirm public institution status;
+* Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
+* Coordination of collaborative working between Principal Investigators/research leads across countries to maximise knowledge and data sharing, and research outputs to advance research goals
+* Coordination of collaboration between software engineering teams across countries to share knowledge ad support collective problem solving and to minimise engineering costs and maximise continuity of engineering support across countries.
 
 ### In relation to Colouring Cities platform hosting at national level:
-* Prioritisation of open footprint negotiation with national mapping agencies, securing of agreements to use footprints as data filing cabinets even if not to fully release footprint data (as in UK model), and strategy development for regular footprint updating; 
-
-* development of methods that enable open databases to be built on in perpetuity (as for example Wikimedia model); 
-* collaboration with research software engineering teams over freelance engineers; 
+* Prioritisation of open footprint negotiation/agreement  with national mapping agencies to access building footprints for use data filing cabinets (even if initial permission is not given to to release footprints themselves as in UK model), and of updating strategy as demolition/change occurs; 
+* Clearly defined aspiration for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries perpetuity (see also Wikimedia model discussion below); 
+* Collaboration with the highest possible quality academic software engineering teams/departments within countries to maximise and ensure quality/continuity and to encourage sharing of software engineering skills across universities for the benefit of them all; 
 * development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
 *  sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
 * prioritisation of data ethics, and transparency and live development wherever possible
