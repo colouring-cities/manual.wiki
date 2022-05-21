@@ -33,15 +33,17 @@ Key potential risks to delivery of the CCRP model are:
 
 ## **Risk mitigation strategies** 
 ### In relation to CCRP oversight:
-* Oversight of prototype platform specifically designed to be accessible, inclusive, relevant, high quality, and to promote high standards of data ethics;
-* Selection of trusted, respected research institution able to provide CCRP oversight plus development of flexible, low cost oversight model allowing other research institutions to undertake hosting if required in the longer term; 
-* Tightly branded research programme offering unique resources that support and encourage academic host involvement; 
+* Prioritisation of platform accessibility, inclusivity, reproducibility, relevance, quality, and data ethics in prototype design;
+* Selection of trusted, respected research institution to provide CCRP oversight;
+* Development of flexible, low cost oversight model allowing other research institutions to undertake hosting if required in the longer term; 
 * Selection of trusted public academic institutions only, to become CCRP platform hosts, responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
-* Development of monitoring of clear protocols and clear ethical guidelines. Academic hosts (relevant hosting department heads) are required to commit to CCRP protocols and research goals, and to provide links to confirm public institution status;
-* Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
+* Clear protocols and clear ethical guidelines. Academic hosts (relevant hosting department heads) are required to commit to CCRP protocols and to set up demonstration platforms using CCRP open-source code, at their own cost, and to provide links to confirm public institution status;
+* Self filtering process: Academic hosts are required to set up demonstration models using CCRP open-source code, as well as manage platforms at their own cost;
+* Clear accreditation of CCRP members/academic platform hosts, and ongoing monitoring to ensure the value of membership is seen as greater than the cost of individual country contributions;
+* Tight branding of research programme offering unique resources that support and encourage academic host involvement, and allow experimentation with CCRP open code by other;  
 * Coordination of collaborative working between Principal Investigators/research leads across countries to maximise knowledge and data sharing, and research outputs to advance research goals
 * Coordination of collaboration between software engineering teams across countries to share knowledge ad support collective problem solving and to minimise engineering costs and maximise continuity of engineering support across countries;
-* Clear accreditation of academic partners, and ongoing Programme monitoring to ensure the value of CCRP membership are seen as greater than or equal to the value of individual country contributions;
+* Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
 * Transparency in relation to CCRP governance, funding and outputs. 
 
 ### In relation to Colouring Cities platform hosting at national level:
