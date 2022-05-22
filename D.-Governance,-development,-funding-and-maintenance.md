@@ -91,7 +91,7 @@ OSM  (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) was set up as non
 * the value of specific interface features designed to support the crowdsourcing process (such as the OSM edit history feature)
 * the importance of non-technical access for users to increase users numbers/expert input (Wikipedia)
 * the value of platforms as live spatial data capture tools able to support emergency situations (OSM)
-* the value of specific types of open licences and open data protocols (OSM/Wikipedia) 
+* the value of specific types of open licences and open data protocols (OSM/Wikipedia). 
 
 Citizen science initiatives are also relevant in that these also use crowdsourced data and knowledge, and do so also to advance specific areas of scientific research. Of particular relevance is [Zooniverse](https://www.zooniverse.org/). Zooniverse is a collaboration between the University of Oxford, Chicago’s Adler Planetarium, the University of Minnesota – Twin Cities (UMN) which provide institutional support to supplement funding from grants. It involves hundreds of researchers, and over 2 million participants and like the CCRP combines of expertise in research, public engagement, and crowdsourcing platforms. Similarities exist in academic governance, involvement of research institutions across countries, the harnessing of user skills and knowledge to advance scientific goals. 
 
