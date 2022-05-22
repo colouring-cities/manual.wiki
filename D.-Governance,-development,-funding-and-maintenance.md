@@ -48,7 +48,7 @@ Key potential risks to effective delivery of the CCRP model are:
 ### Risk mitigation strategies in relation to CCRP oversight include:
 * Development of a flexible, low cost CCRP oversight model allowing other research institutions to easily undertake international hosting if required; distribution of responsibility and liability for platform management and quality to academic partners within countries;
 * Selection of trusted public academic institutions, to oversee the CCRP and to host national CCRP platform hosts - responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
-* Strong, clear and tight branding of research programme and Colouring Cities interface design;
+* Strong, clear and tight branding of research programme and Colouring Cities interface design, and messaging so that stakeholders/platforms users understand what they are contributing to and how it will help meet research goals;
 * Prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design;
 * Rigorous requirements for CCRP membership/platform hosting: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms;
 * Clear protocols and clear ethical guidelines required to be signed up to by academic platform hosts; 
@@ -61,16 +61,13 @@ Key potential risks to effective delivery of the CCRP model are:
 ### Risk mitigation strategies in relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement with national mapping agencies - to access and update building footprints for use data filing cabinets (even if initial permission is not for full release as in UK model); 
 * A clearly defined goal, from the outset, understood by all stakeholders, for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity, that collate diverse knowledge on stock and reduce knowledge wastage (see also Wikimedia model below); 
+* Prioritisation of data ethics, of transparency, and live development wherever possible;
 * Collaboration with high quality academic software engineering teams within or across institutions to maximise and ensure quality/continuity; 
 * Prioritisation of development of collaborative maintenance systems within countries, encouraging stakeholders to enrich and maintain datasets for which they hold expertise/relevant to them, and distributing responsibility for data quality across institutions and sectors/disciplines/groups;
-* Crediting of platform contributors in such a way, that all parties feel their return is equal to or greater than their input; 
-* Prioritisation of data ethics, of transparency, and live development wherever possible;
-* Incremental, experimental working, learning from and recording trial and error (in academc papers), to improve platform design and data quality on an ongoing basis;
-* Use of CCRP international technical and concept development/research sessions to gain knowledge, share knowledge;
-* Provision of clear indicators that development has the potential to create step change occurring in the quality, scale and accessibility of building stock data, for the public good;
-* Provision of clear indicators of relevance of data in meeting specified research goals;
-* Partnerships with international public bodies, to facilitate joint working to support and publicise CCRP platforms and research goals;
-* Endorsement of CCRP and host institution within countries using relevant public institution logos which operate as trust marks, - important aids to securing stakeholder engagement, and funding, especially in the first development stage.
+* Use of public body logos as trust marks. Clear accreditation of all platform contributors; 
+* Incremental, experimental working;
+* Low cost management costs, supported by funded collaborations with, and co-ordinated, by other national public research bodies wishing to use platforms to meet specific goals;
+* Use of CCRP international sessions to gain/share knowledge and skills and further research goals;
 * Provision of clear disclaimers on platform interfaces, checked by academic hosts' legal departments (e.g. stating responsibility for assessing data accuracy lies with users), to address potential liabilities;
 
 ## **Choice of academic governance over other governance types, and collaborative maintenance models**
