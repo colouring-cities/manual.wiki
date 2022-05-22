@@ -51,22 +51,22 @@ Key potential risks to effective delivery of the CCRP model are:
 * Strong, clear and tight branding of research programme;
 * Prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design;
 * Rigorous requirements for CCRP membership/platform hosting: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms;
-* Clear protocols and clear ethical guidelines required to be signed up to by academic platform hosts. 
-* Unique resources accessible to platform hosts
+* Clear protocols and clear ethical guidelines required to be signed up to by academic platform hosts; 
+* Unique resources accessible to CCRP platform hosts to encourage interest from and engagement with academic institutions/academic consortia across as many countries as possible;
 * Co-ordination of collaborative working between CCRP partner Principal Investigators/research leads across countries, through regular meetings, to maximise knowledge and data sharing within the group, and build solid foundations from which to advance research goals;
 * Co-ordination of collaboration between software engineering teams across countries to share skills and knowledge, support collective problem solving, minimise engineering costs and maximise availability of high quality engineering support across countries;
 * Encouragement of partnerships with public bodies, at international and national level to help publicise CCRP platforms to stakeholders, co-ordinate and oversee data upload, and support the development of a sustainable collaborative maintenance system;
-* Clear accreditation of the CCRP on the platform and .
+* Clear accreditation of the CCRP on the platform and disclaimers to address potential liabilities.
 
-### In relation to Colouring Cities platform hosting at national level:
-* Prioritisation of open footprint negotiation/agreement  with national mapping agencies to access building footprints for use data filing cabinets (even if initial permission is not given to to release footprints themselves as in UK model), and of updating strategy as demolition/change occurs; 
-* A clearly defined objective for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity (see also Wikimedia model discussion below); 
-* Collaboration with the highest possible quality academic software engineering teams/departments within countries to maximise and ensure quality/continuity and to encourage sharing of software engineering skills across universities for the benefit of them all; 
-* Development of collaborative maintenance systems encouraging stakeholders to enrich and maintain datasets for which they hold expertise/re relevant to them, and distributing responsibility for data quality across sectors/disciplines/groups;
-* Sharing responsibilities and crediting contributors in such a way, that all parties feel their return is equal to or greater than their input 
-* Prioritisation of data ethics issues; transparent, live development wherever possible;
-* Clear disclaimers stating responsibility for assessing data accuracy lies with platform users combined with provision of mechanisms to support assessment and clear protocols to which CCRP partners are required to sign up to;
-* Incremental, experimental working, learning from trial and error, to improve platforms and data quality on an ongoing basis;
+### Risk mitigation strategies  relation to Colouring Cities platform hosting at national level:
+* Prioritisation of open footprint negotiation/agreement with national mapping agencies - to access and update building footprints for use data filing cabinets (even if initial permission is not for full release as in UK model); 
+* A clearly defined goal, from the outset, understood by all stakeholders, for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity, that collate diverse knowledge on stock and reduce knowledge wastage (see also Wikimedia model below); 
+* Collaboration with the highest quality academic software engineering teams within countries to maximise and ensure quality/continuity; 
+* Development of collaborative maintenance systems within countries, encouraging stakeholders to enrich and maintain datasets for which they hold expertise/relevant to them, and distributing responsibility for data quality across institutions and sectors/disciplines/groups;
+* Provision of clear disclaimers on platform interfaces, checked by academic hosts' legal departments (e.g. stating responsibility for assessing data accuracy lies with users), to address potential liabilities;
+* Crediting of platform contributors in such a way, that all parties feel their return is equal to or greater than their input; 
+* Prioritisation of data ethics, of transparency, and live development wherever possible;
+* Incremental, experimental working, learning from and recording trial and error (in academc papers), to improve platform design and data quality on an ongoing basis;
 * Sharing of knowledge of and needs across countries through research partnerships to maximise inclusivity, efficiency and relevance and build resilience;
 * Clear simple, inclusive e design accessible to diverse audiences;
 * Provision of clear indicators that development has the potential to create step change occurring in the quality, scale and accessibility of building stock data, for the public good;
