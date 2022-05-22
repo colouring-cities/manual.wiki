@@ -132,7 +132,7 @@ CCRP partners are responsible for
 ### **Stakeholders within public institutions**
 Public institution stakeholders are encouraged to, where of interest/benefit to them, to:
 * Support and encourage those with expert knowledge to add data to CCRP platforms
-* Directly nrich and verify datasets
+* Directly enrich and verify datasets
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Contribute large-scale open datasets via CCRP a platform moderated data portals
 * Demonstrate data applications
