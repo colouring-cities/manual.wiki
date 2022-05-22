@@ -22,11 +22,10 @@ The collaborative maintenance model for Colouring Cities databases, builds on th
 ## **Summary of key CCRP governance challenges**
 The key governance challenges in terms of managing the CCRP as whole (as identified through the development of the Colouring Cities prototype (2016-22)), are as follows:
 * Creating a low cost, easy-to-manage governance model able to support Colouring Cities platform rollout and advance CCRP research goals and promote high ethical standards;
-* Developing a flexible, easy-to-manage governance model for independently run Colouring Cities platforms providing high quality technical management, where hosts work to improve of data platforms that capture, collate and visualise data,  but where users are responsible for assessing its quality, reliability and fitness for purpose and for using it in a responsible way;
-* Creating relevant, well documented open-source code to allow platforms to be quickly and easily set up and managed;
-* Enabling countries with diverse economic means, and diverse political contexts are able to participate;
-* Ensuring platform hosts understand the importance not only of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
-* Maintaining trust in the CCRP, and clearly differentiating between the CCRP and other platforms and programmes that may use CCRP open-source code, publicly available on GitHub;
+* Creating relevant, well documented open-source code to allow platforms to be quickly and easily set up and managed in countries with diverse economic means, and political contexts;
+* Developing a flexible, easy-to-manage governance model for independently run Colouring Cities platforms providing high quality technical management, where hosts work to improve of data platforms that capture, collate and visualise data,  but where users collaboratively maintain databases and are responsible for assessing its quality, reliability and fitness for purpose and for using it in a responsible way;
+* Ensuring the importance of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well is understood. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
+* Ensuring trust and high ethical standards is maintained across platforms - requiring clear differentiation between= CCRP and other platforms and programmes that may use CCRP open-source code, publicly available on GitHub;
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
 
@@ -45,14 +44,14 @@ Key potential risks to effective delivery of the CCRP model are:
 * Failure to provide adequate information on platform interfaces to protect platform hosts or contributors from liability in terms of issues with data inaccuracy, openness and use.
 
 ## **Risk mitigation strategies** 
-### Risk mitigation strategies in relation to CCRP oversight include:
-* Development of a flexible, low cost CCRP oversight model allowing other research institutions to easily undertake international hosting if required; distribution of responsibility and liability for platform management and quality to academic partners within countries;
+### Risk mitigation strategies in relation to oversight by the Alan Turing Institute, or future international host, include:
+* Use of a flexible, low cost oversight model involving distribution of responsibility for platform set-up, management and quality to academic partners within countries, simple enough to run to allow other research institutions to undertake international co-ordination if required;
 * Selection of trusted public academic institutions, to oversee the CCRP and to host national CCRP platform hosts - responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
-* Strong, clear and tight branding of research programme and Colouring Cities interface design, and messaging so that stakeholders/platforms users understand what they are contributing to and how it will help meet research goals;
-* Prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design;
 * Rigorous requirements for CCRP membership/platform hosting: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms;
 * Clear protocols and clear ethical guidelines required to be signed up to by academic platform hosts; 
 * Unique resources accessible to CCRP platform hosts to encourage interest from and engagement with academic institutions/academic consortia across as many countries as possible;
+* Strong, clear and tight branding of research programme and Colouring Cities interface design, and messaging so that stakeholders/platforms users understand what they are contributing to and how it will help meet research goals;
+* Prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design;
 * Co-ordination of collaborative working between CCRP partner Principal Investigators/research leads across countries, through regular meetings, to maximise knowledge and data sharing within the group, and build solid foundations from which to advance research goals;
 * Co-ordination of collaboration between software engineering teams across countries to share skills and knowledge, support collective problem solving, minimise engineering costs and maximise availability of high quality engineering support across countries;
 * Encouragement of partnerships with public bodies, at international and national level to help publicise CCRP platforms to stakeholders, co-ordinate and oversee data upload, and support the development of a sustainable collaborative maintenance system;
@@ -60,13 +59,12 @@ Key potential risks to effective delivery of the CCRP model are:
 
 ### Risk mitigation strategies in relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement with national mapping agencies - to access and update building footprints for use data filing cabinets (even if initial permission is not for full release as in UK model); 
-* A clearly defined goal, from the outset, understood by all stakeholders, for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity, that collate diverse knowledge on stock and reduce knowledge wastage (see also Wikimedia model below); 
-* Prioritisation of data ethics, of transparency, and live development wherever possible;
-* Collaboration with high quality academic software engineering teams within or across institutions to maximise and ensure quality/continuity; 
-* Prioritisation of development of collaborative maintenance systems within countries, encouraging stakeholders to enrich and maintain datasets for which they hold expertise/relevant to them, and distributing responsibility for data quality across institutions and sectors/disciplines/groups;
-* Use of public body logos as trust marks. Clear accreditation of all platform contributors; 
-* Incremental, experimental working;
-* Low cost management costs, supported by funded collaborations with, and co-ordinated, by other national public research bodies wishing to use platforms to meet specific goals;
+* Clear outlining for stakeholders of research goals, and for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted by countries in perpetuity, to reduce knowledge wastage and to collate and provide free access to diverse knowledge on the stock to help increase its sustainability, efficiency, quality and resilience; 
+* Prioritisation of data ethics, transparency, and live development wherever possible;
+* Prioritisation of identification of software engineering collaboration possible across national institutions to maximise and ensure SE quality and continuity of technical oversight for the national platform, and provision of adequate server space; 
+* Extensive support for initial set-up and collaborative maintenance systems within countries, encouraging stakeholders to enrich and maintain datasets for which they hold expertise/relevant to them, and distributing responsibility for data quality across institutions and sectors/disciplines/groups;
+* Use of public body logos on platform interfaces as trust marks. Clear accreditation of all platform contributors; 
+* Low cost management costs, supported by funded collaborations with, and co-ordinated, by other national public research bodies wishing to use platforms to meet specific goals. Promotion of incremental, experimental working;
 * Use of CCRP international sessions to gain/share knowledge and skills and further research goals;
 * Provision of clear disclaimers on platform interfaces, checked by academic hosts' legal departments (e.g. stating responsibility for assessing data accuracy lies with users), to address potential liabilities;
 
