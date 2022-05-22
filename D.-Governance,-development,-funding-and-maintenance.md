@@ -44,7 +44,8 @@ Key potential risks to effective delivery of the CCRP model are:
 * Failure to provide adequate information on platform interfaces to protect platform hosts or contributors from liability in terms of issues with data inaccuracy, openness and use.
 
 ## **Risk mitigation strategies** 
-### Risk mitigation strategies in relation to oversight by the Alan Turing Institute, or future international host, include:
+
+Risk mitigation strategies in relation to oversight by the Alan Turing Institute, or any future international Programme host, include:
 * Use of a flexible, low cost oversight model involving distribution of responsibility for platform set-up, management and quality to academic partners within countries, simple enough to run to allow other research institutions to undertake international co-ordination if required;
 * Selection of trusted public academic institutions, to oversee the CCRP and to host national CCRP platform hosts - responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; 
 * Rigorous requirements for CCRP membership/platform hosting: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms;
@@ -55,7 +56,8 @@ Key potential risks to effective delivery of the CCRP model are:
 * Co-ordination of collaborative working between CCRP partner Principal Investigators/research leads across countries, through regular meetings, to maximise knowledge and data sharing within the group, and build solid foundations from which to advance research goals;
 * Co-ordination of collaboration between software engineering teams across countries to share skills and knowledge, support collective problem solving, minimise engineering costs and maximise availability of high quality engineering support across countries;
 * Encouragement of partnerships with public bodies, at international and national level to help publicise CCRP platforms to stakeholders, co-ordinate and oversee data upload, and support the development of a sustainable collaborative maintenance system;
-* Clear accreditation of the CCRP on the platform and disclaimers to address potential liabilities.
+* Clear accreditation of CCRP contributors on the platform;
+* Provision of appropriate legal statements to limit liabilities relating to co-ordination of prototype development and CCRP oversight.
 
 ### Risk mitigation strategies in relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement with national mapping agencies - to access and update building footprints for use data filing cabinets (even if initial permission is not for full release as in UK model); 
