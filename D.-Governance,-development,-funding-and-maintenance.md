@@ -21,9 +21,9 @@ The collaborative maintenance model for Colouring Cities databases, builds on th
 
 ## **Summary of key CCRP governance challenges**
 The key governance challenges in terms of managing the CCRP as whole (as identified through the development of the Colouring Cities prototype (2016-22)), are as follows:
-* Creating a low cost, easy-to-manage governance model able to support Colouring Cities platform rollout and advance CCRP research goals whilst also working to the highest ethical standards.
-* Developing a flexible, easy-to-manage governance model for independently run Colouring Cities platforms providing high quality technical and research expertise, where hosts work to improve the quality and availability of open data but where users are responsible for assessing its quality, reliability and fitness for purpose and for using it in a responsible way;
-* Creating relevant, well documented open-source code to allow platforms to be set up;
+* Creating a low cost, easy-to-manage governance model able to support Colouring Cities platform rollout and advance CCRP research goals and promote high ethical standards;
+* Developing a flexible, easy-to-manage governance model for independently run Colouring Cities platforms providing high quality technical management, where hosts work to improve of data platforms that capture, collate and visualise data,  but where users are responsible for assessing its quality, reliability and fitness for purpose and for using it in a responsible way;
+* Creating relevant, well documented open-source code to allow platforms to be quickly and easily set up and managed;
 * Enabling countries with diverse economic means, and diverse political contexts are able to participate;
 * Ensuring platform hosts understand the importance not only of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
 * Maintaining trust in the CCRP, and clearly differentiating between the CCRP and other platforms and programmes that may use CCRP open-source code, publicly available on GitHub;
