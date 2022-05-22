@@ -57,7 +57,7 @@ Risk mitigation strategies in relation to oversight by the Alan Turing Institute
 * Co-ordination of collaboration between software engineering teams across countries to share skills and knowledge, support collective problem solving, minimise engineering costs and maximise availability of high quality engineering support across countries;
 * Encouragement of partnerships with public bodies, at international and national level to help publicise CCRP platforms to stakeholders, co-ordinate and oversee data upload, and support the development of a sustainable collaborative maintenance system;
 * Clear accreditation of CCRP contributors on the platform;
-* Provision of appropriate legal statements to limit liabilities relating to co-ordination of prototype development and CCRP oversight.
+* Provision of appropriate legal statements to make clear it is the responsibility of academic partners to check potential liabilities relating to platforms with legal departments, and checking of any liabilities in relation to prototype development and CCRP oversight.
 
 ### Risk mitigation strategies in relation to Colouring Cities platform hosting at national level:
 * Prioritisation of open footprint negotiation/agreement with national mapping agencies - to access and update building footprints for use data filing cabinets (even if initial permission is not for full release as in UK model); 
@@ -68,10 +68,12 @@ Risk mitigation strategies in relation to oversight by the Alan Turing Institute
 * Use of public body logos on platform interfaces as trust marks. Clear accreditation of all platform contributors; 
 * Low cost management costs, supported by funded collaborations with, and co-ordinated, by other national public research bodies wishing to use platforms to meet specific goals. Promotion of incremental, experimental working;
 * Use of CCRP international sessions to gain/share knowledge and skills and further research goals;
-* Provision of clear disclaimers on platform interfaces, checked by academic hosts' legal departments (e.g. stating responsibility for assessing data accuracy lies with users), to address potential liabilities;
+* Provision of clear disclaimers on platform interfaces, checked by academic hosts' legal departments stating responsibility for assessment of data accuracy lies wholly with users), and assessment of any further potential liabilities.
 
 ## **Choice of academic governance over other governance types, and collaborative maintenance models**
-The CCRP governance model has been arrived at following six years of experimentation with the Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. Since 2020 it has also been influenced by the CCRP international partnership. To meet the governance challenges it has been concluded that academic institutions have the make up and drivers necessary to operate as reliabel and effective CCRP platform hosts, as they are: 
+The CCRP governance model has been arrived at following six years of experimentation with the Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. From 2020 the model has also been influenced by  findings from CCRP academic partners during the set-up of international platforms. 
+
+To meet the governance challenges it has been concluded that academic institutions have the make up and drivers necessary to operate as reliabel and effective CCRP platform hosts, as they are: 
  
 * Trusted public bodies, subject to high levels of public scrutiny, and required to meet high ethical standards
 * Possess expertise required to meet the CCRP's research goals, with  institutions and departments already be involved in relevant funded research;
