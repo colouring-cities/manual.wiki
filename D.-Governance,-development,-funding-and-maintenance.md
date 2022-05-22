@@ -27,14 +27,13 @@ The key governance challenges in terms of managing the CCRP as whole (as identif
 * Creating relevant, well documented open-source code to allow platforms to be set up;
 * Enabling countries with diverse economic means, and diverse political contexts are able to participate;
 * Ensuring platform hosts understand the importance not only of securing and updating comprehensive, open building footprint data of the highest quality possible from national mapping agencies equivalent, but also of updating these as well. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
-* Maintaining trust in the CCRP, and clearly differentiating between the CCRP and other platforms that may be set up using CCRP open-source code;
+* Maintaining trust in the CCRP, and clearly differentiating between the CCRP and other platforms and programmes that may use CCRP open-source code, publicly available on GitHub;
 
 ![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
 
 ## **Specific governance risks identified and risk mitigation strategies**
 Key potential risks to effective delivery of the CCRP model are:
-* Inadequate expert knowledge on stocks and software engineering requirements to provide CCRP oversight or produce high quality national platforms; 
-* Limited or unreliable access to high quality software engineering input
+* Inadequate management, research and software engineering expertise to provide high quality oversight for the CCRP or for individual Colouring Cities platforms; 
 * Loss of trust in the CCRP as a whole owing poor platform hosting by individual countries;
 * Loss of trust in the CCRP owing to negative applications of code outside the CCRP programme; 
 * Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
