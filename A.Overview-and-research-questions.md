@@ -23,7 +23,7 @@ The CCRP is designed to support individual academic institutions, and academia c
 
 The CCRP tests a low cost, [academic governance model](https://github.com/colouring-cities/manual/wiki/D.-Governance,-funding-and-maintenance-model) able to maximise platform efficiency, quality and longevity and provide a clear ethical framework for the collection and use of data about the building stock. The illustration below shows the way in which the Alan Turing Institute, CCRP international partners, and stakeholders/data contributors relate. The model provides the necessary infrastructure to support complex collaborative maintenance networks -  allowing experts on diverse areas of the stock, to input knowledge and information, at national, regional and local level,  at a time and scale that suits them. The CCRP is also currently testing whether CCRP platforms can be shown to be of sufficient value to be maintained in the long term, by stakeholders, without dedicated funding support. 
 
-![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/168284546-e7ebbf80-b61b-4238-8341-3fcefa5b5b5f.JPG)
+![governance model](https://user-images.githubusercontent.com/42236514/170485520-93be5055-b2c5-44c7-b6a9-ee9f9f2eeb72.JPG)
 
 The CCRP is made up of a rapidly expanding group of international academic institutions interested in testing Colouring Cities' code and developing and managing platforms in a way that supports existing research goals.  Current CCRP academic partners are as follows:
 * The Alan Turing Institute (Colouring Britain & Colouring London prototype and CCRP management)
