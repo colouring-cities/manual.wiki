@@ -31,6 +31,6 @@ The main question asked by the CCRP is  Can open-source code platforms providing
 
 The question was arrived at through
 * identification of a need for colour coded mapping data public GIS platforms providing  granular data i the composition, quality and longevity of the stock 
-a literature review of the value to granular data on buildings in the sustanability context
-a literature review of 
+* a literature review of the value to granular data on buildings to sustainability research
+
 
