@@ -1,8 +1,28 @@
 Page currently being edited by @polly64
 
+In this section of the manual the methods used to develop the Colouring Cities concept, design and build reproducible open platform code, and test the code across countries is described. In doing so it provides a step by step guide for CCRP partners on how and why specific platform features and governance structure have been introduced. 
+
+## Action research context
+Colouring Cities is an action research initiative and has been live online since 2016.
+Action research is classified as any research into practice undertaken by those involved in that practice with the primary goal of encouraging continued reflection to make improvement,  https://jalt-publications.org/node/4985/articles/5631-linking-research-action-simple-guide-writing-action-research-report.  The method is concerned with both action and with research as well as the link between the two, and was coined by the psychologist Kurt Lewin (1890-1947).  ‘Traditional research emphasizes the review of prior research, rigorous control of the research design, and generalizable and preferably statistically significant results, all of which help examine the theoretical significance of the issue. Action research, with its emphasis on the insider’s perspective and the practical significance of a current issue, may instead allow less representative sampling, looser procedures, and the presentation of raw data and statistically insignificant results’.(add ref)
+This iterative method offers opportunities to explore the effectiveness of specific approaches and make continual, incremental improvement to platform design through practice and critical reflection.
+
+The use of an action research method was directly influenced by work undertaken by Polly Hudson between 1996 and 2001 at The Building Exploratory London. Relevant learning brought to the Colouring Cities project from the Exploratory can be summarised as follows. (Further information and images are available in Section N):
+1. Action research initiative involving knowledge exchange and creative learning between citizens, academia, industry and the third sector, relating to the building stock, and across science humanities and the arts;
+ in to create a collaborative maintenance systemsThis included learning from community GIS interface design; 
+layering of current and historical building attribute data; 
+crowdsourcing of knowledge of stocks from diverse stakeholders (using physical methods); ; promotion of bottom up knowledge on the building stock to improve local area quality and sustainability; creation of mutually supportive networks able to develop user confidence and skills. 
+
+
+
 
 Methodology
 The step-by-step methods  
 The ami
 
 
+    Logic of Inquiry (Qualitative or Quantitative) ...
+    Research Setting and participants. ...
+    Methods and Procedure of Data Collection. ...
+    Methods and Procedure of Data Analysis. ...
+    Ethical Issues.
