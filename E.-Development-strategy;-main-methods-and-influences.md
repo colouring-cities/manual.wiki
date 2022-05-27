@@ -18,7 +18,8 @@ The use of an action research method was directly influenced by work undertaken 
 5. Creation of mutually supportive networks able to develop user confidence and skills. 
 6. Focus on relationship of citizen to building, street, local authority, region, national, globe, galaxy
 7. Highly visual, focusing on use of colour and hand made exhibits combined with data visualisations to attract diverse audiences and maximise relevance, accessibility and inclusivity.
-8. Non-profit governance model funded by diverse small scale funding pots to create funding resilience in case grants were pulled 
+8. Non-profit governance model cross sector funded by diverse small scale funding pots to create funding resilience in case grants were pulled
+9. Six years to develop prototype, developed live, incremental, iterative approach, built by trial and error, open ended
 
 ![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
 
