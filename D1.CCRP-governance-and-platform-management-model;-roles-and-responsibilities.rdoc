@@ -33,39 +33,29 @@ Key potential risks to effective delivery of CCRP platforms, and risk mitigation
 * **Risk 1.**: Inadequate management, research expertise to develop and maintain high quality CCRP platforms
 * **Mitigation**: Selection of trusted public academic institutions as national CCRP platform hosts - responsible for technical maintenance, experimental development, and research advancement, and demonstration of value of data in diverse research contexts; Rigorous requirements for CCRP membership/platform hosting: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms; Clear protocols and clear ethical guidelines required to be signed up to by academic platform hosts (see Section B);  Clear outlining for academic partners of research goals, and for platforms to operate as _permanent_ open, public databases, knowledge bases and research tools able to built on and adapted over time.
 
-* **Risk 2.**: Lack of reliable, high quality sofware engineering expertise and high costs of engineering time
-* **Mitigation**: Requirement of prioritisation of high quality software engineer appointment; early exploratory work by CCRP partners regarding possible collaboration with centres of excellence for software engineering at national level; Regular meetings of the CCRP engineering group to share skills and knowledge, support collective problem solving across countries, and prototype improvement, and help minimise engineering and platform maintenance costs through this process.
-
-* **Risk 3.**: Failure to  set up the voluntary, self managing collaborative maintenance system to facilitate cross sector/disciplinary working with stakeholders required to develop and maintain high quality platforms at low cost, to optimise platform quality and resilience to access diverse funding streams;
-* **Mitigation**: Use of a flexible, easy to manage model oversight model involving distribution of responsibility for platform set-up, management and quality to academic partners within countries, simple enough to run to allow other research institutions to undertake international co-ordination if required; Encouragement of partnerships at national level with academic institutions and public bodies to help publicise CCRP platforms to stakeholders, co-ordinate and oversee data upload, and support the development of a sustainable collaborative maintenance system; clear accreditation/thanking of contributors on the platform; Use of public body logos on platform interfaces as trust marks.; extensive support for initial set-up and collaborative maintenance systems within countries, encouraging stakeholders to enrich and maintain datasets for which they hold expertise/relevant to them, and distributing responsibility for data quality across institutions and sectors/disciplines/groups.
-
-
-
-* **Risk 7.**: Issue with costs, and access to high quality, ongoing software engineering expertise;
-* **Mitigation**: Recommendation of use of academic software engineering teams from within hots universities of other national research institutions; development of collaborative CCRP software engineering group working across countries; 
+* **Risk 2.**: Difficulty in accessing reliable, high quality software engineering expertise and high costs of engineering time
+* **Mitigation**: Requirement of prioritisation of software engineer appointment; early exploratory work by CCRP partners regarding possible collaboration with national centres of excellence; Regular meetings of the CCRP engineering group to share skills and knowledge, support collective problem solving across countries and prototype improvement, and help minimise engineering and platform maintenance costs.
 
 * **Risk 3.**: Failure of CCRP partners to access comprehensive, high quality footprint data to enable spatial data to, ultimately, be captured, collated and visualised at national scale, and/or to see updating as a priority for maintaining database quality;
 * **Mitigation**: Requirement of prioritisation of open footprint negotiation/agreement with national mapping agencies by academic partners - to (even if initial permission is not for full release as in UK model); Knowledge exchange on footprint generation and access across countries via the CCRP group.
 
-
+* **Risk 4.**: Failure to create successful collaborative maintenance systems at national level and to facilitate cross sector/disciplinary working with stakeholders, required to develop and maintain high quality data platforms at low cost and to optimise data quality and platform resilience 
+* **Mitigation**: Creation of a platform model that allows platform hosts to provide necessary infrastructure for data upload, and take away technical concerns for stakeholders/diverse experts;  engagement of stakeholder institutions and public bodies to help publicise platformsand co-ordinate and oversee data upload in a way that benefits them; clear accreditation/thanking of contributors on the platform; use of public body logos on platform interfaces as trust marks; clear, inclusive interface design.
 
 * **Risk 5.**: Potential collapse of databases owing to early rapid expansion and reliance on maintenance of costly, unnecessarily large, centralised development teams;
-* **Mitigation**: Recommendation to platform hosts to develop incrementally and to manage platforms using a low cost model demonstrated for Colouring Britain by Turing, in which a very small expert team, managed by the academic host, is supplemented by collaborations with independently managed and funded research programmes with partner universities (at national level) that directly benefit research goals.
+* **Mitigation**: Recommendation to platform hosts to develop incrementally and to manage platforms as demonstrated for Colouring Britain by Turing, in which a very small expert team, managed by the academic host, is supplemented by collaborations with independently managed and funded research programmes with partner institutions that directly benefit research goals.
 
-* **Risk .**: Loss of trust in the CCRP as a whole owing poor platform hosting by individual countries
-* **Mitigation**: As above, plus 8 weekly updates by CCRP platform hosts to others within the CCRP international group;  Prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design.
+* **Risk 6.**: Loss of trust in the CCRP as a whole owing poor platform hosting by individual countries
+* **Mitigation**: As Risk 1 above, plus requirement 8 weekly updates by CCRP platform hosts to others within the CCRP international group;  prioritisation of accessibility, transparency inclusivity, reproducibility, quality, and of methods of responsible participation in data science in prototype design.
 
-* **Risk 3.**: Loss of trust in the CCRP owing to negative applications of code outside the CCRP programme 
-* **Mitigation**: Strong, clear and tight branding of the research programme and Colouring Cities interface design and logo. Clear messaging of the aims, potential and limitations of the platform, so that stakeholders/platform users understand exactly what it does, what they are contributing to, and how they can support its public research goals.
+* **Risk 7.**: Loss of trust in the CCRP owing to negative applications of code outside the CCRP programme 
+* **Mitigation**: Strong, clear and tight branding of the research programme and Colouring Cities interface design and logo; CCRP protocol requirements; Clear messaging of the aims, potential and limitations of the platform, so that stakeholders/platform users understand exactly what it does, how it is doing it, what they are contributing to, and how they can support its public research goals.
 
-* **Risk 4.**: Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
-* **Mitigation**: Acceptance from the outset that partners and construction of governance model to allow for some platforms to fail or, in time, to consider relocation and integration in say government run platforms; clear identification of benefits of ongoing CCRP membership, and to limit knowledge/skills loss; demonstration of successes across countries through individual country pages (Section M); provision of unique resources  to CCRP platform hosts to encourage ongoing interest and engagement;
-
-
+* **Risk 8.**: Change in priorities of CCRP platform hosts over time leading to platform collapse and and knowledge/database loss;
+* **Mitigation**: Acceptance from the outset that partners and construction of governance model to allow for some platforms to fail or, in time, to consider relocation and integration in say government run platforms; clear identification of benefits of ongoing CCRP membership  to limit knowledge/skills loss; demonstration of successes across countries through individual country pages (Section M); provision of unique resources to CCRP platform hosts to encourage ongoing interest and engagement; self-filtering mechanisms included in CCRP partner application process to ensure to increase probability of long-term engagement/commitment.
 
 
-
-* **Risk 9.**: Failure to secure funding  
+* **Risk 9.**: Difficulty in securih funding  
 * **Mitigation**: Development of low cost management costs where risks are shared; engagement of multisector stakeholders to diversity funding streams; integration of research programme ito host institution research and teaching programmes; transparency of funding and and publication of funding and funding sources for current CCRP partners on GitHub (see Section M) to enable prospective CCRP partners to understand potential sources if funding and likely funding trajectories.
 
 * **Risk 10.**: Failure to supplement crowdsourcing with automated data capture methods required to produce large scale datasets of a scale and quality sufficient to attract and engage expert stakeholders in maintaining and enriching relevant datasets
