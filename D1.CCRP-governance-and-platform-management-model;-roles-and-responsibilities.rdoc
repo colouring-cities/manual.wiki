@@ -15,7 +15,7 @@ Turing does not generally approach institutions, unless research programmes of p
 
 ![CCRP structure  2 JPG](https://user-images.githubusercontent.com/42236514/168462601-1809f0ce-98df-4aad-9ac0-eb033cfcca5e.JPG)
  
-Once on board, the first job of CCRP academic partners is to set-up, and technically manage Colouring Cities platforms within their countries. This involves securing building footprints, ideally from national mapping agencies, as these form the basic building blocks essential for platform set-up alongside Colouring Cities open code. The next step is to support and encourage institutions at national and regional level to aid platform development by independently helping coordinate data upload and verification for specific geographic, or subject, areas. This relieves CCRP partners of the responsibility of coordinating the crowdsourcing of data from academia, government, the third sector, industry and local communities and allows them to focus on technical management and content improvement, integration of data capture methods and research outputs. This distribution of responsibility for data input also maximises opportunities to improve database efficiency and reduce management costs, while increasing granularity, coverage, quality and speed of upload.  The visualisation and colouring of spatial data is also critical to understand data availability and coverage, and for stakeholders to be able to collaboratively work on data gaps. It also helps CCRP partners to identify and support part capture of hard to access data types. Two different models for independently managed upload hubs are currently being tested.  In the [Colouring London/Britain] prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), incrementally developed informal public institution networks are being explored by Alan Turing Institute, while in [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for centrally coordinated academic hubs is being assessed. 
+Once on board, the first job of CCRP academic partners is to set-up, and technically manage Colouring Cities platforms within their countries. This involves securing building footprints, ideally from national mapping agencies, as these form the basic building blocks essential for platform set-up alongside Colouring Cities open code. The next step is to support and encourage institutions at national and regional level to aid platform development by independently helping coordinate data upload and verification for specific geographic, or subject, areas. Work is also required to support national institutions wishing to upload large-scale datasets. This relieves CCRP partners of the responsibility of coordinating the crowdsourcing of data from academia, government, the third sector, industry and local communities and allows them to focus on technical management and content improvement, integration of data capture methods and research outputs. This distribution of responsibility for data input also maximises opportunities to improve database efficiency and reduce management costs, while increasing granularity, coverage, quality and speed of upload.  The visualisation and colouring of spatial data is also critical to understand data availability and coverage, and for stakeholders to be able to collaboratively work on data gaps. It also helps CCRP partners to identify and support part capture of hard to access data types. Two different models for independently managed upload hubs are currently being tested.  In the [Colouring London/Britain] prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), incrementally developed informal public institution networks are being explored by Alan Turing Institute, while in [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for centrally coordinated academic hubs is being assessed. 
 
 == Summary of key CCRP governance challenges
 The key challenges to the CCRP, as identified in the development of the Colouring Cities prototype (2016-22) are:
@@ -74,7 +74,7 @@ The CCRP governance model has been arrived at following six years of experimenta
 To meet the governance challenges it has been concluded that academic institutions are the only bodies with the make up and drivers necessary to provide suitable oversight and direction for the CCRP platforms, and with the regulation, and history, to be viewed by the majority of stakeholders as reliable, trustworthy and effective CCRP platform hosts. Universities and public research institutes are subject to high levels of public scrutiny and require researchers to follow ethical guidelines with regard to how their research is carried out, how information is collected and used, and how findings are published and credited. This also helps provide a common language and code of conduct that bridges national boundaries. The type and range of expertise required to support the CCRP's research goals also exists within research programmes. Universities also look to work independently of political or commercial interests; understand the importance of testing models and of evidence-based decision making; are experimental and push research boundaries; will hold experience of working across institutions and countries; and have the capacity and interest to test diverse data capture approaches to effect a step change in the scale, range and quality of open data on buildings, and national stocks. They possess the necessary infrastructure, and drivers, to set up and maintain open data platforms as permanent research and teaching resources and tools, for the public good. Initial testing, at UCL and the Alan Turing Institute, has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts than individual universities owing to the need to maximise knowledge sharing and minimise inter university competition. 
 
 === Alternative governance models and related issues
-Government, commercial and third sector governance models have also been assessed but were found to be significantly less well placed to address governance challenges and risks. The fact that governments do not already manage integrated databases on building stocks, despite the relevance of building attribute data for government, industry, academia and the public sector, and to meeting global sustainability goals illustrates the scale of issues existing in joining up the thinking of departments with large, focused delivery briefs. In the UK for example sharing of property tax data, the richest source of data on stock composition for many countries, between the tax and housing continues to be problematicPlatforms must also be as free as possible from political influence and from being required to meet short-term political goals. Though in the commercial sector, necessary technical and research capabilities and funding to experiment and innovate in specific areas of platform design  exist, the sector is not suitable to oversee public resources of this kind. CCRP platforms are non-profit research initiatives designed to be supported through collaborative maintenance systems supplemented by a diverse range of research grants(see funding). Though collaborations with the commercial sector are important to drive innovation, with the popularity and value geospatial data advanced significantly by this sector, decisions to access to data on commercial platforms also may be removed or altered at any time. Lack of public trust in tech companies also may inhibit input from communities with increased corporate participation in OpenStreetMap already raising concerns, https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction.  
+Government, commercial and third sector governance models have also been assessed but were found to be significantly less well placed to address governance challenges and risks. The fact that governments do not already manage integrated databases on building stocks, despite the relevance of building attribute data for government, industry, academia and the public sector, and to meeting global sustainability goals illustrates the scale of issues existing in joining up the thinking of departments with large, focused delivery briefs. In the UK for example sharing of property tax data, the richest source of data on stock composition for many countries, between the tax and housing continues to be problematic. Platforms must also be as free as possible from political influence and from being required to meet short-term political goals. Though in the commercial sector, necessary technical and research capabilities and funding to experiment and innovate in specific areas of platform design  exist, the sector is not suitable to oversee public resources of this kind. CCRP platforms are non-profit research initiatives designed to be supported through collaborative maintenance systems supplemented by a diverse range of research grants(see funding). Though collaborations with the commercial sector are important to drive innovation, with the popularity and value geospatial data advanced significantly by this sector, decisions to access to data on commercial platforms also may be removed or altered at any time. Lack of public trust in tech companies also may inhibit input from communities with increased corporate participation in OpenStreetMap already raising concerns, https://www.bloomberg.com/news/articles/2021-02-19/openstreetmap-charts-a-controversial-new-direction.  
 
 In terms of the third sector, the remit of most public institutions will be too limited in scope to drive the type and range of research collaborations necessary to address research questions set out in Section A.  The most relevant type of non-profit model is the 'Foundation' governance models used by Wikipedia and OpenStreetMap (OSM) and discussed below
 
@@ -88,55 +88,55 @@ In 2019 the Colouring London prototype was named by the Open Data Institute (ODI
 * Producing a meaningful and quality database. 
 * Making data more accessible in a way that can be useful to as many people as possible (ibid.).
 
-The main difference with the CCRP is that it is set up to answer specific research questions, looks at feedback loops between automated and crowdourced methods, and tests databases as auditing and performance monitoring tool. Interest in knowledge sharing tools and mechanisms in relation to the stock stem mainly from work in London in the 1990s into free permanent physical exhibitions collaboratively built  and maintained by and for local communities, in collaboration with academia, industry and government partners. These incorporated public geographic systems and data animations, collating and visualising data on the stock. (see N). From 2016 learning from the open data movement and online collaborative maintenance systems began to be interlinked (see Section as doscussedto develop the platform, along with other methods of data capture including large-scale computational generation of data using inference.
+The main difference with the CCRP is that it is set up to answer specific research questions, looks at feedback loops between automated and crowdourced methods, and tests databases as auditing and performance monitoring tool. Interest in knowledge sharing tools and mechanisms in relation to the stock stem mainly from work in London in the 1990s into free permanent physical exhibitions collaboratively built  and maintained by and for local communities, in collaboration with academia, industry and government partners. These incorporated public geographic systems and data animations, collating and visualising data on the stock. (see Section N). From 2016 learning from the open data movement and online collaborative maintenance systems began to be interlinked (see Section I).
 
-Though the foundation model is unsuitable for the CCRP owing to the primary use of of Colouring Cities platforms as research tools developed to solve specific research questions, and the need for tight programme branding in relation specific application of open code to maximise trust, much has been and can continue to be learned from these collaborative maintenance initiatives and their governance models:
+Though the foundation model is unsuitable for the CCRP owing to the primary use of of Colouring Cities platforms as research tools much has been and continues to be learned from open database initiatives:
 
-This includes:
-* demonstration of the successful operation of collaborative maintenance systems at global scale; 
-* demonstration of the speed with which loosely managed, high value open data platforms can be built, and managed, at low cost;
-* demonstration of the scale of demand for open data platforms 
-* demonstration, in terms of Wikipedia of models of funding to sustain open databases in perpetuity; 
-* importance of specific types of open licences and open data protocols; 
-* specific interface features designed to support the crowdsourcing process (such as the OSM edit history feature);
+This includes in relation to the:
+* successful operation of collaborative maintenance systems at global scale; 
+* speed with which loosely managed, high value open data platforms can be built, and managed, at low cost;
+* scale of demand for open data platforms 
+* in terms of Wikipedia, use of endowment funds to sustain open databases in perpetuity; 
+* importance of specific types of open licences and of open data protocols; 
+* value of specific interface features in supporting stakeholder (such as the OSM edit history feature);
 * the importance of non-technical access for users to increase users numbers/expert input;
-* the value of platforms as live spatial data capture tools able to support emergency situations (OSM)
+* lack of diversity of editors for Wikipedia and OSM;
+* the value of platforms as live spatial data capture tools, as shown by OSM, able to aid disaster management.
 
-Specific governance models in relation to citizen science initiatives are also relevant. These initiatives, also crowdsourced data and knowledge, to, like the CCRP, support specific areas of scientific research. Of particular relevance is [Zooniverse](https://www.zooniverse.org/) which is an academic collaboration, between the University of Oxford, Chicago’s Adler Planetarium, the University of Minnesota – Twin Cities (UMN) . These provide institutional support and coordinate grant funding. Zooniverse involves over 2 million participants and hundreds of researchers from diverse research teams, and like the CCRP combines expertise in research, public engagement, and the technical development of crowdsourcing platforms. Similarities with the CCRP also exist in academic governance, involvement of research institutions across countries, harnessing of user skills and information, and application of data to advance scientific goals. The key difference with the CCRP is that the CCRP operates a governance model that oversees and drives the reproduction and testing of open-source code for permanent, open collaboratively maintained databases across countries to support its specific research goals.
+Specific governance models in relation to citizen science initiatives are also relevant. These initiatives, crowdsource data and knowledge, and also, like the CCRP, are designed to support specific areas of scientific research. Of particular relevance is [Zooniverse](https://www.zooniverse.org/) which is a collaboration between the University of Oxford, Chicago’s Adler Planetarium, and the University of Minnesota – Twin Cities (UMN). Zooniverse involves over 2 million participants and hundreds of researchers from diverse research teams, and like the CCRP combines expertise in research, public engagement, and crowdsourcing interface design. Similarities also exist in academic oversight, involvement of research institutions across countries, harnessing of institutional support,coordination of grant funding, harnessing of user skills and information, and application of data to advance scientific goals. The key difference between the CCRP and Zooniverse is that the CCRP operates a governance model designed to drive the reproduction and testing of open-source code across countries for collaboratively maintained database/platforms that look to improve the building stock through the provision of open data.
 
-== Summary of distributed responsilities
-Roles and responsibilities within the CCRP are as follows:
+== Summary of shared responsibilities
 
 ###  **CCRP international programme oversight and management**
-The Alan Turing Institute manages the CCRP and oversees the following areas:
-*   open-source code development and release
-*   maintenance and development of the Colouring London and Colouring Britain prototypes. 
-*   testing new features and data capture methods including experimentation with computational approaches
-*   international partner engagement
+The CCRP international programme is managed by the Alan Turing Institute which oversees:
+*   open-source code development and release via GitHub
+*   maintenance and development of the Colouring London and Colouring Britain prototypes 
+*   testing of new features and data capture methods including experimentation with auomated approaches
+*   international partner engagement and providing access for CCRP academic members to CCRP resources
 *   CCRP protocol drafting
-*   CCRP data ethics policies
-*   CCRP meeting access, 
+*   CCRP data ethics policy drafting
+*   CCRP meeting co-odination 
 *   CCRP portal set up and maintenance (due for release 2022)
-*   CCRP Alan Turing Institute webpage
+*   CCRP Alan Turing Institute webpage maintenance
 *   co-ordination of joint publications
 *   co-ordination of joint grants applications
 *   CCRP GitHub Wiki/open manual
 *   crediting and thanking international collaborators 
 
 ### **International CCRP partners/Colouring Cities platform hosting** 
-CCRP partners are responsible for
+CCRP academic partners/platform hosts are responsible for:
 * securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
-* setting up demo models using CCRP open-source code  
-* funding and managing national open data platforms and all liabilities relating to them
-* developing platforms as permanent low cost open national resources
-* engaging national stakeholders and securing logos ( i.e. trust marks) from relevant public bodies
-* adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards.
-* advancing research questions through capture and analysis of high quality, volume data
-* knowledge sharing across countries on technical and research issues
-* co-working on papers and joint funding bids
-* running platforms at a cost low enough to allow these to be sustained, with a view to developing platforms as permanent resouces able to be built on, incrementally, over time
-* Coordinate upload of large-scale open datasets contributed via CCRP national platform data portals
-* Crediting and thanking national collaborators 
+* setting up demo models using CCRP open-source code 
+* adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards. 
+* funding and managing national open data platforms
+* assessing and addressing liabilities resulting from platforms
+* developing platforms as agile, low maintenance open national resources designed to operate as permanent resources adapted over time
+* engaging national stakeholders and securing logos (i.e. trust marks) from relevant national public bodies
+* advancing research questions through the capture and analysis of data
+* sharing knowledge across countries on technical and research issues through the CCRP academic group
+* co-working on papers and joint funding bids with CCRP partners
+* co-ordination of upload of large-scale open datasets contributed via CCRP national platform data portals
+* crediting and thanking national collaborators 
 
 ### **Stakeholders within public institutions**
 Public institution stakeholders are encouraged to, where of interest/benefit to them, to:
