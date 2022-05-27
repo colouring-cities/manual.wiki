@@ -139,22 +139,22 @@ CCRP academic partners/platform hosts are responsible for:
 * crediting and thanking national collaborators 
 
 ### **Stakeholders within public institutions**
-Public institution stakeholders are encouraged to, where of interest/benefit to them, to:
+Public institutions are encouraged, where of interest/benefit to them, to:
 * Support and encourage those with expert knowledge to add data to CCRP platforms
 * Directly enrich and verify datasets
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Contribute large-scale open datasets via CCRP a platform moderated data portals
-* Demonstrate data applications
+* Demonstrate data applications using the CCRP Showcase section (see Section I).
 
 ### **Stakeholders outside public institutions**
-Stakeholders from industry, the third sector and the community are also encouraged, where of interest/benefits to them to: 
+Stakeholders from industry, the third sector and the community are also encouraged, where of interest/benefit to them to: 
 * Add to and enrich datasets at building level
 * Verify data
 * Contribute large-scale open datasets to moderated CCRP data portals
 * Assist in colouring in gaps on maps
 * Exploit the platform as a free data canvas on which to co-work on specific datasets with relevant parties
-* Use live planning tool and community feedback features to provide information on building quality, and on proposed planning applications
-* Download and use data and provide feedback within the 'Showcase' section on data appplications.
+* Use the platform to engage more improving stock quality and sustainability
+* Download and use data and provide feedback within the 'Showcase' section on how it is being used.
 
 
 
