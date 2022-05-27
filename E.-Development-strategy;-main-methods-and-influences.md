@@ -30,9 +30,7 @@ The use of an action research method was directly influenced by work undertaken 
 The main question asked by the CCRP is  Can open-source code platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?'
 
 The question was arrived at through
-* i) identification of a need for public GIS platforms, through the Exploratory,  at building level for cities accessible on the internet  
-* ii) 
-    Research Setting and participants. ...
-    Methods and Procedure of Data Collection. ...
-    Methods and Procedure of Data Analysis. ...
-    Ethical Issues.
+* identification of a need for colour coded mapping data public GIS platforms providing  granular data i the composition, quality and longevity of the stock 
+a literature review of the value to granular data on buildings in the sustanability context
+a literature review of 
+
