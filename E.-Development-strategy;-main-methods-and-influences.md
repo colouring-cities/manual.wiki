@@ -13,7 +13,7 @@ The use of an action research method was directly influenced by work undertaken 
 
 1. Action research initiative involving development of reproducible model for collaboratively built, free educational centres designed to promote knowledge about the building stocks to improve their quality and sustainability;
 2. Creative initiative involving collaboration between citizens, academia, industry and the third sector, and working across science, the humanities and the arts;
-3. Development of a new type of public facing Geographic Information System, using OS footprints, collating and visualising current and historical spatial data on the stock at building level;
+3. Development of design for a public facing Geographic Information System (1998), using OS footprints to collating and visualising current and historical spatial data on the stock at building level, including experimentation with zoom to home buttons and streetview images;
 4. Promotion of bottom up knowledge on the building stock to improve local area quality and sustainability
 5. Creation of mutually supportive networks able to develop user confidence and skills. 
 6. Focus on relationship of citizen to building, street, local authority, region, national, globe, galaxy
