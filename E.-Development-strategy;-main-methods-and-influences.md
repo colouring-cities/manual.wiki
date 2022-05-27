@@ -8,10 +8,14 @@ Action research is classified as any research into practice undertaken by those 
 This iterative method offers opportunities to explore the effectiveness of specific approaches and make continual, incremental improvement to platform design through practice and critical reflection.
 
 The use of an action research method was directly influenced by work undertaken by Polly Hudson between 1996 and 2001 at The Building Exploratory London. Relevant learning brought to the Colouring Cities project from the Exploratory can be summarised as follows. (Further information and images are available in Section N):
-1. Action research initiative involving knowledge exchange and creative learning between citizens, academia, industry and the third sector, relating to the building stock, and across science humanities and the arts;
- in to create a collaborative maintenance systemsThis included learning from community GIS interface design; 
-layering of current and historical building attribute data; 
-crowdsourcing of knowledge of stocks from diverse stakeholders (using physical methods); ; promotion of bottom up knowledge on the building stock to improve local area quality and sustainability; creation of mutually supportive networks able to develop user confidence and skills. 
+
+![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92cf4358245.jpg)
+
+1. Action research initiative involving development of reproducible model for collaboratively built, free educational centres designed to share knowledge about the building stocks to improve its quality and sustainability;
+2. Creative initiative involving collaboration between citizens, academia, industry and the third sector, and working across science, the humanities and the arts;
+3. Development of a free public facing Geographic Information System, using OS footprints, collating and visualising current and historical spatial data on the stock at building level;
+4. Promotion of bottom up knowledge on the building stock to improve local area quality and sustainability
+5. Creation of mutually supportive networks able to develop user confidence and skills. 
 
 
 
