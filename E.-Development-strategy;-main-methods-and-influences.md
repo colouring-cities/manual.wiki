@@ -11,21 +11,20 @@ The use of an action research method was directly influenced by work undertaken 
 
 ![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92cf4358245.jpg)
 
-1. Action research initiative involving development of reproducible model for collaboratively built, free educational centres designed to share knowledge about the building stocks to improve its quality and sustainability;
+1. Action research initiative involving development of reproducible model for collaboratively built, free educational centres designed to promote knowledge about the building stocks to improve their quality and sustainability;
 2. Creative initiative involving collaboration between citizens, academia, industry and the third sector, and working across science, the humanities and the arts;
 3. Development of a new type of public facing Geographic Information System, using OS footprints, collating and visualising current and historical spatial data on the stock at building level;
 4. Promotion of bottom up knowledge on the building stock to improve local area quality and sustainability
 5. Creation of mutually supportive networks able to develop user confidence and skills. 
+6. Focus on relationship of citizen to building, street, local authority, region, national, globe, galaxy
+7. Highly visual, focusing on use of colour and hand made exhibits combined with data visualisations to attract diverse audiences and maximise relevance, accessibility and inclusivity.
+8. Non-profit governance model funded by diverse small scale funding pots to create funding resilience in case grants were pulled 
+
+![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
 
 
 
-
-Methodology
-The step-by-step methods  
-The ami
-
-
-    Logic of Inquiry (Qualitative or Quantitative) ...
+    
     Research Setting and participants. ...
     Methods and Procedure of Data Collection. ...
     Methods and Procedure of Data Analysis. ...
