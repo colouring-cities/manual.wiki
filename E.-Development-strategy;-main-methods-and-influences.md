@@ -1,4 +1,4 @@
-Page currently being edited by @polly64
+Under construction by @polly64
 
 In this section of the manual the methods used to develop the Colouring Cities concept, design and build reproducible open platform code, and test the code across countries is described. In doing so it provides a step by step guide for CCRP partners on how and why specific platform features and governance structure have been introduced. 
 
@@ -8,25 +8,31 @@ Action research is classified as any research into practice, undertaken by those
 This iterative method offers opportunities to explore the effectiveness of specific approaches and to use findings to make continual, incremental improvement to platform design through practice and critical reflection. 
 
 ## Drawing from the Building Exploratory model
-The Colouring Cities Research Programme directly builds on methods developed at The Building Exploratory, London, in the 1990s. The Building Exploratory was a charitable trust set up to explore methods of improving knowledge exchange about the building stock, and was developed using an iterative method, reproducible model for collaboratively built. Over a six year period it produced, by facilitating collaboration betweens citizens, academia, industry and the third sector, and working across science, the humanities and the arts a prototype for free knowledge exchange centres designed to promote knowledge about the building stocks to improve their quality and sustainability.
+The Colouring London prototype and the Colouring Cities Research Programme have been heavily influenced by work undertaken by The Building Exploratory charitable trustin the 1990s. The trust was set up by Polly Hudson to provide a model for local multidisciplinary knowledge sharing centres about buildings and the built environment to improve quality and sustainability. Its free public exhibition was built by the local community over a six year period, in collaboration with stakeholders in academia, industry, government and the third sector. Exhibits were built incrementally, as funding pots became available, as part of free bespoke creative, skills development programme for local residents of diverse ages and abilities (involving) over 700 citizens supported by national, regional and local bodies representing government, academia, industry and the third sector. Exhibits were then immediately used as free teaching tools and joined together over time and used as free teaching tools. Though the focus was local, information on the regional, national and global context was provided where relevant. The Exploratory ran for over 20 years, with its live, experimental, exhibition combining learning from the arts and humanities with science/technology built between 1996 and 2001. Its development principles and its community GIS platform interface (built 1998-9), represent the first iteration of Colouring London and embody its ethos of inclusivity, and its promotion of safe, creative, stimulating spaces that help all stakeholders to begin share their expert knowledge in ways that benefit others and work to conserve built environment resources and improve their quality.
 
-The project was built live
-* Development of design for a public facing Geographic Information System (1998), using OS footprints to collating and visualising current and historical spatial data on the stock at building level, including experimentation with zoom to home buttons and streetview images;
-* Promotion of bottom up knowledge on the building stock to improve local area quality and sustainability
-* Creation of mutually supportive networks able to develop user confidence and skills. 
-* Focus on relationship of citizen to building, street, local authority, region, national, globe, galaxy
+The exhibition was accompanied by a community Geographic Information System, designed by Polly Hudson and Spencer Chainey, GIS Manager at Hackney Council, in 1999. The system, which was funded by the Housing Corporation and New Islington and Hackney Housing Association, allowed residents to type in their address and zoom down onto their homes using council licensed OS maps and satellite imagery. Users could then bring up layered historical and current data relating to their homes and their local area, or the borough as a whole. The system also included a basic streetview facility, to enable images of housing association (HA) properties to be viewed. This enabled both virtual inspection and comparison between location of HA and council properties, encouraging more efficient transfer of housing stock. 3D animations, which visualised a range of London datasets, supplied by The Bartlett Centre for Advanced Spatial Analysis (CASA), University College London, were exhibited next to the giant multi- layered giant jigsaw of London shown above. This used local authority licenses for Ordnance Survey data to access to heavily restricted digital Ordnance Survey footprints, to and to use this offer housing providers and the public detailed data visualisations on the composition, protection and performance of stocks, and their evolution over time. This identified and looked to begin to address the scale of impediment to research and public engagement caused of restrictions to current and historical footprint data held by Ordnance Survey, the UK’s National mapping agency. 
+
+This process allowed for significant preparatory work relevant to Colouring Cities to be carried out. This included, in the UK context,:
+* Identification of relevance of data on the past, present and future of building stocks, at granular level for those working in planning, housing, heritage and education, and interest of citizens in data on their homes and areas. 
+* The ease with which information could be shared across science, humanities and the arts
+* Successful testing of public facing Geographic Information System (1998), using OS footprints to collate and visualise current and historical spatial data on the stock at building level, including experimentation with zoom to home buttons and streetview images;
+* The possibility of creating of win-win scenarios in terms of information/skills development simultaenously supporting citizens and academic, government, third sector and industry partners 
+* The importance of combining issues of relevance at the micro and macro levels to maximise 
 * Highly visual, focusing on use of colour and hand made exhibits combined with data visualisations to attract diverse audiences and maximise relevance, accessibility and inclusivity.
 * Non-profit governance model cross sector funded by diverse small scale funding pots to create funding resilience in case grants were pulled
 * Six years to develop prototype, developed live, incremental, iterative approach, built by trial and error, open endedThe Building Exploratory London. Relevant learning brought to the Colouring Cities project from the Exploratory can be summarised as follows. (Further information and images are available in Section N):
+Over six years of development the Building Exploratory found that accessibility, openness and trustworthiness of its exhibition and resources was fundamental to its ability to engage and capture information on buildings from diverse stakeholders; that information was desired and of interest to many stakeholders on all buildings, at building level, and on their history, present characteristics and location, and their quality. Colour and simple, high quality graphic design were found to be critical in engage diverse stakeholder audiences. It was also identified that to be and to remain relevant and interesting to users, the model needed to be developed as a live project with stakeholders, created by trial and error, over time.
+
+The Building Exploratory, like CCRP platforms, was developed as a free, resource, and a reproducible model, able to be managed at low cost and funded though diverse funding sources. It was also designed to be permanent, flexible, multidimensional, collaborative, highly efficient, and constantly evolving. It was run by a small agile multidisciplinary core development team, and a team of volunteers and set up and directed by Polly Hudson (between 1995-2001) with significant input into exhibition design from Dr Polly Richards (1997-2001). Between 2001 and 2019 it was directed by Dr Nicole Crockett (add(.
+## Developing the research question and influences on this
+
+
 
 ![jigsaw_2jpeg](https://user-images.githubusercontent.com/42236514/160388033-2f89bef4-7ede-4459-82fd-a92* cf4358245.jpg)
 
 
 
 ![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
-
-
-## Developing the research question and influences on this
 
 The main question asked by the CCRP is  Can open-source code platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?'
 
