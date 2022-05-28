@@ -1,6 +1,6 @@
 Under construction by @polly64
 
-In this section of the manual the methods used to develop the Colouring Cities concept, design and build reproducible open platform code, and test the code across countries is described. In doing so it provides a step by step guide for CCRP partners on how and why specific platform features and governance structure have been introduced. 
+In this section of the manual the methods used to develop the Colouring Cities concept, design and build reproducible open platform code, and test the code across countries is described. The main question asked by the CCRP is: Can open-source code platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development? In doing so it provides a step by step guide for CCRP partners on how and why specific platform features and governance structure have been introduced. 
 
 ## Action research context and the Building Exploratory model
 Colouring Cities is an action research initiative, the prototype for which, Colouring London, has been developed live, online, since 2016.
@@ -21,7 +21,8 @@ Though substantially different from the Colouring Cities Research Programme, in 
  
 Key findings relevant to the building exploratory were the demonstration of: 
 * the value of knowledge repositories to test the relevance of information on the building stock to citizens and other potential stakeholders. Citizens were found to be primarily interested in data on their homes, which were found to be a simple hook onto which information on many subject areas could be attached. Key stakeholders worked with in the 1990s included local authority departments of housing, planning, conservation, education (primary, secondary and higher) as well as housing providers, construction companies, regeneration initiatives, heritage bodies, national museums and universities and learned societies, including the Royal Society of Chemistry and the Centre for Advanced Spatial Analysis UCL where research underpinning the Colouring London prototype was begun in 2015.* Demonstration of the value incremental, iterative process of development in which component parts are developed independently with citizens and stakeholders over time and the    the value of creating a free, inclusive repository for knowledge, accessible to multiple audiences to allow information and data to be gathered and shared overtime; 
-* that public GIS platforms could be easily built with building footprints and technical skills, above to collate and visual data on composition of interest and relevance to residents and to diverse stakeholder groups. 
+* that public GIS platforms could be easily built with technical skills, above to collate and visual data on composition of interest and relevance to residents and to diverse stakeholder groups. 
+* that comprehensive building footprints of the highest quality able to be released for public viewing were essential 
 * that knowledge from science, technology, humanities and the arts can be easily integrated 
 * that incremental development through iterative processes was key to creating system resilience, and how component parts could be funded, built and tested independently, over time and later fitted in such a way as to allow for continuously enrichment of the knowledge system as a whole
 * that visualisation and colour is critical in digital data platforms to maximise accessibility and inclusivity and in doing so capture necessary diverse type of data, information and knowledge
@@ -29,15 +30,8 @@ Key findings relevant to the building exploratory were the demonstration of:
 that accessibility, openness and trustworthiness of its exhibition and resources are fundamental to not only attracting but encourage contributors to engage in collaborative development and maintenance.
 
 
+## Step 1 UK building footprint access negotiation
+As the value of a public London prototype platform had already been successfully tested for an area of London by the building Exploratory in the late 1990s, with restrictions to footprint access identified as the most significant impediment to innovation in public platform design, negotiating access to comprehensive footprints for London needed priortised. OSM, which had been set up in 2004 in response to OS restrictions by 2016 still held limited footprint data, with coverage variable, data of variable quality, and without potential for systematically updated, critical to keep datasets up-to-date, as well as to track change. A unique agreement  permitting access to OS footprints was agreed between OS and CASA in 2016 allowing use of these as filing cabinets for visualising and collating without allow for footprint download. Initial work on the prototype focused on reproducibiliy of platforms at UK level.Between 2016 and 2020 it was considered unlikely that Ordnance Survey would permit use of not anticipate that data would be made available. (see Appendix N for further details).  However going discussions and collaborative work with Ordnance Survey, and relaxation 
 
-
-
-
-
-The main question asked by the CCRP is  Can open-source code platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?'
-
-The question was arrived at through
-* identification of a need for colour coded mapping data public GIS platforms providing  granular data i the composition, quality and longevity of the stock 
-* a literature review of the value to granular data on buildings to sustainability research
-
+## The value of colouring coded maps
 
