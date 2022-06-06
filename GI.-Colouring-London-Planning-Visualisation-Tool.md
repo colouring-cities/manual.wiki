@@ -36,6 +36,8 @@ For example extract from one of entries presented below exhibits both missing po
 
 Data includes also UPRN identifiers which implicitly locate places. In many cases it may allow to locate objects without valid centroid data and without provided polygon geometry.
 
+As result, data should be augmented by implied location implied by UPRN - at least where centroid data is clearly invalid.
+
 But some entries contains no valid UPRN
 
 ```
