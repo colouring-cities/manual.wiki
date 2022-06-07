@@ -75,8 +75,7 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Contribute large-scale open datasets via CCRP a platform moderated data portals
 * Demonstrate data applications using the CCRP Showcase section (see Section I).
-![inst](https://user-images.githubusercontent.com/42236514/172378884-17620d36-1eb5-40f7-a29b-749e119d85b4.JPG)
-
+![red](https://user-images.githubusercontent.com/42236514/172379957-b331a98e-dbde-428f-8cea-1c93b2761f0f.JPG)
 
 ### 4. Direct contributions
 Stakeholders from industry, the third sector and the community are also encouraged, where of interest/benefit to them, to, voluntarily:
@@ -87,13 +86,14 @@ Stakeholders from industry, the third sector and the community are also encourag
 * Exploit the platform as a free data canvas on which to co-work on specific datasets with relevant parties
 * Use the platform to engage more improving stock quality and sustainability
 * Download and use data and provide feedback within the 'Showcase' section on how it is being used.
-![crowd](https://user-images.githubusercontent.com/42236514/172378981-bdbe7de5-43cf-4307-b416-31e422d08eaa.JPG)
+![purple](https://user-images.githubusercontent.com/42236514/172380125-2722abe8-d8f4-485a-80c0-a86f1bf81ad0.JPG)
 
 ## Summary of key CCRP governance challenges
 The key challenges to the CCRP, as identified in the development of the Colouring Cities prototype (2016-22) are:
 * To develop a low maintenance model for Colouring Cities platform rollout suitable for countries operating in diverse economic and political contexts, and makes creates a step change in open access to high quality building attribute data at global level;
 * To produce well documented open-source platform code and support testing by Colouring Cities academic partners;
-* To run platforms using a collaborative maintenance model where responsibilities are shared. Here academic partners take responsibility for hosting and technically maintaining national platforms, and providing research oversight, and stakeholders/users help to add and check data - and are responsible. themselves, for assessing quality, reliability and fitness for purpose, and for using data in a responsible way;
+* To run platforms using a collaborative maintenance model where responsibilities are shared. Here academic partners take responsibility for hosting and technically maintaining national platforms, and providing research oversight, and stakeholders/users help to add and check data - and are responsible. th
+mselves, for assessing quality, reliability and fitness for purpose, and for using data in a responsible way;
 * To secure the highest quality comprehensive, open building footprint data, across countries, also able to be updated on a regular basis. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
 * To ensure high ethical standards are maintained across platforms, and that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code. 
 
