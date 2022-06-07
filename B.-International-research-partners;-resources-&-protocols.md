@@ -15,6 +15,7 @@ Current CCRP partners are as follows:
 
 > **COLOURING BRITAIN**: The Alan Turing Institute
 * https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
+![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
 > **COLOURING COLOMBIA**: The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas
 * https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-COLOMBIA 
