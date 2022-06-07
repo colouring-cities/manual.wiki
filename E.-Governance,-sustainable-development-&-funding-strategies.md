@@ -77,7 +77,7 @@ Potential risks and risk mitigation strategies are set out below.
 ## Choice of academic governance over other governance types, and collaborative maintenance models
 The CCRP governance model has been arrived at following six years of experimentation with the Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. From 2020 the model has also been influenced by findings from the set-up of international platforms. 
 
-Summary of advantages of academic governance
+### Summary of advantages of academic governance
 To meet the governance challenges it has been concluded that academic institutions are the only bodies with the make up and drivers necessary to provide suitable oversight and direction for the CCRP platforms, and with the regulation, and history, to be viewed by the majority of stakeholders as reliable, trustworthy and effective CCRP platform hosts. Universities and public research institutes are subject to high levels of public scrutiny and require researchers to follow ethical guidelines with regard to how their research is carried out, how information is collected and used, and how findings are published and credited. This also helps provide a common language and code of conduct that bridges national boundaries. The type and range of expertise required to support the CCRP's research goals also exists within research programmes. Universities also look to work independently of political or commercial interests; understand the importance of testing models and of evidence-based decision making; are experimental and push research boundaries; will hold experience of working across institutions and countries; and have the capacity and interest to test diverse data capture approaches to effect a step change in the scale, range and quality of open data on buildings, and national stocks. They possess the necessary infrastructure, and drivers, to set up and maintain open data platforms as permanent research and teaching resources and tools, for the public good. Initial testing, at UCL and the Alan Turing Institute, has indicated that national research institutions or academic consortia may be better placed to act as Colouring Cities hosts than individual universities owing to the need to maximise knowledge sharing and minimise inter university competition. 
 
 ### Alternative governance models and related issues
@@ -85,7 +85,7 @@ Government, commercial and third sector governance models have also been assesse
 
 In terms of the third sector, the remit of most public institutions will be too limited in scope to drive the type and range of research collaborations necessary to address research questions set out in Section A.  The most relevant type of non-profit model is the 'Foundation' governance models used by Wikipedia and OpenStreetMap (OSM) and discussed below
 
-=== Collaborative maintenance models, open data foundations and citizen science initiatives
+### Collaborative maintenance models, open data foundations and citizen science initiatives
 The collaborative maintenance model for Colouring Cities databases, builds on the success of open databases such as Wikipedia and OpenStreetMap. In this model, the more data stakeholders put in, and the more information on sources and history of edits etc. are included, the greater the incentive to improve, maintain and monitor databases, and the more used and useful the database is/becomes. 
 
 A 'Foundation' governance model is employed by both Wikipedia and OSM and has been proven as a successful way to manage open data platforms underpinned by collaborative maintenance systems. Both open data platforms are globally successful initiatives that have effected the type of step change in access to open data, at a scale (in the context of building attribute data) now required by CCRP.  OSM (https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) was set up as non-profit Foundation in 2006 and has over 8 million users. It is run by a board of directors who are voted in by OSM members, and an advisory board. The Foundation's main role is to oversee the OSM server and interface, accept and allocate donations, and engage with working groups (https://wiki.osmfoundation.org/wiki/About). The Wikimedia Foundation was established as a nonprofit in 2003 and hosts 13 collaborative knowledge projects including Wikipedia. It has 43 million users and 1.8 billion visitors monthly. Like the OSM Foundation, its role is to maintain servers, build relevant software, and collect and distributes donations to collaborating groups. It also actively seeks partnerships and has over 500 staff and contractors, a board of trustees and leadership team (https://wikimediafoundation.org/our-work/). 
@@ -112,7 +112,7 @@ This includes in relation to the:
 
 Specific governance models in relation to citizen science initiatives are also relevant. These initiatives, crowdsource data and knowledge, and also, like the CCRP, are designed to support specific areas of scientific research. Of particular relevance is [Zooniverse](https://www.zooniverse.org/) which is a collaboration between the University of Oxford, Chicago’s Adler Planetarium, and the University of Minnesota – Twin Cities (UMN). Zooniverse involves over 2 million participants and hundreds of researchers from diverse research teams, and like the CCRP combines expertise in research, public engagement, and crowdsourcing interface design. Similarities also exist in academic oversight, involvement of research institutions across countries, harnessing of institutional support,coordination of grant funding, harnessing of user skills and information, and application of data to advance scientific goals. The key difference between the CCRP and Zooniverse is that the CCRP operates a governance model designed to drive the reproduction and testing of open-source code across countries for collaboratively maintained database/platforms that look to improve the building stock through the provision of open data.
 
-== Summary of shared responsibilities
+## Summary of shared responsibilities
 
 ###  **CCRP international programme oversight and management**
 The CCRP international programme is managed by the Alan Turing Institute which oversees:
@@ -162,10 +162,6 @@ Stakeholders from industry, the third sector and the community are also encourag
 * Exploit the platform as a free data canvas on which to co-work on specific datasets with relevant parties
 * Use the platform to engage more improving stock quality and sustainability
 * Download and use data and provide feedback within the 'Showcase' section on how it is being used.
-
-Page under construction
-
-
 
 ## **Cost and Funding**
 Developing a low cost governance and management model for programme and platform oversight, maintained by small core grants supplemented by funding from  diverse collaborative research programmes, and significant help-in-kind,  is seen as essential to CCRP sustainability. 
