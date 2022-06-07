@@ -24,6 +24,7 @@ Current CCRP partners are as follows:
 
 > **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
 * https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GREECE
+![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
 
 > **COLOURING LEBANON**: The American University of Beirut's Urban Lab
 * https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
