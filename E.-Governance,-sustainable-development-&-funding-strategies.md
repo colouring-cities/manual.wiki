@@ -12,11 +12,11 @@ The key challenges to the CCRP, as identified during the development of the Colo
 * To ensure high ethical standards are maintained across platforms, and that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code. 
 
 ## Summary description of CRRP governance model. Roles and responsibilities
-Responsibility for the development of high quality, efficient and useful platforms and open databases is distributed in four ways:
-* The Alan Turing directs the CCRP and provides oversight for the international research programme. 
-* CCRP international academic partners or academic consortia set up and independently fund and maintain open platforms on stocks, within individual countries, as an extension of their existing objectives. 
-* Academic, government and third section public institutions, at national and regional level, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for institutions in relation their own, relevant,subject areas
-* Citizens, industry and individuals and organisations, from all sectors, contribute, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform.
+Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
+* The Alan Turing directs the CCRP and provides oversight for the international research programme and free resources. 
+* CCRP international academic partners or academic consortia set up and independently fund and maintain open platforms on stocks, within individual countries, as an extension of their existing research programmes relating to increasing sustainability,quality,efficiency and resilience in national building stocks. 
+* Public institutions (academic, government and third sector), at national and regional level, that help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for their own specific subject areas
+* Citizens, industry, and individuals and organisations from all sectors, manually contributing, enriching and verify data (as in Wikipedia and OpenStreetMap) direct to the platform.
 ![governance model](https://user-images.githubusercontent.com/42236514/172379234-a090a2a6-1a8c-49c0-912e-871b15487b68.JPG)
 
 ### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
@@ -44,14 +44,14 @@ Turing does not generally approach institutions, unless research programmes of p
 *   co-ordination of joint publications
 *   co-ordination of joint grants applications
 *   CCRP GitHub Wiki/open manual
-*   crediting and thanking international collaborators 
+*   Accreditation of international collaborators 
 
-### 2. International CCRP platform set-up and management 
-Once on board, the first job of CCRP academic partners is to set-up, and technically manage Colouring Cities platforms within their countries. This involves securing building footprints, ideally from national mapping agencies, as these form the basic building blocks essential for platform set-up alongside Colouring Cities open code. The next step is to support and encourage institutions at national and regional level to aid platform development by independently helping coordinate data upload and verification for specific geographic, or subject, areas. Work is also required to support national institutions wishing to upload large-scale datasets. 
+### 2. International CCRP platform set-up and management by academic partners
+Once on board, the job of CCRP academic partners is to set-up, and technically manage Colouring Cities platforms within individual countries. The first step in this process involves securing building footprints, ideally from national mapping agencies, which form the basic building blocks that allows for rapid platform using Colouring Cities open-source code. The next is to support and encourage institutions at national and regional level to aid platform development by independently helping coordinate data upload and verification for specific geographic, or subject, areas. Work is also required to identify and upload large-scale datasets. 
 
 ![green](https://user-images.githubusercontent.com/42236514/172378748-441b8aec-6b11-48d2-90f1-23585154665a.JPG)
 
-This relieves CCRP partners of the responsibility of coordinating the crowdsourcing of data from academia, government, the third sector, industry and local communities and allows them to focus on technical management and content improvement, integration of data capture methods and research outputs. This distribution of responsibility for data input also maximises opportunities to improve database efficiency and reduce management costs, while increasing granularity, coverage, quality and speed of upload.  The visualisation and colouring of spatial data is also critical to understand data availability and coverage, and for stakeholders to be able to collaboratively work on data gaps. It also helps CCRP partners to identify and support part capture of hard to access data types. Two different models for independently managed upload hubs are currently being tested.  In the [Colouring London/Britain] prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), incrementally developed informal public institution networks are being explored by Alan Turing Institute, while in [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for centrally coordinated academic hubs is being assessed. 
+The distribution of responsibility for actual data upload to specialist organisations within academia, government, the third sector, industry and local communities, allows CCRP partners them to focus on providing free access to the platform at national level, technical management, integration of data capture methods and research outputs. This distribution maximises opportunities to improve database efficiency and reduce management costs, while increasing granularity, coverage, quality and speed of upload.  The visualisation and colouring of spatial data is also not oly critical to understand data availability and coverage, and for stakeholders to be able to collaboratively work on data gaps but also helps CCRP partners to identify and support part capture of hard to access data types. Two different models for independently managed upload hubs are currently being tested.  In the [Colouring London/Britain] prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), the incremental development of  informal bottom up networks of institutions is being explored by Alan Turing Institute, while in [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for centrally coordinated academic hubs is being assessed. 
 
 **International CCRP academic responsibilities include**: 
 * securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
