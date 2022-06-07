@@ -27,7 +27,7 @@ The key challenges to the CCRP, as identified in the development of the Colourin
 * To secure the highest quality comprehensive, open building footprint data, across countries, also able to be updated on a regular basis. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
 * To ensure high ethical standards are maintained across platforms, and that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code. 
 
-![image](https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png)
+
 https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png
 
 ![governance model](https://user-images.githubusercontent.com/42236514/172370206-5a9a9bbd-886e-48bb-be2d-cb4b73fc944a.JPG)
