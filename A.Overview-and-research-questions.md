@@ -6,7 +6,7 @@ The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turi
 The CCRP is unique in that it: 
  
 * develops and tests an academic governance model for open-source platforms able to be easily reproduced across countries;
-* tests an open model designed to capture comprehensive data at building level on the composition, performance and quality, _and_ dynamics of stocks to improve their quality, efficiency, sustainability and resilience; 
+* tests a model for open platforms/databases designed to capture comprehensive data at building level on the composition, performance and quality, _and_ dynamics of stocks to improve their quality, efficiency, sustainability and resilience; 
 * works with diverse stakeholders, at national and international level, to identify over 50 types of spatial data required to improve stock sustainability, efficiency, quality and resilience, to increase understanding of the stock as a complex dynamic system, and to ensure relevance to those designing, constructing, managing, monitoring, conserving, retrofitting, analysing, researching into, and using buildings;
 * experiments with a number of data capture methods, including computational approaches and crowdsourcing, as well with feedback loops between these, to maximise data richness and quality;
 * works across countries to identify and address specific ethical concerns relating to the use of geospatial data;
