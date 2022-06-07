@@ -13,10 +13,10 @@ The key challenges to the CCRP, as identified during the development of the Colo
 
 ## Summary description of CRRP governance model. Roles and responsibilities
 Responsibility for the development of high quality, efficient and useful platforms and open databases is distributed in four ways:
-* 1. The Alan Turing directs the CCRP and provides oversight for the international research programme. 
-* 2. Academic partners or academic consortia within individual countries set up and independently fund and maintain platforms as part of their research, upload national open datasets, and and test automated methods of data upload and verification. 
-* 3. Academic, government and third section public institutions, at national and regional level, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for institutions in relation to specific subject areas
-* 4. Citizens, industry and individuals and organisations, from all sectors, contribute, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform.
+* The Alan Turing directs the CCRP and provides oversight for the international research programme. 
+* CCRP international academic partners or academic consortia set up and independently fund and maintain open platforms on stocks, within individual countries, as an extension of their existing objectives. 
+* Academic, government and third section public institutions, at national and regional level, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for institutions in relation their own, relevant,subject areas
+* Citizens, industry and individuals and organisations, from all sectors, contribute, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform.
 ![governance model](https://user-images.githubusercontent.com/42236514/172379234-a090a2a6-1a8c-49c0-912e-871b15487b68.JPG)
 
 ### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
