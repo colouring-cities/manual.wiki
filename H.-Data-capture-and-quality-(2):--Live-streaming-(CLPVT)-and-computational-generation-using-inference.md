@@ -1,12 +1,12 @@
 ## Live Streaming and Visualisation:Planning Application Data
 
 ### Purpose of Colouring London Planning Visualisation (CLPV) Tool
-*     To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
-*     To enable communities, developers, local authorities, and others to gain instant accessto visual info onthe location and status of planning applications, as well as weblinks to application details
-*     To collect information, on the location/rate and type of new build and demolitions occurring o provide live data on urban metabolism and on energy and waste flows
-*     To provide greater transparency on what is being approved/rejected and why? to understand how this links to sustainable planning policies, and what types of finite resource are being lost
-*     To identify where appeals are occurring e.g. locations of conflict between communities and/or local authorities, and developers, to widen debate.
-*     To provide live open data on housing completions
+* To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
+* To enable communities, developers, local authorities, and others to gain instant accessto visual info onthe location and status of planning applications, as well as weblinks to application details
+* To collect information, on the location/rate and type of new build and demolitions occurring o provide live data on urban metabolism and on energy and waste flows
+* To provide greater transparency on what is being approved/rejected and why? to understand how this links to sustainable planning policies, and what types of finite resource are being lost
+* To identify where appeals are occurring e.g. locations of conflict between communities and/or local authorities, and developers, to widen debate.
+* To provide live open data on housing completions
 
 ### First stage design brief
 * Link live applications to location
