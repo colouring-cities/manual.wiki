@@ -18,8 +18,7 @@ Responsibility for the development of high quality, efficient and useful platfor
 * 2. Academic partners or academic consortia within individual countries set up and independently fund and maintain platforms as part of their research, upload national open datasets, and and test automated methods of data upload and verification. 
 * 3. Academic, government and third section public institutions, at national and regional level, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for institutions in relation to specific subject areas
 * 4. Citizens, industry and individuals and organisations, from all sectors, contribute, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform.
-
-[mark.pptx](https://github.com/colouring-cities/manual/files/8853103/mark.pptx)
+![governance model](https://user-images.githubusercontent.com/42236514/172379234-a090a2a6-1a8c-49c0-912e-871b15487b68.JPG)
 
 ### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
 The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. Platforms are designed to capture granular data on the composition, performance and dynamics of national stocks to increase, and support research into, their sustainability, quality, efficiency and resilience (see Section A). The CCRP is overseen by the Alan Turing Institute, the UK's national institute for data science and artificial intelligence. Turing manages the Colouring Cities platform prototype and related open-source code release, and co-ordinates technical and research collaborations and resources for and with international partners.
