@@ -1,4 +1,4 @@
-official title: Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning Application Data
+# Live streaming: Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning Application Data
 
 ## Launching service in another location
 
