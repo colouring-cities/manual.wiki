@@ -1,10 +1,32 @@
-## Live streaming: Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning Application Data
+## Live Streaming and Visualisation:Planning Application Data
 
-### Design brief
+### Purpose of Colouring London Planning Visualisation (CLPV) Tool
+*     To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
+*     To enable communities, developers, local authorities, and others to gain instant accessto visual info onthe location and status of planning applications, as well as weblinks to application details
+*     To collect information, on the location/rate and type of new build and demolitions occurring o provide live data on urban metabolism and on energy and waste flows
+*     To provide greater transparency on what is being approved/rejected and why? to understand how this links to sustainable planning policies, and what types of finite resource are being lost
+*     To identify where appeals are occurring e.g. locations of conflict between communities and/or local authorities, and developers, to widen debate.
+*     To provide live open data on housing completions
 
+### First stage design brief
+* Link live applications to location
+* Create system that enables colour to change as planning status changes as follows
+* Does he community think a planning application is likely to be submitted?
+* Has a planning application been submitted? Yellow (tbc)
+* Is whole building demolition proposed? Add Pink outline (tbc)
+* Has the application been approved? Yes/Approved -change to Orange (tbc). No/ Rejected - change to Red
+* Has approved work begun? Yes- change to Green, No - leave orange
+* Add date (not visualised)
+* Is there in appeal? Add Red outline to Green approval
+* If multiple appeals- thicken outline with each appeal.
+* Is the new work completed and the building in use, Change to turquoise (tbc) (colour shows for say 6 months only) e.g. turquoise
+* Signpost limitations of live streaming for users
 
+**Questions**
+How long should approved applications be visualised for?
+How is historical data stored?
 
-
+See ![image](https://user-images.githubusercontent.com/42236514/168865617-cab27862-dfbb-49fb-b7fe-6448da21f679.png) Link no longer works was for  London Borough of Hackney. Find My Nearest (Map). Web. Accessed March 21, 2021. https://hackney.gov.uk/find-my-nearest-map. 
 
 
 ### Launching planning application data streaming service in another location
