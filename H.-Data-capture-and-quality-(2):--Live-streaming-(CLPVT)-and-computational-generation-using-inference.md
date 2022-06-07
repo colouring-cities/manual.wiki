@@ -1,6 +1,6 @@
-# Live streaming: Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning Application Data
+## Live streaming: Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning Application Data
 
-## Launching service in another location
+### Launching service in another location
 
 To launch this service in another city following are necessary
 - update Colouring Cities platform to version including livestreaming this data (note: this is not available for now and is being implemented)
@@ -9,11 +9,11 @@ To launch this service in another city following are necessary
 - it is necessary to write a custom downloader code
 - if permission lifecycle is distinct from already implemented then special support would need to be implemented
 
-## Data source in London
+### Data source in London
 
 It is provided by [The Planning London Datahub](https://www.london.gov.uk/what-we-do/planning/digital-planning/planning-london-datahub)
 
-## Impact of data quality on design decisions
+### Impact of data quality on design decisions
 
 Data is available only for part of the London. Only in some boroughs data is available at all.
 
