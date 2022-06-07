@@ -74,7 +74,8 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Directly enrich and verify datasets
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Contribute large-scale open datasets via CCRP a platform moderated data portals
-* Demonstrate data applications using the CCRP Showcase section (see Section I).
+* Demonstrate data applications using the CCRP Showcase section (see Section I)
+
 ![red](https://user-images.githubusercontent.com/42236514/172379957-b331a98e-dbde-428f-8cea-1c93b2761f0f.JPG)
 
 ### 4. Direct contributions
