@@ -98,30 +98,12 @@ mselves, for assessing quality, reliability and fitness for purpose, and for usi
 * To secure the highest quality comprehensive, open building footprint data, across countries, also able to be updated on a regular basis. Footprints are crucial as they operate as the spatial filing cabinets that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, as well as providing information on building form from which building attributes may be inferred. Updated polygons allow the location and scale of change in the stock to begin to be monitored and analysed over time; 
 * To ensure high ethical standards are maintained across platforms, and that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code. 
 
-
-
-
-
-
-
-
-
-
-
-
 https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png
-
-![governance model](https://user-images.githubusercontent.com/42236514/172371201-ba758f90-47b3-4b4f-9980-940fdbb281f0.JPG)
 
 (https://user-images.githubusercontent.com/42236514/172371233-48039c26-6d11-4597-8d3b-44314e2b3c2b.JPG)
 
 ## Main governance risks, and risk mitigation strategies, in relation to platform set up and management
-Potential risks and risk mitigation strategies are set out below. 
-
-
-
-## Summary of shared responsibilities
-
+Potential risks and risk mitigation strategies are set out below.
 * **Risk 1**: Inadequate management skills, research expertise or infrastructure to set-up and sustain high quality CCRP platforms.
 * **Mitigation**: Selection of trusted public research institutions as national CCRP platform hosts; rigorous requirements for CCRP membership: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set-up demo platforms; clear protocols and ethical guidelines for hosts (see Section B); clear messaging to prospective hosts that platforms are designed to operate as permanent public databases and research tools able to built on and adapted in future and are not one off projects.
 
@@ -201,15 +183,13 @@ Specific governance models in relation to citizen science initiatives are also r
 ## **Cost and Funding**
 Developing a low cost governance and management model for programme and platform oversight, maintained by small core grants supplemented by funding from  diverse collaborative research programmes, and significant help-in-kind,  is seen as essential to CCRP sustainability. 
 
+![funding](https://user-images.githubusercontent.com/42236514/169868440-86cf0ece-ce94-4d2c-83be-6f451251d110.JPG)
+
 The CCRP is managed at The Alan Turing's under the Urban Analytics Programme. Its core team is this year funded by a c£200,00 UK AI and Science for Government grant which covers direction of the international and national programme, and development and testing of  Colouring London and Colouring Britain open-source code, and prototype management(see also Colouring Britain for grants received 2016-2020). Funding for individual countries' platforms can be found in section M. 
 
 As the stock represents an extremely important component of national infrastructure and is a city/country's most important socio-economic and cultural resource (Bradley and Kohler, 2007) and is also a major emissions now, and in the future, significant opportunities exist for CCRP partners to tap into a diverse array of funding streams, from funding sources wishing to improve access to granular, comprehensive data on the composition, performance and dynamic behaviour of stocks, and from organisations needing to accelerate the application of AI and machine learning to urban problems, and to meet net zero targets. The time consuming nature, of PI time securing funds for the Colouring London prototype (meaning this time could not be  spent on R&D) , in often a highly competitive grant arena, as well as the need to sustain platforms at as low a cost as possible, has led to cost minimisation in platform management being considered a priority. At the same time the platform is well placed to exploit diverse funding streams and where management teams are and overheads are kept small. his strategy also helps to increase project sustainability by avoiding reliance on a limited number of competitive grant calls. Grant awards from specific sectors are also important in increasing trust and interest from specific stakeholder groups, demonstrating the value of specific content to these sectors and to increasing likelihood of their engagement. 
 
 Fundraising for Colouring London/Colouring Britain and CCRP management has become considerably easier as the platform and its networks have become more developed. Over £900,000 has been secured to date, mainly for the Colouring London prototype.The current strategy is to keep the Turing team small and agile (at around 2 FTE posts), and maximise additional research input through in-kind help from collaborations, and joint grant applications with research partners at national and international level. The target for help-in-kind to grant value ratio for the Colouring Britain prototype is 3:1.  
-
-
-![funding](https://user-images.githubusercontent.com/42236514/169868440-86cf0ece-ce94-4d2c-83be-6f451251d110.JPG)
-
 
 General sources of funding relevant to CCRP platform maintenance and development: 
 * Academic grants (existing and new) in areas including: open data, urban analytics, urban science and the mathematics of cities, data science, data visualisation, smart cities, energy, housing, planning conservation and heritage, sustainable cities, risk assessment, disaster management, AI and machine learning, digital twins
