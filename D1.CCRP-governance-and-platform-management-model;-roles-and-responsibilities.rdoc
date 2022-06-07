@@ -30,7 +30,9 @@ The key challenges to the CCRP, as identified in the development of the Colourin
 
 https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png
 
-![governance model](https://user-images.githubusercontent.com/42236514/172370206-5a9a9bbd-886e-48bb-be2d-cb4b73fc944a.JPG)
+![governance model](https://user-images.githubusercontent.com/42236514/172371201-ba758f90-47b3-4b4f-9980-940fdbb281f0.JPG)
+
+![funding](https://user-images.githubusercontent.com/42236514/172371233-48039c26-6d11-4597-8d3b-44314e2b3c2b.JPG)
 
 == Main governance risks, and risk mitigation strategies, in relation to platform set up and management
 Potential risks and risk mitigation strategies are set out below. 
