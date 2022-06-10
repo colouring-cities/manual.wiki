@@ -19,19 +19,19 @@ Issues arising: - No open address data, to UPRN? centroid building footprint? co
 * is the **application approved**? If Yes GREEN. If No/ Rejected - RED. Live stream from GLA planning hub but also have manual verification
 * Has approved work begun? If Yes- change to Green, If No - leave orange
 * Add date (not visualised)
-* Is there in appeal? Add RED OUTLINE to GREEN approval. Appeals important as likely to show significant community concern
-* If multiple appeals- thicken or change  outline with each appeal-multiple appeals show v serious community concern.
-* Is the new work completed and the building in use, Change to TURQUOISE (colour shows for say 6 months only and then changes to a dulled colouring so we can see historical applications from a specific date?)
-* Signpost limitations of live streaming for users
+* Is there in **appeal**? Add RED OUTLINE to GREEN approval. Appeals important as likely to show significant community concern
+* If **multiple appeals**- thicken or change  outline with each appeal-multiple appeals show v serious community concern.
+* Is the new work **completed** and the building in use, Change to TURQUOISE (colour shows for say 6 months only and then changes to a dulled colouring so we can see historical applications from a specific date?)
 
-* Test whether data can be streamed using code from another regional authority
-* Test sample of historical applications 
 
 **Key Questions arising**
 
 * What should we be visualising- parcel. footprint - need to avoid points as hard to see.
 * How long should approved applications be visualised for?
 * How is historical data stored?
+* Is streamed data comprehensive/adequate? 
+* Signpost limitations of live streaming for users
+* Test whether data can be streamed using code from another regional authority
 
 See ![image](https://user-images.githubusercontent.com/42236514/168865617-cab27862-dfbb-49fb-b7fe-6448da21f679.png) Link no longer works was for  London Borough of Hackney. Find My Nearest (Map). Web. Accessed March 21, 2021. https://hackney.gov.uk/find-my-nearest-map. 
 
