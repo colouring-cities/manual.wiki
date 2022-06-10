@@ -1,4 +1,4 @@
-## Live Streaming and Visualisation:Planning Application Data
+## Live Streaming and Visualisation: Planning Application Data
 
 ### Purpose of Colouring London Planning Visualisation (CLPV) Tool
 * To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
@@ -8,25 +8,30 @@
 * To identify where appeals are occurring e.g. locations of conflict between communities and/or local authorities, and developers, to widen debate.
 * To provide live open data on housing completions
 
-### First stage design brief
+### First stage design brief for UK test case
 * Work out live applications (greater London Authority planning up to location 
 Issues arising: - No open address data, to UPRN? centroid building footprint? could be multiple building footprint on site.  INSPIRE polygon? point on UPRN centroid plus coloured land parcel?
 * Create system that enables colour to change as planning status changes as follows
-* Click if you think a planning application is _likely_ to be submitted here ? (PINK). Also create verification button
-* Has a planning application been submitted? (Turn parcel/footprint YELLOW) Live stream from GLA planning hub but also have manual verification. Should we have a manual option back up if live stream doesn't work?
-* If listed building or conservation area application add colour highlight (check how easy  to extract from GLA appplications)
-*  Will most of the building be demolished? Yes/no - no colour but add verification button
-* Has the application been approved? If Yes/Approved -(ORANGE). If No/ Rejected - change to Red Live stream from GLA planning hub but also have manual verification
+* Click **if you think a planning application is _likely_ to be submitted** here ? (PINK). Also create verification button
+* Has a **planning application has been submitted**? (Turn parcel/footprint YELLOW) Live stream from GLA planning hub but also have manual verification. Should we have a manual option back up if live stream doesn't work?
+* If **listed building or conservation area application** add colour highlight (check how easy  to extract from GLA appplications)
+*  Will most of the building be **demolished?** Yes/no. Probably has to be crowdsourced (need to check) no colour but add verification button (not visualised)
+* is the **application approved**? If Yes GREEN. If No/ Rejected - RED. Live stream from GLA planning hub but also have manual verification
 * Has approved work begun? If Yes- change to Green, If No - leave orange
 * Add date (not visualised)
-* Is there in appeal? Add Red outline to Green approval
-* If multiple appeals- thicken outline with each appeal.
-* Is the new work completed and the building in use, Change to turquoise (tbc) (colour shows for say 6 months only) e.g. turquoise
+* Is there in appeal? Add RED OUTLINE to GREEN approval. Appeals important as likely to show significant community concern
+* If multiple appeals- thicken or change  outline with each appeal-multiple appeals show v serious community concern.
+* Is the new work completed and the building in use, Change to TURQUOISE (colour shows for say 6 months only and then changes to a dulled colouring so we can see historical applications from a specific date?)
 * Signpost limitations of live streaming for users
 
-**Questions**
-How long should approved applications be visualised for?
-How is historical data stored?
+* Test whether data can be streamed using code from another regional authority
+* Test sample of historical applications 
+
+**Key Questions arising**
+
+* What should we be visualising- parcel. footprint - need to avoid points as hard to see.
+* How long should approved applications be visualised for?
+* How is historical data stored?
 
 See ![image](https://user-images.githubusercontent.com/42236514/168865617-cab27862-dfbb-49fb-b7fe-6448da21f679.png) Link no longer works was for  London Borough of Hackney. Find My Nearest (Map). Web. Accessed March 21, 2021. https://hackney.gov.uk/find-my-nearest-map. 
 
