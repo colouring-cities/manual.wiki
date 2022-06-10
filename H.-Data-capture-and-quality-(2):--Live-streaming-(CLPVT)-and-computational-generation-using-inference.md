@@ -9,13 +9,15 @@
 * To provide live open data on housing completions
 
 ### First stage design brief
-* Link live applications to location
+* Work out live applications (greater London Authority planning up to location 
+Issues arising: - No open address data, to UPRN? centroid building footprint? could be multiple building footprint on site.  INSPIRE polygon? point on UPRN centroid plus coloured land parcel?
 * Create system that enables colour to change as planning status changes as follows
-* Does he community think a planning application is likely to be submitted?
-* Has a planning application been submitted? Yellow (tbc)
-* Is whole building demolition proposed? Add Pink outline (tbc)
-* Has the application been approved? Yes/Approved -change to Orange (tbc). No/ Rejected - change to Red
-* Has approved work begun? Yes- change to Green, No - leave orange
+* Click if you think a planning application is _likely_ to be submitted here ? (PINK). Also create verification button
+* Has a planning application been submitted? (Turn parcel/footprint YELLOW) Live stream from GLA planning hub but also have manual verification. Should we have a manual option back up if live stream doesn't work?
+* If listed building or conservation area application add colour highlight (check how easy  to extract from GLA appplications)
+*  Will most of the building be demolished? Yes/no - no colour but add verification button
+* Has the application been approved? If Yes/Approved -(ORANGE). If No/ Rejected - change to Red Live stream from GLA planning hub but also have manual verification
+* Has approved work begun? If Yes- change to Green, If No - leave orange
 * Add date (not visualised)
 * Is there in appeal? Add Red outline to Green approval
 * If multiple appeals- thicken outline with each appeal.
