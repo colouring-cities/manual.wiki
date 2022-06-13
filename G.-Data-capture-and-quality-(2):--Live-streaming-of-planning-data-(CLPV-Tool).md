@@ -1,5 +1,10 @@
 ## Live Streaming and Visualisation: Planning Application Data
 
+Case study project/proof of concept: 'Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning
+Application Data' 
+
+* The CLPV Tool project has been awarded by Loughborough University’s Enterprise Projects Group (EPG) with funding by the Engineering and Physical Sciences Research Council (EPSRC) Impact Acceleration Account (IAA).
+
 ### Purpose of Colouring London Planning Visualisation (CLPV) Tool
 * To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
 * To enable communities, developers, local authorities, and others to gain instant accessto visual info onthe location and status of planning applications, as well as weblinks to application details
