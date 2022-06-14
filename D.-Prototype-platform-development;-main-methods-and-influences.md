@@ -41,9 +41,43 @@ The Building Exploratory's physical exhibition was accompanied by a range of com
 
 Since the 1990s the most significant technological advances in building related database development, knowledge and data sharing and spatial analysis have been within GIS. GIS software can be described as ‘any software which works with map data’ (OSM wiki ref) and has seen extensive testing, development and widening of applications over the past three decades. The visual, multilayered nature of GIS systems, which combine geospatial databases with software tools enabling the capture, collation, visualisation, analysis and dissemination of spatial data at multiple scales, have led to their common use today. Recognition of the power of overlaying discrete digital layers of spatially located data began in the 1960 was largely driven by the  pioneering work of Roger Tomlinson in Canada.   Significant advances were made between 1975 and 1990, as computer memory and graphic capabilities,  increased , it was not until faster, cheaper more powerful computers emerged from the 1990s that GIS software became commonly used. Today GIS platforms are standard tools for managing data relating to the natural and built environment and planning by city authorities across the world. GIS also forms the basis for location enabled services relying on geospatial visualisation and analysis. Google Maps and OpenStreetMap are examples of globally recognised applications of GIS in the commercial, and open data arena respectively. Open source GIS software was first made available in 1978, by the U.S. Department of the Interior which created the Map Overlay and Statistical System (MOSS). GRASS. Geotools, Post GIS, Geoserver and QGIS are all examples of open source GIS tools.
 
+## Colour coded maps at granular level. 
 
 
-Though value of spatial data visualisation and analysis had been identified from the late 18th onwards (add refs) initially in the use of spatial data visualisation to track, analyse and predict the spread of disease. In London, the subject of the CCRP prototype platform, colour coded   analysis 
+
+Though value of spatial data visualisation and analysis had been identified from the late 18th onwards in the UK and US (add refs) initially in the use of spatial data visualisation to track, analyse and predict the spread of disease. 
+
+
+London during the 19 th and 20th centuries was also the
+source of a number of initiatives, academic, commercial and government led,
+that produced beautiful, informative colour-coded maps of cities at building
+and sub-building level, from the late 19<sup>th</sup> century to the Second
+World War. These, as shown in.<b style='mso-bidi-font-weight:normal'><i
+style='mso-bidi-font-style:normal'><span style='color:#C00000'>Figure 1.10</span></i></b>
+included Booth’s poverty map showing wealth inequalities in London; the highly
+detailed Charles E. Goad insurance maps, containing information on heights,
+number of storeys, street width and land use, and colour-coding construction
+materials such as brick, glass and wood at sub-building level (Layers of
+London, 2021; British Library, 2021); 1930s maps of <span
+style='mso-spacerun:yes'> </span>City of London providing information on
+height, land use and age; and London County Council’s Architect’s Department
+bomb damage maps, designed to aid reconstruction after the war (ranging from
+yellow for ‘<i>windows blown</i>’ to black for ‘<i>total destruction</i>’ [Ward,
+2015]). <o:p></o:p></p>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
+n the bomb damage maps, the colour coding, as shown in Figure 1.11, was considered so informative for future enemy targeting that government approval had to be gained for the production of all colour copies (ibid.). 
+
+
+
+In 2010, building on the Building Exploratory’s GIS work, (into which bomb damage maps were later incorporated0, the author worked with Louis Jobst and the London Borough of Camden to test the value of building age maps in geolocating building typologies for more precise targeting of retrofit measures. Here OS footprints were used in conjunction with OS historical maps (purchased by the local authority in the 1990s for industrial contamination mapping) to date building by historical map interval. 
+The completed map, shown in Figure 1.12, illustrated the relevance of microspatial building attribute visualisations to local authorities, and the way in which GIS software and historical maps could be used to relatively easily revive and advance London’s microspatial colour mapping tradition
+
 
 
 In the 1990s Mike Batty and Paul Longley described the importance of the visualisation of data on urban form in understanding complexity in cities. They defined computers as ‘laboratories for visualizing urban form, with great potential to enhance our understanding as well as to communicate complex ideas in manageable form’ (Batty and Longley, 1994, p. 372). They also noted the way in which computer graphics allowed viewer ‘to see what has not been seen before’ (ibid., p. 98) and described the of checking date by asking whether it looks right. (ref). Venkatraman and Venkatraman describe visualisation as the ‘key to the success of Big Data…Unless the final output is in the form acceptable by people who need the data to be analysed, the whole Big Data venture is of no value. Huge reports or complicated graphics that seldom people understand will result in no meaningful decision-making or actions’ (Venkatraman and Venkatraman 2019).  
