@@ -39,39 +39,17 @@ The Building Exploratory's physical exhibition was accompanied by a range of com
 
 ![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
 
-Since the 1990s the most significant technological advances in building related database development, knowledge and data sharing and spatial analysis have been within GIS. GIS software can be described as ‘any software which works with map data’ (OSM wiki ref) and has seen extensive testing, development and widening of applications over the past three decades. The visual, multilayered nature of GIS systems, which combine geospatial databases with software tools enabling the capture, collation, visualisation, analysis and dissemination of spatial data at multiple scales, have led to their common use today. Recognition of the power of overlaying discrete digital layers of spatially located data began in the 1960 was largely driven by the  pioneering work of Roger Tomlinson in Canada.   Significant advances were made between 1975 and 1990, as computer memory and graphic capabilities,  increased , it was not until faster, cheaper more powerful computers emerged from the 1990s that GIS software became commonly used. Today GIS platforms are standard tools for managing data relating to the natural and built environment and planning by city authorities across the world. GIS also forms the basis for location enabled services relying on geospatial visualisation and analysis. Google Maps and OpenStreetMap are examples of globally recognised applications of GIS in the commercial, and open data arena respectively. Open source GIS software was first made available in 1978, by the U.S. Department of the Interior which created the Map Overlay and Statistical System (MOSS). GRASS. Geotools, Post GIS, Geoserver and QGIS are all examples of open source GIS tools.
+Since the 1990s the most significant technological advances in building related database development, knowledge and data sharing and spatial analysis have been within GIS. GIS software can be described as ‘any software which works with map data’ (OSM wiki ref) and has seen extensive testing, development and widening of applications over the past three decades. The visual, multilayered nature of GIS systems, which combine geospatial databases with software tools enabling the capture, collation, visualisation, analysis and dissemination of spatial data at multiple scales, have led to their common use today. Recognition of the power of overlaying discrete digital layers of spatially located data began in the 1960 was largely driven by the  pioneering work of Roger Tomlinson in Canada. Major advances were made between 1975 and 1990, as computer memory and graphic capabilities,  increased , it was not until faster, cheaper more powerful computers emerged from the 1990s that GIS software became commonly used. Today GIS platforms are standard tools for managing data relating to the natural and built environment and planning by city authorities across the world. GIS also forms the basis for location enabled services relying on geospatial visualisation and analysis. Google Maps and OpenStreetMap are examples of globally recognised applications of GIS in the commercial, and open data arena respectively. Open source GIS software was first made available in 1978, by the U.S. Department of the Interior which created the Map Overlay and Statistical System (MOSS). GRASS. Geotools, Post GIS, Geoserver and QGIS are all examples of open source GIS tools.
 
 ## Colour coded maps at granular level. 
 
-
-
-Though value of spatial data visualisation and analysis had been identified from the late 18th onwards in the UK and US (add refs) initially in the use of spatial data visualisation to track, analyse and predict the spread of disease. 
-
-
-London during the 19 th and 20th centuries was also the
-source of a number of initiatives, academic, commercial and government led,
-that produced beautiful, informative colour-coded maps of cities at building
-and sub-building level, from the late 19<sup>th</sup> century to the Second
-World War. These, as shown in.<b style='mso-bidi-font-weight:normal'><i
-style='mso-bidi-font-style:normal'><span style='color:#C00000'>Figure 1.10</span></i></b>
-included Booth’s poverty map showing wealth inequalities in London; the highly
-detailed Charles E. Goad insurance maps, containing information on heights,
+The value of spatial data visualisation and analysis had been identified from the late 18th onwards in the UK and US (add refs) initially in the use of spatial data visualisation to track, analyse and predict the spread of disease. During the 19th and 20th centuries cities academic, commercial and government led initiatives in cities such as London, that resulted in beautiful, informative colour-coded maps of cities being produced at building level. The most famous produce in London- the city selected for the CCRP prototype Colouring London- include Charles Booth’s late 19th century poverty map mapping relative wealth for every streetblock; the highly
+detailed Charles E. Goad insurance maps of he 19th century, containing information on heights,
 number of storeys, street width and land use, and colour-coding construction
 materials such as brick, glass and wood at sub-building level (Layers of
-London, 2021; British Library, 2021); 1930s maps of <span
-style='mso-spacerun:yes'> </span>City of London providing information on
-height, land use and age; and London County Council’s Architect’s Department
-bomb damage maps, designed to aid reconstruction after the war (ranging from
-yellow for ‘<i>windows blown</i>’ to black for ‘<i>total destruction</i>’ [Ward,
-2015]). <o:p></o:p></p>
-
-<!--EndFragment-->
-</body>
-
-</html>
-
-
-n the bomb damage maps, the colour coding, as shown in Figure 1.11, was considered so informative for future enemy targeting that government approval had to be gained for the production of all colour copies (ibid.). 
+London, 2021; British Library, 2021); the 1930s maps of the City of London providing information on
+height, land use and age; and the 1940s London County Council’s Architect’s Department
+bomb damage maps, designed to aid reconstruction after the World 11. The latter were considered so informative for future enemy targeting that government approval had to be gained at the time for the production of all colour copies.. 
 
 
 
