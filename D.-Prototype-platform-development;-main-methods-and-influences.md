@@ -1,4 +1,4 @@
-Under construction by @polly64
+Under construction edited by @polly64
 
 The main research question posed by the CCRP is: 'Can open-source code platforms providing open data on the composition, performance and dynamics of building stocks, that use diverse methods of data capture and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?' 
 
