@@ -94,6 +94,7 @@ https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-
 
 ## Main governance risks, and risk mitigation strategies
 Potential governance risks, identified to date, and risk mitigation strategies are set out below. Additional risks identified will be added to this list as and when identified.
+
 * **Risk 1**: Inadequate governance, management skills, research expertise or infrastructure to set-up and sustain high quality CCRP platforms.
 * **Risk 1 Mitigation**: Selection of trusted public research institutions as national CCRP platform hosts; rigorous requirements for CCRP membership: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set up demo platforms; clear protocols and ethical guidelines for hosts (see Section B); clear messaging to prospective hosts that platforms are designed to operate as permanent public databases and research tools able to built on and adapted in future and are not one off projects.
 
@@ -110,7 +111,7 @@ Potential governance risks, identified to date, and risk mitigation strategies a
 * **Rosk 5 Mitigation**: Recommendation to platform hosts to develop incrementally and to manage platforms as demonstrated for Colouring Britain by Turing, using small expert teams,  supplemented by collaborations with independently managed and funded research programmes with partner institutions that directly benefit CCRP research goals (see also Funding).
 
 * **Risk 6**: Loss of trust in the CCRP owing to poor platform hosting by individual countries or 
-* **Risk 6 Mitigation**: As Mitigation for Risk 1 above i.e. hosting partnerships with academic institutions only and responsibility of these institutions to ensure risk mitigation at country level; Regular CCRP platform host meetings allowing potential risks and mitigation strategies to be discussed. 
+* **Risk 6 Mitigation**: As Mitigation for Risk 1 above i.e. hosting partnerships with academic institutions only and responsibility of these institutions to ensure risk mitigation at country level; requirement of platform hosts to provide links to  verify public research institution status on their their CCRP Manual page; regular CCRP platform host meetings allowing potential risks and mitigation strategies to be discussed. 
 
 * **Risk 7**: Loss of trust in the CCRP owing to applications of code with negative impacts outside the CCRP programme 
 * **Risk 7 Mitigation**: Strong, clear and tightly controlled branding of the research programme and Colouring Cities interface design and logo; demonstration of accessibility, transparency, inclusivity, openness and ethical behaviour by platforms, and association of the Colouring Cities brand with these; clear messaging of the aims, potential and limitations of the platform, so that the public and stakeholders/platform users understand exactly what it does, how it is doing it, what they are contributing to, and how they can support its public research goals.
