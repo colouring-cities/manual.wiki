@@ -6,11 +6,15 @@ The main research question posed by the CCRP is as follows:
 
 In this section, a summary is given of methods used to develop the Colouring Cities prototype Colouring London, and key influences in relation to choice of methods used to select data types and data capture methods, develop and disseminate open-source code, and test code across countries to drive data and knowledge sharing. Influences and development steps summarised in this section are as follows and are also discussed in more detail within individual sections of the Manual.
 
-* Action research and the Building Exploratory Model
-* Geographic Information Systems
+**Influences**
+* Action research, the Building Exploratory Model and the development of open knowledge repositorieson stocks
+* Geographic Information Systems and the visualisation and analysis of digitised spatial data
+* Historical colour-coded maps produced at the mircoscale
+* Urban complexity and the need for the microscopic view
+* The open knowledge movement
 
-* Urban morphology and the analysis of composition nd dynamics at the microscale
-* Jane Jacobs and the use of the microscale data and dynamics data to understand urban complexity and locked in patterns
+## Method
+
 
 
 
