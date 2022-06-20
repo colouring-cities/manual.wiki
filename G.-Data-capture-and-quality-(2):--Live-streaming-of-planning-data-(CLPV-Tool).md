@@ -17,7 +17,7 @@ Application Data'
 * Work out live applications (greater London Authority planning up to location 
 Issues arising: - No open address data, to UPRN? centroid building footprint? could be multiple building footprint on site.  INSPIRE polygon? point on UPRN centroid plus coloured land parcel?
 * Create system that enables colour to change as planning status changes as follows
-* Click **if you think a planning application is _likely_ to be submitted** here ? (PINK). Also create verification button
+* **Click if you think a planning application is _likely_ to be submitted here**? (PINK); 'Create date of entry' box; Create verification button; Create auto colour fade to duller tone after 3 months; create pop up text saying 'colour needs to refreshed after 3 months'; add to both COMMUNITY section and PLANNING section; create pop-up text to say 'click PLANNING category for visualisation of live planning applications' 
 * Has a **planning application has been submitted**? (Turn parcel/footprint YELLOW) Live stream from GLA planning hub but also have manual verification. Should we have a manual option back up if live stream doesn't work?
 * If **listed building or conservation area application** add colour highlight (check how easy  to extract from GLA appplications)
 *  Will most of the building be **demolished?** Yes/no. Probably has to be crowdsourced (need to check) no colour but add verification button (not visualised)
