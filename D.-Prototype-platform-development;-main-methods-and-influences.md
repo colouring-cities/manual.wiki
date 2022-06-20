@@ -2,14 +2,15 @@ Under construction edited by @polly64
 
 The main research question posed by the CCRP is as follows:
 
-* 'Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?' 
+* Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development? 
 
-In this section, a summary is given of methods used to develop the Colouring Cities prototype Colouring London and key influences in relation to choice of data types and data capture methods, development and dissemination reproducible open-source code, and the testing of code across countries to drive data and knowledge sharing. These following influences and development steps are also discussed in more detail within individual sections of the Manual.
+In this section, a summary is given of methods used to develop the Colouring Cities prototype Colouring London, and key influences in relation to choice of methods used to select data types and data capture methods, develop and disseminate open-source code, and test code across countries to drive data and knowledge sharing. Influences and development steps summarised in this section are as follows and are also discussed in more detail within individual sections of the Manual.
 
-Action research and the building Exploratory Model
-GIS
-Urban morphology and the analysis of composition nd dynamics at the microscale
-Jane Jacobs and the use of the microscale data and dynamics data to understand urban complexity and locked in patterns
+* Action research and the Building Exploratory Model
+* Geographic Information Systems
+
+* Urban morphology and the analysis of composition nd dynamics at the microscale
+* Jane Jacobs and the use of the microscale data and dynamics data to understand urban complexity and locked in patterns
 
 
 
@@ -45,13 +46,13 @@ However working with community planning groups and historic environment speciali
 ![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
 
 
-## GIS and the study of spatial data to improve decision making
+## GIS and spatial data visualisation
 
 Recognition of the power of overlaying discrete digital layers of spatially located data was largely driven by the pioneering work of Roger Tomlinson in Canada in the 1960s, today often described as the father of GIS. Though major advances were made between 1975 and 1990 as computer memory and graphic capabilities increased, it was not until faster, cheaper more powerful computers emerged from the 1990s that GIS software use became widespread. Today GIS is a standard tools for managing and analysing  spatial data relating to the natural and built environment and is used extensively within government, academia and the commercial sector to support data visualisation, collation and analysis. GIS platforms, combine geospatial databases with software tools enabling the capture, collation, visualisation, analysis and dissemination of spatial data at multiple scales. Though GIS software can be described as ‘any software which works with map data’ (OSM wiki ref) a key feature of GIS is its use as a tool to assist decision making. Applications have widened considerably over the past three decades owing to the growth in location enabled services that rely on geospatial visualisation and analysis. Google Maps and OpenStreetMap are examples of globally recognised applications of GIS in the commercial, and open data arena respectively. ArcGIS produced by ESRI is the main proprietary GIS software. Open source GIS software was first made available in 1978, by the U.S. Department of the Interior which created the Map Overlay and Statistical System (MOSS). GRASS. Geotools, Post GIS, Geoserver and QGIS are all examples of an increasing array of open source GIS products available today. Developing an accessible GIS platform and bringing together the technical expertise and funding required also formed a key stage of project development 
 
 ![postGIS](https://user-images.githubusercontent.com/42236514/173604255-343f64ba-45fa-4cbe-82f4-9dcc0ccdc87f.JPG)https://live.osgeo.org/en/_images/postgis_managerpreview.png
 
-## Colour coding building attribute data at building level and city scale, and change to urban areas. 
+## Colour coding current and historical building attribute data at building level
 
 Recognition of the importance of spatial data visualisation in identifying patterns to support decision making is however not new. Between the late 18th and mid 19th century spatial data visualisations were produced in in the US, France and Britain (add refs) to track and predict the spread of disease. During the 19th and 20th centuries cities academic, commercial and  government led initiatives in cities such as London (the CCRP's prototype city), resulted in the production of visually stunning, informative colour-coded physical maps of cities, at block, building and sub-building level. The most famous coloured maps created for London include Charles Booth’s late 19th century poverty map showing relative wealth for every streetblock; the highly detailed Charles E. Goad insurance maps of the same period, containing sub-building level information on heights, number of storeys, street width and land use, with construction materials such as brick, glass and wood colour coded; the 1930s maps of the City of London providing information on height, land use and age; and the 1940s London County Council’s Architect’s Department bomb damage maps, designed to aid reconstruction after the World 11. The latter were considered so informative for future enemy targeting that government approval had to be gained at the time for the production of all colour copies. However since this time UK government restrictions on the release by the national mapping agency of comprehensive building footprints has prevented the continuation and development of this tradition in the UK, and innovation relating to this area. The aim of the CCRP programme is to revive this tradition but here to colour-code vectorised footprints for countries as a whole to allow data captured within each footprint to be measured and analysed.
 
