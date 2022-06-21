@@ -9,7 +9,7 @@ In this section, a summary is given of key influences  on the Colouring Cities p
 * The Building Exploratory Model - an action research model for local physical/digital open knowledge repositories on stocks
 * Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data
 * Digital and physical maps of cities, current and historical, coloured at the microscale
-* Industrial ecology and the use of GIS in the visualisation and measurement of energy and waste flows
+* Industrial ecology and the bringing together of multidisciplinary knowledge from the arts, science and humnanities in the measurement and monitoring of energy and waste flows
 * Complexity science and the identification of the the microscopic view as key to understanding underlying rules of behaviour within, dynamic, urban systems
 * The building conservation community planning sector and knowledge held within it on building reuse and adaptation and the long-term impact of physical change at local level
 * The open knowledge movement and models for open data and open-source code dissemination 
