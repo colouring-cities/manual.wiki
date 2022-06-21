@@ -43,9 +43,9 @@ However working with community planning groups and historic environment speciali
 ![GIS_Exploratory](https://user-images.githubusercontent.com/42236514/160388375-ce22320d-9190-4915-bdff-8e5ca2989470.JPG)
 
 
-## * Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data
+## Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data
 
-* Geographic Information Systems (GIS) already provide well tested models for highly efficient spatial data repositories able to layer, visualise and analyse spatial data to support decision making. Spatial data visualisation (as demonstrated from 2004 by Google maps) is also critical to driving information and data exchange across diverse audiences. 
+Geographic Information Systems (GIS) already provide well tested models for highly efficient spatial data repositories able to layer, visualise and analyse spatial data to support decision making. Spatial data visualisation (as demonstrated from 2004 by Google maps) is also critical to driving information and data exchange across diverse audiences. 
 
 Recognition of the power of overlaying discrete digital layers of spatially located data was largely driven by the pioneering work of Roger Tomlinson in Canada in the 1960s, today often described as the father of GIS. Though major advances were made between 1975 and 1990 as computer memory and graphic capabilities increased, it was not until faster, cheaper more powerful computers emerged from the 1990s that GIS software use became widespread. Today GIS is a standard tools for managing and analysing  spatial data relating to the natural and built environment and is used extensively within government, academia and the commercial sector to support data visualisation, collation and analysis. GIS platforms, combine geospatial databases with software tools enabling the capture, collation, visualisation, analysis and dissemination of spatial data at multiple scales. Though GIS software can be described as ‘any software which works with map data’ (OSM wiki ref) a key feature of GIS is its use as a tool to assist decision making. Applications have widened considerably over the past three decades owing to the growth in location enabled services that rely on geospatial visualisation and analysis. Google Maps and OpenStreetMap are examples of globally recognised applications of GIS in the commercial, and open data arena respectively. ArcGIS produced by ESRI is the main proprietary GIS software. Open source GIS software was first made available in 1978, by the U.S. Department of the Interior which created the Map Overlay and Statistical System (MOSS). GRASS. Geotools, Post GIS, Geoserver and QGIS are all examples of an increasing array of open source GIS products available today. Developing an accessible GIS platform and bringing together the technical expertise and funding required also formed a key stage of project development 
 
@@ -70,12 +70,12 @@ Over the past decade or so important contributions to the development and free d
 
 ![image](https://user-images.githubusercontent.com/42236514/174080083-5361341e-849a-40d8-ae73-5c05a960c1b2.png)
 
-## * Industrial ecology - bringing together of multidisciplinary knowledge from the arts, science and humnanities to measure and monitor energy and waste flows
+## Industrial ecology - bringing together of multidisciplinary knowledge from the arts, science and humnanities to measure and monitor energy and waste flows
 
 In parallel, the growing need to track energy and waste has led to the innovation by Hiroki Tanilkawa and Seiji Hashimoto in Japan in 3D historical GIS visualisations, used to show change to the material composition of cities, and rates of energy and waste flows over time. 
 
 ![japan, low res](https://user-images.githubusercontent.com/42236514/174080352-712e61f4-1015-476a-95af-612b8b159cf0.JPG)
-
+Add info
 
 ## Complexity science and the identification of the the microscopic view, and time series data, as key to understanding underlying rules of behaviour within, dynamic, urban systems
 
@@ -89,7 +89,7 @@ n Figure 0.1, various socio-economic datasets for London, are shown using GIS, a
 
 ## The building conservation and community planning sectors, and knowledge held within these, on building reuse and adaptation and the long-term impact of physical change at local level
 
-Add
+Add info
 
 ## The open knowledge movement and models for open data and open-source code dissemination
 
@@ -97,6 +97,7 @@ Any online integrated public database designed to promote knowledge exchange nee
 
 From 2002 open source GIS software also began to be developed, beginning with QGIS created by Gary Sherman as an incubator project at the Open Source Geospatial Foundation in 2007. Since this time progress in open source GIS software converting geospatial data between formats (and getting data into shapefile formats or creating plugins) has also been made, driven in large part through the work of OpenStreeMap OSM).  
 OSM (founded by Steve Coast in 2004) is one of the best known examples of open data platforms. Another is Wikipedia (founded by Jimmy Wales and Larry Sanger in 2001). Both are designed to capture and share open knowledge are. OSM is particularly relevant to integrated database design as it is an example of a globally successful model for open databases providing geospatial data on the built and natural environment. Both OSM and Wikipedia are run by for-profit foundations with strong ethical frameworks, though issues relating to lack of diversity of editors have been raised (ref). Each is collaboratively maintained, meaning that data added through crowdsourcing, and improved and updated by multiple agencies and individuals for the public good (ODI). In parallel, citizen science initiatives, such as Zooniverse, have also grown out of the open data movement. These encourage citizens to engage in problems solving and data contribution relating to scientific research (add ref). 
+
 Significant work has also been done within the open data arena on ethical standards and protocols, including issues of privacy, security and inclusivity,. Mo Gadwat notes that of rigorous ethical frameworks for data handling are needed not only in relation to security and privacy but also in terms of training computers in ethical decision making before their autonomy increases (Gadwat, 2021). However gaps in research in relation to specific security and privacy issues arising from the capture and release of geospatial data on stocks, and particularly in relations to mapping data on citizen’s homes which, in the UK, represent over 90% of all buildings, still exist. Integrated open databases that prioritise data ethics, in all aspects of data collection and platform design are therefore essential. 
 
 Globally successful models for open data platforms that manage geospatial data are collaboratively maintained by stakeholders and managed to high ethical standards through open data licences and protocols, do therefore already exist. Examples of successful public governance models for these platforms have also been tested. Many opportunities now exist to build on work in the open field. However opportunities also exist to, through the use of research institution hosting, develop integrated databases on stocks that operate as live research projects allowing for co-working across institutions, cities and countries, and that, whilst releasing open code to promote accessibility and innovation, also quality control prototype reproduction and design.
