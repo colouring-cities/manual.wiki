@@ -4,15 +4,16 @@ The main research question posed by the CCRP is as follows:
 
 * Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development? 
 
-In this section, a summary is given of key influences  on the Colouring Cities prototype Colouring London, in relation to choice of methods used to select data types and data capture methods, develop and disseminate open-source code, and test code across countries to drive data and knowledge sharing. Those listed below are also discussed in more detail within individual sections of the Manual:
+In this section, a summary is given of key influences  on the Colouring Cities prototype Colouring London, in relation to open data types collected, data capture methods, the development and dissemination open-source code, and the testing of code across countries to drive data and knowledge sharing. Influences listed below are also expanded on within other sections of the Manual:
 
-* The Building Exploratory Model - action research and open knowledge repositories on stocks
+* The Building Exploratory Model - an action research model for local physical/digital open knowledge repositories on stocks
 * Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data
 * Digital and physical maps of cities, current and historical, coloured at the microscale
-* The historic environment sector and the community planning movement
-* Urban complexity and the need for the microscopic view to understand diversity, and behaviour in dynamic systems
-* The open knowledge movement and models for open data and code dissemination 
-
+* Industrial ecology and the use of GIS in the visualisation and measurement of energy and waste flows
+* Complexity science and the identification of the the microscopic view as key to understanding underlying rules of behaviour within, dynamic, urban systems
+* The building conservation community planning sector and knowledge held within it on building reuse and adaptation and the long-term impact of physical change at local level
+* The open knowledge movement and models for open data and open-source code dissemination 
+* AI and machine learning and its ability to create a step change in data availability, and to identify patterns and locked in cycles that may facilitate or inhibit sustainable development.
 
 ## Action research context and the Building Exploratory model for open knowledge repositories on stocks
 The Colouring Cities Research Programme is an action research initiative, in which the prototype open platform, Colouring London, and CCRP manual, are developed live. Action research, is classified as any research into practice, undertaken by those involved in that practice, where the primary goal is to encourage continued reflection and questioning.  Traditional research 'emphasizes the review of prior research, rigorous control of the research design, and generalizable and preferably statistically significant results, all of which help examine the theoretical significance of the issue. Action research, with its emphasis on the insider’s perspective and the practical significance of a current issue, may instead allow less representative sampling, looser procedures, and the presentation of raw data and statistically insignificant results'. (https://jalt-publications.org/node/4985/articles/5631-linking-research-action-simple-guide-writing-action-research-report). Action research provides the theoretical framework for the CCRP and offers the opportunity to develop open mapping platforms on building stocks through an iterative process of design that allows for continual, incremental improvements developed as a result of live testing and critical reflection. 
