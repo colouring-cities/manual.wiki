@@ -19,7 +19,7 @@ Providing additional checks in relation to the capture of geolocated infrastruct
 * Development of new protocols for partner reproducing code as part of the CCRP programme (See Section B)
 * Transparent platform development processes (e.g. live construction of platform and manual, publication of grants etc.
 * Inclusive, accessible design for all stakeholders- reducing barriers to access 
-See also Section I 
+See also [Section I](https://github.com/colouring-cities/manual/wiki/I.-Ethics,-transparency-and-open-data) 
 
 ## b) Data category selection and structuring
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
@@ -41,7 +41,7 @@ Steps taken in the selection of main data categories for the Colouring London pr
 
 * **Step 8**. Repeat steps 5-7 as part of an ongoing iterative process of data category fine tuning. 
 
-Further information is provided in [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
+See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
 
 ## c) Data capture methods
 
@@ -52,15 +52,15 @@ Four methods are tested in relation to data capture:
 * Computational approaches using inference: Semi automated and automated data  
 Testing also includes assessment of potential feedback loops between methods, relevance of methods for the capture of specific data types, and suitability for specific types of audience and stakeholder group 
 
-Further information on each is provided in [Section G1] and [Section G2]
+See also [Section G1] and [Section G2]
 
 ## d) Data integration and visualisation methods
 
-add .... For further information see Section H
+See also Section H
 
 ## e) Reproduction and dissemination of open-source code
 
-add ... also see Sections A- C
+See also Section A, Section B, and Section C.
 
 
 
