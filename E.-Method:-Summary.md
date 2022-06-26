@@ -9,7 +9,27 @@ The Colouring London prototype has been, and continues to be used as a tool by d
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
 ## a) Ethical and inclusive design
-The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by integrating existing sets of principles  and assessment tools. These include
+The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by: 
+
+### a) Applying tested principles of operation for collaboratively built knowledge/information sharing on stocks that engage stakeholders and provide free information and resources on stocks for the public good.  
+See Influences
+
+### Combining these with Building on open knoweldge and open existing 
+
+
+
+### a) Assessing data types captured in platforms against existing ethical principles:
+* open data
+* infrastructure data
+* personal data
+* location data
+These include The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles and its Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. 
+
+### b) Assessing data types proposed for capture using specific data ethics assessment tools e.g. the ODI's Data ethics Canvas
+
+
+
+
  
 
 
