@@ -1,12 +1,15 @@
 ## Introduction 
 The Colouring London prototype has been, and continues to be used as a tool by designed to test and diverse methods relating to the design, construction and reproduction of open-source platforms providing open data on building stocks at city and/or country level. Methods tested relate to:
-* a) Data category selection & data structuring
-* b) Open data data capture & stakeholder engagement
-* c) Data integration and visualisation & platform interface design
-* d) dissemination of open data and open-source code, national network development and the CCRP international programme  
+* a) Open knowledge/ ethical framework development
+* b) Data category selection & data structuring
+* c) Open data data capture & stakeholder engagement
+* d) Data integration and visualisation & platform interface design
+* e) dissemination of open data and open-source code, national network development and the CCRP international programme  
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
-## a) Data category selection and structuring method
+a) Open knowledge/ ethical framework development
+
+## b) Data category selection and structuring method
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
 Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
@@ -28,7 +31,7 @@ Steps taken in the selection of main data categories for the Colouring London pr
 
 Further information is provided in [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
 
-## b) Data capture methods
+## c) Data capture methods
 
 Four methods are tested in relation to data capture: 
 * Bulk upload of existing open datasets
@@ -39,11 +42,13 @@ Testing also includes assessment of potential feedback loops between methods, re
 
 Further information on each is provided in [Section G1] and [Section G2]
 
-## c) Data integration and visualisation methods
+## d) Data integration and visualisation methods
 
 Add
 
 For further information see 
+
+* e) dissemination of open-source code, national network development and the CCRP international programme 
 
 
 
