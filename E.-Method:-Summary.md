@@ -1,7 +1,7 @@
 Currently being edited
 
 ## Introduction 
-The Colouring London prototype has been, and continues to be used as a tool by designed to test and diverse methods relating to the design, construction and reproduction of open-source platforms providing open data on building stocks at city and/or country level. Methods tested relate to:
+The Colouring London prototype tests methods of designing, constructing and reproducing of open-source platforms that provide open data on building stocks. These relate to:
 * a) Ethical and inclusive design
 * b) Data category selection & data structuring
 * c) Open data data capture & stakeholder engagement
