@@ -1,6 +1,6 @@
 ## Introduction 
 The Colouring London prototype has been, and continues to be used as a tool by designed to test and diverse methods relating to the design, construction and reproduction of open-source platforms providing open data on building stocks at city and/or country level. Methods tested relate to:
-* a) Open knowledge/ ethical framework development
+* a) Ethical and inclusive design
 * b) Data category selection & data structuring
 * c) Open data data capture & stakeholder engagement
 * d) Data integration and visualisation & platform interface design
@@ -8,8 +8,10 @@ The Colouring London prototype has been, and continues to be used as a tool by d
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
-## a) Open knowledge/ ethical framework development
-add -- See influence building exploratory, open data context  
+## a) Ethical and inclusive design
+The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by integrating existing sets of principles  and assessment tools. These include
+ 
+
 
 ## b) Data category selection and structuring method
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
