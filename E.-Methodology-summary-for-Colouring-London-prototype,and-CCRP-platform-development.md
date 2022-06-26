@@ -10,7 +10,7 @@ open data on the building stock, as part of ongoing work by the CCRP into the de
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
 See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types). Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
-* **Step 1**: Use datatypes selected for The Building Exploratory's public GIS platform for local building stocks (1998) to generate the initial data category framework (see Section x).
+* **Step 1**: Use datatypes selected for The Building Exploratory's public GIS platform for local building stocks (1998) to generate the initial data category framework ([See Section E](https://github.com/colouring-cities/manual/wiki/D.-Prototype-platform-development;-Main-influences)).
 
 * **Step 2**: Add relevant building age subcategories in line with findings from research (2010) into the use of age to geolocate typologies and target retrofit (See Section x). 
 
