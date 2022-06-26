@@ -25,5 +25,6 @@ See also [Section F. Data category selection](https://github.com/colouring-citie
 
 * **Step 8**. Repeat steps 5-7 as part of an ongoing iterative process of data category fine tuning. 
 
-## a) Method tested relating to data capture
+## b) Method tested relating to data capture
+Four methods are tested in relation to 
 
