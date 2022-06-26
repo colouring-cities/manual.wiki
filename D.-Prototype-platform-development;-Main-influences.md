@@ -4,7 +4,7 @@ The main research question posed by the CCRP is as follows:
 
 * Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development? 
 
-In this section, a summary is given of key influences on the Colouring Cities prototype, Colouring London,in additional to The New Urban Agenda and UN Sustainability goals as described in Overview  and the need within the sustainability and energy agenda for comprehensive data on the building stock;
+In this section, a summary is given of key influences on the Colouring Cities prototype, Colouring London,in additional to The New Urban Agenda and UN Sustainability goals as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions)  and the need within the sustainability and energy agenda for comprehensive data on the building stock;
 . These are also expanded on in other sections of the Manual:
 
 * The Building Exploratory Model - an action research, collaborative development model for local physical/digital open knowledge repositories on stocks;
