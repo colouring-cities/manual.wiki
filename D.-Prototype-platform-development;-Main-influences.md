@@ -13,7 +13,7 @@ In this section, a summary is given of key influences on the Colouring Cities Re
 * Building conservation and community planning sector knowledge on the composition, dynamics and operation of the stock, the long-term impacts of physical change at local level, and the value of building reuse and adaptation; 
 * Jane Jacobs and her identification of the importance of building age data, and of data capture for urban areas at the microscale and across time, to unpick the reasons for, and rules relating to, their failure and success; 
 * Complexity science, and the use of computational approaches combined with historical data to identify underlying rules of behaviour within, dynamic, urban systems;
-* The open knowledge movement and examples of successful, collaboratively maintained open data platforms, and open-source code repositories; 
+* The open knowledge movement and examples of successful, collaboratively maintained open data platforms, open-source code repositories, and crowdsourcing; 
 * AI and machine learning and their potential to create a step change in the volume of data availability, and to rapidly identify patterns and locked in cycles that may facilitate or inhibit sustainable development.
 
 ## Action research context and the Building Exploratory model for open knowledge repositories on stocks
