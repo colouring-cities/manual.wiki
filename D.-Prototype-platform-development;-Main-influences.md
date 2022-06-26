@@ -8,9 +8,9 @@ In this section, a summary is given of key influences on the Colouring Cities Re
 
 * a) The Building Exploratory - an action research, collaborative development model for local physical/digital open knowledge repositories about building stocks;
 * b) Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data;
-* c) Physical and digital maps of cities coloured at the microscale, and the classification and visualisation of historical spatial data within urban morphology and Industrial ecology ;
-* d) Jane Jacobs & the need for cityscale/microscale data on land use, age and change required to analyse failure and success in cities; 
-* e)  Building lifespan extension and the slowing rates of change - Jane Jacobs, the building conservation movement, and industrial ecology principles
+* c) Physical and digital maps of cities coloured at the microscale, and the classification and visualisation of historical spatial data within urban morphology and Industrial ecology;
+* d) The theories of Jane Jacobs on diversity and failure and success in cities, and the need for age data, time series data, and data at the microscale; 
+* e)  Building lifespan extension and need to slow rates of physical change - Jane Jacobs, the building conservation movement, and industrial ecology principles
 * f) Complexity science, and the use of computational approaches combined with historical data to identify underlying rules of behaviour within, dynamic, urban systems;
 * g) The open knowledge movement and examples of successful, collaboratively maintained open data platforms, open-source code repositories, and crowdsourcing; 
 * h) AI and machine learning and their potential to create a step change in the volume of data availability through inference, and to rapidly identify patterns and locked in cycles that may facilitate or inhibit sustainable development.
