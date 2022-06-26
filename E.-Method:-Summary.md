@@ -11,19 +11,14 @@ Methods tested are summarised below with links to relevant sections of the manua
 ## a) Ethical and inclusive design
 The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by: 
 * Applying tested principles of operation for collaboratively built knowledge/information sharing on stocks that engage stakeholders and provide free information and resources on stocks for the public good.  
-* Combining these with principles developed within the Open knowledge/Open data movements (e.g. The Open Data Institute's  Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
-* Assessing data types captured in platforms against existing ethical principles providing ethical guidance for the capture of infrastructure data (The Gemini Principles), personal data (e.g. The General Protection Data Regulation), and location data (The Locus Charter).
-These include The Open Data Institute's The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. 
+* Combining these with principles developed within the Open knowledge/Open data movements. Use of open data protocols in relation to data disseemiation (e.g. The Open Data Institute's  Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
+* Checking data capture methods against data ethics assessment tools e.g. the ODI's Data ethics Canvas
+Providing additional checks in relation to the capture of geolocated infrastructure data in relation to personal security of buildings occupiers/uses and society as a whole (e.g. the Locus Charter)
+* Providing additional checks in relation to security of personal data provided platform users adding and/or accessing data (e.g. The General Protection Data Regulation and The Declaration of Human Rights)
+* Assessing data types captured in platforms to mitigate against future potential malicious uses of large-scale open datasets released through the project
+Development of new protocols for partner reproducing code as part of the CCRP programme (See Section B)
 
-### b) Assessing data types proposed for capture using specific data ethics assessment tools e.g. the ODI's Data ethics Canvas
-
-
-
-
- 
-
-
-## b) Data category selection and structuring method
+## b) Data category selection and structuring
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
 Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
