@@ -45,13 +45,11 @@ Further information on each is provided in [Section G1] and [Section G2]
 
 ## d) Data integration and visualisation methods
 
-Add
-
-For further information see 
+add .... For further information see Section H
 
 ## e) Reproduction and dissemination of open-source code
 
-... also see Sections A- C
+add ... also see Sections A- C
 
 
 
