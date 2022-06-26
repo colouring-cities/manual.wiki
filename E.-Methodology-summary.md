@@ -39,9 +39,11 @@ Testing also includes assessment of potential feedback loops between methods, re
 
 Further information on each is provided in [Section Gi] and [Section Gii]
 
-## Data integration and visualisation
+## c) Data integration and visualisation methods
 
 Add
+
+For further information see 
 
 
 
