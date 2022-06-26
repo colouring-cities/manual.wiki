@@ -4,7 +4,7 @@ The Colouring London prototype has been, and continues to be used as a tool by d
 * b) Data category selection & data structuring
 * c) Open data data capture & stakeholder engagement
 * d) Data integration and visualisation & platform interface design
-* e) dissemination of open data and open-source code, national network development and the CCRP international programme  
+* e) Reproduction of open-source code
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
 ## a) Open knowledge/ ethical framework development
