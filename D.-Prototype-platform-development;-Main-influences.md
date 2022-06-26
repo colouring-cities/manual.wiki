@@ -6,7 +6,7 @@ _Can open-source platforms providing open data on the composition, performance a
 
 In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London. As well as the United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock, as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
 
-* The Building Exploratory - an action research, collaborative development model for local physical/digital open knowledge repositories about building stocks;
+1. The Building Exploratory - an action research, collaborative development model for local physical/digital open knowledge repositories about building stocks;
 * Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data;
 * Physical and digital maps of cities coloured at the microscale, current and historical, and the classification of spatial data within urban morphology;
 * Industrial ecology, and the collation of multidisciplinary knowledge from the arts, science and humnanities to map energy and waste flows overtime;
