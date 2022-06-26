@@ -19,7 +19,7 @@ Providing additional checks in relation to the capture of geolocated infrastruct
 * Development of new protocols for partner reproducing code as part of the CCRP programme (See Section B)
 * Transparent platform development processes (e.g. live construction of platform and manual, publication of grants etc.
 * Inclusive, accessible design for all stakeholders- reducing barriers to access 
-See also Section 
+See also Section I 
 
 ## b) Data category selection and structuring
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
