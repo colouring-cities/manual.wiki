@@ -20,7 +20,8 @@ Providing additional checks in relation to the capture of geolocated infrastruct
 * Assessing data types captured in platforms to mitigate against future potential malicious uses of large-scale open datasets released through the project
 * Development of new protocols for partner reproducing code as part of the CCRP programme (See Section B)
 * Transparent platform development processes (e.g. live construction of platform and manual, publication of grants etc.
-* Inclusive, accessible design for all stakeholders- reducing barriers to access 
+* Inclusive, accessible design for all stakeholders- reducing barriers to access.
+ 
 See also [Section I](https://github.com/colouring-cities/manual/wiki/I.-Ethics,-transparency-and-open-data) 
 
 ## b) Data category selection and structuring
