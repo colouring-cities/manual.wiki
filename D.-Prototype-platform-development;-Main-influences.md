@@ -11,7 +11,8 @@ In this section, a summary is given of key influences on the Colouring Cities Re
 * Physical and digital maps of cities coloured at the microscale, current and historical, and the classification of spatial data within urban morphology;
 * Industrial ecology, and the collation of multidisciplinary knowledge from the arts, science and humnanities to map energy and waste flows overtime;
 * Longstanding work within the building conservation and community planning, on the composition, dynamics and operation of the stock, the long-term impacts of physical change at local level, and the value of building reuse and adaptation; 
-* Complexity science, the theories of Jane Jacobs studies and the view that data at the microscale, as well as time series data and building age data, are critical in revealing underlying rules of behaviour within, dynamic, urban systems;
+ the theories of Jane Jacobs on building age and the need to capture data at different scales and across time
+* Complexity science and the use of time series data in identifying underlying rules of behaviour within, dynamic, urban systems;
 * The open knowledge movement and examples of successful, collaboratively maintained open data platforms, and open-source code repositories; 
 * AI and machine learning and their potential to create a step change in the volume of data availability, and to rapidly identify patterns and locked in cycles that may facilitate or inhibit sustainable development.
 
