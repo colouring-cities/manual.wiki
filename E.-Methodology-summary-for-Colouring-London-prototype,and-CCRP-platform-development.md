@@ -7,7 +7,7 @@ The Colouring London prototype has been, and continues to be used as a tool by d
 
 ## a) Method tested relating to data category selection and structuring 
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
-See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types). Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
+Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
 * **Step 1**: Use datatypes selected for The Building Exploratory's public GIS platform for local building stocks (1998) to generate the initial data category framework ([See Section E](https://github.com/colouring-cities/manual/wiki/D.-Prototype-platform-development;-Main-influences)).
 
@@ -25,6 +25,18 @@ See also [Section F. Data category selection](https://github.com/colouring-citie
 
 * **Step 8**. Repeat steps 5-7 as part of an ongoing iterative process of data category fine tuning. 
 
+Further information is provided in [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types). 
+
 ## b) Method tested relating to data capture
-Four methods are tested in relation to 
+
+Four methods are tested in relation to data capture. * Bulk upload of existing open datasets
+* Live streaming of open data 
+* Crowdsourcing
+* Computational approaches using inference: Semi automated and automated data  
+Testing also includes assessment of potential feedback loops between methods, relevance of methods for the capture of specific data types, and suitability for specific types of audience and stakeholder group 
+
+Further information on these us provided in Section G:
+
+ 
+
 
