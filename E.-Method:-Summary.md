@@ -49,7 +49,9 @@ Add
 
 For further information see 
 
-* e) dissemination of open-source code, national network development and the CCRP international programme 
+## e) Reproduction and dissemination of open-source code
+
+... also see Sections A- C
 
 
 
