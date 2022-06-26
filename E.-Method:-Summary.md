@@ -7,7 +7,8 @@ The Colouring London prototype has been, and continues to be used as a tool by d
 * e) dissemination of open data and open-source code, national network development and the CCRP international programme  
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
-a) Open knowledge/ ethical framework development
+## a) Open knowledge/ ethical framework development
+add -- See influence building exploratory, open data context  
 
 ## b) Data category selection and structuring method
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
