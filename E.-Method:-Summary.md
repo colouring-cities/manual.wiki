@@ -1,3 +1,5 @@
+Currently being edited
+
 ## Introduction 
 The Colouring London prototype has been, and continues to be used as a tool by designed to test and diverse methods relating to the design, construction and reproduction of open-source platforms providing open data on building stocks at city and/or country level. Methods tested relate to:
 * a) Ethical and inclusive design
