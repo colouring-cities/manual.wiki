@@ -3,8 +3,8 @@ Currently being edited
 ## Introduction 
 The Colouring London prototype tests methods of designing, constructing and reproducing of open-source platforms that provide open data on building stocks. These relate to:
 * a) Ethical and inclusive design
-* b) Data category selection & data structuring
-* c) Open data data capture & stakeholder engagement
+* b) Data category selection & data structuring including stakeholder engagement
+* c) Open data capture, including stakeholder engagement
 * d) Data integration and visualisation & platform interface design
 * e) Reproduction of open-source code.
 
