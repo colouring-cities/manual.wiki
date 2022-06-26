@@ -1,7 +1,7 @@
 **Live** Editor polly64. 
 
 
-## **Introduction**
+## **Introduction. Data category selection: Choosing and structuring data types**
 
 The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solvings. 
 
