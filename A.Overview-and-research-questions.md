@@ -119,10 +119,9 @@ Alan Turing [believed](https://www.turing.ac.uk/blog/what-alan-turing-means-us) 
 
 The CCRP promotes [The Turing Way], (https://the-turing-way.netlify.app/welcome) set up by The Alan Turing Institute to involve and support a diverse community of contributors in making data science more accessible, comprehensible and effective for everyone. The research programme also provides a friendly, considerate, informal, creative, and non-competitive, experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open data platform design. It is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams and platform themselves. The graphic below provides information on core Turing values also advanced through the CCRP. 
 
-
-
-
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
+
+
 
 
 
