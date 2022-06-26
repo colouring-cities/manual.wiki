@@ -37,7 +37,7 @@ Four methods are tested in relation to data capture:
 * Computational approaches using inference: Semi automated and automated data  
 Testing also includes assessment of potential feedback loops between methods, relevance of methods for the capture of specific data types, and suitability for specific types of audience and stakeholder group 
 
-Further information on each is provided in [Section Gi] and [Section Gii]
+Further information on each is provided in [Section G1] and [Section G2]
 
 ## c) Data integration and visualisation methods
 
