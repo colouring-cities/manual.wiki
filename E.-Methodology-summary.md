@@ -35,7 +35,7 @@ Four methods are tested in relation to data capture. * Bulk upload of existing o
 * Computational approaches using inference: Semi automated and automated data  
 Testing also includes assessment of potential feedback loops between methods, relevance of methods for the capture of specific data types, and suitability for specific types of audience and stakeholder group 
 
-Further information on each is provided in [Section Gi](https://github.com/colouring-cities/manual/wiki/G.-Data-capture-and-data-quality-%281%29%3A-Bulk-open-upload-%26-crowdsourcing)and [Section Gii](https://github.com/colouring-cities/manual/wiki/Gii.-Data-capture-and-quality-(2):--Live-streaming-of-planning-data-(CLPV-Tool) 
+Further information on each is provided in [Section Gi] and [Section Gii]
 
  
 
