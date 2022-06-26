@@ -10,20 +10,10 @@ Methods tested are summarised below with links to relevant sections of the manua
 
 ## a) Ethical and inclusive design
 The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by: 
-
-### a) Applying tested principles of operation for collaboratively built knowledge/information sharing on stocks that engage stakeholders and provide free information and resources on stocks for the public good.  
-See Influences
-
-### Combining these with Building on open knoweldge and open existing 
-
-
-
-### a) Assessing data types captured in platforms against existing ethical principles:
-* open data
-* infrastructure data
-* personal data
-* location data
-These include The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles and its Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. 
+* Applying tested principles of operation for collaboratively built knowledge/information sharing on stocks that engage stakeholders and provide free information and resources on stocks for the public good.  
+* Combining these with principles developed within the Open knowledge/Open data movements (e.g. The Open Data Institute's  Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
+* Assessing data types captured in platforms against existing ethical principles providing ethical guidance for the capture of infrastructure data (The Gemini Principles), personal data (e.g. The General Protection Data Regulation), and location data (The Locus Charter).
+These include The Open Data Institute's The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. 
 
 ### b) Assessing data types proposed for capture using specific data ethics assessment tools e.g. the ODI's Data ethics Canvas
 
