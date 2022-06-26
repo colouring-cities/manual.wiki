@@ -1,9 +1,9 @@
 ## Introduction 
 The Colouring London prototype has been, and continues to be used as a tool by designed to test and evaluate methods of 
 * a) Selecting
-* b) capturing
-* c) integrating and visualising
-* d) disseminating open data on the building stock, as part of ongoing work by the CCRP into the development of open-source code for open data platforms on national building stocks.  Methods tested are summarised below with links to relevant sections of the manual also provided.  
+* b) Capturing
+* c) Integrating and visualising
+* d) Disseminating open data on the building stock, as part of ongoing work by the CCRP into the development of open-source code for open data platforms on national building stocks.  Methods tested are summarised below with links to relevant sections of the manual also provided.  
 
 ## a) Method for selection and development of data categories for Colouring London prototype
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
