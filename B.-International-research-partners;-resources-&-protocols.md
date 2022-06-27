@@ -7,30 +7,31 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 Current CCRP partners are as follows: 
 > **COLOURING AUSTRALIA**: The Cities Future Research Centre at the University of New South Wales
 [- https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+
 ![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
 
 > **COLOURING BAHRAIN**: The University of Bahrain's Urban and Housing Lab
 * https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN
 
 > **COLOURING BRITAIN**: The Alan Turing Institute
-* https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN 
+* 
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
 > **COLOURING COLOMBIA**: The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas
-* https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-COLOMBIA 
+*  
 
 > **COLOURING GERMANY**: The Leibniz Institute of Ecological Urban and Regional Development
-* https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-GERMANY
+* 
 
 > **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
 * https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE
 ![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
 
 > **COLOURING LEBANON**: The American University of Beirut's Urban Lab
-* https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-LEBANON 
+*  
 
 > **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
-* https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-INDONESIA
+* 
 
 We are also currently discussing platform set up with academic colleagues in Sweden, with The Swiss Federal Laboratories for Material Science and Technology (EMPA), and The Colour Research Institute, China Academy of Art. 
 
