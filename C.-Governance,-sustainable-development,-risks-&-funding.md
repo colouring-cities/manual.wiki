@@ -94,7 +94,7 @@ https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-
 (https://user-images.githubusercontent.com/42236514/172371233-48039c26-6d11-4597-8d3b-44314e2b3c2b.JPG)
 
 ## Main governance risks, and risk mitigation strategies
-Potential governance risks, identified to date, and risk mitigation strategies are set out below. Additional risks identified will be added to this list as and when identified.
+Potential governance risks, identified to date, and risk mitigation strategies are set out below. Additional risks identified will be added to this list as and when identified by Turing. Responsibility for risk assessment mitigation and monitoring in relation to individual Colouring Cities platforms lies with academic hosts. 
 
 * **Risk 1**: Inadequate governance, management skills, research expertise or infrastructure to set-up and sustain high quality CCRP platforms.
 * **Risk 1 Mitigation**: Selection of trusted public research institutions as national CCRP platform hosts; rigorous requirements for CCRP membership: e.g. must have public research institution status, relevant research track record, multidisciplinary expertise, ability to fund and set up demo platforms; clear protocols and ethical guidelines for hosts (see Section B); clear messaging to prospective hosts that platforms are designed to operate as permanent public databases and research tools able to built on and adapted in future and are not one off projects.
