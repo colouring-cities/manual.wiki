@@ -28,7 +28,7 @@ Current CCRP partners are as follows:
 ![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
 
 > **COLOURING LEBANON**: The American University of Beirut's Urban Lab
-*  
+*  https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON
 
 > **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
 * 
