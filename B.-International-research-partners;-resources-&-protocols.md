@@ -31,7 +31,7 @@ Current CCRP partners are as follows:
 *  https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON
 
 > **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
-* 
+* https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA
 
 We are also currently discussing platform set up with academic colleagues in Sweden, with The Swiss Federal Laboratories for Material Science and Technology (EMPA), and The Colour Research Institute, China Academy of Art. 
 
