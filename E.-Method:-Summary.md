@@ -17,7 +17,7 @@ Methods tested are summarised below with links to relevant sections of the manua
 
 ## a) Open and inclusive design and knowledge sharing and trustworthiness
 Methods include:
-* Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing centres on stocks, as successfully tested by The Building Exploratory using a combined arts/humanities/science model, incorporating hand-built physical exhibits, bespoke GIS, and other types of spatial data visualisations. See Section 1   
+* Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing centres on stocks, as successfully tested by The Building Exploratory using a combined arts/humanities/science model, incorporating hand-built physical exhibits, bespoke GIS, and other types of spatial data visualisations. [See here](https://github.com/colouring-cities/manual/wiki/D.-Influences:-CCRP-Programme-and-prototype-platform-design)  
 * Identifying, consulting with, and developing academic partnerships and developing ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knowledge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement 
 * Integrating principles and protocols advanced by the open knowledge/open data movements that promote inclusivity and transparency, making all code and data open and identifying limitations of this
 * Building a data ethics framework against which data capture and dissemination methods are assessed, by combining existing relevant principles and creating new principles where gaps exist and working alongside programmes specialising in this area 
