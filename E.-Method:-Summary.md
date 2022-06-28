@@ -5,7 +5,7 @@ The principal research question posed by the CCRP asks:
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
 ## Introduction 
-The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods tested are used to:
+The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods tested are designed to:
 * a) maximise the openness, inclusivity and trustworthiness of platforms
 * b) maximise potential for collaborative maintenance and knowledge sharing by stakeholders
 * c) maximise availability of data and ease of access to data for stakeholders
