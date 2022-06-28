@@ -1,19 +1,25 @@
 Currently being edited
 
+The principal research question posed by the CCRP asks:
+
+_Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
+
 ## Introduction 
-The Colouring London prototype tests methods of designing, constructing and reproducing of open-source platforms that provide open data on building stocks. These relate to:
-* a) Ethical and inclusive design
-* b) Data category selection & data structuring including stakeholder engagement
-* c) Open data capture, including stakeholder engagement
-* d) Data integration and visualisation & platform interface design
-* e) Reproduction of open-source code.
+The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods tested are used to:
+* a) maximise the openness, inclusivity and trustworthiness of platforms
+* b) maximise potential for collaborative maintenance and knowledge sharing
+* c) maximise availability of data and ease of access to data for stakeholders
+* d) maximise relevance of data to sustainability and resilience research and practice 
+* e) maximise the quality and quantity of data 
+* f) maximise reproducibility of open-source code
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
-## a) Ethical and inclusive design
-The CCRP's ethical framework provides a structure for the assessment of platform processes and features, as well as engagement and dissemination methods, in terms of their contribution to the public good. The CCRP does this by: 
-* Applying tested principles of operation for collaboratively built knowledge/information sharing on stocks that engage stakeholders and provide free information and resources on stocks for the public good.  
-* Combining these with principles developed within the Open knowledge/Open data movements. Use of open data protocols in relation to data disseemiation (e.g. The Open Data Institute's  Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
+## a) Open and inclusive design and knowledge sharing
+Methods include:
+* Integrating principles of development for free collaboratively built, knowledge sharing/information resources on stocks, as successfully tested by The Building Exploratory model.  
+* Extensive, ongoing, consultation with key stakeholders across disciplines and sectors to motivate engagement and secure endorsement to increase trust   
+* Integration of principles advanced by the open knowledge/Open data movements, and use of open data protocols in relation to data dissemination (e.g. The Open Data Institute's Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
 * Checking data capture methods against data ethics assessment tools e.g. the ODI's Data ethics Canvas
 Providing additional checks in relation to the capture of geolocated infrastructure data in relation to personal security of buildings occupiers/uses and society as a whole (e.g. the Locus Charter)
 * Providing additional checks in relation to security of personal data provided platform users adding and/or accessing data (e.g. The General Protection Data Regulation and The Declaration of Human Rights)
