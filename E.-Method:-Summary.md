@@ -7,7 +7,7 @@ _Can open-source platforms providing open data on the composition, performance a
 ## Introduction 
 The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods tested are used to:
 * a) maximise the openness, inclusivity and trustworthiness of platforms
-* b) maximise potential for collaborative maintenance and knowledge sharing
+* b) maximise potential for collaborative maintenance and knowledge sharing by stakeholders
 * c) maximise availability of data and ease of access to data for stakeholders
 * d) maximise relevance of data to sustainability and resilience research and practice 
 * e) maximise the quality and quantity of data 
@@ -15,18 +15,14 @@ The Colouring London prototype uses a range of methods to design, construct, rep
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
-## a) Open and inclusive design and knowledge sharing
+## a) Open and inclusive design and knowledge sharing and trustworthiness
 Methods include:
-* Integrating principles of development for free collaboratively built, knowledge sharing/information resources on stocks, as successfully tested by The Building Exploratory model.  
-* Extensive, ongoing, consultation with key stakeholders across disciplines and sectors to motivate engagement and secure endorsement to increase trust   
-* Integration of principles advanced by the open knowledge/Open data movements, and use of open data protocols in relation to data dissemination (e.g. The Open Data Institute's Data Principles and  Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, 
-* Checking data capture methods against data ethics assessment tools e.g. the ODI's Data ethics Canvas
-Providing additional checks in relation to the capture of geolocated infrastructure data in relation to personal security of buildings occupiers/uses and society as a whole (e.g. the Locus Charter)
-* Providing additional checks in relation to security of personal data provided platform users adding and/or accessing data (e.g. The General Protection Data Regulation and The Declaration of Human Rights)
-* Assessing data types captured in platforms to mitigate against future potential malicious uses of large-scale open datasets released through the project
-* Development of new protocols for partner reproducing code as part of the CCRP programme (See Section B)
-* Transparent platform development processes (e.g. live construction of platform and manual, publication of grants etc.
-* Inclusive, accessible design for all stakeholders- reducing barriers to access.
+* Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing/information resources on stocks, as successfully tested by The Building Exploratory model.  
+* Identifying, consultating with, and developing academic partnerships and ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knoweldge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement 
+* Integrating principles and protocols advanced by the open knowledge/open data movements that promote inclusivity and transparency, making all code and data open and identifying limitations of this
+* Building a data ethics framework against which data capture and dissemination methods are assessed, by combining existing relevant principles and creating new principles where gaps exist and working alongside programmes specialising in this area 
+* Assessing governance models and  the need for a branded programme to drive collaborative research and maintain platform quality; testing an academic governance model
+* Engaging stakeholders in assess platform accessibility and design and providing feedback mechanisms for improvement. 
  
 See also [Section I](https://github.com/colouring-cities/manual/wiki/I.-Ethics,-transparency-and-open-data) 
 
