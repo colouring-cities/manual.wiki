@@ -5,12 +5,12 @@ The principal research question posed by the CCRP asks:
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
 ## Introduction 
-The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods tested are designed to:
+The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are tested to:
 * a) maximise the openness, inclusivity and trustworthiness of platforms
 * b) maximise potential for collaborative maintenance and knowledge sharing by stakeholders
 * c) maximise availability of data and ease of access to data for stakeholders
 * d) maximise relevance of data to sustainability and resilience research and practice 
-* e) maximise the quality and quantity of data 
+* e) maximise the quality and quantity of data, and speed at which it can be generated
 * f) maximise reproducibility of open-source code
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
@@ -24,14 +24,15 @@ Methods include:
 * Engaging stakeholders in assess platform accessibility and design and providing feedback mechanisms for improvement.[See here](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.)
 
 
-## b) Collaborative maintenenance and knowledge sharing
+## b) Collaborative maintenance and knowledge sharing
+Add
 
 ## c) Data category selection and structuring, maximising relevance of data to sustainability and resilience research and practice 
 
 Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
-* Build a draft content framework using data types relating to stock composition and dynamics tested The Building Exploratory's public GIS platform for local building stocks ([See Section E](https://github.com/colouring-cities/manual/wiki/D.-Prototype-platform-development;-Main-influences)).
-* Add relevant building age subcategories in line with findings from research (2010) into the use of age to geolocate typologies and target retrofit (See Section x). 
-* Undertaken a literature review of data types required in sustainability and resilience analysis relating to the stock. Add to draft 
+* Construction of a draft content framework using data types relating to stock composition and dynamics using data categories tested within the The Building Exploratory's public GIS platform 
+* Assess and add relevant subcategories relating to building age- building on findings of 2010 work into value of age data in retrofit targeting (See Section x). 
+* Undertaking of extensive literature review of specific data types required in sustainability and resilience analysis relating to the stock. Add to draft 
 * Release live and continue to test and adjust subcategories through the process of manual data upload and adjustment and stakeholder discussion and set up collaborations with specific stakeholders in relation to improvement of specific data categories. Add/adjust categories to improve effectiveness and efficiency of the platforms and usefulness of the data and to encourage oversight of these by these stakeholders to support the collaboratively maintained system (see below).
 * Undertake consultation with as wide a range of stakeholders as possible (2016-2018) and restructure and reword data categories 
 * Sect key categories and make minimum adjustment to these but fine tune where necessary 
@@ -42,8 +43,7 @@ Steps taken in the selection of main data categories for the Colouring London pr
 See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
 
 ## d) Data capture methods
-
-Four methods are tested in relation to data capture: 
+Four methods are tested to maximise the quality of data, and the amount of data, and the speed at which it can be generated 
 * Bulk upload of existing open datasets
 * Live streaming of open data 
 * Crowdsourcing at building level
