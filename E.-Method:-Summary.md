@@ -17,8 +17,8 @@ Methods tested are summarised below with links to relevant sections of the manua
 
 ## a) Open and inclusive design and knowledge sharing and trustworthiness
 Methods include:
-* Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing/information resources on stocks, as successfully tested by The Building Exploratory model.  
-* Identifying, consultating with, and developing academic partnerships and ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knoweldge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement 
+* Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing centres on stocks, as successfully tested by The Building Exploratory using a combined arts/humanities/science model, incorporating hand-built physical exhibits, bespoke GIS, and other types of spatial data visualisations. See Section 1   
+* Identifying, consulting with, and developing academic partnerships and developing ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knowledge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement 
 * Integrating principles and protocols advanced by the open knowledge/open data movements that promote inclusivity and transparency, making all code and data open and identifying limitations of this
 * Building a data ethics framework against which data capture and dissemination methods are assessed, by combining existing relevant principles and creating new principles where gaps exist and working alongside programmes specialising in this area 
 * Assessing governance models and  the need for a branded programme to drive collaborative research and maintain platform quality; testing an academic governance model
@@ -26,7 +26,9 @@ Methods include:
  
 See also [Section I](https://github.com/colouring-cities/manual/wiki/I.-Ethics,-transparency-and-open-data) 
 
-## b) Data category selection and structuring
+## b) Collaborative maintenenance and knowledge sharing
+
+## c) Data category selection and structuring
 Main data categories and subcategories have been selected as part of the action research method applied since 2016. This has involving extensive assessment of academic paper, consultation with stakeholders, platform testing, and iteration. This process is ongoing, and essential to ensure the platform and its data categories are of maximum ease-of-access, relevance and use to as many stakeholders as possible.
 Steps taken in the selection of main data categories for the Colouring London prototype, and for its subcategories, were as follows:
 
@@ -41,7 +43,7 @@ Steps taken in the selection of main data categories for the Colouring London pr
 
 See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
 
-## c) Data capture methods
+## d) Data capture methods
 
 Four methods are tested in relation to data capture: 
 * Bulk upload of existing open datasets
@@ -52,11 +54,11 @@ Testing also includes assessment of potential feedback loops between methods, re
 
 See also [Section G1] and [Section G2]
 
-## d) Data integration and visualisation methods
+## e) Data integration and visualisation methods
 
 See also Section H
 
-## e) Reproduction and dissemination of open-source code
+## f) Reproduction and dissemination of open-source code
 
 See also Section A, Section B, and Section C.
 
