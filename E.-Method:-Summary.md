@@ -21,9 +21,8 @@ Methods include:
 * Identifying, consulting with, and developing academic partnerships and developing ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knowledge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement.[See here](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.)
 * Integrating principles and protocols advanced by the open knowledge/open data movements that promote inclusivity and transparency, making all code and data open and identifying limitations of this, and building a data ethics framework against which data capture and dissemination methods are assessed, by combining existing relevant principles and creating new principles where gaps exist and working alongside programmes specialising in this area [See here]
 * Assessing governance models and  the need for a branded programme to drive collaborative research and maintain platform quality; testing an academic governance model. [See here](https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding)
-* Engaging stakeholders in assess platform accessibility and design and providing feedback mechanisms for improvement. 
- 
-See also [Section I](https://github.com/colouring-cities/manual/wiki/I.-Ethics,-transparency-and-open-data) 
+* Engaging stakeholders in assess platform accessibility and design and providing feedback mechanisms for improvement.[See here](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.)
+
 
 ## b) Collaborative maintenenance and knowledge sharing
 
