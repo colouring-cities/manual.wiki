@@ -60,19 +60,6 @@ Key outputs 3: framework/protocols for replication/application, models of govern
 
 Objective 4 (Tool sustainability): to reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
 
-Relevant chapters: Discussion and Conclusion
-
- 
-
-Then you would reorganise material for a thesis structure, for example:
-
-    Chapter 1 Introduction: problem statement and background, research questions, aim and objectives, thesis structure
-    Chapter 2 Literature Review (objective 1); here in the end of the chapter you introduce the tiles as core categories and the 4 methods
-    Chapter 3 Methodology: research approach (experimental and explorative, action research, case study research); data collection; github repository;
-    Chapter 4 Core chapter 1 (objective 2): design brief for Colouring London and development process/strategy for data collection (upload for the 4 methods) and for interface/visualisation (colour, layers, interactivity, etc.)
-    Chapter 5 Core chapter 2 (objective 3): development of protocols, models of governance, review/summary of international partners’ github entries
-    Chapter 6 Discussion (objective 4)
-    Chapter 7 Conclusion (objective 4)
 
 ## Introduction 
 
