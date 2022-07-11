@@ -25,7 +25,7 @@ Research design stages for the CCRP have been as follows
 * drafting and structuring of required data categories; 
 * Assessment of current gaps in data availability in UK.
 * Assessment of potential methods of open data capture 
-* ** DATA**
+* **DATA**
 * Secondary: academic publications, databases, etc.
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
