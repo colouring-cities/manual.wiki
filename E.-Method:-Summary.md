@@ -18,21 +18,22 @@ The research design stages for CCRP set up have been as follows
 
 ### Design stage 1: Tool conceptualisation and assessment of need
 * Objective: To develop a theoretical framework for integrated open mapping platforms providing information on the building stock
-** Methods:** 
+** Methods** 
 * Systematic literature review of data types required in the analysis and prediction of building stock resilience and longevity, sustainability and delivering UN Sustainable development Goals; 
 * Assessment of types of information captured in the Building Exploratory knowledge exchange model; 
 * identification of key sources of open building attribute data in the UK, at building level;
 * drafting and structuring of required data categories; 
 * Assessment of current gaps in data availability in UK.
 * Assessment of potential methods of open data capture 
-
 ** Data**
 * Secondary: academic publications, databases, etc.
-* Key outputs: Selection and visual structuring of core data categories used to structure and inform data subcategories;, initial data subcategories;  selection of key methods of data generation
-* Relevant Manual sections: 
+* Key outputs: Selection and visual structuring of core data categories; initial selection and structuring of data subcategories; selection of key methods of data generation for integration
+* Relevant CCRP Manual sections: Add
  
 
-Objective 2 (Tool design and testing): to design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
+### Design stage 2: Tool conceptualisation and assessment of need
+* Objective: To develop a theoretical framework for integrated open mapping platforms providing information on the building stock
+** Methods**Objective 2 (Tool design and testing): to design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
 
 Methods 2: (a) Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
