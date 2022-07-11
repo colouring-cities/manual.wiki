@@ -4,6 +4,60 @@ The principal research question posed by the CCRP asks:
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
+Overall research design:
+
+Objective 1 (Tool conceptualisation/ needs assessment): to develop a theoretical framework for open data ecosystems on the building stock
+
+Method 1: Systematic literature review of: (1) state of the art data categories on the building stock and methods of collecting/generating/visualising open data; (2) their use/usefulness in delivering the SDGs, and (3) current gaps in provision and challenges.
+
+Data: secondary data (academic publications, databases, etc.)
+
+Relevant chapter: literature review
+
+Key output 1: the final core data categories (tiles) [and their potential nesting/sub-categories] and the 4 methods of data generation
+
+ 
+
+Objective 2 (Tool design and testing): to design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
+
+Methods 2: (a) Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
+
+Data: primary (Camden data you collected) and secondary (Camden polygon data)
+
+Relevant chapters: Core chapter 1 – this will include the chapters/sections where you describe the design brief, development process and the Camden example
+
+Key output 2: Colouring London platform and data collection and visualisation for example case study (Camden)
+
+ 
+
+Objective 3 (Tool application and validation): to conduct feasibility study on replicating the prototype on other international case studies/contexts
+
+Methods 3: (a) Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
+
+Data: primary/secondary (their github entries)
+
+Relevant chapters: Core chapter 2 – this will include the chapters/sections chapters/sections where you discuss the adoption of Colouring London and Colouring Cities
+
+Key outputs 3: framework/protocols for replication/application, models of governance, feasibility study
+
+ 
+
+Objective 4 (Tool sustainability): to reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
+
+Relevant chapters: Discussion and Conclusion
+
+ 
+
+Then you would reorganise material for a thesis structure, for example:
+
+    Chapter 1 Introduction: problem statement and background, research questions, aim and objectives, thesis structure
+    Chapter 2 Literature Review (objective 1); here in the end of the chapter you introduce the tiles as core categories and the 4 methods
+    Chapter 3 Methodology: research approach (experimental and explorative, action research, case study research); data collection; github repository;
+    Chapter 4 Core chapter 1 (objective 2): design brief for Colouring London and development process/strategy for data collection (upload for the 4 methods) and for interface/visualisation (colour, layers, interactivity, etc.)
+    Chapter 5 Core chapter 2 (objective 3): development of protocols, models of governance, review/summary of international partners’ github entries
+    Chapter 6 Discussion (objective 4)
+    Chapter 7 Conclusion (objective 4)
+
 ## Introduction 
 The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are tested to:
 * a) maximise the openness, inclusivity and trustworthiness of platforms
