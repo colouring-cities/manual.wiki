@@ -17,8 +17,8 @@ The Colouring Cities Research Programme uses a range of methods to design, const
 The research design stages for CCRP set up have been as follows
 
 ### Design stage 1: Tool conceptualisation and assessment of need
-* Objective: To develop a theoretical framework for integrated open mapping platforms providing information on the building stock
-* **Methods** 
+Objective: To develop a theoretical framework for integrated open mapping platforms providing information on the building stock
+**Methods** 
 * Systematic literature review of data types required in the analysis and prediction of building stock resilience and longevity, sustainability and delivering UN Sustainable development Goals; 
 * Assessment of types of information captured in the Building Exploratory knowledge exchange model; 
 * identification of key sources of open building attribute data in the UK, at building level;
