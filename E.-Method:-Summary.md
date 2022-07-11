@@ -1,21 +1,36 @@
 Currently being edited
 
-The principal research question posed by the CCRP asks:
+## Introduction
+
+The principal research question posed by the Colouring Cities Research programme asks:
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-Overall research design:
+The Colouring Cities Research Programme uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are developed and tested with a view to maximising:
+* a) relevance of data to sustainability and resilience research and practice 
+* b) accessibility and integration of data for use by national stakeholders
+* c) quality and quantity of data, and speed at which it can be generated
+* d) collaborative maintenance and knowledge sharing by national stakeholders
+* e) openness, inclusivity and trustworthiness of data sharing platforms
+* f) reproducibility of open-source platform design and knowledge and data sharing across countries
 
-Objective 1 (Tool conceptualisation/ needs assessment): to develop a theoretical framework for open data ecosystems on the building stock
+The research design stages for CCRP set up have been as follows
 
-Method 1: Systematic literature review of: (1) state of the art data categories on the building stock and methods of collecting/generating/visualising open data; (2) their use/usefulness in delivering the SDGs, and (3) current gaps in provision and challenges.
+**Design stage 1: Tool conceptualisation and assessment of need**
+Objective: To develop a theoretical framework for integrated open spatial data platforms on the building stock
+** Methods:** 
+* Systematic literature review of data types required in the analysis and prediction of building stock resilience and longevity, sustainability and delivering UN Sustainable development Goals; 
+* Assessment of types of information captured in the Building Exploratory knowledge exchange model; 
+* identification of key sources of open building attribute data in the Uk, at building level;
+* drafting and structuring of required data categories; 
+* Assessment of current gaps in data availability in UK.
+* Assessment of potential methods of open data capture 
+current gaps in data availability in UK.
 
-Data: secondary data (academic publications, databases, etc.)
-
-Relevant chapter: literature review
-
-Key output 1: the final core data categories (tiles) [and their potential nesting/sub-categories] and the 4 methods of data generation
-
+** Data**
+* Secondary: academic publications, databases, etc.
+* Key outputs: Selection and visual structuring of core data categories used to structure and inform data subcategories;, initial data subcategories;  selection of key methods of data generation
+* Relevant Manual sections: 
  
 
 Objective 2 (Tool design and testing): to design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
@@ -59,13 +74,7 @@ Then you would reorganise material for a thesis structure, for example:
     Chapter 7 Conclusion (objective 4)
 
 ## Introduction 
-The Colouring London prototype uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are tested to:
-* a) maximise the openness, inclusivity and trustworthiness of platforms
-* b) maximise potential for collaborative maintenance and knowledge sharing by stakeholders
-* c) maximise availability of data and ease of access to data for stakeholders
-* d) maximise relevance of data to sustainability and resilience research and practice 
-* e) maximise the quality and quantity of data, and speed at which it can be generated
-* f) maximise reproducibility of open-source code
+
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
