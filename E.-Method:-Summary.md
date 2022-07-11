@@ -7,12 +7,12 @@ The principal research question posed by the Colouring Cities Research programme
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
 The Colouring Cities Research Programme uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are developed and tested with a view to maximising:
-* a) relevance of data to sustainability and resilience research and practice 
-* b) accessibility and integration of data for use by national stakeholders
-* c) quality and quantity of data, and speed at which it can be generated
-* d) collaborative maintenance and knowledge sharing by national stakeholders
-* e) openness, inclusivity and trustworthiness of data sharing platforms
-* f) reproducibility of open-source platform design and knowledge and data sharing across countries
+* relevance of data to sustainability and resilience research and practice 
+* accessibility and integration of data for use by national stakeholders
+* quality and quantity of data, and speed at which it can be generated
+* collaborative maintenance and knowledge sharing by national stakeholders
+* openness, inclusivity and trustworthiness of data sharing platforms
+* reproducibility of open-source platform design and knowledge and data sharing across countries
 
 The research design stages for CCRP set up have been as follows
 
