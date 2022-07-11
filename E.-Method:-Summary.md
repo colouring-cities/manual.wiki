@@ -14,10 +14,10 @@ The Colouring Cities Research Programme uses a range of methods to design, const
 * openness, inclusivity and trustworthiness of data sharing platforms
 * reproducibility of open-source platform design and knowledge and data sharing across countries
 
-The research design stages for CCRP set up have been as follows
+Research design stages for the CCRP have been as follows
 
 ### Design stage 1: Tool conceptualisation and assessment of need
-OBJECTIVE: To develop a theoretical framework for content selection and structuring
+* **OBJECTIVE**: To develop a theoretical framework for data type selection and structuring
 * **METHODS** 
 * Systematic literature review of data types required in the analysis and prediction of building stock resilience and longevity, sustainability and delivering UN Sustainable development Goals; 
 * Assessment of types of information captured in the Building Exploratory knowledge exchange model; 
@@ -34,18 +34,16 @@ OBJECTIVE: To develop a theoretical framework for content selection and structur
 See also CCRP Manual section x
  
 
-### Design stage 2: Tool conceptualisation and assessment of need
-* Objective: To develop a theoretical framework for integrated open mapping platforms providing information on the building stock
-** Methods**Objective 2 (Tool design and testing): to design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
-
+### Design stage 2: Tool design and testing
+* OBJECTIVE 2: To design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
+* **METHODS**
 Methods 2: (a) Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
-Data: primary (Camden data you collected) and secondary (Camden polygon data)
+** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
 
-Relevant chapters: Core chapter 1 – this will include the chapters/sections where you describe the design brief, development process and the Camden example
+* **KEY OUTPUTS**: Colouring London platform prototype interface, and data collection and visualisation case study (Camden)
 
-Key output 2: Colouring London platform and data collection and visualisation for example case study (Camden)
-
+See also Manual:  design brief, development process and the Camden example - add links 
  
 
 Objective 3 (Tool application and validation): to conduct feasibility study on replicating the prototype on other international case studies/contexts
