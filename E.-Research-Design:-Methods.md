@@ -32,16 +32,17 @@ As part of design Stage 1 the following areas were reviewed:
 * v)    Availability of required geospatial data types for the London and the UK; 
 * vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
-* viii) Open data platforms, crowdsourcing models, and open data ethics frameworks.
+* viii) The building exploratory action research model for the development of free knowledge exchange centres about local buildings stocks;
+* viii) Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
 ### Sources/data used
 United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
 
 ### Key outputs
-*  Choice of main data categories and subcategories to be collected
-*  Choice of selection of key methods of data generation for integration
-* iii) Identification of key sources of open building attribute data in the UK, at building level and of gaps (Link);
-See also CCRP Manual section x
+*  Decision relating to 12 main data categories, and their initial structuring, to support data capture on composition, quality and dynamics;
+*  Source information of all relevant open data able to be tested within a prototype for London;
+*  Decision on use of GIS based interface able to integrated and layer  and map diverse data types in a way accessible to stakeholders; 
+*  Decision 
  
 
 ### Design stage 2: Tool design and testing
