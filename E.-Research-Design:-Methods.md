@@ -32,7 +32,7 @@ To produce a theoretical framework and to begin the conceptualise the platform/t
 * vii) Open data platforms, crowdsourcing models, and open data ethics frameworks.
 
 * **Sources/data**
-* These included:  United Nations publications; academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock; stakeholder consultation.
+* These included:  United Nations publications; academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; online GIS platforms; online open data platforms; UK databases relating to the building stock; expert/stakeholder interviews/consultation.
 
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
