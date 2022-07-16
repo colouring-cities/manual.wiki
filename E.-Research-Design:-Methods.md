@@ -48,9 +48,10 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
 
+
 ## Design stage 2: Tool design, construction and testing.
 
-### Objective: To design and build the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
+### Objective: To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
 * i)  Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
@@ -61,9 +62,6 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 * vi) Production of mockup main interface pages - visuals and operation- with graphic designer;
 * vii) Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
 * vi) Consultation with stakeholders on first stage interface design and release (2018) of   Choice of name - Colouing London - for prototype, and purchase of domain names.
-
- and repository means   ) 
-* ii) Testing on Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
 
 ** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
