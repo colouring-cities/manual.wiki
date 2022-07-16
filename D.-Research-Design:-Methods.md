@@ -75,9 +75,12 @@ To design, build and test the prototype interactive digital platform/interface f
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
 
 ### Key outputs 
-* Publicly accessible operational prototype platform; 
+* Permissions for footprint access
+* Operational prototype platform; 
 * Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
-* Availability of Colouring London open code via GitHub;
+* Open code availability on GitHub
+* Documentations of iterations on GitHub. 
+integration of new methods of capturing dynamics data and allowing knowledge and data transfer between the public, historians and historic environment and others with expert knowledge of stocks working outside data science, and those involved in scientific research. 
 * Data category testing; 
 
 
