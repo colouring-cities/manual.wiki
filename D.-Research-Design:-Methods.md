@@ -29,11 +29,12 @@ As part of Design Stage 1 the following areas were reviewed:
 * 2)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
 * 3)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * 4)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* 5)    vailability of required geospatial data types in the UK/London; 
+* 5)    Availability of required geospatial data types in the UK/London; 
 * 6)   Current and historical building attribute data maps, and data visualisation platforms (international);
-* 7)  Geographic Information systems and their value in data collection, collation and visualisation; 
-* 8) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
+* 7)   Geographic Information systems and their value in data collection, collation and visualisation; 
+* 8)  The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
 * 9)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
+* 10)  Open data platform governance models.
 
 ### Resources/data used
 United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Access to expert input in specific subject areas.
@@ -94,7 +95,11 @@ To design, build and test the prototype interactive digital platform/interface f
 To assess the feasibility of replicating the Colouring London prototype in other international contexts
 
 ### Methods
-Creation of branded academic programme, Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
+* Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
+* Create branded academic programme to allow for quality control;
+* Develop protocols;
+* Test academic governance model 
+, Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
 
 ### Data
 Github entries
