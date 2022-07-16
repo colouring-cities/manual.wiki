@@ -17,16 +17,14 @@ The Colouring Cities Research Programme uses a range of methods to design, const
 Research design stages for the CCRP have been as follows:
 
 ### Design stage 1: Tool conceptualisation and assessment of need
-* **OBJECTIVE**: To develop a theoretical framework for data type selection, structuring, capture and open release
+* **OBJECTIVE**: To develop a theoretical framework that addresses data type selection, data structuring, data capture and open release
 * **METHODS** 
-* Systematic literature review of data types required in the analysis and prediction of building stock resilience and longevity, sustainability and delivering UN Sustainable development Goals; 
-* Assessment of types of information captured in the Building Exploratory knowledge exchange model (Link); 
-* identification of key sources of open building attribute data in the UK, at building level (Link);
-* drafting and structuring of required data categories; 
-* Assessment of current gaps in data availability in UK.
-* Assessment of potential methods of geospatial open data capture 
-* Identification of suitable methods of Assessment of potential methods of open data capture 
+i) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
+ii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
+iii) Identification of key sources of open building attribute data in the UK, at building level and of gaps (Link);
+iv)   Assessment of spatial of mapping platforms Identification of suitable methods of Assessment of potential methods of open data capture 
 * **DATA**
+
 * Secondary: academic publications, databases, etc.
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
@@ -43,7 +41,7 @@ Methods 2: (a) Active research for the design process; and (b) single case study
 ** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
 
 * **KEY OUTPUTS**: Colouring London platform prototype interface, and data collection and visualisation case study (Camden)
-
+iv)  Drafting and structuring of data categories;
 See also Manual:  design brief, development process and the Camden example - add links 
  
 
