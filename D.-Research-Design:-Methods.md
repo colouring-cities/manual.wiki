@@ -71,7 +71,8 @@ To design, build and test the prototype interactive digital platform/interface f
 * 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
 * 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
 * 15)   Ongoing addition and improvement of categories
-* 16)   Integration of features allowing data quality to be assessed. 
+* 16)   Integration of features allowing data quality to be assessed
+* 17) Digital twins (infrastructure) and AI initiatives - add. 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
@@ -93,11 +94,19 @@ To design, build and test the prototype interactive digital platform/interface f
 To assess the feasibility of replicating the Colouring London prototype in other international contexts
 
 ### Methods
-(a) Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
+Creation of branded academic programme, Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
 
-Data: primary/secondary (their github entries)
+### Data
+Github entries
 
-Key outputs 3: framework/protocols for replication/application, models of governance, feasibility study
+### Key outputs
+* 7 international case studies currently working on reproduction;
+* Live site development and testing;
+* Governance model development and testing;
+* Protocol development (first iteration);
+* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+* International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
+* testing of low cost operational model
 
  
 
