@@ -63,10 +63,10 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 * vii)  Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
 * viii) Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
 * ix)   Application of second phase funding to support core team;  
-* ix)   Live release of platform (2018) and ongoing testing/iteration;
-* x)    Application and securing  innovation funding to test live streaming into 3D commercial model;
-* xi)   Testing of semi-automated methods of building age data production;
-* xi)   Set up of collaborative maintenance system Testing of semi-automated methods of building age data production;
+* x)    Live release of platform (2018) and ongoing testing/iteration;
+* xi)   Application and securing  innovation funding to test live streaming into 3D commercial model;
+* xii)  Testing of semi-automated methods of building age data production;
+* xiii) Set up of collaborative maintenance system Testing of semi-automated methods of building age data production;
 
 
 
