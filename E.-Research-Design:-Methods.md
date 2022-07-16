@@ -17,21 +17,25 @@ The Colouring Cities Research Programme (CCRP) tests multiple methods in the des
 Research design stages, to date, for the CCRP, have been as follows:
 
 ## Design stage 1: Tool conceptualisation and assessment of need
-* **OBJECTIVE**: To develop a theoretical framework that addresses data type selection, data structuring, data capture and open release
+* **OBJECTIVE**: To develop a theoretical framework that provides a rationale for: choice for data types included; data structuring; data capture methods, and open data release.
 
 ### Methods
-i) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
-ii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
-iii) Identification of key sources of open building attribute data in the UK, at building level and of gaps (Link);
-iv)   Assessment of spatial of mapping platforms Identification of suitable methods of Assessment of potential methods of open data capture 
+* i)  Assessment of global sustainability targets for cities in terms of the United Nation's New urban Agenda
+* ii) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
+* iii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
+* iv) Assessment of building attribute data maps, and data visualisation platforms
+* v) Location of research in the context of the open knowledge/open data movement 
+* Location of research
+
 
 * **DATA**
-
 * Secondary: academic publications, databases, etc.
+
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
 *  initial selection and structuring of data subcategories
 *  selection of key methods of data generation for integration
+* iii) Identification of key sources of open building attribute data in the UK, at building level and of gaps (Link);
 See also CCRP Manual section x
  
 
