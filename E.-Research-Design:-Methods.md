@@ -16,13 +16,13 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily produced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The four main research design stages for the CCRP are described below.
+The four design stages for the CCRP are described below.
 
 ## Design stage 1: Tool conceptualisation and assessment of need
 * **Objective**: To develop a theoretical framework that provides a rationale and context for the choice of: data types; data structuring; data capture methods, and open data visualisation and release.
 
 ### Method
-To produce a theoretical framework and to begin the conceptualise the platform/tool each of the following areas were reviewed:
+In order to produce a theoretical framework, and to begin the conceptualise the tool, each of the following areas were reviewed:
 * i) United Nation's Sustainable Development Goals; the UN New Urban Agenda; current issues in UK in relation to these UN targets; 
 * ii) Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 * iii) Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
