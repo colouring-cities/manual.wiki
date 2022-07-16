@@ -48,11 +48,14 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
 
-## Design stage 2: Tool design and testing.
+## Design stage 2: Tool design, construction and testing.
 
-### Objective: To design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
-* **METHODS**
-Methods 2: (a) Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
+### Objective: To design and build the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
+
+### Method:
+* i) Development of data category graphic, for main data types, with graphic design input, to enable it to also act as interface keypad and as logo.
+* ii)Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
+
 
 ** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
 
