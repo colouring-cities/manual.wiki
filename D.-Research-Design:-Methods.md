@@ -27,13 +27,13 @@ To develop a theoretical framework that provides a rationale and context for the
 As part of Design Stage 1 the following areas were reviewed:
 * 1)    United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
 * 2)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
-* iii)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
-* iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* v)    Availability of required geospatial data types in the UK/London; 
-* vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
-* vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
-* viii) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
-* ix)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
+* 3)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
+* 4)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
+* 5)    Availability of required geospatial data types in the UK/London; 
+* 6)   Current and historical building attribute data maps, and data visualisation platforms (international);
+* 7)  Geographic Information systems and their value in data collection, collation and visualisation; 
+* 8) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
+* 9)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
 ### Sources/data used
 United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
@@ -55,21 +55,21 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
-* i)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface;
-* ii)   Testing of methods of mapping change;  
-* iii)   Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
-* iv)  Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* v)   Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
-* vi)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
-* vii)   Production of mockup main interface pages - visuals and operation- with graphic designer;
-* viii)  Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
-* ix)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
-* x)     Application of second phase funding to support core team;  
-* xi)    Live release of platform (2018) and ongoing testing/iteration;
-* xii)   Application and securing  innovation funding to test live streaming into 3D commercial model;
-* xiii)  Testing of semi-automated methods of building age data production;
-* xiv)   Ongoing stakeholder  consultation and  research collaborations/research funding bid set-up to support platform development and content improvement (2021/ongoing);
-* xv)    Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
+* 1)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface;
+* 2)   Testing of methods of mapping change;  
+* 3)   Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
+* 4)  Application for first stage funding for  appointment of a technical architect to build platform (2017);
+* 5)   Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
+* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
+* 7)   Production of mockup main interface pages - visuals and operation- with graphic designer;
+* 8)  Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
+* 10)     Application of second phase funding to support core team;  
+* 11)    Live release of platform (2018) and ongoing testing/iteration;
+* 12)   Application and securing  innovation funding to test live streaming into 3D commercial model;
+* 13)  Testing of semi-automated methods of building age data production;
+* 14)   Ongoing stakeholder  consultation and  research collaborations/research funding bid set-up to support platform development and content improvement (2021/ongoing);
+* 15)    Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
 
 ### Sources/data
  primary (Camden data you collected) and secondary (Camden polygon data)
