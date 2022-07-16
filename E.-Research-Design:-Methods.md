@@ -6,14 +6,15 @@ The principal research question posed by the Colouring Cities Research programme
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The Colouring Cities Research Programme (CCRP) tests multiple methods in the design, construction, reproduction and evaluation of the CCRP model. Methods are developed and tested with a view to:
-* ensuring relevance of data to those work to improve the sustainability,resilience, quality and efficiency of the building stock, and unpicking complex urban problems 
-* maximising accessibility and integration of geospatial data for use by national stakeholders
-* maximising quality and quantity of geospatial data, and the speed at which it can be generated
-* maximising opportunities for collaborative maintenance and knowledge sharing by national stakeholders
-* increasing openness, inclusivity, trustworthiness, and ethical standards within data sharing platforms on building stocks
-* maximising reproducibility of open-source code for CCRP platform design and knowledge and data sharing across countries
-* producing large-scale open geospatial datasets on stocks across countries suitable for analysis using AI and machine learning
+The Colouring Cities Research Programme (CCRP) tests multiple methods in relation to the design, construction, reproduction and evaluation of the CCRP model. Overall objective are to ensure that: 
+* geospatial data provided by platforms is able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock;
+* geospatial data provided by platforms is able to improve understanding the stock as a dynamic system; 
+* geospatial data provided by platforms is of a scale and quality able to support greater experimentation with AI and machine learning approaches to data analysis and forecasting.
+* platforms maximise openness and accessibility of geospatial data for all stakeholders;
+* platforms maximise opportunities for collaborative maintenance and knowledge sharing by national stakeholders;
+* increasing openness, inclusivity, trustworthiness, and ethical standards within data sharing platforms on building stocks;
+* maximising reproducibility of open-source code for CCRP platform design and knowledge and data sharing across countries;
+
 
 Research design stages, to date, for the CCRP, have been as follows:
 
