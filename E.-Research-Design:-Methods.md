@@ -24,23 +24,24 @@ The four design stages for the CCRP are described below.
 To develop a theoretical framework that provides a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrates the grounding of these choices in established ideas.
 
 ### Method
-As part of design Stage 1 the following areas were reviewed:
+As part of Design Stage 1 the following areas were reviewed:
 * i)    United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
 * ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 * iii)  Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
 * iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* v)    Availability of required geospatial data types for the London and the UK; 
+* v)    Availability of required geospatial data types in the UK; 
 * vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
 * viii) The building exploratory action research model for the development of free knowledge exchange centres about local buildings stocks;
-* viii) Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
+* ix)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
 ### Sources/data used
-United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
+United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
 
 ### Key outputs
-*  Decision relating to 12 main data categories, and their initial structuring, to support data capture on composition, quality and dynamics;
-*  Source information of all relevant open data able to be tested within a prototype for London;
+*  Selection of 12 main data categories, and their initial structuring, to support data capture on composition, quality and dynamics and to advance research into the stock as a dynamic system;
+*  Selection of London as the prototype platform 
+*  Source information for all relevant open datasets able to be tested within a prototype for London;
 *  Decision on use of GIS based interface able to integrated and layer  and map diverse data types in a way accessible to stakeholders; 
 *  Decision 
  
