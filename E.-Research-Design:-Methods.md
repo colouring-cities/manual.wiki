@@ -19,7 +19,9 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 The four design stages for the CCRP are described below.
 
 ## Design stage 1: Tool conceptualisation and assessment of need.
-* **Objective**: To develop a theoretical framework that provides a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrates the grounding of these choices in established ideas.
+
+### Objective: To develop a theoretical framework that provides a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrates the grounding of these choices in established ideas.
+
 ### Method
 As part of design Stage 1 the following areas were reviewed:
 * i)    United Nation's Sustainable Development Goals; the UN New Urban Agenda; current issues in UK in relation to these UN targets; 
