@@ -26,8 +26,8 @@ To develop a theoretical framework that provides a rationale and context for the
 ### Method
 As part of Design Stage 1 the following areas were reviewed:
 * i)    United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
-* ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
-* iii)  Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
+* ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
+* iii)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
 * v)    Availability of required geospatial data types in the UK; 
 * vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
