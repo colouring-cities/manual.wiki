@@ -35,8 +35,8 @@ As part of Design Stage 1 the following areas were reviewed:
 * 8) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
 * 9)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
-### Sources/data used
-United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
+### Resources/data used
+United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Access to expert input in specific subject areas.
 
 ### Key outputs
 *  Selection of 12 main data categories, and their initial structuring;
@@ -64,18 +64,23 @@ To design, build and test the prototype interactive digital platform/interface f
 * 7)    Production of mockup main interface pages - visuals and operation- with graphic designer;
 * 8)    Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
 * 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
-* 10)   Application of second phase funding to support core team;  
-* 11)   Live release of platform (2018) and ongoing testing/iteration;
-* 12)   Application and securing  innovation funding to test live streaming into 3D commercial model and esting of semi-automated methods of building age data production (2019-20);
+* 10)   Application for second phase funding to support core team;  
+* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
+* 12)   testing live streaming of data 3D model, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
 * 14)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
-* 15)   Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
+* 15)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (20201- 22);
+* 16)   Ongoing addition and improvement of categories 
 
-### Sources/data
- primary (Camden data you collected) and secondary (Camden polygon data)
+### Resources/data 
+100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
 
-* **KEY OUTPUTS**: Colouring London platform prototype interface, and data collection and visualisation case study (Camden)
-iv)  Drafting and structuring of data categories;
-See also Manual:  design brief, development process and the Camden example - add links 
+### Key outputs 
+* Publicly accessible operational prototype platform; 
+* Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
+* Availability of Colouring London open code via GitHub;
+* Data category testing; 
+
+
  
 
 Objective 3 (Tool application and validation): to conduct feasibility study on replicating the prototype on other international case studies/contexts
