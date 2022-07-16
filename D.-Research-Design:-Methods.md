@@ -63,13 +63,15 @@ To design, build and test the prototype interactive digital platform/interface f
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
 * 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
 * 8)    Techncial implemention of mockup designs
-* 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
+* 9)    Consultation with stakeholders on first stage interface design- integration of feedback. request for logos from public institutions to increase trust in platform;
 * 10)    Application for second phase funding to support core team;  
-* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
-* 12)   testing live streaming of data 3D model, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
+* 11)    Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
+* 12)    Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
+* 13) Testing of interoperability of data;  
 * 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
 * 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
-* 15)   Ongoing addition and improvement of categories 
+* 15)   Ongoing addition and improvement of categories
+* 16)   Integration of features allowing data quality to be assessed. 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
