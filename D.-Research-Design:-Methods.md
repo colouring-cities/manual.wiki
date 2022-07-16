@@ -66,9 +66,8 @@ To design, build and test the prototype interactive digital platform/interface f
 * 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
 * 10)   Application of second phase funding to support core team;  
 * 11)   Live release of platform (2018) and ongoing testing/iteration;
-* 12)   Application and securing  innovation funding to test live streaming into 3D commercial model;
-* 13)   Testing of semi-automated methods of building age data production;
-* 14)   Ongoing stakeholder  consultation and  research collaborations/research funding bid set-up to support platform development and content improvement (2021/ongoing);
+* 12)   Application and securing  innovation funding to test live streaming into 3D commercial model and esting of semi-automated methods of building age data production (2019-20);
+* 14)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
 * 15)   Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
 
 ### Sources/data
