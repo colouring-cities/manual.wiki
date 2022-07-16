@@ -25,10 +25,9 @@ Research design stages, to date, for the CCRP, have been as follows:
 * iii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
 * iv) Assessment of building attribute data maps, and data visualisation platforms
 * v) Location of research in the context of the open knowledge/open data movement 
-* Location of research
 
 * **DATA**
-* Secondary: United Nations publications; academic publications relating to energy reduction, energy and waste flows, the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock.
+* Secondary: United Nations publications; academic publications relating to energy reduction, energy and waste flows, the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock; stakeholder consultation.
 
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
