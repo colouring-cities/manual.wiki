@@ -6,23 +6,25 @@ The principal research question posed by the Colouring Cities Research programme
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The Colouring Cities Research Programme uses a range of methods to design, construct, reproduce and evaluate the CCRP model for open-data platforms on building stocks. Methods are developed and tested with a view to:
-* ensuring relevance of collection of specific types of data for use in sustainability and resilience research and practice 
-* maximising accessibility and integration of data for use by national stakeholders
-* maximising quality and quantity of data, and speed at which it can be generated
+The Colouring Cities Research Programme (CCRP) tests multiple methods in the design, construction, reproduction and evaluation of the CCRP model. Methods are developed and tested with a view to:
+* ensuring relevance of data to those work to improve the sustainability,resilience, quality and efficiency of the building stock
+* maximising accessibility and integration of geospatial data for use by national stakeholders
+* maximising quality and quantity of geospatial data, and the speed at which it can be generated
 * maximising opportunities for collaborative maintenance and knowledge sharing by national stakeholders
-* maximising openness, inclusivity and trustworthiness of data sharing platforms
-* maximising reproducibility of open-source platform design and knowledge and data sharing across countries
+* increasing openness, inclusivity, trustworthiness, and ethical standards within data sharing platforms on building stocks
+* maximising reproducibility of open-source code for CCRP platform design and knowledge and data sharing across countries
 
-Research design stages for the CCRP have been as follows:
+Research design stages, to date, for the CCRP, have been as follows:
 
-### Design stage 1: Tool conceptualisation and assessment of need
+## Design stage 1: Tool conceptualisation and assessment of need
 * **OBJECTIVE**: To develop a theoretical framework that addresses data type selection, data structuring, data capture and open release
-* **METHODS** 
+
+### Methods
 i) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
 ii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
 iii) Identification of key sources of open building attribute data in the UK, at building level and of gaps (Link);
 iv)   Assessment of spatial of mapping platforms Identification of suitable methods of Assessment of potential methods of open data capture 
+
 * **DATA**
 
 * Secondary: academic publications, databases, etc.
