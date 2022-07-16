@@ -20,7 +20,8 @@ Research design stages, to date, for the CCRP, have been as follows:
 * **OBJECTIVE**: To develop a theoretical framework that provides a rationale for: choice for data types included; data structuring; data capture methods, and open data release.
 
 ### Methods
-* i)  Assessment of global sustainability targets for cities in terms of the United Nation's New urban Agenda
+Assessment of:
+* i) global sustainability targets for cities in terms of the United Nation's New urban Agenda
 * ii) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
 * iii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
 * iv) Assessment of building attribute data maps, and data visualisation platforms
