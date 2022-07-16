@@ -44,12 +44,13 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 *  Decision to use GIS approaches to create a new type of integrated platform, able to, simultaneously: visualise, collate and provide access on data on stock composition, quality and dynamics; reveal underlying rules of operation for stocks as dynamic system;and provide access to diverse stakeholders through visualisation; 
 *  Selection of open data, and open source code, model, and a collaborative maintenance system to maximise opportuities for knowledge sharing and to reduce long-term maintenance costs;
 *  Selection of live action research model to allow for incremental development necessary to create a multifaceted, resilient platform design;
-*  Selection of London as the city for prototype development.
+*  Selection of London as the city for prototype development;
+*  Selection of data capture methods to be tested and integrated
+*  Specification for technical input required and related funding requirements.
 
- 
+## Design stage 1: Tool design and testing.
 
-### Design stage 2: Tool design and testing
-* OBJECTIVE 2: To design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
+### Objective: To design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
 * **METHODS**
 Methods 2: (a) Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
