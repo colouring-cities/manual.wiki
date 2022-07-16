@@ -25,7 +25,7 @@ To develop a theoretical framework that provides a rationale and context for the
 
 ### Method
 As part of design Stage 1 the following areas were reviewed:
-* i)    United Nation's Sustainable Development Goals; the UN New Urban Agenda; current issues in UK in relation to these UN targets; 
+* i)    United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
 * ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 * iii)  Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
 * iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
@@ -34,7 +34,8 @@ As part of design Stage 1 the following areas were reviewed:
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
 * viii) Open data platforms, crowdsourcing models, and open data ethics frameworks.
 
-### Sources/data used:  United Nations publications; academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; online GIS platforms; online open data platforms; UK databases relating to the building stock; expert/stakeholder interviews/consultation.
+### Sources/data used
+United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
 
 ### Key outputs
 *  Choice of main data categories and subcategories to be collected
