@@ -26,8 +26,8 @@ As part of design Stage 1 the following areas were reviewed:
 * ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 * iii)  Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
 * iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* v)    Availability of required data types for the UK 
-* vi)   Current and historical building attribute data maps, and data visualisation platforms (international)
+* v)    Availability of required geospatial data types for the London and the UK; 
+* vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
 * viii) Open data platforms, crowdsourcing models, and open data ethics frameworks.
 
