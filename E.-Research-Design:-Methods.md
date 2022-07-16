@@ -32,7 +32,7 @@ As part of Design Stage 1 the following areas were reviewed:
 * v)    Availability of required geospatial data types in the UK; 
 * vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
-* viii) The building exploratory action research model for the development of free knowledge exchange centres about local buildings stocks;
+* viii) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
 * ix)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
 ### Sources/data used
@@ -40,15 +40,15 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 
 ### Key outputs
 *  Selection of 12 main data categories, and their initial structuring;
-*  Decision to capture geospatial data at building footprint level for all building in the city ;
+*  Decision to capture geospatial data at building footprint level for all buildings in the city ;
 *  Decision to use GIS approaches to create a new type of integrated platform, able to, simultaneously: visualise, collate and provide access on data on stock composition, quality and dynamics; reveal underlying rules of operation for stocks as dynamic system;and provide access to diverse stakeholders through visualisation; 
-*  Selection of open data, and open source code, model, and a collaborative maintenance system to maximise opportuities for knowledge sharing and to reduce long-term maintenance costs;
-*  Selection of live action research model to allow for incremental development necessary to create a multifaceted, resilient platform design;
+*  Decision to produce a a model for open data, open source code platforms operating collaborative maintenance systems, to maximise opportuities for knowledge sharing and to reduce long-term maintenance costs;
+*  Decision to develop the prototype as a live action research model to allow for incremental development necessary to create a multifaceted, resilient platform design;
 *  Selection of London as the city for prototype development;
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
 
-## Design stage 1: Tool design and testing.
+## Design stage 2: Tool design and testing.
 
 ### Objective: To design a prototype interactive digital platform/interface and a data visualisation strategy for the effective sharing of open data on the building stock
 * **METHODS**
