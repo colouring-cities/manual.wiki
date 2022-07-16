@@ -51,7 +51,8 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 
 ## Design stage 2: Tool design, construction and testing.
 
-### Objective: To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
+### Objective
+To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
 * i)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
@@ -66,7 +67,8 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 * x)    Live release of platform (2018) and ongoing testing/iteration;
 * xi)   Application and securing  innovation funding to test live streaming into 3D commercial model;
 * xii)  Testing of semi-automated methods of building age data production;
-* xiii) Set up of collaborative maintenance system Testing of semi-automated methods of building age data production;
+* xiii) Ongoing stakeholder  consultation and  research collaborations/research funding bid set-up to support platform development and content improvement (2021/ongoing);
+* xiv)  Neogtiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
 
 
 
