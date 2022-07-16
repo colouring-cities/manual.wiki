@@ -19,19 +19,20 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 The four main research design stages for the CCRP are described below.
 
 ## Design stage 1: Tool conceptualisation and assessment of need
-* **Objective**: To develop a theoretical framework that provides a rationale and context for the choice of: data types; data structuring; data capture methods, and open data release.
+* **Objective**: To develop a theoretical framework that provides a rationale and context for the choice of: data types; data structuring; data capture methods, and open data visualisation and release.
 
 ### Method
-To produce the framework and to begin the conceptualise the platform/tool each of the following areas were assessed:
-* i) United Nation's Sustainable Development Goals and its New Urban Agenda, as well as current issues in UK with meeting UN targets 
-* ii) Literature relating to common types of data currently being used, sought by academic researchers in relation to the analysis of sustainability, resilience, adaptability, efficiency and quality in relation to the building stock; 
-* iii) Types of data commonly used by stakeholders involved in the design, construction, and management outside academia - e.g. in government, industry, third sector, public (Link); 
-* iv) Current and historical building attribute data maps, and data visualisation platforms
-* v) Geographic Information systems and their value in data collation 
-* vi) Open data platforms, crowdsourcing models, and open data ethics frameworks.
+To produce a theoretical framework and to begin the conceptualise the platform/tool each of the following areas were reviewed:
+* i) United Nation's Sustainable Development Goals; the UN New Urban Agenda; current issues in UK in relation to these UN targets; 
+* ii) Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
+* iii) Literature on types of data commonly used sought to anaylse urban complexity; and stocks as  dynamic systems subject to underlying rules of operation; 
+* iv) Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
+* v) Current and historical building attribute data maps, and data visualisation platforms (international)
+* vi) Geographic Information systems and their value in data collection, collation and visualisation; 
+* vii) Open data platforms, crowdsourcing models, and open data ethics frameworks.
 
-* **DATA**
-* Secondary: United Nations publications; academic publications relating to energy reduction, energy and waste flows, the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock; stakeholder consultation.
+* **Sources/data**
+* These included:  United Nations publications; academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock; stakeholder consultation.
 
 * **KEY OUTPUTS**
 *  Selection and visual structuring of core data categories
