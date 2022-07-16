@@ -29,7 +29,7 @@ As part of Design Stage 1 the following areas were reviewed:
 * ii)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
 * iii)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * iv)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* v)    Availability of required geospatial data types in the UK; 
+* v)    Availability of required geospatial data types in the UK/London; 
 * vi)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * vii)  Geographic Information systems and their value in data collection, collation and visualisation; 
 * viii) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
@@ -53,8 +53,14 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 ### Objective: To design and build the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
-* i) Development of data category graphic, for main data types, with graphic design input, to enable it to also act as interface keypad and as logo.
-* ii)Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
+* i)  Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
+* ii) Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design
+iii) Appointment of technical architect for prototype (Tom Russell), development of open source-code for Colouring London prototype development, and  transformation of Ordnance Survey vectorised footprint data into raster tiles to  meet copyright constraints/footprint download restrictions;
+iv) Set up of plaUse as part of technical development of GitHub.  Use of GitHub to facilitate upload of design briefs by non-technical team for testing implementation;
+
+ and repository means   ) Development of main data category graphic - operating as interface keypad and as platform logo- with graphic design expert.
+* ii) Choice of name - Colouing London - for prototype, and purchase of domain names.
+* ii) Testing on Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
 
 ** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
