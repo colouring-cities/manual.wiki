@@ -87,19 +87,27 @@ To design, build and test the prototype interactive digital platform/interface f
 * A low cost operational model
 
 
-Objective 3 (Tool application and validation): to conduct feasibility study on replicating the prototype on other international case studies/contexts
+## Design Stage 3 (Tool application and validation)
 
-Methods 3: (a) Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
+### Objective
+To assess the feasibility of replicating the Colouring London prototype in other international contexts
+
+### Methods
+(a) Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
 
 Data: primary/secondary (their github entries)
-
-Relevant chapters: Core chapter 2 – this will include the chapters/sections chapters/sections where you discuss the adoption of Colouring London and Colouring Cities
 
 Key outputs 3: framework/protocols for replication/application, models of governance, feasibility study
 
  
 
 Objective 4 (Tool sustainability): to reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
+
+
+
+
+
+
 
 
 ## Introduction 
