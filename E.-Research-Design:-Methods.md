@@ -19,15 +19,16 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 Research design stages, to date, for the CCRP, have been as follows:
 
 ## Design stage 1: Tool conceptualisation and assessment of need
-* **OBJECTIVE**: To develop a theoretical framework that provides a rationale andfor: choice for data types included; data structuring; data capture methods, and open data release.
+* **Objective**: To develop a theoretical framework that provides a rationale and context for the choice of: data types; data structuring; data capture methods, and open data release.
 
-### Methods
-Assessment of:
-* i) global sustainability targets for cities in terms of the United Nation's New urban Agenda
-* ii) Systematic literature review of data types required in the analysis and prediction of building stock to increase sustainability, resilience, efficiency and quality in line with UN Sustainable development Goals; 
-* iii)  Assessment of types of data needs in relation to stakeholders involved in the building stock improvement outside academia - e.g. in government, industry, third sector, public (Link); 
-* iv) Assessment of building attribute data maps, and data visualisation platforms
-* v) Location of research in the context of the open knowledge/open data movement 
+### Method
+To produce the framework and to begin the conceptualise the platform/tool each of the following areas were assessed:
+* i) United Nation's Sustainable Development Goals and its New Urban Agenda, as well as current issues in UK with meeting UN targets 
+* ii) Literature relating to common types of data currently being used, sought by academic researchers in relation to the analysis of sustainability, resilience, adaptability, efficiency and quality in relation to the building stock; 
+* iii) Types of data commonly used by stakeholders involved in the design, construction, and management outside academia - e.g. in government, industry, third sector, public (Link); 
+* iv) Current and historical building attribute data maps, and data visualisation platforms
+* v) Geographic Information systems and their value in data collation 
+* vi) Open data platforms, crowdsourcing models, and open data ethics frameworks.
 
 * **DATA**
 * Secondary: United Nations publications; academic publications relating to energy reduction, energy and waste flows, the open data movement; Physical historical maps; Design records the Building Exploratory model for local physical/digital knowledge exchange centres on stocks; examples of GIS databases; online open data platforms; UK databases relating to the building stock; stakeholder consultation.
