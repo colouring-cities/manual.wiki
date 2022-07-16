@@ -36,14 +36,16 @@ As part of Design Stage 1 the following areas were reviewed:
 * ix)   Open data platforms, crowdsourcing platforms, and open data ethical frameworks.
 
 ### Sources/data used
-United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
+United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Expert/stakeholder interviews/consultation.
 
 ### Key outputs
-*  Selection of 12 main data categories, and their initial structuring, to support data capture on composition, quality and dynamics and to advance research into the stock as a dynamic system;
-*  Selection of London as the prototype platform 
-*  Source information for all relevant open datasets able to be tested within a prototype for London;
-*  Decision on use of GIS based interface able to integrated and layer  and map diverse data types in a way accessible to stakeholders; 
-*  Decision 
+*  Selection of 12 main data categories, and their initial structuring;
+*  Decision to capture geospatial data at building footprint level for all building in the city ;
+*  Decision to use GIS approaches to create a new type of integrated platform, able to, simultaneously: visualise, collate and provide access on data on stock composition, quality and dynamics; reveal underlying rules of operation for stocks as dynamic system;and provide access to diverse stakeholders through visualisation; 
+*  Selection of open data, and open source code, model, and a collaborative maintenance system to maximise opportuities for knowledge sharing and to reduce long-term maintenance costs;
+*  Selection of live action research model to allow for incremental development necessary to create a multifaceted, resilient platform design;
+*  Selection of London as the city for prototype development.
+
  
 
 ### Design stage 2: Tool design and testing
