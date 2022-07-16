@@ -56,20 +56,20 @@ To design, build and test the prototype interactive digital platform/interface f
 
 ### Method:
 * 1)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface;
-* 2)   Testing of methods of mapping change;  
-* 3)   Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
-* 4)  Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* 5)   Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
+* 2)    Testing of methods of mapping change;  
+* 3)    Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
+* 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
+* 5)    Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
-* 7)   Production of mockup main interface pages - visuals and operation- with graphic designer;
-* 8)  Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* 7)    Production of mockup main interface pages - visuals and operation- with graphic designer;
+* 8)    Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
 * 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
-* 10)     Application of second phase funding to support core team;  
-* 11)    Live release of platform (2018) and ongoing testing/iteration;
+* 10)   Application of second phase funding to support core team;  
+* 11)   Live release of platform (2018) and ongoing testing/iteration;
 * 12)   Application and securing  innovation funding to test live streaming into 3D commercial model;
-* 13)  Testing of semi-automated methods of building age data production;
+* 13)   Testing of semi-automated methods of building age data production;
 * 14)   Ongoing stakeholder  consultation and  research collaborations/research funding bid set-up to support platform development and content improvement (2021/ongoing);
-* 15)    Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
+* 15)   Negotiating scaling up to Colouring Britain in discussion with Ordnance Survey (2022);
 
 ### Sources/data
  primary (Camden data you collected) and secondary (Camden polygon data)
