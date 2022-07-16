@@ -72,7 +72,8 @@ To design, build and test the prototype interactive digital platform/interface f
 * 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
 * 15)   Ongoing addition and improvement of categories
 * 16)   Integration of features allowing data quality to be assessed
-* 17) Digital twins (infrastructure) and AI initiatives - add. 
+* 17) Digital twins (infrastructure) and AI initiatives - add.
+* 18. use of colour- add and edit 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
@@ -95,9 +96,12 @@ To assess the feasibility of replicating the Colouring London prototype in other
 
 ### Methods
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
-* Create branded academic programme to allow for quality control;
-* Develop protocols;
-* Test academic governance model 
+* Test an academic governance model; 
+* Create a tightly branded research programme to allow for quality control over reproduction - open-code release means other applications are not able/desired to be controlled ;
+* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and enable mutually supportive research;
+* Develop a sufficient range of benefits and support mechnisms for academic partners to encourage long-term collaboration 
+
+
 , Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
 
 ### Data
