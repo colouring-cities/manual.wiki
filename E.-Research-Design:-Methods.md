@@ -54,14 +54,20 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 ### Objective: To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
-* i)  Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
-* ii) Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
-* iii) Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* iv) Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
-* v) Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
-* vi) Production of mockup main interface pages - visuals and operation- with graphic designer;
-* vii) Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
-* vi) Consultation with stakeholders on first stage interface design and release (2018) of   Choice of name - Colouing London - for prototype, and purchase of domain names.
+* i)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
+* ii)   Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
+* iii)  Application for first stage funding for  appointment of a technical architect to build platform (2017);
+* iv)   Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
+* v)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
+* vi)   Production of mockup main interface pages - visuals and operation- with graphic designer;
+* vii)  Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* viii) Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
+* ix)   Application of second phase funding to support core team;  
+* ix)   Live release of platform (2018) and ongoing testing/iteration;
+* x)    Application and securing  innovation funding to test live streaming into 3D commercial model;
+* xi)   Testing of semi-automated methods of building age data production;
+* xi)   Set up of collaborative maintenance system Testing of semi-automated methods of building age data production;
+
 
 
 ** DATA** primary (Camden data you collected) and secondary (Camden polygon data)
