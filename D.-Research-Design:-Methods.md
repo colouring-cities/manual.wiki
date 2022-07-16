@@ -29,7 +29,7 @@ As part of Design Stage 1 the following areas were reviewed:
 * 2)   Literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
 * 3)  Literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * 4)   Types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* 5)    Availability of required geospatial data types in the UK/London; 
+* 5)    vailability of required geospatial data types in the UK/London; 
 * 6)   Current and historical building attribute data maps, and data visualisation platforms (international);
 * 7)  Geographic Information systems and their value in data collection, collation and visualisation; 
 * 8) The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
@@ -57,7 +57,7 @@ To design, build and test the prototype interactive digital platform/interface f
 ### Method:
 * 1)    Sample data capture and visualisation of over 100,000 date entries for data types where known open data gaps identified in literature review. using licenced ArcGis software;
 * 2)    Experimentation of methods of capturing and visualising dynamics data (2009-19 and 1875-2016) using licenced ArcGIS software;  
-* 3)    Negotiation with the UK's national mapping agency (Ordnance Survey), and securing of permission to use its most detailed building footprint data (comprehensive, updated),  for Greater London to capture/integrate/visualisation visualise geospatial building attribute data. Agreement of constraints (2016);
+* 3)    Negotiation with the UK's national mapping agency (Ordnance Survey), and securing of permission to use its most detailed building footprint data (comprehensive, updated), for Greater London to capture/integrate/visualisation visualise geospatial building attribute data. Agreement of constraints (2016);
 * 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
 * 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
@@ -68,23 +68,22 @@ To design, build and test the prototype interactive digital platform/interface f
 * 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
 * 12)   testing live streaming of data 3D model, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
 * 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
-* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (20201- 22);
+* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
 * 15)   Ongoing addition and improvement of categories 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
 
 ### Key outputs 
-* Permissions for footprint access
+* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
 * Operational prototype platform; 
 * Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
 * Open code availability on GitHub
-* Documentations of iterations on GitHub. 
-integration of new methods of capturing dynamics data and allowing knowledge and data transfer between the public, historians and historic environment and others with expert knowledge of stocks working outside data science, and those involved in scientific research. 
-* Data category testing; 
+* Archiving of iterations on GitHub. 
+* New methods of capturing of dynamics data including New tools allowing for direct transfer of knowledge and data between historic environment specialists and scientists through the simple transposition of text based information into spatial statistics
+* A framework allowing for testing of data structuring; 
+* A low cost operational model
 
-
- 
 
 Objective 3 (Tool application and validation): to conduct feasibility study on replicating the prototype on other international case studies/contexts
 
