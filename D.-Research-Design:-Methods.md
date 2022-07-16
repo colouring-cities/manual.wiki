@@ -99,10 +99,9 @@ To assess the feasibility of replicating the Colouring London prototype in other
 * Test an academic governance model; 
 * Create a tightly branded research programme to allow for quality control over reproduction - open-code release means other applications are not able/desired to be controlled ;
 * Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and enable mutually supportive research;
-* Develop a sufficient range of benefits and support mechnisms for academic partners to encourage long-term collaboration 
-
-
-, Active research and stakeholder consultation for recruiting and supporting countries/cities to develop their projects (CCRP meetings); and (b) case study research for reviewing existing case studies (from Colouring Cities) to identify/compare models of governance and related benefits and challenges.
+* Develop a range of benefits and support mechnisms for academic partners sufficient to encourage engagement and long-term collaboration;
+* Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
+* Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
 
 ### Data
 Github entries
@@ -115,10 +114,15 @@ Github entries
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
 * testing of low cost operational model
+* Open manual with individually edited country pages
 
- 
+## Design Stage 4: Tool sustainability
 
-Objective 4 (Tool sustainability): to reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
+## Objective 
+To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
+
+
+
 
 
 
