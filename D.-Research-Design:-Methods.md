@@ -55,21 +55,21 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
-* 1)    Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface;
-* 2)    Testing of methods of mapping change;  
-* 3)    Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design (2016);
+* 1)    Sample data capture and visualisation of over 100,000 date entries for data types where known open data gaps identified in literature review. using licenced ArcGis software;
+* 2)    Experimentation of methods of capturing and visualising dynamics data (2009-19 and 1875-2016) using licenced ArcGIS software;  
+* 3)    Negotiation with the UK's national mapping agency (Ordnance Survey), and securing of permission to use its most detailed building footprint data (comprehensive, updated),  for Greater London to capture/integrate/visualisation visualise geospatial building attribute data. Agreement of constraints (2016);
 * 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* 5)    Technical design brief approval to address footprint data restrictions/constraints (e.g transformation of vectorised data into raster tiles in a way that allows live colouring/data and visualisation;
-* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer;
-* 7)    Production of mockup main interface pages - visuals and operation- with graphic designer;
-* 8)    Use of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
+* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
+* 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* 8)    Techncial implemention of mockup designs
 * 9)    Consultation with stakeholders on first stage interface design. request for logos from public institutions to increase trust in platform;
-* 10)   Application for second phase funding to support core team;  
+* 10)    Application for second phase funding to support core team;  
 * 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
 * 12)   testing live streaming of data 3D model, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
-* 14)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
-* 15)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (20201- 22);
-* 16)   Ongoing addition and improvement of categories 
+* 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
+* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (20201- 22);
+* 15)   Ongoing addition and improvement of categories 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
