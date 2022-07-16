@@ -54,12 +54,14 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 
 ### Method:
 * i)  Testing of manual and semi automated capture and visualisation of specific data types within an ArcGis interface 
-* ii) Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design
-iii) Appointment of technical architect for prototype (Tom Russell), development of open source-code for Colouring London prototype development, and  transformation of Ordnance Survey vectorised footprint data into raster tiles to  meet copyright constraints/footprint download restrictions;
-iv) Set up of plaUse as part of technical development of GitHub.  Use of GitHub to facilitate upload of design briefs by non-technical team for testing implementation;
+* ii) Negotiation for access to the highest quality building footprint data for London to use in data capture/integration/visualisation, with the UK's national mapping agency (Ordnance Survey), and identification of constraints of agreement on platform design;
+iii) First stage funding, and search, for technical architect to build platform;
+iv) Appointment of technical architect for prototype (Tom Russell), development of open source-code for Colouring London prototype development, and  transformation of Ordnance Survey vectorised footprint data into raster tiles to  meet copyright constraints/footprint download restrictions;
+v) Development of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer.
+iv) Release of open-code on GitHub, and use of GitHub as the main design interface /communicaton interface between non-technical and technical ;
+* vi) Choice of name - Colouing London - for prototype, and purchase of domain names.
 
- and repository means   ) Development of main data category graphic - operating as interface keypad and as platform logo- with graphic design expert.
-* ii) Choice of name - Colouing London - for prototype, and purchase of domain names.
+ and repository means   ) 
 * ii) Testing on Active research for the design process; and (b) single case study research (Camden data) for initial application/testing of the platform
 
 
