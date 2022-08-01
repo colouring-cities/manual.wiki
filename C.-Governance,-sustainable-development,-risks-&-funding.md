@@ -26,14 +26,14 @@ The Colouring Cities Research Programme (CCRP) is a scientific research initiati
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/182158365-4c8bf252-2698-4ca4-9622-7a4b4eb68990.JPG)
 
 
-**CCRP direction and oversight by the Alan Turing Institute involves:**
+**CCRP direction and oversight - currently managed by the Alan Turing Institute, involves:**
 *   open-source prototype platform code development and release via GitHub
 *   maintenance and development of the Colouring London and Colouring Britain prototypes 
 *   testing of new features and data capture methods including experimentation with auomated approaches
 *   international partner engagement and providing access for CCRP academic members to CCRP resources
 *   CCRP protocol drafting
 *   CCRP data ethics policy drafting
-*   CCRP meeting co-odination 
+*   CCRP meeting co-ordination 
 *   CCRP portal set up and maintenance (due for release 2022)
 *   CCRP Alan Turing Institute webpage maintenance
 *   co-ordination of joint publications
