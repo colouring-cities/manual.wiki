@@ -17,7 +17,7 @@ Responsibility for the development of high quality, efficient and useful CCRP pl
 * **The Alan Turing Institute** directs the CCRP prototype Colouring London/Britain, and provides oversight and resources for the CCRP international research programme. 
 * **CCRP international academic partners/academic consortia** set up and independently fund, develop and maintain legal oversight of Colouring Cities open platforms on stocks, within individual countries; this is undertaken as an extension of existing research programmes designed to increase sustainability, quality, efficiency and resilience in national building stocks. 
 * **Public institutions (academic, government and third sector), at national and regional level**, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for their own specific subject areas
-* **Citizens, industry, and organisations and individuals and organisations contributing data at building level** contribute, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform, and are responsible for decisions regarding the accuracy of data for their specific purposes.
+* **Citizens, industry, and organisations and individuals and organisations contributing data at building level** add to, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform, and are responsible for decisions regarding the accuracy of data for their specific purposes.
 ![governance model](https://user-images.githubusercontent.com/42236514/172379234-a090a2a6-1a8c-49c0-912e-871b15487b68.JPG)
 
 ### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
