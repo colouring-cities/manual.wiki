@@ -5,10 +5,10 @@ The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turi
 
 The CCRP is unique in that it: 
  
-* develops and tests an academic governance model for open-source platforms able to be easily reproduced across countries, that capture, collate, verify and release comprehensive data at building level on the composition, performance and quality, _and_ dynamics of stocks, to help improve its quality, efficiency, sustainability and resilience; ;
+* develops and tests an academic governance model for open-source platforms able to be easily reproduced across countries, that capture, collate, verify and release comprehensive data at building level on the composition, performance and quality, _and_ dynamics of stocks, to help improve its quality, efficiency, sustainability and resilience;
 * works with diverse stakeholders, at national and international level, to identify over 50 types of spatial data required to improve stock sustainability, efficiency, quality and resilience, to increase understanding of the stock as a complex dynamic system, and to ensure relevance to those designing, constructing, managing, monitoring, conserving, retrofitting, analysing, researching into, and using buildings;
 * experiments with data capture methods, including computational approaches and crowdsourcing, as well with feedback loops between these, to maximise data richness and quality;
-* works across countries to share knowledge, skills and resources, and together identify potential ethical challenges arising from the release and visualisation of spatial building attribute data;
+* works across countries to share knowledge, skills and resources, support platform set up and promote joint research into the capture and analysis of spatial building attribute data, also and potential ethical challenges arising from their release;
 * sets up collaborative research initiatives to test the impact of building attribute data release in relation to specific areas - e.g. analysis of patterns within large-scale data sets using AI and machine learning, digital twin interoperability, developer performance tracking, low cost public auditing of stocks, and health and economic analysis in relation to physical form, live assessment of state of stocks in disaster scenarios; 
 * explores the use of colour  and graphics to maximise accessibility and promote inclusivity and audience diversity, and to celebrate and  visualise of expert knowledge of citizens and professionals working across across science, the humanities and arts.
 
