@@ -9,16 +9,16 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Bahrain**: The University of Bahrain, Urban & Housing Lab, Dept of Architecture
 * **Colouring Lebanon**: The American University of Beirut
 * **Colouring Colombia**: The District University of Bogotá - Universidad Distrital - Francisco Jose de Caldas - The Department of Cadastral and Geodesy Engineering and the NIDE research group
-* **Colouring Greece**: The National Technical University of Athens (
+* **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
 * **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment (Colouring Sweden)
-
-Please also see Section B for [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). We are also in discussion with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland and Sweden regarding platform testing.
+See also [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). 
+We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
 
 ![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
 
-The CCRP is unique in that it: 
+The Colouring Cities research Programme is unique in that it: 
  
 * develops and tests an academic governance model for open-source platforms able to be easily reproduced across countries, that capture, collate, verify and release comprehensive open data at building level on the composition, performance and quality, _and_ dynamics of stocks, to help improve its quality, efficiency, sustainability and resilience;
 * works with diverse stakeholders, at national and international level, to identify over 50 types of spatial data required to improve stock sustainability, efficiency, quality and resilience, to increase understanding of the stock as a complex dynamic system, and to ensure relevance to those designing, constructing, managing, monitoring, conserving, retrofitting, analysing, researching into, and using buildings;
