@@ -12,7 +12,8 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
-* **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment (Colouring Sweden)
+* **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment
+
 See also [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). 
 We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
 
