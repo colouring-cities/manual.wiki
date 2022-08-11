@@ -101,14 +101,14 @@ CCRP partners sign up to the following protocols. Protocols enable academic team
 **Justification**: Integrity and independence are critical to the CCRP programme. It is essential that funding contributions cannot be used to influence platform content or CCRP research goals. (Colouring London has only considered grants from the commercial sector where awarded by charitable arms, and has been involved in collaborative research work with industry only where this is research led and funded by research grants). Platform features and content are included only where these can be demonstrated to support the project's public facing work, and have been assessed against CCRP ethical principles.
 
 ### PROTOCOL 8. Meeting attendance and updating Manual pages
-**Protocol**: At least one core CCRP team member is required to attend CCRP research meetings for each participating country, and to update partners and present where requested. In exceptional circumstances where not representation is possible, CCRP teams are asked to send a short update on progress to Turing in advance.  Meetings are limited to core CCRP team members to allow for detailed strategic discussions, though requests for guest access for presentations may be made. Regular software engineering meetings are also held to increase technical efficiency across countries. Formats and contents of meetings are open to discussion. Partners also commit to keeping closely in touch with Turing management and to ensuring their Colouring Cities Wiki page is up-to-date.
+**Protocol**: CCRP partners commit to attendence at bimonthly CCRP research meetings, and to updating Turing/partners where requested. Partners are asked to supply a single slide in advance of each meeting, providing a summary of progress, and to update their individual country pages on the Open Manual on GitHub. In exceptional circumstances where PI attendance is not possible, CCRP teams are asked to inform Turing and provide other academic representation where possible.  Meetings are limited to core teams to allow for detailed strategic discussions, though requests for guest access for presentations may be made. Regular software engineering meetings are also held to facilitate knowledge sharing across engineering teams and to help increase technical efficiency and lower engineering costs across countries. Format and content of meetings are open to discussion. Partners also commit to keeping closely in touch with Turing management and to ensuring their Colouring Cities Wiki page is up-to-date. (see also PROTOCOL 9)
 
-**Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Regular meetings are critical for identifying significant /potential problems, deciding on the most efficient ways in which these can be solved, and sharing findings and ideas. These can then be seamlessly integrated into manual pages.  Up-to-date information on the wiki means that all partners and potential collaborators can instantly access information on strategic development and platform rollout across countries. Attendance also helps reduce costs of CCRP administration at Turing and ensures all partners are fully engaged and aware of progress across the group.
+**Justification**: The CCRP is a collaborative initiative in which partners commit not only to testing and co-working on Colouring Cities code and content, but also to supporting and sharing knowledge and expertise with other CCRP partners. Attendance at regular meetings provided is critical for identifying significant /potential problems, deciding on the most efficient ways in which these can be solved, and sharing findings and ideas.Up-to-date information on the wiki means that all partners and potential collaborators can instantly access information on strategic development, funding sources and progress on platform rollout across countries. Attendance also helps reduce costs of CCRP administration at Turing and ensures all partners are fully engaged and aware of progress across the group.  
 
-### PROTOCOL 9. Partner withdrawal from the programme
-**Protocol**. CCRP partners are entitled to withdraw from the CCRP at any point and to continue work on their platforms outside the programme. This may occur where partners feel Colouring Cities protocols constrain their work. One month's notice is required. In such a situation a CCRP partner must cease using the Colouring Cities name and logo and relinquish access to free CCRP resources as specified above. In the unlikely event that protocols are consciously breached (or are unconsciously breached and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support.
+### PROTOCOL 9. Partner withdrawal/removal from the programme
+**Protocol**. CCRP partners are entitled to withdraw from the CCRP at any point and to continue work on their platforms outside the programme. This may occur where partners feel CCRP' protocols constrain their work. One month's notice is requested. In such a situation a CCRP partner must cease using the Colouring Cities name and logo and will relinquish access to free CCRP resources as listed above. In the unlikely event that protocols are consciously breached (or are unconsciously breached and remain unrectified) The Alan Turing Institute reserves the right to remove institutions from the programme, along with resources and support. Where no representation has been made by a CCRP partner for 3 consecutive CCRP meetings/contact not made with Turing for over 6 months, and Open Manual pages and live sites not updated it will also be presumed by Turing that the partner institution no longer wishes to be part of the CCRP and details will be removed from the international partner list and partner pages.
 
-**Justification**: An exit strategy minimising knowledge/data loss is required for CCRP partners wishing to withdraw from the programme for any reason. The Alan Turing Institute is responsible for quality controlling the research programme. As such it requires mechanisms to remove partners if protocols are being breached or ignored.
+**Justification**: An exit strategy minimising knowledge/data loss is required for CCRP partners wishing to withdraw from the programme for any reason. The Alan Turing Institute is responsible for quality controlling the research programme. As such it requires mechanisms to remove partners if protocols are being breached or ignored. The CCRP is also an _active_ programme that looks to support urban problem and address sustainability issues through the provision of open data. It therefore needs to ensure that energy and resources are directed active partners working collectively towards common goals, ensuring that the quality of the Colouring Cities brand is upheld, and that inactive Colouring Cities platforms do not exist in name only.
 
 ## **5. CCRP Meeting dates 2022**
 Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. 2 hour meetings are held, 3 times a year for CCRP members as a whole to which guest speakers are invited.
@@ -119,18 +119,16 @@ Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Col
 | 18 May        | 7-8am GMT | Engineering
 | 22 June       | 7-8am GMT | PIs
 | 10 August     | 7-8am GMT | PIs
-| 7 September   | tbc       | Engineering
-| 21 September  | 7-9am GMT | All + guest speakers
+| 7 September   | 7-8am GMT | Engineering
 | 5 October     | 7-8am GMT | PIs
-| 30 November   | 7-8am GMT | PIs
+| 6 December    | 7-8am GMT | PIs
 | tbc December  | tbc       | Engineering
-| 21 December   | 7-9am GMT | All + guest speakers
 
 Scheduled meeting dates 2023:
 
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
-| 25 January    | 7-8am GMT | PIs
+| 6 February  | 7-8am GMT | PIs
 
 
 
