@@ -92,8 +92,8 @@ To design, build and test the prototype interactive digital platform/interface f
 * Open code availability on GitHub
 * Archiving of iterations on GitHub. 
 * New methods of capturing of dynamics data including New tools allowing for direct transfer of knowledge and data between historic environment specialists and scientists through the simple transposition of text based information into spatial statistics
-* A framework allowing for testing of data structuring; 
-* A low cost operational model
+* Development of a framework allowing for testing of data structuring; 
+* Development of a low cost operational model
 
 
 ## Design Stage 3. Tool application and validation.
@@ -104,9 +104,9 @@ To assess the feasibility of replicating the Colouring London prototype in other
 ### Methods
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
 * Test an academic governance model; 
-* Create a tightly branded research programme to allow for quality control over reproduction - open-code release means other applications are not able/desired to be controlled ;
-* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and enable mutually supportive research;
-* Develop a range of benefits and support mechnisms for academic partners sufficient to encourage engagement and long-term collaboration;
+* Create a tightly branded academic research programme to allow for quality control over reproduction - (open-code release on GitHub means other applications are not able/desired to be controlled);
+* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and ensure a mutually supportive, non-competitive, inclusive. diverse,  high quality, focused research environment;
+* Develop a range of benefits and support mechanisms for academic partners sufficient to encourage long-term engagement and collaboration;
 * Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
 * Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
 
