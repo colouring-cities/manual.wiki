@@ -39,7 +39,8 @@ The CCRP is designed to support individual academic institutions, and academia c
 
 ![image](https://user-images.githubusercontent.com/42236514/184330124-26de8fff-f7e5-4e59-a1ec-334c4c9f4085.png)
 
-![image](https://user-images.githubusercontent.com/42236514/184330164-e2eb2e24-5128-4ffc-aca9-534da252fa58.png)
+![image](https://user-images.githubusercontent.com/42236514/184330238-45b35bbf-6a94-4005-965a-fc6373845270.png)
+
 
 
 Key to the success of this process is the bringing together of multi-stakeholder expert knowledge; from communities, academia, government, industry and the third sector. This is essential to generate the highest quality, most comprehensive datasets possible, and to verify and update datasets too to ensure it is as accurate as possible. Wide consultation and diverse audience engagement is also needed to highlight and foresee current and future privacy and security issues for platform users and building occupiers. The development of a model for safe and secure platforms that meet high [data ethics](https://github.com/colouring-cities/manual/wiki/H.-Ethics,-transparency-and-open-data) standards is central to the CCRP's work. As the number of national CCRP platforms grows and an increasing amount of data becomes available, CCRP partners will begin co-work on analysis of these large-scale datasets to explore underlying processes and patterns, identify and record diverse applications, and try to answer questions on complex problems relating to stock, quality, resilience and sustainability and on how to increase stock management efficiency.
