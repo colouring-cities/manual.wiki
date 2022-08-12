@@ -54,6 +54,8 @@ The CCRP [academic governance model](https://github.com/colouring-cities/manual/
 
 ![governance model](https://user-images.githubusercontent.com/42236514/170485520-93be5055-b2c5-44c7-b6a9-ee9f9f2eeb72.JPG)
 
+Impact
+
  ## **2. Context**
 Since the 1990s, there has been widespread acceptance that cities need, as a matter of urgency, to become more ‘_sustainable_’ (Chávez et al., 2018; United Nations Framework Convention on Climate Change, 2021). Sustainable development has been defined by the United Nations as a process ensuring humanity '_has the ability to make development sustainable to ensure that it meets the needs of the present without compromising the ability of future generations to meet their own needs._' (World Commission on Environment and Development, Para 27, 1987).  
 
