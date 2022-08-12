@@ -14,7 +14,7 @@ The types of data captured by CCRP platforms and examples of their potential val
 
 
 
-The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. See here also for [CCRP partner and platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
+The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. 
 
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
 * **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute (Urban Analytics Programme) 
@@ -26,7 +26,7 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Lebanon**: The American University of Beirut (Urban Lab) 
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
-We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh.
+We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh. See here also for [CCRP partner and platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
 
