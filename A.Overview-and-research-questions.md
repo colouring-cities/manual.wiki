@@ -5,7 +5,7 @@ The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turi
 
 The types of data captured by CCRP platforms and examples of their potential value in urban problem solving and acheiving net zero goals are illustrated below.
 
-![impact diagram](https://user-images.githubusercontent.com/42236514/184356253-6d9a2bdb-9023-4e61-bf52-7aee8dbe410d.JPG)
+![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
 
 The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. 
 
