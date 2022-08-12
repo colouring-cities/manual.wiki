@@ -5,14 +5,14 @@ The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turi
 
 The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. See also [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols).  Current Colouring Cities partners are as follows:
 
-* **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute, Urban Analytics Programme 
 * **Colouring Australia**: The University of New South Wales, City Futures Research Centre 
+* **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute, Urban Analytics Programme 
 * **Colouring Bahrain**: The University of Bahrain, Urban & Housing Lab, Dept of Architecture
-* **Colouring Lebanon**: The American University of Beirut, urban Lab
 * **Colouring Colombia**: The District University of Bogotá - Universidad Distrital - Francisco Jose de Caldas - The Department of Cadastral and Geodesy Engineering and the NIDE research group
-* **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
-* **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
+* **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
+**Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
+* **Colouring Lebanon**: The American University of Beirut, urban Lab* 
 * **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment
 
 We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
