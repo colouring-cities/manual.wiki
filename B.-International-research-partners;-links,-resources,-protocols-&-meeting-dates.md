@@ -16,6 +16,7 @@ Current CCRP partners are as follows:
 > **COLOURING BRITAIN**: The Alan Turing Institute
 * https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
+Colouring London live demo: [https://colouringlondon.org/](https://colouringlondon.org/)
 
 > **COLOURING COLOMBIA**: The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas
 * https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA 
@@ -25,7 +26,9 @@ Current CCRP partners are as follows:
 
 > **COLOURING GREECE**: Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
 * https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE
+Colouring Athens live demo: 
 ![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
+
 
 > **COLOURING LEBANON**: The American University of Beirut's Urban Lab
 *  https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON
