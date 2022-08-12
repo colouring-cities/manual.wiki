@@ -15,7 +15,7 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Lebanon**: The American University of Beirut (Urban Lab) 
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
-We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
+We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh.
 
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
 
