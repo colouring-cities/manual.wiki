@@ -3,6 +3,17 @@
 ## **1. Overview and participants**
 The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turing Instititute](https://www.turing.ac.uk/about-us) - the UK's National Institute of Data Science and Artificial Intelligence - to facilitate knowledge exchange and open data sharing about buildings, across and within countries. Its aim is to increase building stock quality, sustainability, efficiency and resilience, to support the United Nations' Sustainable Development Goals, and to assist communities and other stakeholders in this process. The CCRP also works to effect a step-change in the amount and type of building level attribute data available for use in scientific research, and in the application of AI and machine learning to advance understanding of the stock as a complex dynamic system.  The CCRP does this by bringing together academic institutions across countries to test and co-work on open data platforms that address issues of fragmentation, completeness, quality, interoperability, range, geographic coverage, granularity, security and accessibility of building attribute data. 
 
+The types of data captured by CCRP platforms and examples of their potential value in urban problem solving and acheiving net zero goals are illustrated below.
+
+
+
+
+
+
+![impact diagram](https://user-images.githubusercontent.com/42236514/184356253-6d9a2bdb-9023-4e61-bf52-7aee8dbe410d.JPG)
+
+
+
 The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. See here also for [CCRP partner and platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
