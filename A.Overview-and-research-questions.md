@@ -11,7 +11,7 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Colombia**: The District University of Bogotá - Universidad Distrital - Francisco Jose de Caldas - The Department of Cadastral and Geodesy Engineering and the NIDE research group
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
-**Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
+* **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
 * **Colouring Lebanon**: The American University of Beirut, urban Lab* 
 * **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment
 
