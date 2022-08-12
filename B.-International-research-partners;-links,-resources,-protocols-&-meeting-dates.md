@@ -119,14 +119,14 @@ Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Col
 
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
-| 20 April      | 7-8am GMT | PIs
-| 18 May        | 7-8am GMT | Engineering
-| 22 June       | 7-8am GMT | PIs
-| 10 August     | 7-8am GMT | PIs
-| 7 September   | 7-8am GMT | Engineering
-| 5 October     | 7-8am GMT | PIs
-| 6 December    | 7-8am GMT | PIs
-| tbc December  | tbc       | Engineering
+| 20 April      | 7-8am GMT | Principal and Co-investigators
+| 18 May        | 7-8am GMT | Software Engineers
+| 22 June       | 7-8am GMT | Principal and Co-investigators
+| 10 August     | 7-8am GMT | Principal and Co-investigators
+| 7 September   | 7-8am GMT | Software Engineers
+| 5 October     | 7-8am GMT | Principal and Co-investigators
+| 6 December    | 7-8am GMT | Principal and Co-investigators
+| tbc December  | tbc       | Software Engineers
 
 Scheduled meeting dates 2023:
 
