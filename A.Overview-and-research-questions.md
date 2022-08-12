@@ -3,7 +3,8 @@
 ## **1. Overview and participants**
 The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turing Instititute](https://www.turing.ac.uk/about-us) - the UK's National Institute of Data Science and Artificial Intelligence - to facilitate knowledge exchange and open data sharing about buildings, across and within countries. Its aim is to increase building stock quality, sustainability, efficiency and resilience, to support the United Nations' Sustainable Development Goals, and to assist communities and other stakeholders in this process. The CCRP also works to effect a step-change in the amount and type of building level attribute data available for use in scientific research, and in the application of AI and machine learning to advance understanding of the stock as a complex dynamic system.  The CCRP does this by bringing together academic institutions across countries to test and co-work on open data platforms that address issues of fragmentation, completeness, quality, interoperability, range, geographic coverage, granularity, security and accessibility of building attribute data. 
 
-The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals.  Current Colouring Cities partners are as follows:
+The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. See also [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols).  Current Colouring Cities partners are as follows:
+
 * **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute, Urban Analytics Programme 
 * **Colouring Australia**: The University of New South Wales, City Futures Research Centre 
 * **Colouring Bahrain**: The University of Bahrain, Urban & Housing Lab, Dept of Architecture
@@ -14,7 +15,7 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
 * **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment
 
-Within each country multiple collaborations are also being developed. See also [links to individual countries' pages](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-resources-&-protocols). We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
+We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
 
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
 
