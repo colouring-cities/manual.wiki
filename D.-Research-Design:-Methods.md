@@ -32,10 +32,10 @@ To develop a theoretical framework that provides a rationale and context for the
 
 ### Method
 * 1)   Review United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
-* 2)   Review iterature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
+* 2)   Review literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
 * 3)  Review literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * 4)   Review types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* 5)   Review avilability of required geospatial data types in the UK/London; 
+* 5)   Review availability of required geospatial data types in the UK/London; 
 * 6)   Review historical building attribute data and current data spatial visualisation maps/platforms (international);
 * 7)   Review Geographic Information systems and their value in data collection, collation and visualisation; 
 * 8)   Review core features of The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
@@ -64,7 +64,7 @@ To design, build and test the prototype interactive digital platform/interface f
 ### Method:
 * 1)    Capture and visualise sample for over 100,000 date entries for data types for London where known open data gaps identified in literature review exist, using licenced ArcGis software;
 * 2)    Experiment with methods of capturing and visualising dynamics data for London (2009-19 and 1875-2016) using licenced ArcGIS software;  
-* 3)    Negotiate with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on  necessary to protect OSMM copyright;
+* 3)    Negotiate with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on [technical design features](https://github.com/colouring-cities/manual/wiki/J.-Technical-specification-and-technical-meeting-notes)necessary to protect OSMM copyright;
 * 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
 * 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
