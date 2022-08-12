@@ -12,7 +12,7 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
 * **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
-* **Colouring Lebanon**: The American University of Beirut, urban Lab* 
+* **Colouring Lebanon**: The American University of Beirut, Urban Lab 
 * **Colouring Sweden**: Mälardalen University's School of Business Society and Engineering and Department of Energy, Building and Environment
 
 We are also discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh regarding platform testing.
