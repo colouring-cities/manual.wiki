@@ -62,9 +62,9 @@ United Nations publications on SDGs and the NUA; Academic publications relating 
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
-* 1)    Sample data capture and visualisation of over 100,000 date entries for data types where known open data gaps identified in literature review. using licenced ArcGis software;
-* 2)    Experimentation of methods of capturing and visualising dynamics data (2009-19 and 1875-2016) using licenced ArcGIS software;  
-* 3)    Negotiation with the UK's national mapping agency (Ordnance Survey), and securing of permission to use its most detailed building footprint data (comprehensive, updated), for Greater London to capture/integrate/visualisation visualise geospatial building attribute data. Agreement of constraints (2016);
+* 1)    Capture and visualise sample for over 100,000 date entries for data types for London where known open data gaps identified in literature review exist, using licenced ArcGis software;
+* 2)    Experiment with methods of capturing and visualising dynamics data for London (2009-19 and 1875-2016) using licenced ArcGIS software;  
+* 3)    Negotiate with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on  necessary to protect OSMM copyright;
 * 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
 * 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
