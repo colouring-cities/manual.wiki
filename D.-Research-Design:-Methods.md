@@ -7,18 +7,25 @@ The principal research question posed by the Colouring Cities Research programme
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
 The Colouring Cities Research Programme (CCRP) has tested, and continues to test, multiple design, construction, reproduction and evaluation methods for integrated open data platforms on building stocks. The main research objective has been to ensure that: 
-* Geospatial data provided by platforms are of a type and format able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
+* Geospatial data provided by platforms are of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
 * Geospatial data provided by platforms are able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present,and predicted) dynamic behaviour; 
 * Geospatial data provided by platforms are of a scale and quality able to support AI and machine learning approaches to data analysis and forecasting;
 * Platforms maximise openness and accessibility of geospatial data for all stakeholders involved in the building stock;
 * Platforms increase opportunities for knowledge sharing and collaborative maintenance at national and international level;
-* Platforms increase opportunites for testing and integrating diverse geospatial data capture methods;
+* Platforms increase opportunites for integrating diverse geospatial data capture methods and testing feedback loops between these;
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
-* CCRP open-source code is able to be easily produced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
+* CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The four design stages for the CCRP are described below.
+The four design stages for the CCRP are.
+Tool conceptualisation and assessment of need
 
-## Design stage 1: Tool conceptualisation and assessment of need.
+* Design stage 1: Tool conceptualisation and assessment of need.
+* Design stage 2: Tool design, construction and testing
+* Design Stage 3: Tool application and validation
+* Design Stage 4: Tool sustainability
+
+
+## Design stage 1: Tool conceptualisation and assessment of need
 
 ### Objective
 To develop a theoretical framework that provides a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrates the grounding of these choices in established ideas.
@@ -62,18 +69,18 @@ To design, build and test the prototype interactive digital platform/interface f
 * 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
 * 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
-* 8)    Techncial implemention of mockup designs
+* 8)    Technical implementation of mock-up designs
 * 9)    Consultation with stakeholders on first stage interface design- integration of feedback. request for logos from public institutions to increase trust in platform;
-* 10)    Application for second phase funding to support core team;  
-* 11)    Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
-* 12)    Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
-* 13) Testing of interoperability of data;  
+* 10)   Application for second phase funding to support core team;  
+* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
+* 12)   Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
+* 13)   Testing of interoperability of data;  
 * 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
 * 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
 * 15)   Ongoing addition and improvement of categories
 * 16)   Integration of features allowing data quality to be assessed
-* 17) Digital twins (infrastructure) and AI initiatives - add.
-* 18. use of colour- add and edit 
+* 17)   Digital twins (infrastructure) and AI initiatives - add.
+* 18)   Use of colour- add and edit 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
@@ -89,7 +96,7 @@ To design, build and test the prototype interactive digital platform/interface f
 * A low cost operational model
 
 
-## Design Stage 3 (Tool application and validation)
+## Design Stage 3. Tool application and validation.
 
 ### Objective
 To assess the feasibility of replicating the Colouring London prototype in other international contexts
