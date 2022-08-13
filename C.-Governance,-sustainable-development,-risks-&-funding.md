@@ -22,7 +22,7 @@ Responsibility for the development of high quality, efficient and useful CCRP pl
 * **Public institutions (academic, government and third sector), at national and regional level** help coordinate and drive upload of data upload locally in collaboration with CCRP hosts. Upload is mainly voluntary, or with time funded by individual /organisations from existing budgets where input is seen as meeting an organisation's goals. Collaborative grant applications, led by public bodies, designed to support data integration,  will also often be applied for, within countries, in collaboration with CCRP hosts;
 * **Citizens, industry, and organisations and individuals and organisations contributedata at building level** voluntarily, enriching and verify data (as in Wikipedia and OpenStreetMap) direct to the platform. They are also responsible for decisions regarding the appropriateness and accuracy of data for their specific purposes.
 
-The diagram below summarises the relationship of CCRP participants with blaock lines indicating collaborations beginning now to form across countries. 
+The diagram below summarises the relationship of CCRP participants with black lines indicating collaborations beginning to form across countries. 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/182158365-4c8bf252-2698-4ca4-9622-7a4b4eb68990.JPG)
 
 ### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
