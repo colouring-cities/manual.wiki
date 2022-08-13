@@ -6,7 +6,7 @@ Governance of infrastructure data platforms can be argued to be the most importa
 
 ## Summary of key Colouring Cities Research Programme (CCRP) governance challenges
 Governance challenges for the CCRP, as identified during the development and testing of demonstration Colouring Cities platforms (2016-22) can be summarised as follows:
-* Developing a low maintenance governance model for CCRP platform rollout, suitable for countries operating in diverse economic and political contexts, and able to create a step change in open access to high quality building attribute data at global level;
+* Developing a low maintenance, trustworthy, governance model for CCRP platform rollout, suitable for countries operating in diverse economic and political contexts, and able to create a step change in open access to high quality building attribute data at global level;
 * Producing well documented open-source platform code able to be easily reproduced and co-worked on;
 * Securing the highest quality comprehensive, open building footprint data, across countries, able to be updated on a regular basis as these are the spatial filing cabinets/basic building blocks that allow data at building level, for stocks as a whole, to be located, captured, collated, visualised and analysed, and from which other attribute may be inferred. Updates to polygons are also required to allow the scale and impact of change/energy and waste flows in the stock to be geolocated and monitored over time; 
 * Maintaining quality across platforms
