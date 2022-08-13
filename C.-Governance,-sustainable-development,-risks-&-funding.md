@@ -15,7 +15,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 * Minimising risks (see below) through platform design, through ongoing consultation and risk assessment and mitigation and monitoring.
 
 
-## Summary description of CRRP governance model. Roles and responsibilities and funding
+## Summary description of CRRP governance model.
 Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
 * [The Alan Turing Institute](https://www.turing.ac.uk/) directs the CCRP prototype Colouring London/Britain, and provides free oversight and resources for the CCRP international research programme. This is currently funded by UK Research and Innovation, and the Engineering and Physical Sciences Research Council's, AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg); 
 * [CCRP international academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates)/academic consortia set up and independently fund, develop and maintain legal oversight of Colouring Cities open platforms on stocks at country level to increase the sustainability, quality, efficiency and resilience of their national building stocks, and to provide data for use in international analysis. These are funded by international or country level research grants. The work involves coordination of upload of relevant data from local, regional, national and international individuals and groups; 
@@ -25,26 +25,29 @@ Responsibility for the development of high quality, efficient and useful CCRP pl
 The diagram below summarises the relationship of CCRP participants with black lines indicating collaborations beginning to form across countries. 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/182158365-4c8bf252-2698-4ca4-9622-7a4b4eb68990.JPG)
 
-### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
-The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock. Platforms are designed to capture granular data on the composition, performance and dynamics of national stocks to increase, and support research into, their sustainability, quality, efficiency and resilience (see Section A). The CCRP is overseen by the Alan Turing Institute, the UK's national institute for data science and artificial intelligence, and sits within its Urban Analytics Programme. Turing manages the Colouring Cities platform prototype and related open-source code release, and co-ordinates technical and research collaborations, and open resources for international partners.
+## Description of roles and responsibilities
 
-**CCRP direction and oversight - currently managed by the Alan Turing Institute, involves:**
-*   open-source prototype platform code development and release via GitHub
-*   maintenance and development of the Colouring London and Colouring Britain prototypes 
-*   testing of new features and data capture methods including experimentation with auomated approaches
-*   international partner engagement and providing access for CCRP academic members to CCRP resources
+### 1. Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
+The Colouring Cities Research Programme (CCRP) is a scientific research initiative that tests an academic governance model for collaboratively maintained open data platforms about the building stock designed to capture granular data on the composition, performance and dynamics of national stocks to increase, and support research into, their sustainability, quality, efficiency and resilience. The CCRP is overseen by the Alan Turing Institute, the UK's national institute for data science and artificial intelligence, and sits within its Urban Analytics Programme. Turing manages the Colouring Cities platform prototype and related open-source code release, and co-ordinates technical and research collaborations, and open resources for international partners. Turing's role and responsibilties are summarised below:
+
+*   Open-source code development for core CCRP platform and release of code via GitHub
+*   Maintenance and development of the Colouring London and Colouring Britain prototypes 
+*   Testing of new features and data capture methods including experimentation with automated approaches
+*   International partner engagement and co-ordination of knowledge/skills sharing
+*   Provision of access for CCRP members to CCRP resources
 *   CCRP protocol drafting
 *   CCRP data ethics policy drafting
 *   CCRP meeting co-ordination 
-*   CCRP portal set up and maintenance (due for release 2022)
+*   CCRP portal set up and maintenance (planned for release 2023)
 *   CCRP Alan Turing Institute webpage maintenance
-*   co-ordination of joint publications
-*   co-ordination of joint grants applications
-*   CCRP GitHub Wiki/open manual
-*   Accreditation of international collaborators 
+*   Co-ordination of joint publications
+*   Co-ordination of joint grant applications
+*   Editing of CCRP GitHub Wiki/open manual
+*   Accreditation of international collaborators
+*   CCRP public relations 
 
 ### 2. International CCRP platform set-up and management by academic partners
-Colouring Cities international platforms (other than the Colouring London/Britain prototype) are funded and managed independently of Turing, by universities, across countries, where research into stock sustainability is already being carried out. Only one university or research consortium from each country is represented on the research programme. International academic partners are responsible for open data platform set up, technical maintenance, management, funding, legal oversight and sustainable development, and for the visualisation and open release of captured data for use by stakeholders and the general public. CCRP partners work to maximise trust in platforms, optimise quality and coverage of data, support stakeholder engagement, and promote high standards of data ethics. They are also responsible for driving and supporting relevant research collaborations, which are also necessary to support a sustainable funding model (see 'Costs and Funding'). Partners are required to hold expertise in at least two of the following areas: planning, building construction, energy and retrofit, building conservation, building quality and performance, building lifespans and building history, and must be able to draw on knowledge of the stock from both science and the humanities. Though partnerships with computer science departments form a critical part of platform design and development, lead bodies must have extensive of experience of the analysis and/or modelling of building attribute data and be interested in using captured data to help advance CCRP research goals.   
+Colouring Cities international platforms (other than the Colouring London/Britain prototype) are funded and managed independently of Turing, by individual  CCRP research partners, where research into stock sustainability is already being carried out. Only one university or research consortium from each country can be represented on the CCRP. International academic partners are responsible for open data platform set up, technical maintenance, management, funding, legal oversight and sustainable development, and for the visualisation and open release of captured data for use by stakeholders and the general public. CCRP partners are responsible for working to maximise trust in platforms, optimise quality and coverage of data, support stakeholder engagement, and promote high standards of data ethics. They are also responsible for driving and supporting relevant research collaborations, which are also necessary to support a sustainable funding model (see 'Costs and Funding' below). CCRP partner departments are required to hold research expertise in at least two of the following areas to be eligibel as platform hosts: planning, building construction, energy and retrofit, building conservation, building quality and performance, building lifespans, and building history, and must be willing to draw on further knowledge of the stock from within their own and other nationally located institutions involved in science,  humanities and the arts. Though partnerships with computer science departments form a critical part of platform design and development, lead bodies must have extensive of experience of the analysis and/or modelling of building attribute data and be interested in not only capturing data,  but also in its analysis, to advance CCRP research goals.   
 
 Application to become a CCRP platform partner, and to access CCRP resources (other than open-source code) involves initial informal discussion with the Alan Turing Institute regarding the challenges, risks and opportunities that collaboration may bring. Academic partners must first identify clear benefits of long-term involvement in platform development for their institutions, and be happy to share skills and knowledge to help support other academic partners and enrich and sustain the programme as a whole. At this point an academic consortium may be considered to help bring necessary expertise and support in. Interested institutions/consortia are then asked to confirm commitment to CCRP protocols and research goals (see Section B) and to provide evidence of public research institution status and multidisciplinary expertise (as shown in Section M). Collaboration between CCRP partners on specific areas of development is strongly encouraged. The timeframe for platform development is open, however a clear demonstration of help-in-kind support/funding for live demonstration models, and a commitment to working to set these up within a 6 months period is expected. CCRP partners then receive access to free CCRP resources and meetings coordinated by Turing, and are immediately included on the Turing/CCRP website alongside other international partners (see Section B).
 
