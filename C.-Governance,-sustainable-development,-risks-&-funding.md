@@ -54,8 +54,6 @@ Turing does not generally approach institutions, unless research programmes of p
 
 Once on board, the job of CCRP academic partners is to set-up, and technically manage Colouring Cities platforms within individual countries. The first step in this process involves securing building footprints, ideally from national mapping agencies, which form the basic building blocks allowing for rapid platform set-up using CCRP open-source code. The next step is to support and demonstrate the value to institutions, at national and regional level, of assisting with platform development by independently coordinating data upload for specific geographic, or subject, areas. Responsibilities of platforms are summarised below:
 
-![green](https://user-images.githubusercontent.com/42236514/172378748-441b8aec-6b11-48d2-90f1-23585154665a.JPG)
-
 * Securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
 * Setting up demo models using CCRP open-source code 
 * Adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards. 
@@ -79,8 +77,6 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Contribute large-scale open datasets via CCRP a platform moderated data portals
 * Demonstrate data applications using the CCRP Showcase section (see Section I)
-
-![red](https://user-images.githubusercontent.com/42236514/172379957-b331a98e-dbde-428f-8cea-1c93b2761f0f.JPG)
 
 ### 4. Direct manual contributions at building level  
 Stakeholders from industry, the third sector and the community are also encouraged, wherever of interest/benefit to them, to, voluntarily:  The visualisation and colouring of spatial data is also critical to allow contributors to understand data availability and coverage, and help them, collaboratively, work on data gaps and identify, and support capture of, hard to access data types.
