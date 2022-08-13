@@ -19,7 +19,8 @@ Responsibility for the development of high quality, efficient and useful CCRP pl
 * [The Alan Turing Institute](https://www.turing.ac.uk/) directs the CCRP prototype Colouring London/Britain, and provides free oversight and resources for the CCRP international research programme. This is currently funded by UK Research and Innovation, and the Engineering and Physical Sciences Research Council's, AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg); 
 * [CCRP international academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates)/academic consortia set up and independently fund, develop and maintain legal oversight of Colouring Cities open platforms on stocks at country level to increase the sustainability, quality, efficiency and resilience of their national building stocks, and to provide data for use in international analysis. These are funded by international or country level research grants. The work involves coordination of upload of relevant data from local, regional, national and international individuals and groups; 
 * **Public institutions (academic, government and third sector), at national and regional level** help coordinate and drive upload of data upload locally in collaboration with CCRP hosts. Upload is mainly voluntary, or with time funded by individual /organisations from existing budgets where input is seen as meeting an organisation's goals. Collaborative grant applications, led by public bodies, designed to support data integration,  will also often be applied for, within countries, in collaboration with CCRP hosts;
-* **Citizens, industry, and organisations and individuals and organisations contributedata at building level** voluntarily, enriching and verify data (as in Wikipedia and OpenStreetMap) direct to the platform. They are also responsible for decisions regarding the appropriateness and accuracy of data for their specific purposes.
+* **Commercial organisations** involved in built environment construction, design and management voluntarily contribute small to large-scale datasets direct through the moderated CCRP host channels to help expand the resource in a way also relevant to the  private sectors 
+* **Citizens and community groups ** voluntarily, enriching and verify data (as in Wikipedia and OpenStreetMap) direct to the platform. They are also responsible for decisions regarding the appropriateness and accuracy of data for their specific purposes.
 
 The diagram below summarises the relationship of CCRP participants with black lines indicating collaborations beginning to form across countries. 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/182158365-4c8bf252-2698-4ca4-9622-7a4b4eb68990.JPG)
@@ -69,17 +70,18 @@ Once on board, the job of CCRP academic partners is to set-up, and technically m
 
 ### 3. Role of public institutions in supporting data upload including submission of large-scale datasets to national partners
 
-Collaboration with public institutions whether in academia, government or the third sector is critical in allowing for distribution of responsibility for data upload. This frees CCRP international partners to focus on the provision of platform infrastructure and technical management, on co-working on code with CCRP partners, testing data capture methods, and international collaborative research. The distribution also maximises opportunities to improve database efficiency and quality and reduce platform management costs, as well as coverage, quality and speed of upload.  Two different models for independently managed upload hubs are currently being tested.  In the [Colouring London/Britain] prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), the incremental development of  informal bottom up networks of institutions is being explored by Alan Turing Institute, while in [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for centrally coordinated academic hubs is being assessed. 
+Collaboration with public institutions whether in academia, government or the third sector is critical step in developing a distributed responsibility model for data upload. There are a number of advantages to this type of collaboration: The first is that it increases access to large-scale high quality datasets relevant to specific CCRP categories and speed of upload to the system. The second is that it encourages public institutions supply data to monitor, manage and update specific types of dataset. The third is that it opens up opportunities for these organisations to apply for grants to connect their knowledge  and resources to an open data initiative designed for the public good. Fourth it frees up CCRP partner time to focus on platform infrastructure and technical management, on improving open code with CCRP partners, on testing diverse data capture methods and feedback loops, and on working on related collaborative CCRP analysis and research initiatives. The distribution also maximises opportunities to improve database efficiency and quality and reduce platform management costs, as well as improving coverage, quality and speed of upload.  A number of different models for public institution collaborations on upload hubs are currently being tested by CCRP partners.  In the UK prototype (https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN), the development of both an informal network of institutions, and of regional academic hubs is being tested, wheres as in Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) a model for city focused academic hubs is being assessed. 
 
 Public institutions are encouraged, where of interest/benefit to them, and where funding exists or is able to be applied for by them, to:
-* Support and encourage those with expert knowledge to add data to CCRP platforms
-* Directly enrich and verify datasets
+* Contribute large-scale, cleaned open datasets via CCRP moderated portals
+* Encourage staff to directly enrich and verify relevant datasets
+* Monitor and moderate specific datasets where possible (e.g. historic buildings data, housing data, energy data
 * Recommend new datasets for inclusion and data formats/standards for specific data types
-* Contribute large-scale open datasets via CCRP a platform moderated data portals
-* Demonstrate data applications using the CCRP Showcase section (see Section I)
+* Demonstrate data applications using the planned CCRP Showcase section (see Section I).
 
 ### 4. Direct manual contributions at building level  
-Stakeholders from industry, the third sector and the community are also encouraged, wherever of interest/benefit to them, to, voluntarily:  The visualisation and colouring of spatial data is also critical to allow contributors to understand data availability and coverage, and help them, collaboratively, work on data gaps and identify, and support capture of, hard to access data types.
+Stakeholders from industry, the third sector and the community are also encouraged, wherever of interest/benefit to them, to, voluntarily add data. 
+The visualisation and colouring of spatial data is also critical to allow contributors to understand data availability and coverage, and help them, collaboratively, work on data gaps and identify, and support capture of, hard to access data types.
 * Add to and enrich datasets at building level
 * Verify data
 * Contribute large-scale open datasets to moderated CCRP data portals
@@ -88,10 +90,6 @@ Stakeholders from industry, the third sector and the community are also encourag
 * Use the platform to engage more improving stock quality and sustainability
 * Download and use data and provide feedback within the 'Showcase' section on how it is being used.
 ![purple](https://user-images.githubusercontent.com/42236514/172380125-2722abe8-d8f4-485a-80c0-a86f1bf81ad0.JPG)
-
-https://user-images.githubusercontent.com/42236514/169533092-e74aefb4-9139-494a-9869-a6d751323502.png
-
-(https://user-images.githubusercontent.com/42236514/172371233-48039c26-6d11-4597-8d3b-44314e2b3c2b.JPG)
 
 ## Main governance risks, and risk mitigation strategies
 Potential governance risks, identified to date, and risk mitigation strategies are set out below. Additional risks identified will be added to this list as and when identified by Turing. Responsibility for risk assessment mitigation and monitoring in relation to individual Colouring Cities platforms lies with academic hosts. 
