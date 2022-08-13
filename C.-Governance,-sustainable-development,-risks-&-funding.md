@@ -79,17 +79,18 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Demonstrate data applications using the planned CCRP Showcase section (see Section I).
 
-### 4. Direct manual contributions at building level  
-Stakeholders from industry, the third sector and the community are also encouraged, wherever of interest/benefit to them, to, voluntarily add data. 
-The visualisation and colouring of spatial data is also critical to allow contributors to understand data availability and coverage, and help them, collaboratively, work on data gaps and identify, and support capture of, hard to access data types.
-* Add to and enrich datasets at building level
+### 4. Citizens, Schools and Community Groups 
+Direct manual voluntary contributions at building level  by individual citizens and community groups is considered vital, and of particular is in captuting data on buildings that are seen as useful to the  relevance in three specific areas. The first is in assessing building typology performance and how well in terms of how well it operates as an internal user or a passer by. This allows patterns of high performing buildings/typologies to be geolocated. The second is that significant amounts of data can be collected when many individuals add detailed attributes simply for their home or a few buildings of interest. Thirdly that ground truthing/verification at local is necessary to increase accuracy and to allow for crowdsourced responses to be assessed against automated data capture methods. The fourth is that project offers schools the opportunity to make a considerable impact in specific categories such as land use, where attribute identification and entering is relatively straightforward. (Indeed data for the first land use survey of Britain, developed in the 1930s by the London School of Economics, was primarily crowdsourced from schools). The fifth is that specialist local groups  such as conservation and preservation societies, civic societies and local building historians/history groups  hold, collectively, a vast body of knowledge on not only the performance and composition but also the long-term and long-term dynamic behaviour of the stock. The visualisation and colouring of spatial data is particularly important for the groups, helping them understand data availability and coverage, and providing a canvas allowing the community to work collectively inputting information on local areas for the public good.
+
+Citizens, Schools and Community Groups are encouraged, where of interest/benefit to them, to:
+* Add to and enrich datasets at building level on their homes and local areas
 * Verify data
 * Contribute large-scale open datasets to moderated CCRP data portals
 * Assist in colouring in gaps on maps
 * Exploit the platform as a free data canvas on which to co-work on specific datasets with relevant parties
 * Use the platform to engage more improving stock quality and sustainability
 * Download and use data and provide feedback within the 'Showcase' section on how it is being used.
-![purple](https://user-images.githubusercontent.com/42236514/172380125-2722abe8-d8f4-485a-80c0-a86f1bf81ad0.JPG)
+
 
 ## Main governance risks, and risk mitigation strategies
 Potential governance risks, identified to date, and risk mitigation strategies are set out below. Additional risks identified will be added to this list as and when identified by Turing. Responsibility for risk assessment mitigation and monitoring in relation to individual Colouring Cities platforms lies with academic hosts. 
