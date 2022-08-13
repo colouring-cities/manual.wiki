@@ -56,18 +56,18 @@ Once on board, the job of CCRP academic partners is to set-up, and technically m
 
 ![green](https://user-images.githubusercontent.com/42236514/172378748-441b8aec-6b11-48d2-90f1-23585154665a.JPG)
 
-* securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
-* setting up demo models using CCRP open-source code 
-* adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards. 
-* funding and managing national open data platforms
-* assessing and addressing liabilities resulting from platforms
-* developing platforms as agile, low maintenance open national resources designed to operate as permanent resources adapted over time
-* engaging national stakeholders and securing logos (i.e. trust marks) from relevant national public bodies
-* advancing research questions through the capture and analysis of data
-* sharing knowledge across countries on technical and research issues through the CCRP academic group
-* co-working on papers and joint funding bids with CCRP partners
-* co-ordination of upload of large-scale open datasets contributed via CCRP national platform data portals
-* crediting and thanking national collaborators 
+* Securing comprehensive open building footprints to provide the means by which data on stocks may be collected, collated and visualised
+* Setting up demo models using CCRP open-source code 
+* Adhering to CCRP protocols (including in relation to prototype testing, research expertise, ethical use of data, accessibility and inclusivity of platforms and databases, and the development of constructive, productive, generous spirited collaborations to advance research goals) and maintaining high ethical standards. 
+* Funding and managing national open data platforms
+* Assessing and addressing liabilities resulting from platforms
+* Developing platforms as agile, low maintenance open national resources designed to operate as permanent resources adapted over time
+* Engaging national stakeholders and securing logos (i.e. trust marks) from relevant national public bodies
+* Advancing research questions through the capture and analysis of data
+* Sharing knowledge across countries on technical and research issues through the CCRP academic group
+* Co-working on papers and joint funding bids with CCRP
+* Co-ordination of upload of large-scale open datasets contributed via CCRP national platform data portals
+* Ensuring collaborators are credited and thanked at national level.
 
 ### 3. Role of public institutions in supporting data upload including submission of large-scale datasets to national partners
 
