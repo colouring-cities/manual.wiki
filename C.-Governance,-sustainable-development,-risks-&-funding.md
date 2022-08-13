@@ -15,11 +15,11 @@ Governance challenges for the CCRP, as identified during the development and tes
 * Minimising risks (see below) through platform design, through ongoing consultation and risk assessment and mitigation and monitoring.
 
 
-## Summary description of CRRP governance model. Roles and responsibilities
+## Summary description of CRRP governance model. Roles and responsibilities and funding
 Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
-* **The Alan Turing Institute** directs the CCRP prototype Colouring London/Britain, and provides oversight and resources for the CCRP international research programme. 
-* **CCRP international academic partners/academic consortia** set up and independently fund, develop and maintain legal oversight of Colouring Cities open platforms on stocks, within individual countries; this is undertaken as an extension of existing research programmes designed to increase sustainability, quality, efficiency and resilience in national building stocks. 
-* **Public institutions (academic, government and third sector), at national and regional level**, help coordinate and drive data upload more locally as part of existing (funded) objectives to improve data access and quality for their own specific subject areas
+* **The Alan Turing Institute** directs the CCRP prototype Colouring London/Britain, and provides free oversight and resources for the CCRP international research programme. This is currently funded by the UK Research and Innovation, and the Engineering and Physical Sciences Research Council's, AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). 
+* **CCRP international academic partners/academic consortia** set up and independently fund, develop and maintain legal oversight of Colouring Cities open platforms on stocks at country level to increase sustainability, quality, efficiency and resilience of national building stocks, and to provide data for use in international analysis; 
+* **Public institutions (academic, government and third sector), at national and regional level**, help coordinate and drive voluntary upload of data upload locally to improve data access and quality for their own specific subject areas;
 * **Citizens, industry, and organisations and individuals and organisations contributing data at building level** add to, enrich and verify data (as in Wikipedia and OpenStreetMap) direct to the platform, and are responsible for decisions regarding the accuracy of data for their specific purposes.
 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/182158365-4c8bf252-2698-4ca4-9622-7a4b4eb68990.JPG)
