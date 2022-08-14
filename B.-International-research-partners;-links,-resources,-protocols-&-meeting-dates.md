@@ -39,8 +39,6 @@ Current CCRP partners are as follows. All platforms are at different stages of d
 
 ![image](https://user-images.githubusercontent.com/42236514/184347767-b9c4e7f3-de8a-4308-88d3-661b85f7852e.png)
 
-![colouring beirut screenshot](https://user-images.githubusercontent.com/42236514/184348179-e9bd84f6-6806-4f7b-b875-c8b94bd612c6.JPG)
-
 > **COLOURING INDONESIA**: King's College London & the Institut Teknologi Bandung
 * https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA
 
