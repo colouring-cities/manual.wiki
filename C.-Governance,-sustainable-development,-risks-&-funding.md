@@ -169,19 +169,25 @@ Much has been, and continues to be learned, from open database foundations and i
 The closest governance model identified, in relation to CCRP operation, is that used by the citizen science project Zooniverse. Citizen Science involves participation of non-scientists in scientific research with the online crowdsourcing knowledge, skills and data from non-scientists being a popular method of engagement. [Zooniverse](https://www.zooniverse.org/) is a collaboration between the University of Oxford, Chicago’s Adler Planetarium, and the University of Minnesota – Twin Cities (UMN) in which crowdsourcing is used to support a range of areas of scientific research. Zooniverse currently involves over 2 million participants and hundreds of researchers from diverse research teams, and, like the CCRP, brings together expertise in academic and scientific research, public engagement, and web platform design. Similarities also exist in academic oversight, informal involvement of research institutions across countries, harnessing of institutional support, infrastructure and public status, coordination of grant funding, exploitation of user skills and application of data to advance scientific goals. The key difference in the CCRP and Zooniverse models lies in the CCRP's interest in supporting and initiating many types of research relating to the socio-cultural, economic, environmental well-being of cities and urban areas, to meet UN global sustainability goals, by collecting many types of attribute data relating to _a single, specific type of object_; i.e. buildings). The CCRP also requires a governance structure able to support testing of open-source code, and collaborative analysis of captured data by international research collaborators, and to oversee protocols for the rollout and management of permanent international open database/platforms, with high ethical standards, able to be used in scientific, and other types of, research.
 
 
-## **Costs and Funding**
+## **Funding streams and resilience**
 
-Developing a low maintenance, sustainable governance and management model for programme and platform oversight, is seen as essential to allow the CCRP to flourish and grow to continue to increase knowledge and data sharing across countries on national building stocks. 
+Developing a low maintenance, sustainable governance and management model for the CCRP and associated platforms is seen as essential to allow the CCRP to grow and flourish, and in doing so to increase open knowledge, and open data sharing and availability, at global scale. 
 
-Key methods tested include:
-* Setting up and managing in-house, low maintenance demonstration platforms, within academic departments already involved in  building stock research in which a percentage of overheads can be absorbed;
-* Keeping core development management teams small, but research collaboration networks big. (Turing runs the international CCRP programme, Colouring Britain programme, prototype design & development and Open Manual construction on a 1.5 post fte);
-Sharing software engineering time across countries;
-* Building strong partnerships with national academic collaborators interested in leading on research programmes, with Colouring Cities hosts as partners, to bring in funding for research in which data on the composition, dynamics and/or the performance/quality of building are needed, or where AI and machine learning approaches are being experimented to infer characteristics for new large-scale data attribute datasets;
-* Building strong partnerships with academic, and other institutions, as well as the commercial sector and with those helping support community groups, to maximise collaborative maintenance and data upload, enrichment and verification
+Key methods tested to minimise costs, and maximise the lifespan, effectiveness and resilience of platforms include:
+
+* Keeping core development management teams small, but research collaboration networks big. (Turing for example runs the international CCRP programme;
+* Aiming to attract help-in-kind contributions of a value of at least double core platform running costs. 
+* Setting up and managing low maintenance demonstration platforms within academic departments already involved in building stock research, where platforms are immediately relevant, enabling initial overhead costs to be absorbed;
+* Using demonstration platforms to show the benefits of CCRP platforms to research funders;
+* Sharing software engineering time across countries;
+* Sharing strategies across CRRP teams for increasing platform efficiency; 
+* Distributing fundraising responsibilities by building strong partnerships with bodies interested in leading funding bids for research where data on the composition, dynamics and/or the performance/quality of the stock are needed - where CCRP hosts can operate as grant partners and co-investigators;
+* engagement of multisector stakeholders not only to increase quality of data but also of applications and relevant, diverse, funding streams; 
+* recommendation of integration of platform as much as possible into teaching and research programmes to demonstrate their value as academic resources;
+* Transparency in publishing of grant information and funding sources by CCRP partners on country pages(see Section M) to help other CCRP partners explore similar types of funding stream within their own countries; 
+creation of opportunities for discussion re joint grant applications with other CCRP members once national platforms have been set up; 
+
 * Including CCRP Protocols that ensure platform hosts prioritise the development of sustainable funding models;
- location of platforms within institutions already operating relevant research programmes where some work on platforms can be absorbed within these programmes; engagement of multisector stakeholders not only to increase quality of data but also of applications and relevant, diverse, funding streams; recommendation of integration of platform as much as possible into teaching and research programmes to demonstrate their value as academic resources; publishing of funding and funding sources for each current CCRP partners in the Wiki (see Section M) to help other CCRP partners explore similar types of funding stream within their own countries; creation of opportunities for discussion re joint grant applications with other CCRP members once national platforms have been set up; promotion of a financial model in which the value of essential help-in-kind contributions far exceeds core running costs. 
-
 
 
 Its core team is this year funded by a c£200,00 UK AI and Science for Government grant which covers direction of the international and national programme, and development and testing of  Colouring London and Colouring Britain open-source code, and prototype management(see also Colouring Britain for grants received 2016-2020). Funding for individual countries' platforms can be found in section M. 
