@@ -202,7 +202,7 @@ General sources of funding relevant to CCRP platform maintenance and development
 
 ![funding](https://user-images.githubusercontent.com/42236514/169868440-86cf0ece-ce94-4d2c-83be-6f451251d110.JPG)
 
-Additional note: The Wikipedia is particularly interesting in terms of the scale of funding secured for this collaboratively maintained open database.  Wikimedia currently has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. In addition to this Wikimedia raised $162 million in 2020/21 and holds total assets for that year of $231 million, which exclude endowment figures, compared to $80,000 for its setup year 2003/4.  Its annual expenditure for 2020/21 was £111 million compared to $23,000 in 2003 (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
+Additional note: Wikipedia is particularly interesting in terms of the scale of funding secured for its collaboratively maintained open database.  Wikimedia currently has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. In addition to this Wikimedia raised $162 million in 2020/21 and holds total assets for that year of $231 million, which exclude endowment figures, compared to $80,000 for its setup year 2003/4.  Its annual expenditure for 2020/21 was £111 million compared to $23,000 in 2003 (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
 
 
 
