@@ -175,20 +175,19 @@ Developing a low maintenance, sustainable governance and management model for th
 
 Key methods tested to minimise costs, and maximise the lifespan, effectiveness and resilience of platforms include:
 
-* Keeping core development management teams small, but research collaboration networks big. (Turing for example runs the international CCRP programme;
-* Aiming to attract help-in-kind contributions of a value of at least double core platform running costs. 
-* Setting up and managing low maintenance demonstration platforms within academic departments already involved in building stock research, where platforms are immediately relevant, enabling initial overhead costs to be absorbed;
+* Keeping core development management teams small, but research collaboration networks big. 
+* Aiming to attract help-in-kind contributions of time and data at national level of of value at least triple that of core platform running costs. 
+* Setting up and managing low maintenance demonstration platforms within academic departments already involved in building stock research, where platforms are immediately relevant, enabling some overheads to be absorbed;
 * Using demonstration platforms to show the benefits of CCRP platforms to research funders;
 * Sharing software engineering time across countries;
 * Sharing strategies across CRRP teams for increasing platform efficiency; 
 * Distributing fundraising responsibilities by building strong partnerships with bodies interested in leading funding bids for research where data on the composition, dynamics and/or the performance/quality of the stock are needed - where CCRP hosts can operate as grant partners and co-investigators;
-* engagement of multisector stakeholders not only to increase quality of data but also of applications and relevant, diverse, funding streams; 
-* recommendation of integration of platform as much as possible into teaching and research programmes to demonstrate their value as academic resources;
-* Transparency in publishing of grant information and funding sources by CCRP partners on country pages(see Section M) to help other CCRP partners explore similar types of funding stream within their own countries; 
-creation of opportunities for discussion re joint grant applications with other CCRP members once national platforms have been set up; 
-
-* Including CCRP Protocols that ensure platform hosts prioritise the development of sustainable funding models;
-
+* Consulting and engaging with multisector stakeholders to increase help-in kind support and highlight potential funding opportunities; 
+* Diversifying in terms of funding sources; using multi-source funding to increase project resilience;
+* Integrating platform as much as possible into teaching and research programmes, and maximising voluntary opportunities students to engage;  
+* Being transparent regarding funding sources and publishing funding information on country pages (see Section M) to help other CCRP partners explore similar types of sources for platform set up and management; 
+* Creating opportunities for joint international grant applications with other CCRP members where demonstration platforms have been set up; 
+* Including CCRP Protocols requiring prioritisation of sustainable funding models;
 
 Its core team is this year funded by a c£200,00 UK AI and Science for Government grant which covers direction of the international and national programme, and development and testing of  Colouring London and Colouring Britain open-source code, and prototype management(see also Colouring Britain for grants received 2016-2020). Funding for individual countries' platforms can be found in section M. 
 
