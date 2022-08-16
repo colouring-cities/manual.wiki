@@ -25,9 +25,9 @@ Building attribute data collected as part of the project is made available for d
 Image produced by Tom Russell 2017.
 
 
-## **Summary description of development of interoperable systems within Colouring Cities Research Programme**
+## **Summary description of development flow of interconnected  Colouring Cities platforms**
 
-
+Ed to add description...............................
 
 
 ![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
