@@ -7,10 +7,35 @@ This section describes technical set up and open licences and is written for bot
 * * [Colouring London code repository](https://github.com/colouring-london/colouring-london/)
 * * [Colouring Cities GitHub organisation](https://github.com/colouring-cities)
 
-## **Technical diagram and summary description**
+## **Summary description of platform operation**
 
-![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG)
-ADD description
+Platforms primarily operate as open databases that use building footprint data ato collate, crowdsource, verify, visualise and release twelve categories building attribute data. Key questions databases are designed to answer include: How many buildings exist in the area? What are the physical characteristics of each? What types of building are located where? How well do they perform in environmental terms? Who built them? How adaptable are they? How long will they last? Which buildings are currently being demolished/changed and where? How many buildings have ever been built on each site since sites were first developed, and what was the lifespan of each? Does the community feel specific types of building are more useful for cities and should be kept over others?
+
+Repositories contain open-source code which:
+
+*     stores building footprint polygons and source metadata
+*     allows site users to record building attribute data
+*     serves map tiles rendered from collected data
+*     allows site visitors to download the collected building attribute data
+
+(In the case of the prototype Colouring London site, high quality, comprehensive, vectorised building footprints, from the UK's national mapping agency are required to be served as raster map tiles, as a condition of access, to protect Crown copyright).   
+
+Building attribute data collected as part of the project is made available for download under a liberal open data license ([ODbL](https://opendatacommons.org/licenses/odbl/1.0/)).
+![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG.
+Image produced by Tom Russell 2017.
+
+
+## **Summary description of development of interoperable systems within Colouring Cities Research Programme**
+
+
+
+
+![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
+
+
+![ed long term development flow](https://user-images.githubusercontent.com/42236514/184835398-5d81923a-abfb-49b1-81fd-23deb70b116a.JPG)
+Image produced by Ed Chalstrey 2022.
+
 
 ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. The database uses PostgreSQL and repository also contains various SQL scripts used for setup.
