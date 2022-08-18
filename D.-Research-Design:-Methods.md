@@ -31,16 +31,17 @@ Tool conceptualisation and assessment of need
 Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas.
 
 ### Method
-* 1)   Review United Nation's Sustainable Development Goals (SDGs),  the UN New Urban Agenda (SDG 11) 'Make cities and human settlements inclusive, safe, resilient and sustainable'  (NUA); current issues in UK in relation to these UN targets; 
-* 2)   Review literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
-* 3)  Review literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
-* 4)   Review types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* 5)   Review availability of required geospatial data types in the UK/London; 
-* 6)   Review historical building attribute data and current data spatial visualisation maps/platforms (international);
-* 7)   Review Geographic Information systems and their value in data collection, collation and visualisation; 
-* 8)   Review core features of The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
-* 9)   Review examples of open data platforms, crowdsourcing platforms, and open data ethical frameworks.
-* 10)  Review governance models for globally successful open data platforms.
+* 1)   Review key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and the UN New Urban Agenda (SDG 11) which looks to make cities and human settlements inclusive, safe, resilient and sustainable  (NUA);
+* 2)   Review New Urban Agenda Goals in context of UK agenda; 
+* 3)   Review literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
+* 4)  Review literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
+* 5)   Review types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
+* 6)   Review availability of required geospatial data types in the UK/London; 
+* 7)   Review current and historical building attribute data spatial visualisation maps/platforms (national/international);
+* 8)   Review Geographic Information systems and their value in data collection, collation and visualisation; 
+* 9)   Review core features of The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
+* 10)  Review examples of open data platforms, crowdsourcing platforms, and open data ethical frameworks.
+* 11)  Review governance models for globally successful open data platforms.
 
 ### Resources/data used
 United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Access to expert input in specific subject areas.
