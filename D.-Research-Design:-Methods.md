@@ -28,10 +28,10 @@ Tool conceptualisation and assessment of need
 ## Design stage 1: Tool conceptualisation and assessment of need
 
 ### Objective
-To develop a theoretical framework that provides a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrates the grounding of these choices in established ideas.
+Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas.
 
 ### Method
-* 1)   Review United Nation's Sustainable Development Goals (SDGs); the UN New Urban Agenda (NUA); current issues in UK in relation to these UN targets; 
+* 1)   Review United Nation's Sustainable Development Goals (SDGs),  the UN New Urban Agenda (SDG 11) 'Make cities and human settlements inclusive, safe, resilient and sustainable'  (NUA); current issues in UK in relation to these UN targets; 
 * 2)   Review literature on types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks and impact access to these data could have; 
 * 3)  Review literature on types of data commonly used sought to anaylse urban complexity and stocks as dynamic systems, subject to underlying rules of operation; 
 * 4)   Review types of data commonly used by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
