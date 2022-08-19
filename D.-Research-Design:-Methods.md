@@ -16,15 +16,13 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The four design stages for the CCRP are.
-Tool conceptualisation and assessment of need
+The four design stages for the CCRP are:
 
-* Design stage 1: Tool conceptualisation and assessment of need (2016-2019)
-* Design stage 2: Manual data capture testing (2016-2017)
-* Design stage 3: Automated data capture testing (2018-19)
-* Design stage 4: Tool design, construction and testing (2017-ongoing)
-* Design Stage 5: Tool application and validation (2019- ongoing)
-* Design Stage 6: Tool sustainability (2020- ongoing)
+* Design stage 1: Tool/platform conceptualisation and assessment of need (2016-2019)
+* Design stage 2: Testing of data capture methods (2016-ongoing)
+* Design stage 3: Tool/platform design, construction and testing (2017-ongoing)
+* Design Stage 4: Tool/platform application and validation (2019- ongoing)
+* Design Stage 5: Tool/platform sustainability (2020- ongoing)
 
 
 ## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
@@ -54,7 +52,7 @@ Review of the following:
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
 2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, and rule-based modelling;
 3. UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
-4; UK public authority websites and resources holding open and restricted current building attribute data (including government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; 
+4; UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
 5. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
 6. UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
 7. International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); 
@@ -69,14 +67,14 @@ Review of the following:
 *  Over 50 categories of data found to be needed.Subcategories able to be contained within 12 main categories covering current physical attributes, performance and quality, and short-and long-term dynamic behaviour;
 *  Few relevant open datasets exist for the UK;
 *  GIS software already offers a model for open integrated platform design i.e. able to, simultaneously visualise, collate and provide access on data on stock composition, quality and dynamics; 
-*  Access is required to the highest quality building footprint data available which needs to be comprehensive and updated. Without this comprehensive, high quality, up-to-date building attribute data cannot be made accessible;
-*  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standard of behaviour on platforms and of data ethics;
-*  A live action research model selected, based on Building Exploratory success, to allow for incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
-*  Selection of London as the city for prototype development;
-*  Selection of data capture methods to be tested and integrated
-*  Specification for technical input required and related funding requirements.
+*  Access is required to the highest quality current building footprint data available which needs to be comprehensive and updated. Without this comprehensive, high quality, up-to-date building attribute data cannot be made accessible;
+*  Access is required to historical maps and ideally to historical building footprint data;
+*  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
+*  A live action research model based on Building Exploratory success, offers opportunities for transparent, incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
+*  Though London has few relevant open attribute datasets available at building level, it is well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
 
-## Design stage 2: Manual data capture, testing  (2016-2018)
+
+## Design stage 2: Testing of data capture methods (2016-ongoing)
 
 Design stage 2 involved experimentation with the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
 
@@ -96,7 +94,8 @@ Design stage 2 involved experimentation with the manual capture of 100,000 new d
 
 ## Design stage 3: Automated data capture, testing (2018-19)
 In 
-
+*  Selection of data capture methods to be tested and integrated
+*  Specification for technical input required and related funding requirements.
 
 ## Design stage 4: Tool design, construction and testing.
 
