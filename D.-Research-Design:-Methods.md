@@ -66,16 +66,17 @@ Review of the following:
 13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs/relevant findings
-*  Selection of 12 main data categories, and their initial structuring;
-*  Decision to capture geospatial data at building footprint level for all buildings in the city ;
-*  Decision to use GIS approaches to create a new type of integrated platform, able to, simultaneously: visualise, collate and provide access on data on stock composition, quality and dynamics; reveal underlying rules of operation for stocks as dynamic system;and provide access to diverse stakeholders through visualisation; 
-*  Decision to produce a a model for open data, open source code platforms operating collaborative maintenance systems, to maximise opportuities for knowledge sharing and to reduce long-term maintenance costs;
-*  Decision to develop the prototype as a live action research model to allow for incremental development necessary to create a multifaceted, resilient platform design;
+*  Over 50 categories of data found to be needed.Subcategories able to be contained within 12 main categories covering current physical attributes, performance and quality, and short-and long-term dynamic behaviour;
+*  Few relevant open datasets exist for the UK;
+*  GIS software already offers a model for open integrated platform design i.e. able to, simultaneously visualise, collate and provide access on data on stock composition, quality and dynamics; 
+*  Access is required to the highest quality building footprint data available which needs to be comprehensive and updated. Without this comprehensive, high quality, up-to-date building attribute data cannot be made accessible;
+*  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standard of behaviour on platforms and of data ethics;
+*  A live action research model selected, based on Building Exploratory success, to allow for incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 *  Selection of London as the city for prototype development;
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
 
-## Design stage 2: Manual data capture testing  (2016-2018)
+## Design stage 2: Manual data capture, testing  (2016-2018)
 
 Design stage 2 involved experimentation with the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
 
@@ -90,10 +91,11 @@ Design stage 2 involved experimentation with the manual capture of 100,000 new d
 * Address data not suitable for manual collection, extensive little user satisfaction, requires combination of open sources  
 * Storey dataset for 2,000 buildings including total number of storeys, with attics and basements/semi basement found to be required to be separated out
 * Land use data manual capture identified as most relevant to engagement of non-specialists in inclusive activity, ideal for demontsrations and  allowing for involvement of audiences of diverse ability and age;
-* Access to current land use, building typology and age datasets allow for rapid assessment of likely reactivity and stability of specific land uses over time. 
+* Access to current land use, building typology and age datasets allow for rapid assessment of likely reactivity and stability of specific land uses over time;
+ * Acc
 
-## Design stage 3: Automated data capture testing (2018-19)
-
+## Design stage 3: Automated data capture, testing (2018-19)
+In 
 
 
 ## Design stage 4: Tool design, construction and testing.
@@ -102,6 +104,7 @@ Design stage 2 involved experimentation with the manual capture of 100,000 new d
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
 
 ### Method:
+ Small number of categories (12) able to represent all types of data required 
 * 1)    Capture and visualise sample for over 100,000 date entries for data types for London where known open data gaps identified in literature review exist, using licenced ArcGis software;
 * 2)    Experiment with methods of capturing and visualising dynamics data for London (2009-19 and 1875-2016) using licenced ArcGIS software;  
 * 3)    Negotiate with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on [technical design features](https://github.com/colouring-cities/manual/wiki/J.-Technical-specification-and-technical-meeting-notes)necessary to protect OSMM copyright;
