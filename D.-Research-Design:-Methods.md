@@ -19,7 +19,7 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 The four design stages for the CCRP are:
 
 * Design stage 1: Tool/platform conceptualisation and assessment of need (2016-2019)
-* Design stage 2: Testing of data capture methods (2016-ongoing)
+* Design stage 2: Experimentation with data capture methods (2016-ongoing)
 * Design stage 3: Tool/platform design, construction and testing (2017-ongoing)
 * Design Stage 4: Tool/platform application and validation (2019- ongoing)
 * Design Stage 5: Tool/platform sustainability (2020- ongoing)
@@ -64,7 +64,8 @@ Review of the following:
 13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs/relevant findings
-*  Over 50 categories of data found to be needed.Subcategories able to be contained within 12 main categories covering current physical attributes, performance and quality, and short-and long-term dynamic behaviour;
+* Over 50 subcategories of data identified as being required. 
+* These were found to be able to be able to simplifed into/nested within 12 main categories - covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour;
 *  Few relevant open datasets exist for the UK;
 *  GIS software already offers a model for open integrated platform design i.e. able to, simultaneously visualise, collate and provide access on data on stock composition, quality and dynamics; 
 *  Access is required to the highest quality current building footprint data available which needs to be comprehensive and updated. Without this comprehensive, high quality, up-to-date building attribute data cannot be made accessible;
@@ -76,7 +77,11 @@ Review of the following:
 
 ## Design stage 2: Testing of data capture methods (2016-ongoing)
 
-Design stage 2 involved experimentation with the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
+Design stage 2 identified of four data capture methods: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; manual crowdsourcing at building level; and automated generation of bulk data using inference. 
+
+
+
+the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
 
 ### Resources/data accessed: 
 1. Arc GIS software licenced by UCL;
