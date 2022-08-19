@@ -19,11 +19,12 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 The four design stages for the CCRP are.
 Tool conceptualisation and assessment of need
 
-* Design stage 1: Tool conceptualisation and assessment of need (2016-2019).
-* Design stage 2: Manual data upload assessment  (2016-2017).
-* Design stage 3: Tool design, construction and testing (2017-ongoing)
-* Design Stage 4: Tool application and validation (2019- ongoing)
-* Design Stage 5: Tool sustainability (2020- ongoing)
+* Design stage 1: Tool conceptualisation and assessment of need (2016-2019)
+* Design stage 2: Manual data capture testing (2016-2017)
+* Design stage 3: Automated data capture testing (2018-19)
+* Design stage 4: Tool design, construction and testing (2017-ongoing)
+* Design Stage 5: Tool application and validation (2019- ongoing)
+* Design Stage 6: Tool sustainability (2020- ongoing)
 
 
 ## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
@@ -74,7 +75,7 @@ Review of the following:
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
 
-## Design stage 2: Manual data upload assessment  (2016-2018)
+## Design stage 2: Manual data capture testing  (2016-2018)
 
 Design stage 2 involved experimentation with the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
 
@@ -91,9 +92,11 @@ Design stage 2 involved experimentation with the manual capture of 100,000 new d
 * Land use data manual capture accessible to non-specialists, inclusive activity allowing for engagement of diverse audiences;
 * Access to current land use combined with building typology data allows for 
 
+## Design stage 3: Automated data capture testing (2018-19)
 
 
-## Design stage 2: Tool design, construction and testing.
+
+## Design stage 4: Tool design, construction and testing.
 
 ### Objective
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
@@ -133,7 +136,7 @@ To design, build and test the prototype interactive digital platform/interface f
 * Development of a low cost operational model
 
 
-## Design Stage 3. Tool application and validation.
+## Design Stage 5. Tool application and validation.
 
 ### Objective
 To assess the feasibility of replicating the Colouring London prototype in other international contexts
@@ -160,7 +163,7 @@ Github entries
 * testing of low cost operational model
 * Open manual with individually edited country pages
 
-## Design Stage 4: Tool sustainability
+## Design Stage 6: Tool sustainability
 
 ## Objective 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
