@@ -49,8 +49,8 @@ Review the following:
 15. Potential advantages of using London as the city tested within the prototype
 
 ### Resources/data accessed
-1. United Nations publications on SDGs and the NUA; 
-2. Academic publications and documents relating to energy reduction, energy and waste flows, urban complexity, and the open data movement;
+1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
+2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, and rule-based modelling;
 3. UK Public authority websites and resources holding open and restricted current building attribute data (including government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; 
 4. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
 5. UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
