@@ -59,8 +59,7 @@ Review the following:
 8. Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
 9. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
 10. 100,000 new data entries for London captured using Arc GIS; 
-11. Global open data crowdsourcing platforms (non-spatial), Wikipedia; 
-12. Online open data crowdsourcing platforms (spatial) (including Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
+11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
 13. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
 14. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
