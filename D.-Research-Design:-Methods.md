@@ -20,9 +20,10 @@ The four design stages for the CCRP are.
 Tool conceptualisation and assessment of need
 
 * Design stage 1: Tool conceptualisation and assessment of need (2016-2019).
-* Design stage 2: Tool design, construction and testing (2017-ongoing)
-* Design Stage 3: Tool application and validation (2019- ongoing)
-* Design Stage 4: Tool sustainability (2020- ongoing)
+* Design stage 2: Manual data upload assessment  (2016-2017).
+* Design stage 3: Tool design, construction and testing (2017-ongoing)
+* Design Stage 4: Tool application and validation (2019- ongoing)
+* Design Stage 5: Tool sustainability (2020- ongoing)
 
 
 ## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
@@ -31,7 +32,7 @@ Tool conceptualisation and assessment of need
 Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ### Method
-A. Review of the following: 
+Review of the following: 
 1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
 2.  UK recommendations in relation to New Urban Agenda draft; 
 3.  UK progress on climate change mitigation
@@ -63,16 +64,7 @@ A. Review of the following:
 12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
 13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
-B.  Manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, original/historical land use.
-
-Resources/data accessed: 
-1. Arc GIS software;
-2. Google maps;
-3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebookss, Survey of London, National Heritage List for England, Camden history publications);
-4. Ordnance Survey Open Maps(road names)
-
-
-### Key outputs
+### Key outputs/relevant findings
 *  Selection of 12 main data categories, and their initial structuring;
 *  Decision to capture geospatial data at building footprint level for all buildings in the city ;
 *  Decision to use GIS approaches to create a new type of integrated platform, able to, simultaneously: visualise, collate and provide access on data on stock composition, quality and dynamics; reveal underlying rules of operation for stocks as dynamic system;and provide access to diverse stakeholders through visualisation; 
@@ -81,6 +73,24 @@ Resources/data accessed:
 *  Selection of London as the city for prototype development;
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
+
+## Design stage 2: Manual data upload assessment  (2016-2018)
+
+Design stage 2 involved experimentation with the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
+
+### Resources/data accessed: 
+1. Arc GIS software licenced by UCL;
+2. Google maps;
+3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebookss, Survey of London, National Heritage List for England, Camden history publications);
+4. Ordnance Survey Open Maps(road names)
+
+### Key outputs/relevant findings
+* Building age dataset for 20,000 buildings. Difficult and timeconsuming to collect requiring multiple sources and expert knowledge (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
+* Address data not suitable for manual collection, extensive little user satisfaction, requires combination of open sources  
+* Height data to be collected to eaves and apex from ground level, and to include total number of storeys, with attics and basements/semi basement separate
+* Land use data manual capture accessible to non-specialists, inclusive activity allowing for engagement of diverse audiences;
+* Access to current land use combined with building typology data allows for 
+
 
 
 ## Design stage 2: Tool design, construction and testing.
