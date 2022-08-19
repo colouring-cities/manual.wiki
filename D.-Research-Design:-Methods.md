@@ -31,7 +31,7 @@ Tool conceptualisation and assessment of need
 Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ### Method
-Review the following: 
+A. Review of the following: 
 1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
 2.  UK recommendations in relation to New Urban Agenda draft; 
 3.  UK progress on climate change mitigation
@@ -39,7 +39,7 @@ Review the following:
 5.  Literature on types of data commonly sought to analyse urban complexity and stocks as dynamic systems subject to underlying rules of operation; 
 6.  Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
 7.  Open availability of required geospatial building attribute data types for the UK/London; 
-8.  Building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
+8.  Existing building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
 9.  Potential impediments to the construction of a simple type of public Geographic Information System able to collect, collate and visualise data for cities at building level; 
 10. Core features of The Building Exploratory action research model relevant in the development of online knowledge exchange platforms about the building stocks;
 11. Examples of globally successful collaboratively maintained open data platforms that employ crowdsourcing
@@ -51,17 +51,26 @@ Review the following:
 ### Resources/data accessed
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
 2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, and rule-based modelling;
-3. UK Public authority websites and resources holding open and restricted current building attribute data (including government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; 
-4. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
-5. UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
-6. International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); 
-7. Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
-8. Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
-9. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
-10. 100,000 new data entries for London captured using Arc GIS; 
+3. UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
+4; UK public authority websites and resources holding open and restricted current building attribute data (including government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; 
+5. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
+6. UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
+7. International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); 
+8. Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
+9. Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
+10. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
 11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
-13. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
-14. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
+12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
+13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
+
+B.  Manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, original/historical land use.
+
+Resources/data accessed: 
+1. Arc GIS software;
+2. Google maps;
+3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebookss, Survey of London, National Heritage List for England, Camden history publications);
+4. Ordnance Survey Open Maps(road names)
+
 
 ### Key outputs
 *  Selection of 12 main data categories, and their initial structuring;
