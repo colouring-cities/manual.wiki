@@ -34,16 +34,19 @@ Design stage 1 involved the development of a theoretical framework providing a r
 Review the following: 
 * 1)   Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
 * 2)   UK recommendations in relation to New Urban Agenda draft; 
-* 3)   Uk progress on climate change mitigation
+* 3)   UK progress on climate change mitigation
 * 4)   Literature illustrating types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 * 5)   Literature on types of data commonly sought to analyse urban complexity and stocks as dynamic systems subject to underlying rules of operation; 
 * 6)   Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
 * 7)   Open availability of required geospatial building attribute data types for the UK/London; 
-* 8)   Review current and historical building attribute data spatial visualisation maps/platforms (national/international);
-* 9)   Review Geographic Information systems and their value in data collection, collation and visualisation; 
-* 10)   Review core features of The Building Exploratory action research model for free knowledge exchange centres about local buildings stocks;
-* 11)  Review examples of open data platforms, crowdsourcing platforms, and open data ethical frameworks.
-* 12)  Review governance models for globally successful open data platforms.
+* 8)   Building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
+* 9)   Potential impediments to the construction of a simple type of public Geographic Information System able to collect, collate and visualise data for cities at building level; 
+* 10)  Core features of The Building Exploratory action research model relevant in the development of online knowledge exchange platforms about the building stocks;
+* 11)  Examples of globally successful collaboratively maintained open data platforms that employ crowdsourcing
+* 12)  Ethical frameworks for open data
+* 13)  Governance models for globally successful open data platforms
+* 14)  Colour-coded maps of cities and towns, at building level, current and historical, including of London.
+* 15) Potential advantages of using London as the city tested within the prototype
 
 ### Resources/data used
 United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Access to expert input in specific subject areas.
