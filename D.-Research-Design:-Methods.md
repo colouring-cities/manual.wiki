@@ -88,9 +88,9 @@ Design stage 2 involved experimentation with the manual capture of 100,000 new d
 ### Key outputs/relevant findings
 * Building age dataset for 20,000 buildings. Difficult and timeconsuming to collect requiring multiple sources and expert knowledge (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
 * Address data not suitable for manual collection, extensive little user satisfaction, requires combination of open sources  
-* Height data to be collected to eaves and apex from ground level, and to include total number of storeys, with attics and basements/semi basement separate
-* Land use data manual capture accessible to non-specialists, inclusive activity allowing for engagement of diverse audiences;
-* Access to current land use combined with building typology data allows for 
+* Storey dataset for 2,000 buildings including total number of storeys, with attics and basements/semi basement found to be required to be separated out
+* Land use data manual capture identified as most relevant to engagement of non-specialists in inclusive activity, ideal for demontsrations and  allowing for involvement of audiences of diverse ability and age;
+* Access to current land use, building typology and age datasets allow for rapid assessment of likely reactivity and stability of specific land uses over time. 
 
 ## Design stage 3: Automated data capture testing (2018-19)
 
