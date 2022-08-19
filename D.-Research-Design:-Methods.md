@@ -1,4 +1,4 @@
-Currently being edited
+In process of being edited. Editor Polly Hudson
 
 ## Introduction
 
@@ -73,15 +73,16 @@ Review of the following:
 *  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
 *  A live action research model based on Building Exploratory success, offers opportunities for transparent, incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 *  Though London has few relevant open attribute datasets available at building level, it is well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
+* Possibilities for use of four main data capture methods were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
 ## Design stage 2: Testing of data capture methods (2016-ongoing)
 
-Design stage 2 identified of four data capture methods: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; manual crowdsourcing at building level; and automated generation of bulk data using inference. 
+Design stage 2 tested two of the four data capture methods identified. These were crowdsourcing at building level and automated generation of bulk data using inference. (Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage). 
 
+### Testing of manual data capture/crowdsourcing 
 
-
-the manual capture of 100,000 new data entries for London using Arc GIS relating to the following types of attribute data: building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
+100,000 new data entries for London were manually captured relating to 20,000 buildings within a single London local authority using Arc GIS. These  over an 18 month period for specific types of attribute data, identified as being of research value but : building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
 
 ### Resources/data accessed: 
 1. Arc GIS software licenced by UCL;
