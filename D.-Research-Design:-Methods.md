@@ -32,24 +32,24 @@ Design stage 1 involved the development of a theoretical framework providing a r
 
 ### Method
 Review the following: 
-* 1)   Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
-* 2)   UK recommendations in relation to New Urban Agenda draft; 
-* 3)   UK progress on climate change mitigation
-* 4)   Literature illustrating types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
-* 5)   Literature on types of data commonly sought to analyse urban complexity and stocks as dynamic systems subject to underlying rules of operation; 
-* 6)   Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-* 7)   Open availability of required geospatial building attribute data types for the UK/London; 
-* 8)   Building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
-* 9)   Potential impediments to the construction of a simple type of public Geographic Information System able to collect, collate and visualise data for cities at building level; 
-* 10)  Core features of The Building Exploratory action research model relevant in the development of online knowledge exchange platforms about the building stocks;
-* 11)  Examples of globally successful collaboratively maintained open data platforms that employ crowdsourcing
-* 12)  Ethical frameworks for open data
-* 13)  Governance models for globally successful open data platforms
-* 14)  Colour-coded maps of cities and towns, at building level, current and historical, including of London.
-* 15) Potential advantages of using London as the city tested within the prototype
+1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
+1. * 2)   UK recommendations in relation to New Urban Agenda draft; 
+1. * 3)   UK progress on climate change mitigation
+1. * 4)   Literature illustrating types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
+1. * 5)   Literature on types of data commonly sought to analyse urban complexity and stocks as dynamic systems subject to underlying rules of operation; 
+1. * 6)   Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
+1. * 7)   Open availability of required geospatial building attribute data types for the UK/London; 
+1. * 8)   Building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
+1. * 9)   Potential impediments to the construction of a simple type of public Geographic Information System able to collect, collate and visualise data for cities at building level; 
+1. * 10)  Core features of The Building Exploratory action research model relevant in the development of online knowledge exchange platforms about the building stocks;
+1. * 11)  Examples of globally successful collaboratively maintained open data platforms that employ crowdsourcing
+1. * 12)  Ethical frameworks for open data
+1. * 13)  Governance models for globally successful open data platforms
+1. * 14)  Colour-coded maps of cities and towns, at building level, current and historical, including of London.
+1. * 15) Potential advantages of using London as the city tested within the prototype
 
-### Resources/data used
-United Nations publications on SDGs and the NUA; Academic publications relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; Historical and current building attribute maps including colour-coded maps of London; Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Online GIS platforms; Online open data platforms; Online crowdsourcing/collaborative maintenance platforms; Open data ethical frameworks; UK databases relating to the building stock; Access to expert input in specific subject areas.
+### Resources/data accessed
+1. * United Nations publications on SDGs and the NUA; Academic publications and documents relating to energy reduction, energy and waste flows, urban complexity, and the open data movement; UK Public authority websites and resources holding open and restricted current building attribute data (including government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; Other UK organisations holding open and restricted building attribute data (third sector and private sector); UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; Arc GIS; Global open data crowdsourcing platforms (non-spatial), Wikipedia; Online open data crowdsourcing platforms (spatial) (including Survey of London's Whitechapel map site , OpenStreetMap, New York Public Library, Historic England and Know Your Place); Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap); Expert interviews with UK/London stakeholders.
 
 ### Key outputs
 *  Selection of 12 main data categories, and their initial structuring;
