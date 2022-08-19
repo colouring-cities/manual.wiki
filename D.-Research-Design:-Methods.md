@@ -61,7 +61,7 @@ Review the following:
 10. 100,000 new data entries for London captured using Arc GIS; 
 11. Global open data crowdsourcing platforms (non-spatial), Wikipedia; 
 12. Online open data crowdsourcing platforms (spatial) (including Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
-13. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap); 14. Expert interviews with UK/London stakeholders.
+13. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap); 14. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs
 *  Selection of 12 main data categories, and their initial structuring;
