@@ -19,16 +19,16 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 The four design stages for the CCRP are.
 Tool conceptualisation and assessment of need
 
-* Design stage 1: Tool conceptualisation and assessment of need.
-* Design stage 2: Tool design, construction and testing
-* Design Stage 3: Tool application and validation
-* Design Stage 4: Tool sustainability
+* Design stage 1: Tool conceptualisation and assessment of need (2016-2019).
+* Design stage 2: Tool design, construction and testing (2017-ongoing)
+* Design Stage 3: Tool application and validation (2019- ongoing)
+* Design Stage 4: Tool sustainability (2020- ongoing)
 
 
-## Design stage 1: Tool conceptualisation and assessment of need
+## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
 
 ### Objective
-Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas.
+Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ### Method
 * 1)   Review key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and the UN New Urban Agenda (SDG 11) which looks to make cities and human settlements inclusive, safe, resilient and sustainable  (NUA);
