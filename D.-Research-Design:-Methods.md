@@ -69,9 +69,12 @@ Review of the following:
 *  Very relevant open spatial datasets exist for the UK. comprehensive building level data rate;
 *  GIS already offers a suitable base model for integrated visual spatial database design i.e. mapping systems able to, simultaneously visualise, collate, provide access to, and analyse, data on stock composition, quality and dynamics; 
 *  Access to the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level.  
-*  Access is required to historical maps and ideally to historical building footprint data;
-*  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
-*  A live action research model based on Building Exploratory success, offers opportunities for transparent, incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
+*  Access is also required to historical maps and detailed planning data to provide lifespan/ resilience information and to generate digital twins able to simulate and geolocate dynamic behaviour;
+*  Existing globally successful open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
+*  Open foundation models for
+database management on stocks are not suitable for multidisciplinary academic research programmes that look to gather data to answer specific questions 
+* Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term,Collaborative,creative 
+incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 *  Though London has few relevant open attribute datasets available at building level, it is well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
 * Possibilities for use of four main data capture methods were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
