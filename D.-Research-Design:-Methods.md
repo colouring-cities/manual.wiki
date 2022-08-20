@@ -64,11 +64,11 @@ Review of the following:
 13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs/relevant findings
-* Over 50 subcategories of data identified as being required. 
-* These were found to be able to be able to simplifed into/nested within 12 main categories - covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour;
-*  Few relevant open datasets exist for the UK;
-*  GIS software already offers a model for open integrated platform design i.e. able to, simultaneously visualise, collate and provide access on data on stock composition, quality and dynamics; 
-*  Access is required to the highest quality current building footprint data available which needs to be comprehensive and updated. Without this comprehensive, high quality, up-to-date building attribute data cannot be made accessible;
+* Over 50 subcategories of data identified as required. 
+* Nesting of subcategories possible into 12 main categories - covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour
+*  Very relevant open spatial datasets exist for the UK. comprehensive building level data rate;
+*  GIS already offers a suitable base model for integrated visual spatial database design i.e. mapping systems able to, simultaneously visualise, collate, provide access to, and analyse, data on stock composition, quality and dynamics; 
+*  Access to the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level.  
 *  Access is required to historical maps and ideally to historical building footprint data;
 *  Globally successful open source and open data  platforms, operating collaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
 *  A live action research model based on Building Exploratory success, offers opportunities for transparent, incremental development necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
