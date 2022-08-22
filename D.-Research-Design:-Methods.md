@@ -28,7 +28,7 @@ The five design stages for the CCRP are:
 ## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
 
 ### Objective
-Design stage 1 involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
+Design stage 1 (2016-2019) involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ### Method
 Review of the following: 
