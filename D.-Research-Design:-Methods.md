@@ -80,7 +80,7 @@ incremental development of resources necessary to create a multifaceted, resilie
 
 ## Design stage 2: Testing of data capture methods (2016-ongoing)
 
-Design stage 2 tested two of the four data capture methods identified. These were crowdsourcing at building level and automated generation of bulk data using inference. (Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage). More detailed information on data capture methods is also available [in Manual Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit) and N4
+Design stage 2 tested two of the four data capture methods identified. These were crowdsourcing at building level and automated generation of bulk data using inference. (Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage). More detailed information on data capture methods is also available [in Manual Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit) and [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17))
 
 ### Testing of manual data capture/crowdsourcing 
 
