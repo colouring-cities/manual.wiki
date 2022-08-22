@@ -32,20 +32,20 @@ Design stage 1 (2016-2019) involved the development of a theoretical framework p
 
 ### Method
 Review of the following: 
-1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which looks to make cities and human settlements inclusive, safe, resilient and sustainable;
+1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
 2.  UK recommendations in relation to New Urban Agenda draft; 
-3.  UK progress on climate change mitigation
-4.  Literature illustrating types of data commonly used/sought within academic studies to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
-5.  Literature on types of data commonly sought to analyse urban complexity and stocks as dynamic systems subject to underlying rules of operation; 
+3.  UK progress on climate change mitigation;
+4.  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
+5.  Academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models; 
 6.  Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-7.  Open availability of required geospatial building attribute data types for the UK/London; 
-8.  Existing building attribute data spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international);
-9.  Potential impediments to the construction of a simple type of public Geographic Information System able to collect, collate and visualise data for cities at building level; 
-10. Core features of The Building Exploratory action research model relevant in the development of online knowledge exchange platforms about the building stocks;
-11. Examples of globally successful collaboratively maintained open data platforms that employ crowdsourcing
-12. Ethical frameworks for open data
-13. Governance models for globally successful open data platforms
-14. Colour-coded maps of cities and towns, at building level, current and historical, including of London.
+7.  Open availability of geospatial building attribute data types identified as of relevance, for the UK/London; 
+8.  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
+9.  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
+10. The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
+11. Examples of globally successful collaboratively maintained open data platforms that crowdsource data;
+12. Existing ethical frameworks and protocols for open data collection;
+13. Governance models for Wikipedia and OpenStreetMap and Citizen Science open data platforms'
+14. Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
 15. Potential advantages of using London as the city tested within the prototype
 
 ### Resources/data accessed
