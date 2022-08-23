@@ -51,13 +51,13 @@ Review of the following:
 ### Resources/data accessed
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
 2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
-3. UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
-4; UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
-5. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
-6. UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
-7. International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); 
-8. Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
-9. Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
+3.  UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
+4.  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
+5.  Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
+6.  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
+7.  International property tax building age visualisations (including those by Bert Spaan, Brandon Liu and Thomas Rhiel); 
+8.  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
+9.  Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
 10. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
 11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
 12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
