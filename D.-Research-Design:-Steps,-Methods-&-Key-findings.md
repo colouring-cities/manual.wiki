@@ -122,33 +122,43 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
 **Key findings**
-* Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never possible before;
-* Coloured, building level age data enables fast and slow dynamics to be visualised operating at the microscale, and the inherent tension between the conservation and reuse of older stock and pressure for new speculative land development, and coring out of buildings (leaving just facades) in high-value areas; 
-* Of the five types of data tested the order of ease of capture was as follows: Land use, Storeys, Address, Typology/Original building use, Age;
-* Capturing building age is extremely difficult and time consuming. Multiple sources and expert knowledge of historians and building conservation specialists is required. At least 2/3 of time spent on all data capture was taken up by age data. Entering multiple sources is also time consuming but essential to allow data to be verified. * Testing provided a good indication of the amount and quality of age, land use and typology data able to be produced by those with both historical knowledge of the stock and access to street images as provided by Bing and Google, and building footprints. 
+* Each data type tested was found to be possible to crowdsource, provided that building footprints, and a basic mapping interface, were available;
+
+* Of the five types of data tested the order of ease of capture was as follows: Land use, Storeys, Address, Typology/Original building use, Age. Capturing building age is extremely difficult and time consuming. 
+
+* Multiple sources and expert knowledge of historians and building conservation specialists is required. At least 2/3 of time spent on all data capture was taken up by age data. Entering multiple sources is also time consuming but essential to allow data to be verified. 
+
+* Access to Google Street View/Bing or another source of current geolocated building images was essential for both location checking and data generation;
+
+* Demolition data are necessary to ensure datasets do not go out-of-date;
+
+* Care needs to be taken to ensure data are not generated from restricted sources, or from sources currently accessible but which may become restricted/charged-for;
+* The issue of how data on outbuildings and extensions are captured needs further thought;
+
+* Some sort of copy and paste tool will be required to accelerate data entry for ‘static’ tissue area, to maintain contributor interest;
+
+* Collecting a specific type of data for many buildings is much faster and more interesting than collecting all data types building by building. 
+
+* Motivating users is critical. Seeing the buildings colour _instantaneously_, and revealing hidden patterns is a significant incentive to add more data; 
+
+* Consultation with those likely to use specific data types is necessary to address content and formatting issues;
+
+* Expert advice will be needed on clear, and beautiful, colour palettes to maximise motivation to upload;
+
+* Visualisation of data at the microspatial level is critical in allowing and interesting diverse stakeholders to co-work more efficiently on specific urban issues and to inform automated approaches - A strong relationship  for example can be seen between mixed-use and retail stock, and the pre-urban historical road networks;
+
 * Time taken to collect data was found to be provide a good indicator of the diversity of building age, use and form in the location worked on. Data collection, for example, in areas of significant age and land use diversity, i.e. along elastic’ tissue found close to the historic core, along major historical routes, and within ancient nucleated ‘villages’, was exceptionally labour-intensive. Collection of data for homogenous tissue was very quick but required use of Arc ‘calculate’ tool. Access to a copy tool within open data platforms was identified as essential;
+
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
-* Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age. Land use data classes are not harmonised across government departments within the UK causing problems for system interoperability. Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time. 
-* A strong relationship between mixed-use and retail stock, and the pre-urban historical road networks exists able to inform automated data collection processes;
+
+* Manual capture of land use data is suitable for rapid engagement of non-specialists and involvement of audiences of diverse ability and age. 
+
+* Land use data classes are not harmonised across government departments within the UK causing problems in selecting a single data classification system. Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time. 
+
 * Colour is important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more;
-*  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
-* Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition;
-* Rundown, relatively recently built student accommodation buildings were observed in a number of locations, highlighting the value of local area auditing and assessment using open data platforms to identify poor performing buildings and typologies, and ownership types, potentially vulnerable to demolition. 
+
+* Data captured were also found to be relevant to public auditing of local stocks and their performance.  
  
-
-## Discussion
-
-### Feasibility of crowdsourcing specific types of building attribute data 
-Initial observations on the feasibility of crowdsourcing of selected data types within a prototype London platform, are summarised below:
-•	Each data type tested was found to be possible to crowdsource, provided that OSMM footprints, and a basic mapping interface, were available;
-•	Access to Google Street View/Bing or another source of current geolocated building images was essential for both location checking and data generation;
-•	Demolition data are necessary to ensure datasets do not go out-of-date;
-•	Care needs to be taken to ensure data are not generated from restricted sources, or from sources currently accessible but which may become restricted/charged-for;
-•	The issue of how data on outbuildings and extensions are captured needs further thought;
-•	Some sort of copy and paste tool will be required to accelerate data entry for ‘static’ tissue area, to maintain contributor interest;
-•	Collecting specific types of data one-by-one is much more interesting than collecting all data types building by building. Motivating users is critical. Seeing the buildings colour, and revealing hidden patterns is a significant incentive to add more data. Instantaneous colouring of polygons, as in ArcGIS, is required;
-•	Consultation with those likely to use specific data types is necessary to address content and formatting issues;
-•	Expert advice will be needed on clear, and beautiful, colour palettes to maximise motivation to upload.
 
 Once collection methods had been established, data capture was relatively straightforward for all datasets other than age. As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process also allowed for spatial patterns of land use and age, distribution in London to be observed at a geographic scale, and level of detail, not previously possible outside the VOA. This was also important in developing hypotheses relevant to the testing of semi-automated computational methods described in Chapter 7. The main findings in relation to ease of capture for specific data types are described below. 
 
