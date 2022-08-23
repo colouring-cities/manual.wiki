@@ -36,9 +36,11 @@ A hybrid model is currently being tested for Athens combining footprint from the
 
    [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
 
-
+To be completed
 
    [COLOURING INDONESIA]( https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
+
+Building footprints are available from the Indonesian government, free of charge, available on Jakarta Satu website
 
    [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN)
 
