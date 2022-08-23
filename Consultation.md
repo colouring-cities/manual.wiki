@@ -3,6 +3,17 @@ This page provides information on consultation exercises to date carried out by 
 
 [COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
+Consultation was undertaken, and collaborations developed with: 
+
+    FrontierSI
+    Australian Research Data Commons
+    Australian Bureau of Statistics
+    Australia Institute of Health and Welfare
+    Australian Urban Research Infrastructure Network
+    Commonwealth Bank of Australia
+    National Housing Finance Investment Corporation
+    Omnilink
+    Spatial Services New South Wales
 
 
 [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
