@@ -114,7 +114,7 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 5. Bing Maps;
 6. Ordnance Survey Open Maps (road names)
 
-** Key outputs**
+**Key outputs**
 1. 100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology;
 2. Colour-coded visualisations of captured open building attribute data for use in consultation.
 3. Sample data able to made freely available to researchers to understand relevance to specific areas of sustainability/resilience research.
