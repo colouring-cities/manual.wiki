@@ -28,7 +28,7 @@ Consultation University of New South Wales was undertaken, and collaborations de
 
 
 [COLOURING BRITAIN](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
-
+Over sixty organisations have been consulted during Colouring London's ongoing consultation programme. A list consultees is available [here ](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022)
 
 
 [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
