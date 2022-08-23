@@ -127,9 +127,9 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 * Each data type tested was found to be possible to crowdsource, provided that building footprints, and a basic mapping interface, were available;
 
-* Of the five types of data tested the order of ease of capture was as follows: Land use, Storeys, Address, Typology/Original building use, Age. Capturing building age is extremely difficult and time consuming. 
+* Of the five types of data tested the order of ease of capture was as follows: Land use, Storeys, Address, Typology/Original building use, Age. 
 
-* Multiple sources and expert knowledge of historians and building conservation specialists is required. At least 2/3 of time spent on all data capture was taken up by age data. Entering multiple sources is also time consuming but essential to allow data to be verified. 
+* Capturing building age is extremely difficult and time consuming and least 2/3 of time spent on all data capture was taken up by age data.. Expert knowledge of historians and building conservation specialists is required to access the wide range of sources required.  Referencing multiple sources is also time consuming but essential to allow data to be verified. 
 
 * With regard to address data, collection was found to be exceptionally time consuming, and dull, with the process of collection, unlike with other categories, failing to add to the user’s understanding of the stock. The importance of open release of UK address data by government was also confirmed. 
 * In terms of storey data, the need to separate out attics and basements was identified, and, in some cases, to accommodate for multiple examples. The potential use of basement and attic data as indicators of the adaptability of a typology was also noted. 
