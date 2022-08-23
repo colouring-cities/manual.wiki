@@ -61,6 +61,7 @@ Results can be found [here](https://github.com/colouring-cities/manual/wiki/M6.-
 To be completed
 
 [COLOURING INDONESIA](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
+
 To be completed 
 
 [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN)
