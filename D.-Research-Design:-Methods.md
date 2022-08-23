@@ -123,7 +123,10 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 **Relevant findings**
 * Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never possible before;
-* Capturing building age data is difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). The process however provided a good indication of the amount and quality of age, land use and typology data able to be produced by motivated individuals with expert historical knowledge of the stock and with access to footprints and street images as provided by Bing and Google. 
+* Capturing of certain types of attribute data, such as building age, is extremely difficult and time consuming. Multiple sources and expert knowledge knowledge are required and at least 2/3 of time spent on all data types was taken up with capture of age data. 
+* The process of collection provided a good indication of the amount and quality of age, land use and typology data able to be produced by motivated individuals with expert historical knowledge of the stock and with access to footprints and street images as provided by Bing and Google. 
+*  Time taken to collect data was found to be provide a good indicator of the diversity of building age, use and form in the location worked on. Data collection, for example, in areas of significant age and land use diversity, i.e. along elastic’ tissue found close to the historic core, along major historical routes, and within ancient nucleated ‘villages’, was exceptionally labour-intensive. 
+* Collection of data for homogenous tissue was very quick but required use of Arc ‘calculate’ tool. Access to a copy tool within open data platforms was identified as essential;
 * Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition; 
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
