@@ -71,7 +71,8 @@ Review of the following:
 * Building attribute data required to improve resilience, sustainability, quality and efficiency could potentially be compressed into around 50 types of dataset covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour. 
 * Subcategories could be easily nested within a 4 x 3 grid representing 12 main data categories;
 * Capture/availability of five types of data is crucial for sustainability and resilience analysis:  Building footprints, land use, building typology/original land use, age and number of storeys. From these the 3D form of cities can be inferred. 
-* Few relevant open spatial datasets exist for the UK at city/building level;
+* Building age data is an extremely versatile data type increasingly sought for use in energy calculations, 3D modelling, lifespan prediction, typology inference and diversity analysis.
+* Few relevant open spatial datasets exist for London or the UK at city/building level;
 * GIS already offers a suitable base model for integrated visual spatial database design i.e. mapping systems able to, simultaneously visualise, collate, provide access to, and analyse, data on stock composition, quality and dynamics; 
 * Access to the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level.  
 * Access is also required to historical maps and detailed planning data to provide lifespan/ resilience information and to generate digital twins able to simulate and geolocate dynamic behaviour;
@@ -88,15 +89,14 @@ incremental development of resources necessary to create a multifaceted, resilie
 ### Overall objective
 Design stage 2 tested two of the four data capture methods identified in Design Stage 1 to assess suitability as methods for the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
-### Manual upload at building level to simulate crowdsourcing 
+### Manual upload of new data at building level
 **Objectives**
-Manual upload, at building level of new data entries was tested to:
-* to assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
-* define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
-* generate a sufficiently large sample to test hypotheses that support semi-automated data generation;
-* generate a unique sample of building age data for London, to allow academic colleagues to experiment with this in a variety of ways;
-* demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
-* produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
+* To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
+* To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
+* To generate a sufficiently large sample to test hypotheses that support semi-automated data generation;
+* To generate a unique sample of building age data for London, to allow academic colleagues to experiment with this in a variety of ways;
+* To demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
+* To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
 **Method**
 * 100,000 new data entries for London relating to over 20,000 buildings were manually added to an Arc GIS interface over an 18 month period as part of doctoral research; 
@@ -115,14 +115,15 @@ Manual upload, at building level of new data entries was tested to:
 6. Ordnance Survey Open Maps (road names)
 
 ** Key outputs**
-* 100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology;
-* Colouring visualisations for open building attribute data above.
+1. 100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology;
+2. Colour-coded visualisations of captured open building attribute data for use in consultation.
+3. Sample data able to made freely available to researchers to understand relevance to specific areas of sustainability/resilience research.
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
 **Relevant findings**
-Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never able to be seen/analysed before;
-Capturing building age data ifficult and timeconsuming to collect requiring multiple sources and expert knowledge (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
+* Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never able to be seen/analysed before;
+Capturing building age data os difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
