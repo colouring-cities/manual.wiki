@@ -84,7 +84,16 @@ Design stage 2 tested two of the four data capture methods identified. These wer
 
 ### Testing of manual data capture/crowdsourcing 
 
-100,000 new data entries for London were manually captured relating to 20,000 buildings within a single London local authority using Arc GIS. These  over an 18 month period for specific types of attribute data, identified as being of research value but : building age, location, number of storeys; current land use, building typology and original/historical land use. The aim here was to assess the ease with which specific types of building attribute data, identified as being of specific value in design stage could be captured.
+The purpose of manual data production was to: 
+* assess the feasibility of capturing/crowdsourcing specific data types within Colouring London;
+* define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
+* generate a sufficiently large sample to test hypotheses that support semi-automated data generation;
+* generate a unique sample of building age data for London, to allow academic colleagues to experiment with this in a variety of ways;
+* demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
+* produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
+
+100,000 new data entries for London were manually captured relating to 20,000 buildings within a single London local authority using Arc GIS. These  over an 18 month period for specific types of attribute data, identified as being of research value but : building age, location, number of storeys; current land use, building typology and original/historical land use. For further information see Appendix N4
+
 
 ### Resources/data accessed: 
 1. Arc GIS software licenced by UCL;
