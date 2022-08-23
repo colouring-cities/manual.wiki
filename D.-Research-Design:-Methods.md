@@ -64,8 +64,8 @@ Review of the following:
 13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs
-* Draft data subcategory titles for over 50 subcategories of data;
-* Draft main data category titles into which subcategories of data could be nested
+* Draft subcategory titles for over 50 types of data required;
+* 12 main data category titles into which subcategories of data can be nested.
 
 ### Key findings
 * Building attribute data required to improve resilience, sustainability, quality and efficiency could potentially be compressed into around 50 types of dataset covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour. 
