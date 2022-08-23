@@ -23,7 +23,7 @@ Currently being discussed with Bahrain's national mapping agency Survey and Land
 Initially the data source that will provide the initial testing will be provided by the IDECA (Spatial data infrastructure of Bogota). This local authority integrates more than 98 local departments and spatial layers in an open a reusable license.
 Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap (OSM) and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
 
-   [COLOURING GERMANY](  https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
+   [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
     To be completed https://opendata.dresden.de/ https://www.geodaten.sachsen.de/
 
    [COLOURING GREECE]( https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
@@ -40,7 +40,9 @@ To be completed
 
    [COLOURING INDONESIA]( https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
-Building footprints are available from the Indonesian government, free of charge, available on Jakarta Satu website
+Building footprints are available from the Indonesian government, free of charge, available on Jakarta Satu website. Link and image to be added
 
    [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN)
+
+To be completed
 
