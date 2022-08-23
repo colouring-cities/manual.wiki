@@ -50,7 +50,7 @@ Review of the following:
 
 ### Resources/data accessed
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
-2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, and rule-based modelling;
+2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
 3. UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
 4; UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
 5. Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
@@ -89,7 +89,7 @@ incremental development of resources necessary to create a multifaceted, resilie
 ### Overall objective
 Design stage 2 tested two of the four data capture methods identified in Design Stage 1 to assess suitability as methods for the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
-### Manual upload of new data at building level
+### Testing manual upload of new data at building level
 **Objectives**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -122,14 +122,35 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
 **Relevant findings**
-* Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never able to be seen/analysed before;
-Capturing building age data os difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
+* Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never possible before;
+* Capturing building age data is difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
 * Attics and basements/semi basement require to be separated out where storey data are required, with height and typology data to inform 3D models.
 
-## Design stage 3: Automated data capture, testing (2018-19)
+
+## Testing semi-automated methods of data capture (2018-19)
+### Objectives
+
+
+### Method
+
+
+### Resources/data
+
+
+### Key Outputs
+
+
+### Key findings
+
+
+
+
+
+
+
 In 
 *  Selection of data capture methods to be tested and integrated
 *  Specification for technical input required and related funding requirements.
