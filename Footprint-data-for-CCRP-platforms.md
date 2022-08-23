@@ -14,22 +14,29 @@ Currently being discussed with Bahrain's national mapping agency Survey and Land
 
    [COLOURING BRITAIN]( https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 
-[Ordnance Survey MasterMap](https://www.ordnancesurvey.co.uk/business-government/products/mastermap-topography) polygons offer the highest quality, most comprehensive and updated footprints available for London and the UK. They are accessed for use in Colouring London via a special agreement with Ordnance Survey, the UK's National Mapping Agency which has supported the Colouring Cities Initiative since set up in 2016. The agreement requires the transformation of vectorised footprint, to which Crown copyright restrictions apply, into raster tiles. This allows for use of footprints for data capture and visualisation but prevent footprints download. Footprint data are accessed from Ordnance Survey via a public sector mapping licence kindly provided by the Greater London Authority. Since 2020 the Alan Turing Institute has been discussion with Ordnance Survey regarding possible solutions for accessing building footprints for Britain as a whole.
+[Ordnance Survey MasterMap](https://www.ordnancesurvey.co.uk/business-government/products/mastermap-topography) polygons offer the highest quality, most comprehensive and updated footprints available for London and the UK. Updates are ongoing and can be requested at any time. Footprints are accessed for use in Colouring London via a special agreement with Ordnance Survey, the UK's National Mapping Agency which has supported the Colouring Cities Initiative since set up in 2016. The agreement requires the transformation of vectorised footprint, to which Crown copyright restrictions apply, into raster tiles. This allows for use of footprints for data capture and visualisation but prevent footprints download. Footprint data are accessed from Ordnance Survey via a public sector mapping licence kindly provided by the Greater London Authority. Since 2020 the Alan Turing Institute has been discussion with Ordnance Survey regarding possible solutions for accessing building footprints for Britain as a whole.
 
 ![Chapter 6 street networks](https://user-images.githubusercontent.com/42236514/186205571-30da7113-b8c8-45d2-bf26-b3f6e50123ec.JPG)
 
    [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
 Initially the data source that will provide the initial testing will be provided by the IDECA (Spatial data infrastructure of Bogota). This local authority integrates more than 98 local departments and spatial layers in an open a reusable license.
-Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
+Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap (OSM) and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
 
    [COLOURING GERMANY](  https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
-
-
+    To be completed https://opendata.dresden.de/ https://www.geodaten.sachsen.de/
 
    [COLOURING GREECE]( https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 
+A hybrid model is currently being tested for Athens combining footprint from the 2001 Census and held by the Hellenic Statistical Authority with OSM data. The advantage of Hellenic Statistical Authority data is that it is comprehensive government data. the disadvantage is that is out of date and the next data will not be released until the next in Census in XXX. The advantage of OSM data is that it is relatively up-to-date for the semi-central municipalities in Athens central Athens and allows platform users to download Colouring Athens footprints as open shapefiles. The disadvantage is that footprints only cover parts of the city, it is not known when more will be added or when existing footprints will be updated. 
+
+![Hybrid](https://user-images.githubusercontent.com/42236514/186208316-9a488abb-108c-4c94-b314-08896fbaa146.JPG)
+
+![athens footprints 2](https://user-images.githubusercontent.com/42236514/186206267-14a85bcd-7fb5-4235-898a-11d702b46b00.JPG)
+
    [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
+
+
 
    [COLOURING INDONESIA]( https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
