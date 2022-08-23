@@ -24,9 +24,10 @@ Initially the data source that will provide the initial testing will be provided
 Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap (OSM) and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
 
    [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
-    To be completed https://opendata.dresden.de/ https://www.geodaten.sachsen.de/
+    
+To be completed https://opendata.dresden.de/ https://www.geodaten.sachsen.de/
 
-   [COLOURING GREECE]( https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
+   [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 
 A hybrid model is currently being tested for Athens combining footprint from the 2001 Census and held by the Hellenic Statistical Authority with OSM data. The advantage of Hellenic Statistical Authority data is that it is comprehensive government data. the disadvantage is that is out of date and the next data will not be released until the next in Census in XXX. The advantage of OSM data is that it is relatively up-to-date for the semi-central municipalities in Athens central Athens and allows platform users to download Colouring Athens footprints as open shapefiles. The disadvantage is that footprints only cover parts of the city, it is not known when more will be added or when existing footprints will be updated. 
 
