@@ -123,12 +123,13 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 **Relevant findings**
 * Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never possible before;
-* Capturing building age data is difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). Low cost maintenance of dataset provided updated demolition data are available; 
+* Capturing building age data is difficult and timeconsuming. Multiple sources and expert knowledge knowledge are required (Time required: 18 months). The process however provided a good indication of the amount and quality of age, land use and typology data able to be produced by motivated individuals with expert historical knowledge of the stock and with access to footprints and street images as provided by Bing and Google. 
+* Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition; 
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
 * Attics and basements/semi basement require to be separated out where storey data are required, with height and typology data to inform 3D models.
-
+*  OSMM polygons were ‘coloured-in’ with data, working from the south of Camden to the north. Colour was important, not only to define classes but in terms of the eauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
 
 ## Testing semi-automated methods of data capture (2018-19)
 ### Objectives
