@@ -18,7 +18,8 @@ Ordnance Survey MasterMap polygons offer the highest quality, most comprehensive
 
    [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
-
+Initially the data source that will provide the initial testing will be provided by the IDECA (Spatial data infrastructure of Bogota). This local authority integrates more than 98 local departments and spatial layers in an open a reusable license.
+Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
 
    [COLOURING GERMANY](  https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
 
