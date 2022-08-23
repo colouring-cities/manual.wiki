@@ -6,9 +6,11 @@ Below is a summary of sources of footprint data accessed by our current Colourin
 
    [COLOURING AUSTRALIA]( https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
-
+Current building footprints are an amalgamated set of polygons obtained from OpenStreetMap and Microsoft Bing Maps. Work and negotiations are currently underway to obtain authoritative building datasets from governmental and private custodians including Geoscape and Vexcel.
 
    [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+
+
 
    [COLOURING BRITAIN]( https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 
