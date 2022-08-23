@@ -133,6 +133,28 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 *  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
 * Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition; 
 
+## Discussion
+
+### Feasibility of crowdsourcing specific types of building attribute data 
+Initial observations on the feasibility of crowdsourcing of selected data types within a prototype London platform, are summarised below:
+•	Each data type tested was found to be possible to crowdsource, provided that OSMM footprints, and a basic mapping interface, were available;
+•	Access to Google Street View/Bing or another source of current geolocated building images was essential for both location checking and data generation;
+•	Demolition data are necessary to ensure datasets do not go out-of-date;
+•	Care needs to be taken to ensure data are not generated from restricted sources, or from sources currently accessible but which may become restricted/charged-for;
+•	The issue of how data on outbuildings and extensions are captured needs further thought;
+•	Some sort of copy and paste tool will be required to accelerate data entry for ‘static’ tissue area, to maintain contributor interest;
+•	Collecting specific types of data one-by-one is much more interesting than collecting all data types building by building. Motivating users is critical. Seeing the buildings colour, and revealing hidden patterns is a significant incentive to add more data. Instantaneous colouring of polygons, as in ArcGIS, is required;
+•	Consultation with those likely to use specific data types is necessary to address content and formatting issues;
+•	Expert advice will be needed on clear, and beautiful, colour palettes to maximise motivation to upload.
+
+Once collection methods had been established, data capture was relatively straightforward for all datasets other than age. As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process also allowed for spatial patterns of land use and age, distribution in London to be observed at a geographic scale, and level of detail, not previously possible outside the VOA. This was also important in developing hypotheses relevant to the testing of semi-automated computational methods described in Chapter 7. The main findings in relation to ease of capture for specific data types are described below. 
+
+With regard to address data, collection was found to be exceptionally time consuming, and dull, with the process of collection, unlike with other categories, failing to add to the user’s understanding of the stock. The importance of open release of UK address data by government was also confirmed. 
+In terms of storey data, the need to separate out attics and basements was identified, and, in some cases, to accommodate for multiple examples. The potential use of basement and attic data as indicators of the adaptability of a typology was also noted. 
+In terms of age data, expert knowledge of older buildings, of footprint shape, and of historical sources, were found to be needed to date buildings. It was concluded that it would be difficult for non-experts to collect these age data without specific guidance. Though errors will have occurred, it is considered that age datasets generated through this method are likely to be more accurate and precise than age data within VOA property tax datasets, and commercial age datasets, as they are collected at building level and checked against at least one historical source. This was later confirmed by UCL Energy Institute’s selection of Colouring London age data as its age data source of choice for the LBSM (Steadman et al., 2020). It was also noted that if the author could, herself, date 20,000 buildings in 18 months, then historians and historic building experts, collectively, if properly coordinated and motivated, could likely generate comprehensive age data for Greater London in under two years, especially in the light of the scale of voluntarily time already provided by this sector. 
+For land use and storey data, a reasonable level of accuracy was found to be possible from Google Street View/Bing images. As such these data types differ significantly from age data in that they can be crowdsourced from non-experts, including schools. Identifying and classifying land uses within the domestic stock proved to be a far quicker process than for non-domestic and mixed-use buildings. Domestic footprints and configurations within ‘static’ tissue are much more easily recognisable, with repetition and homogeneity common; here the Arc ‘calculate’ copy-and-paste tool was found to be invaluable. Computational generation of ‘static’ tissue is tested in Chapter 7. 
+The data collection process also highlighted the fact that targeted programmes would need to be designed and publicised through appropriate networks, to engage diverse types contributors in uploading specific data types, e.g. the historic environment sector (in relation to age and lifespans), the construction industry (materials and construction systems), and schools (land use). 
+
 ## Testing of semi-automated data capture methods (2018-19)
 ### Objectives
 
