@@ -134,7 +134,7 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
 * Colour is important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
 *  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
-* Colour is important, not only in clearly defining classes for visualisation, but in the development of attractive data visualisations of public interest able to reveal patterns and to motivate the contributor to add more data. 
+
 
 ## Testing of semi-automated data capture methods (2018-19)
 ### Objectives
