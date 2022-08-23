@@ -132,7 +132,9 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 * A strong relationship between mixed-use and retail stock, and the pre-urban historical road networks exists able to inform automated data collection processes;
 * Colour is important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more;
 *  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
-* Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition; 
+* Access to demolition data, and regular updates of footprint data are essential to create up-to-date datasets on stock composition;
+* Rundown, relatively recently built student accommodation buildings were observed in a number of locations, highlighting the value of local area auditing and assessment using open data platforms to identify poor performing buildings and typologies, and ownership types, potentially vulnerable to demolition. 
+ 
 
 ## Discussion
 
