@@ -22,22 +22,17 @@ Consultation University of New South Wales was undertaken, and collaborations de
 * Omnilink
 * Spatial Services New South Wales
 
-
 [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
-To be completed
-
+* To be completed
 
 [COLOURING BRITAIN](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 * Over sixty organisations have been consulted during Colouring London's ongoing consultation programme. A list consultees is available [here ](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022)
 
-
 [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
-To be completed
-
+* To be completed
 
 [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
-Tobe completed
-
+* To be completed
 
 [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 The Colouring Athens Questionnaire was distributed in 2021 via the following institutions:
@@ -64,8 +59,7 @@ Results of the questionnaire are shown on the [Colouring Greece page](https://gi
 To be completed
 
 [COLOURING INDONESIA](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
-
-
+To be completed 
 
 [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN)
 
