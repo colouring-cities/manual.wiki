@@ -10,11 +10,15 @@ Current building footprints are an amalgamated set of polygons obtained from Ope
 
    [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
-
+Currently being discussed with Bahrain's national mapping agency Survey and Land Registration Bureau and Ministry of Works, Municipality Affairs and Urban Planning. -Esri representative office in GCC.
 
    [COLOURING BRITAIN]( https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 
+Ordnance Survey MasterMap polygons offer the highest quality, most comprehensive and updated footprints available for London and the UK. They are accessed for use in Colouring London via a special agreement with Ordnance Survey, the UK's National Mapping Agency which has supported the Colouring Cities Initiative since set up in 2016. The agreement requires the transformation of vectorised footprint, to which Crown copyright restrictions apply, into raster tiles. This allows for use of footprints for data capture and visualisation but prevent footprints download. Footprint data are accessed from Ordnance Survey via a public sector mapping licence kindly provided by the Greater London Authority. Since 2020 the Alan Turing Institute has been discussion with Ordnance Survey regarding possible solutions for accessing building footprints for Britain as a whole.
+
    [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
+
+
 
    [COLOURING GERMANY](  https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
 
