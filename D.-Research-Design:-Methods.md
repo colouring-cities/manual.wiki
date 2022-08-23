@@ -129,7 +129,8 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
 * Attics and basements/semi basement require to be separated out where storey data are required, with height and typology data to inform 3D models.
-*  OSMM polygons were ‘coloured-in’ with data, working from the south of Camden to the north. Colour was important, not only to define classes but in terms of the eauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
+*  OSMM polygons were ‘coloured-in’ with data, working from the south of Camden to the north. Colour was important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
+*  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
 
 ## Testing semi-automated methods of data capture (2018-19)
 ### Objectives
