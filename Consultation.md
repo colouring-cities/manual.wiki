@@ -35,7 +35,7 @@ Consultation University of New South Wales was undertaken, and collaborations de
 * To be completed
 
 [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
-The Colouring Athens Questionnaire was developed and distributed in 2021 via to the following institutions. Results  can be found [here](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE) page:
+The Colouring Athens Questionnaire was developed and distributed in 2021 via to the following institutions. Results  can be found [here](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE):
 * School of Architectural Engineering, National Technical University Athens (NTUA)
 * School of Rural, Surveying and Geoinformatics Engineering, NTUA
 * School of Civil Engineering, NTUA• Department of Planning and Regional Development, University of Thessaly
