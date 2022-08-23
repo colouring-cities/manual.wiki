@@ -83,9 +83,10 @@ incremental development of resources necessary to create a multifaceted, resilie
 * Possibilities for use of four main data capture methods were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
-## Design stage 2: Testing of data capture methods (2016-ongoing)
 
-Design stage 2 tested two of the four data capture methods identified. These were crowdsourcing at building level and automated generation of bulk data using inference. (Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage). More detailed information on data capture methods is also available in [Manual Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit)
+## Design stage 2: Testing of data capture methods (2016-ongoing)
+### Overall objective
+Design stage 2 tested two of the four data capture methods identified in Design Stage 1 to assess suitability as methods for the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
 ### Manual upload at building level to simulate crowdsourcing 
 **Objectives**
