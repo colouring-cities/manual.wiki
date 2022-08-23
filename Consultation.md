@@ -1,5 +1,5 @@
 
-This page provides information on consultation exercises to date carried out by CCRP partners with stakeholders at national, regional and or city level.   
+This page provides information on consultation exercises to date carried out, by CCRP partners, with stakeholders at national, regional and or city level.   
 
 [COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
