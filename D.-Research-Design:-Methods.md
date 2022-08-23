@@ -121,9 +121,9 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
-**Relevant findings**
+**Key findings**
 * Capture of data at building level data for large areas of London offers the possibility for UK researchers/stakeholders of seeing/analysed patterns within the city never possible before;
-* Capturing of certain types of attribute data, such as building age, is extremely difficult and time consuming. Multiple sources and expert knowledge knowledge are required and at least 2/3 of time spent on all data types was taken up with capture of age data. 
+* Capturing of certain types of attribute data, such as building age, is extremely difficult and time consuming. Multiple sources and expert knowledge of historians and building conservation specialists is required. At least 2/3 of time spent on all data capture was taken up by age data. 
 * Entry of sources for age data was also very timing but essential to allow data to support the process of verification;
 * The process of collection provided a good indication of the amount and quality of age, land use and typology data able to be produced by motivated individuals with expert historical knowledge of the stock and with access to footprints and street images as provided by Bing and Google. 
 *  Time taken to collect data was found to be provide a good indicator of the diversity of building age, use and form in the location worked on. Data collection, for example, in areas of significant age and land use diversity, i.e. along elastic’ tissue found close to the historic core, along major historical routes, and within ancient nucleated ‘villages’, was exceptionally labour-intensive. 
