@@ -132,8 +132,7 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 * Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
 * Manual capture of land use data identified as most relevant to rapid engagement of non-specialists and involvement of audiences of diverse ability and age;
 * Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time;
-* Attics and basements/semi basement require to be separated out where storey data are required, with height and typology data to inform 3D models.
-*  OSMM polygons were ‘coloured-in’ with data, working from the south of Camden to the north. Colour was important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
+* Colour is important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
 *  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
 * Colour is important, not only in clearly defining classes for visualisation, but in the development of attractive data visualisations of public interest able to reveal patterns and to motivate the contributor to add more data. 
 
