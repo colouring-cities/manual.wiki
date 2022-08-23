@@ -16,12 +16,16 @@ Currently being discussed with Bahrain's national mapping agency Survey and Land
 
 [Ordnance Survey MasterMap](https://www.ordnancesurvey.co.uk/business-government/products/mastermap-topography) polygons offer the highest quality, most comprehensive and updated footprints available for London and the UK. They are accessed for use in Colouring London via a special agreement with Ordnance Survey, the UK's National Mapping Agency which has supported the Colouring Cities Initiative since set up in 2016. The agreement requires the transformation of vectorised footprint, to which Crown copyright restrictions apply, into raster tiles. This allows for use of footprints for data capture and visualisation but prevent footprints download. Footprint data are accessed from Ordnance Survey via a public sector mapping licence kindly provided by the Greater London Authority. Since 2020 the Alan Turing Institute has been discussion with Ordnance Survey regarding possible solutions for accessing building footprints for Britain as a whole.
 
+![Chapter 6 street networks](https://user-images.githubusercontent.com/42236514/186205571-30da7113-b8c8-45d2-bf26-b3f6e50123ec.JPG)
+
    [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
 Initially the data source that will provide the initial testing will be provided by the IDECA (Spatial data infrastructure of Bogota). This local authority integrates more than 98 local departments and spatial layers in an open a reusable license.
 Base Map of Bogota: https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc Buildings: https://www.ideca.gov.co/recursos/mapas/predios-bogota-dc. Other datasets considered include OpenStreetMap and local datasources. The local team will implement a GIS system to help the validation and integration required to access all layers.
 
    [COLOURING GERMANY](  https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
+
+
 
    [COLOURING GREECE]( https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 
