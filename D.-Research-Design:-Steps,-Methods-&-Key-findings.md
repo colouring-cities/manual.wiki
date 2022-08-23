@@ -106,11 +106,11 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
 **Method**
-* 100,000 new data entries for London relating to over 20,000 buildings were manually added to an Arc GIS interface over an 18 month period as part of doctoral research; 
-* Building footprints for sections of two London boroughs were used to capture and colour data; 
-* Data was added building by building; 
-* Data capture related to datasets identified as of importance by energy researchers but that were unavailable as open data in the UK;
-* Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
+1. * 100,000 new data entries for London relating to over 20,000 buildings were manually added to an Arc GIS interface over an 18 month period as part of doctoral research; 
+2. Building footprints for sections of two London boroughs were used to capture and colour data; 
+3. Data was added building by building; 
+4. Data capture related to datasets identified as of importance by energy researchers but that were unavailable as open data in the UK;
+5. Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
 
 ### Resources/data accessed: 
