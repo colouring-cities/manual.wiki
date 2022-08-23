@@ -85,11 +85,11 @@ incremental development of resources necessary to create a multifaceted, resilie
 
 
 
-## Design stage 2: Testing of data capture methods (2016-ongoing)
+## Design stage 2: Testing data capture methods (2016-ongoing)
 ### Overall objective
 Design stage 2 tested two of the four data capture methods identified in Design Stage 1 to assess suitability as methods for the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
-### Testing manual upload of new data at building level
+### Testing of manual upload of new data at building level/crowdsourcing simulation
 **Objectives**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -136,7 +136,8 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 *  OSMM polygons were ‘coloured-in’ with data, working from the south of Camden to the north. Colour was important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more. 
 *  Platforms should be aware that terms and conditions relating to data derived from public accessible commercial products such as Google Maps could be changed at any time, and that use of commercial products should as such be treated with caution. 
 
-## Testing semi-automated methods of data capture (2018-19)
+
+## Testing of semi-automated data capture methods (2018-19)
 ### Objectives
 
 
