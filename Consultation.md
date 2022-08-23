@@ -24,23 +24,22 @@ Consultation University of New South Wales was undertaken, and collaborations de
 
 
 [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
-
+To be completed
 
 
 [COLOURING BRITAIN](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
-Over sixty organisations have been consulted during Colouring London's ongoing consultation programme. A list consultees is available [here ](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022)
+* Over sixty organisations have been consulted during Colouring London's ongoing consultation programme. A list consultees is available [here ](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022)
 
 
 [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
-
+To be completed
 
 
 [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
-
+Tobe completed
 
 
 [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
-
 The Colouring Athens Questionnaire was distributed in 2021 via the following institutions:
 * School of Architectural Engineering, National Technical University Athens (NTUA)
 * School of Rural, Surveying and Geoinformatics Engineering, NTUA
