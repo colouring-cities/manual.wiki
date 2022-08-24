@@ -18,14 +18,14 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 
 The five design stages for the CCRP are:
 
-* Design stage 1: Tool/platform conceptualisation and assessment of need (2016-2019)
+* Design stage 1: Colouring London prototype conceptualisation and assessment of need (2016-2019)
 * Design stage 2: Experimentation with data capture methods (2016-ongoing)
-* Design stage 3: Tool/platform design, construction and testing (2017-ongoing)
-* Design Stage 4: Tool/platform application and validation (2019- ongoing)
-* Design Stage 5: Tool/platform sustainability (2020- ongoing)
+* Design stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
+* Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
+* Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
 
 
-## Design stage 1: Tool conceptualisation and assessment of need (2016-19)
+## Design stage 1: Prototype conceptualisation and assessment of need (2016-19)
 
 ### Objective
 Design stage 1 (2016-2019) involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
@@ -70,7 +70,7 @@ Review of the following:
 
 ## Design stage 2: Testing data capture methods (2015-ongoing)
 ### Overall objective
-Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested in advance of development of the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Methods for distributed academic moderation of bulk upload of open datasets, and for live streaming of public datasets began to be tested in 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
+Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested to assess their potential contribution to database development. These were _crowdsourcing at building level_ and _ automated generation of bulk data using inference_. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of public datasets did not begin to be tested until 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
 ### Testing of manual upload of new data at building level/crowdsourcing simulation (2015-2017)
 **Objectives**
@@ -82,13 +82,10 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
 **Method**
-1. Over a 100,000 new data entries for London relating to over 20,000 buildings were manually added to an Arc GIS interface over an 18 month period as part of doctoral research; 
-2. Building footprints for sections of two London boroughs were used to capture and colour data; 
-3. Data was added building by building; 
-4. Data capture related to datasets identified as of importance by energy researchers but that were unavailable as open data in the UK;
-5. Testing of five types of data crucial for sustainability and resilience analysis:  Building footprints, land use, building typology/original land use, age and number of storeys. From these the 3D form of cities can be inferred. Building age data is an extremely versatile data type increasingly sought for use in energy calculations, 3D modelling, lifespan prediction, typology inference and diversity analysis.
-6. Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
-
+1. Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
+2. Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
+3. Data was capture building by building for 21,000 buildinhs in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
+4. Spatial data visualisations were produced for age, storeys, land use and typology data.   
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
 
 **Resources/data accessed**: 
@@ -100,9 +97,9 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 6. Ordnance Survey Open Maps (road names)
 
 **Key outputs**
-1. 100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology;
+1. c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
 2. Colour-coded visualisations of captured open building attribute data for use in consultation.
-3. Sample data able to made freely available to researchers to understand relevance to specific areas of sustainability/resilience research.
+3. Sample datasets able to made freely available to researchers to further explore specific areas of sustainability/resilience research.
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
