@@ -1,7 +1,7 @@
 
 In this section semi-automated methods of generating age and land-use data for London are described;
 
-## Using historical network data draft, open non-domestic land use datasets
+## Using historical network data to draft open non-domestic land use datasets
 
 The close association of retail buildings with high accessibility routes in London has been recorded in a number of studies (Hiller, 1996; Crook and Smith, 2010; Stanilov and Batty, 2011; Masucci et al.,2013). The geolocation of non-domestic and mixed-use buildings along high accessibility routes has been illustrated by the London Building Stock Model (add ref). Kiril Stanilov and Mike Batty have also identified links between high accessibility routes and preurban networks  describing these, in their work with Masucci, as forming the ‘backbone’ of London (Masucci, 2013, p.3). Brenda Case Scheer describes high accessibility routes as characterised by ‘elastic’ tissue, which is a heterogeneous dynamic tissue type along which retail clusters. Torma et al. have visualised, at building level, the ongoing cycle of incremental demolition and construction operating on London’s suburban high streets, and along this type of route. The association of retail with mixed use, and an illustration of the spatial distribution of retail/residential building along high accessibility/preurban routes in the London Borough of Camden is shown in Appendix 4, using manually captued data.
 
