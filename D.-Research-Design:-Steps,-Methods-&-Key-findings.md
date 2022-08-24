@@ -129,49 +129,16 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
 **Key findings**
+Provided building footprints, a base map, a basic mapping interface, and access to Google Street View/Bing were available , and for age and original use historical maps and texts also, data capture for each of the tested data types was relatively straightforward. However it was concluded that crowdsourcing alone was likely to be insufficient to produce the coverage and quality of data required for academic use and that other data capture methods to accelerate progress and allow for cross checking would be required.  
 
-* **Feasibility**: Once collection methods had been established, data capture was relatively straightforward for all datasets other than age. As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process also allowed for spatial patterns of land use and age, distribution in London to be observed at a geographic scale, and level of detail, not previously possible outside the VOA. This was also important in developing hypotheses relevant to the testing of semi-automated computational methods;
+Instant colouring of footprints, colour choice, and the inclusion of a copy and paste tool were all found to be important in maintaining user motivation. Demolition data were found to be critical for updating. Of the five datasets tested the order of difficulty in data capture was age (hardest), building typology/original use, address, number of storeys, land use. Involvement of historians and local conservation groups was identified as essential for the capture of high quality dynamics data, but also relevant to the collection of many attribute types owing to the interest of both in pasta and present construction and future adaptation within sites. Land use and number of storeys had the potential to encourage broad public engagement but the key conclusion was that input from specialist stakeholders inputting in their areas of specialism was required. Care also need to be taken to ensure sources were not subject to copyright restriction including in relation to derived data. The potential for condition assessment using up-to-date building imagery was also noted 
 
-* **Basic requirements for mappers**: Each data type tested was possible to crowdsource, provided that building footprints, a base map, and a basic mapping interface, and access to Google Street View/Bing or another source of current geolocated building images were available;
-
-* **Collection speed and copy tool requirement**: * Of the five types of data tested the order of ease of capture was as follows: Land use, Storeys, Address, Typology/Original building use, Age; Collecting a specific type of data for many buildings is much faster and more interesting than collecting all data types building by building; Identifying and classifying land uses within the domestic stock proved to be a far quicker process than for non-domestic and mixed-use buildings. * Time taken to collect data was also found to be provide a good indicator of the diversity of building age, use and form in the location worked on. Data collection, for example, in areas of significant age and land use diversity, i.e. along elastic’ tissue found close to the historic core, along major historical routes, and within ancient nucleated ‘villages’, was exceptionally labour-intensive. Collection of data for homogenous tissue was very quick but required use of Arc ‘calculate’ tool. Access to a copy tool within open data platforms was identified as essential to maintain motivation particularly when colouring domestic area.
-
-* **Building Age data issues**: Capturing building age is extremely difficult and time consuming and least 2/3 of time spent on all data capture was taken up by age data. Expert knowledge of historians and building conservation specialists in  terms of age data, expert knowledge of older buildings, of footprint shape, and of historical sources, were found to be needed to date buildings. It was concluded that it would be difficult for non-experts to collect these age data without specific guidance.  Referencing multiple sources is also time consuming but essential to allow data to be verified. Though errors will have occurred, it is considered that age datasets generated through this method are likely to be more accurate and precise than age data within VOA property tax datasets, and commercial age datasets, as they are collected at building level and checked against at least one historical source. This was later confirmed by UCL Energy Institute’s selection of Colouring London age data as its age data source of choice for the LBSM (Steadman et al., 2020). It was also noted that if the author could, herself, date 20,000 buildings in 18 months, then historians and historic building experts, collectively, if properly coordinated and motivated, could likely generate comprehensive age data for Greater London in under two years, especially in the light of the scale of voluntarily time already provided by this sector.
-
-* **Address data issues**: collection was found to be exceptionally time consuming, and dull, with the process of collection, unlike with other categories, failing to add to the user’s understanding of the stock. The importance of open release of UK address data by government was also confirmed. 
-
-* **Land use data issues**, a reasonable level of accuracy was found to be possible from Google Street View/Bing images. As such these data types differ significantly from age data in that they can be crowdsourced from non-experts, including schools. Manual capture of land use data is suitable for rapid engagement of non-specialists and involvement of audiences of diverse ability and age. Land use data classes are not harmonised across government departments within the UK causing problems in selecting a single data classification system. Access to current _and _original land use, allow for rapid assessment of likely reactivity and stability of specific land uses over time. 
-
-![Chapter 4 land use distribution](https://user-images.githubusercontent.com/42236514/186158885-d211cb53-26da-4419-91c1-0ee104fe3382.JPG)
-
-* **Storey data issues**: The need to separate out attics and basements was identified, and, in some cases, to accommodate for multiple examples. The potential use of basement and attic data as indicators of the adaptability of a typology was also noted. Address and building ID data are not suitable for manual collection and should be sought from updated public sources. User satisfaction in contributing this type of data also only likely to apply to specialist groups;
-
-* **Building typology/original use data issues**: 
-
-* **Updating**: Demolition data are necessary to ensure datasets do not go out-of-date;
-
-* **Colour and motivation**: Seeing the buildings colour _instantaneously_, and revealing hidden patterns is a significant incentive to add more data; expert advice is needed on clear, and beautiful, colour palettes to maximise motivation to upload. Colour is important, not only to define classes but in terms of the beauty of the data visualisation  and the way in which patterns revealed as part of the colouring process were found to motivate the contributor to add more;
-
-* **Outbuildings**: The issue of how data on outbuildings and extensions are captured needs further thought;
-
-* **Formatting**: Consultation with those likely to use specific data types is necessary to address content and formatting issues;
-
-* **Derived data**; Care are needs to be taken to ensure data are not generated from restricted sources, or from sources currently accessible but which may become restricted/charged-for;
-
-* Data should not be collected on the interior of buildings 
-
-* **Visualisation**: Visualisation of data at the microspatial level is critical in allowing and interesting diverse stakeholders to co-work more efficiently on specific urban issues and to inform automated approaches - A strong relationship  for example can be seen between mixed-use and retail stock, and the pre-urban historical road networks;
-
-* **Performance assessment**: Data captured were also found to be relevant to public auditing of local stocks and their performance.
-
-* **Contributors**: The data collection process highlighted the need to engage diverse types contributors in uploading and updating specific data types e.g. the historic environment sector (in relation to age and lifespans), the construction industry (materials and construction systems), the planning authorities  (planning data). Age data for example is not suitable for collection by schools other than for very small areas with substantials supervision  The historic environment sector was identified as most important to target initially owing to its interest in composition, dynamic and performance at local and national level. Schools were also identified as potential uploaders of land use data.
-
-* **Contributors**: Crowdsourcing on its own was considered insufficient to produce the coverage and quality of data required for academic use. 
-
+As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
+For a more detailed summary of findings [see](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017))
 
 ## Testing of semi-automated data capture methods (2018-19)
 ### Objectives
-The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms. Crowdsourcing alone was considered insufficient to move towards 100% data coverage. Verification using different approaches to data capture was also identified as being required.
+The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms owing to the need for 100% data coverage and for cross checking mechanisms to maximise data accuracy. 
 
 ### Method
 * Assess existing data availability generated using inference  
