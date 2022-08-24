@@ -25,6 +25,7 @@ The five design stages for the CCRP are:
 * Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
 
 
+
 ## Design stage 1 (DS1): Prototype conceptualisation and assessment of need (2016-19)
 
 ### DSI Objectives
@@ -66,6 +67,8 @@ Review of the following:
 5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
 7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
 6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
+
+
 
 
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
@@ -163,9 +166,8 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 
 
 
-## Design stage 4: Tool design, construction and testing.
 
-* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
+## Design stage 4: Tool design, construction and testing.
 
 ### Objective
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
@@ -191,6 +193,7 @@ To design, build and test the prototype interactive digital platform/interface f
 * 16)   Integration of features allowing data quality to be assessed
 * 17)   Digital twins (infrastructure) and AI initiatives - add.
 * 18)   Use of colour- add and edit 
+* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
