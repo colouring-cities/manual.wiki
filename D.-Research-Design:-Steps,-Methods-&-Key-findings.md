@@ -101,12 +101,12 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 **Key outputs**
 1. c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
 2. Colour-coded visualisations of captured open building attribute data for use in consultation.
-3. Sample datasets supplied to UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
+3. Sample datasets generated for use by UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
 **Key findings**
-Provided building footprints, a base map, a basic mapping interface, and access to Google Street View/Bing were available , and for age and original use historical maps and texts also, data capture for each of the tested data types was relatively straightforward. However it was concluded that crowdsourcing alone was likely to be insufficient to produce the coverage and quality of data required for academic use and that other data capture methods to accelerate progress and allow for cross checking would be required.  
+Provided that building footprints, a base map, a basic mapping interface, and access to Google Street View/Bing were available- and for age and original use historical maps and texts also - data capture through manual upload for each of the five data types tested was found to be possible. However it was concluded that crowdsourcing alone was likely to be insufficient to produce the coverage and quality of data required for academic use, at the required speed, and that other data capture methods would be required to accelerate progress and allow for cross checking would be required.  
 
 Instant colouring of footprints, colour choice, and the inclusion of a copy and paste tool were all found to be important in maintaining user motivation. Demolition data were found to be critical for updating. Of the five datasets tested the order of difficulty in data capture was age (hardest), building typology/original use, address, number of storeys, land use. Involvement of historians and local conservation groups was identified as essential for the capture of high quality dynamics data, but also relevant to the collection of many attribute types owing to the interest of both in pasta and present construction and future adaptation within sites. Land use and number of storeys had the potential to encourage broad public engagement but the key conclusion was that input from specialist stakeholders inputting in their areas of specialism was required. Care also need to be taken to ensure sources were not subject to copyright restriction including in relation to derived data. The potential for condition assessment using up-to-date building imagery was also noted 
 
@@ -115,10 +115,11 @@ For a more detailed summary of findings [see Appendix N4](https://github.com/col
 
 ### Testing of semi-automated data capture methods (2018-19)
 **Objectives**
-The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms owing to the need for 100% data coverage and for cross checking mechanisms to maximise data accuracy. 
+The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms. 
 
 **Method**
-* Assess existing data availability generated using inference  
+* Assess existing data availability generated using inference 
+* 
 
 Resources/data
 
@@ -145,10 +146,12 @@ Test live updating of building footprints.
 
 ### Testing Open bulk uploads
 ## Objectives
-Bulk uploads for the Colouring London prototype have since 2016 been added manually, with checks made on source. Current work involves identifying methods that allow bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
+Bulk uploads for the Colouring London prototype have since 2016 been added manually, with checks made on source. These range from conservation area data for London derived from local authorities; adjacency data generated automatically using inference by UCL Energy institute; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
 ## Method
-* Develop academic network of building attribute dataset moderators;  
+* Assess data availability for required data categories identified. See Appendix ; 
+* Request additional information from consultees and collaborators representing specific sectors and discipline on open datasets;
+ Assess Develop academic network of building attribute dataset moderators;  
 * Develop an automatic queueing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
 
 ## Outputs
