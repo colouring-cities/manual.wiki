@@ -6,8 +6,8 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 
 Current CCRP partners are as follows. (All platforms are at different stages of development): 
 
-> : 
-[COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA) directed by The Cities Future Research Centre at the University of New South Wales.
+[COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+managed by The Cities Future Research Centre at the University of New South Wales.
 
 
 ![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
