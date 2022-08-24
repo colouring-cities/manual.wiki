@@ -27,7 +27,7 @@ Current CCRP partners are as follows. (All platforms are at different stages of 
 ![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
 
 
-> [COLOURING LEBANON] (https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
+> [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
 * (Work on live site currently paused)
 
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
