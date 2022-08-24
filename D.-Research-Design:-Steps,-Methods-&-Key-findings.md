@@ -42,11 +42,8 @@ Review of the following:
 8.  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
 9.  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
 10. The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
-11. Examples of globally successful collaboratively maintained open data platforms that crowdsource data;
-12. Existing ethical frameworks and protocols for open data collection;
-13. Governance models for Wikipedia and OpenStreetMap and Citizen Science open data platforms'
-14. Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
-15. Potential advantages of using London as the city tested within the prototype
+11. Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
+12. Potential advantages of using London as the city tested within the prototype
 
 ### Resources/data accessed
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
@@ -59,16 +56,17 @@ Review of the following:
 8.  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
 9.  Colour-coded maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
 10. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
-11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
-12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
-13. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
+11. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs
-1. Draft subcategory titles for over 50 types of data required;
-2. 12 main data category titles into which subcategories of data can be nested.
+1. Selection of over 50 draft subcategories of data relating to stock composition, performance and quality, and short-and long-term dynamic behaviour - required to improve resilience, sustainability, quality and efficiency;
+2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
+3. Selection of London as the prototype city (see also Appendix N5;
+4. Selection of open mapping interface approach using building footprints to capture data;
+5. Selection of 4 main data capture methods for testing. 
 
 ### Key findings
-* **Data category selection and structuring**: Building attribute data required to improve resilience, sustainability, quality and efficiency could potentially be compressed into around 50 types of dataset covering current use and physical building attributes, performance and quality, and short-and long-term dynamic behaviour. Subcategories could be easily nested within a 4 x 3 grid representing 12 main data categories;
+* **Data category selection and structuring**: Building attribute data  could potentially be compressed into around 50 types of dataset covering . Subcategories could be easily nested within a 4 x 3 grid representing 12 main data categories;
 
 * **Core data types to be tested**: Testing of five types of data crucial for sustainability and resilience analysis:  Building footprints, land use, building typology/original land use, age and number of storeys. From these the 3D form of cities can be inferred. Building age data is an extremely versatile data type increasingly sought for use in energy calculations, 3D modelling, lifespan prediction, typology inference and diversity analysis.
 
@@ -82,13 +80,11 @@ Review of the following:
 
 * **Open data platforms**: Open data platforms such as Wikipedia and OpenStreetMap already operate globally successful ocollaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
 
-* **Academic governance of platforms**: Academic models for database management would be required to ensure data integrity and suitability for scientific analysis; 
-
 * **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 
-* **London as the prototype city**: London  has few relevant open attribute datasets available at building level, it is well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
+* **London prototype**: Though London was found to have few relevant open attribute datasets available at building level, it was considered well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
 
-* **Four possible data capture methods**. Four possible data capture methods were were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
+* **Data capture methods**. Four possible data capture methods were were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
 ## Design stage 2: Testing data capture methods (2015-ongoing)
@@ -252,8 +248,12 @@ To reflect on the process of creating Colouring London, its potential value and 
 
 
 
+12. Existing ethical frameworks and protocols for open data collection;
+13. Governance models for Wikipedia and OpenStreetMap and Citizen Science open data platforms'
 
 
+11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
+12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
 
 
 
