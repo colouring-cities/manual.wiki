@@ -27,7 +27,7 @@ The five design stages for the CCRP are:
 
 ## Design stage 1 (DS1): Prototype conceptualisation and assessment of need (2016-19)
 
-### DSI Objective
+### DSI Objectives
 Design stage 1 (2016-2019) involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ### DSI Method
@@ -69,13 +69,13 @@ Review of the following:
 
 
 
-## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
-### DS2 Overall objective
-Data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development.  _manual upload at building level/crowdsourcing _ and _ automated generation of bulk data using inference_ were experimented with pre-prototype set up using ArcGIS software. Testing  live streaming of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023. 
+## Design stage 2 (DS2): Testing data capture and verification methods (2015-ongoing)
+### DS2 Objectives
+In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
 ### DS2 Data Capture Method 1: Existing open dataset bulk upload
-**Objectives**
-Assessment of the availability of existing open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed  those available - which included conservation area data for London derived from local authorities; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data- were manually uploaded to the platform.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
+**Introduction**
+Assessment of the availability of existing open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed open datasets - including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data- were manually uploaded to the platform.  Methods that allow for all open bulk uploads to be moderated by countrywide academic institutions prior to upload. 
 
 **Method**
 * Produce an initial assessment of open data availability for UK/London (see Design Stage 1);
@@ -149,16 +149,16 @@ Resources/data
 
 
 ### DS2 Data capture method 4: Testing of live streaming of public datasets
-### Objectives
+**Objectives**
 For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Regarding live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
-### Methods
+**Methods**
 * Test live streaming of planning data into Colouring London, using an existing local government API, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
 * Test live streaming of demolition data and attribute transfer for demolished buildings (planned 2023)
 * Test live updating of OSMM building footprint updates (planned 2023)
 * Link to other relevant APIs (planned 2023).
 
-### Outputs
+**Outputs**
 * Open code for live data streaming
 * Live planning application visualisation feature testing for Colouring Britain prototype 
 * Open code for live streaming of demolition data from planning applications and transferral of demolished building data within system 
