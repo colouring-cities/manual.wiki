@@ -11,7 +11,7 @@ Types of data captured by CCRP platforms within these twelve categories, and exa
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
 
-The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support these common research goals. Within each country multiple collaborations are also being developed. 
+The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. 
 
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
 * **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute (Urban Analytics Programme) 
