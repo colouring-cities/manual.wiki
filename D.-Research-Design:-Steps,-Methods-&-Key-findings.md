@@ -59,32 +59,13 @@ Review of the following:
 11. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs
-1. Selection of over 50 draft subcategories of data relating to stock composition, performance and quality, and short-and long-term dynamic behaviour - required to improve resilience, sustainability, quality and efficiency;
+1. Selection of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
 2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
-3. Selection of London as the prototype city (see also Appendix N5;
-4. Selection of open mapping interface approach using building footprints to capture data;
-5. Selection of 4 main data capture methods for testing. 
-
-### Key findings
-* **Data category selection and structuring**: Building attribute data  could potentially be compressed into around 50 types of dataset covering . Subcategories could be easily nested within a 4 x 3 grid representing 12 main data categories;
-
-* **Core data types to be tested**: Testing of five types of data crucial for sustainability and resilience analysis:  Building footprints, land use, building typology/original land use, age and number of storeys. From these the 3D form of cities can be inferred. Building age data is an extremely versatile data type increasingly sought for use in energy calculations, 3D modelling, lifespan prediction, typology inference and diversity analysis.
-
-* **Current lack of availability of data**: lack of comprehensive, open, spatial building attribute datasets at city/building level was found to a common problem for European countries;
-
-* **Use of Geographic Information Systems**: GIS already offers a suitable base model for integrated visual spatial database design i.e. mapping systems able to, simultaneously visualise, collate, provide access to, and analyse, data on stock composition, quality and dynamics; 
-
-* **Building footprints**: Access to the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
-  
-* **Historical maps**: Access is also required to historical maps and detailed planning data to provide lifespan/ resilience and typology  information and to generate digital twins able to simulate and geolocate dynamic behaviour;
-
-* **Open data platforms**: Open data platforms such as Wikipedia and OpenStreetMap already operate globally successful ocollaborative maintenance systems, offer low cost knowledge sharing models that also promote high standards of data ethics;
-
-* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
-
-* **London prototype**: Though London was found to have few relevant open attribute datasets available at building level, it was considered well suited as the subject for a prototype platform owing to international interest in data on it, its long-tradition of street and building level colour-coded maps, availability of historical material on it, and its use in relevant studies in energy, dynamics modelling, urban complexity and rule-based modelling;
-
-* **Data capture methods**. Four possible data capture methods were were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
+3. Selection of London as the prototype city (see also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
+4. Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
+5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
+7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
+6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
 ## Design stage 2: Testing data capture methods (2015-ongoing)
@@ -105,7 +86,9 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 2. Building footprints for sections of two London boroughs were used to capture and colour data; 
 3. Data was added building by building; 
 4. Data capture related to datasets identified as of importance by energy researchers but that were unavailable as open data in the UK;
-5. Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
+5. Testing of five types of data crucial for sustainability and resilience analysis:  Building footprints, land use, building typology/original land use, age and number of storeys. From these the 3D form of cities can be inferred. Building age data is an extremely versatile data type increasingly sought for use in energy calculations, 3D modelling, lifespan prediction, typology inference and diversity analysis.
+6. Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
+
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
 
 **Resources/data accessed**: 
@@ -173,7 +156,11 @@ Bulk uploads for the Colouring London prototype have since 2016 been added manua
 Open code for building footprint updating (under construction add GitHub REF) 
 Open code for live streaming planning data (under construction add GitHub REF)
 
+
+
 ## Design stage 4: Tool design, construction and testing.
+
+* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
 
 ### Objective
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
