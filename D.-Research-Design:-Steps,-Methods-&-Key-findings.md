@@ -18,9 +18,9 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 
 The five design stages for the CCRP are:
 
-* Design stage 1: Colouring London prototype conceptualisation and assessment of need (2016-2019)
-* Design stage 2: Experimentation with data capture methods (2016-ongoing)
-* Design stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
+* Design Stage 1: Colouring London prototype conceptualisation, and assessment of need (2016-2019)
+* Design Stage 2: Testing data capture methods (2016-ongoing)
+* Design Stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
 * Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
 * Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
 
@@ -65,11 +65,10 @@ Review of the following:
 4. Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
 5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
 7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
-6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
+6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 
 
-
-## Design stage 2 (DS2): Testing data capture and verification methods (2015-ongoing)
+## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
 ### DS2 Objectives
 In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
@@ -86,6 +85,7 @@ Assessment of the availability of existing open bulk uploads was initially made 
 
 **Outputs**
 * Open data availability assessment. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
+* Academic network of regional moderators (Under development)
 * Open code for automatic queuing system (due 2023)
 
 ### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
@@ -129,9 +129,9 @@ Instant colouring of footprints, colour choice, and the inclusion of a copy and 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
 For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
-### DS2 Data Capture Method 3: Testing of semi-automated data capture methods (2018-19)
+### DS2 Data Capture Method 3: Testing of automated data capture methods using inference and computer vision(2018-19)
 **Objectives**
-To test of semi-automated methods of data capture, and the generation of data using inference, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
+To test of semi-automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
 * Assess existing data availability generated using inference 
