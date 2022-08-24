@@ -87,7 +87,7 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 2. Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
 3. Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
 4. Spatial data visualisations were produced for age, storeys, land use and typology data.   
-* For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
+* For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
 5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)). 
 
 **Resources/data accessed**: 
