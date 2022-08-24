@@ -25,21 +25,36 @@ The AddressBase Plus dataset for London comprised (in 2017) 240,451 OSMM ‘comm
 
 ![Chapter 8 2](https://user-images.githubusercontent.com/42236514/186453289-51e652b5-5a67-44be-bb13-9763f0a07471.JPG)
 
-
 Nearly 81% of all polygons classified in AddressBase Plus as ‘retail’ were found to fall within a seventy-five-metre buffer of the 1786 route, and 77% within the fifty-metre buffer. For ‘commercial’ buildings as a whole, this was slightly lower, with 71% found within the seventy-five-metre buffer and 65% within the fifty-metre buffer. Only around 6% more ‘commercial’ and ‘retail’ OSMM polygons were found on new road segments built between 1786 and 1830, for either of the buffer sizes, and only around 12% on segments built between 1786 and 1880. 
 The results confirmed that vectorised data for preurban routes has potential value in supporting the generation of open retail datsets. The method is considered sufficiently robust to warrant testing in other cities, and is easily reproducible where late-18th-century maps (from which streetnetworks can georeferenced and vectorised) and OSMM footprints are available. It is also considered useful for the rapid geolocation of ‘elastic’ tissue, and the capture and release of data on dynamic properties of buildings built along these routes (Chapter 4). 
 Suggested second stage work includes more detailed analysis of the number of pure retail buildings, compared to mixed use retail buildings, falling along preurban routes. To support this, the author is currently working with Stephen Law at the Alan Turing Institute to design an algorithm using the 1786 network data, and ‘rules’ in relation to footprint size, shape and relation to plot. Verification is possible using OS’s highstreet dataset for London, available to universties under a public mapping agreement licence. 
 
 Tracking fluctuations in the proportion of retail, and size of retail buildings falling along preurban routes, and the socio-economic impact of this, will also be important in future, particularly in the light of recent planning policies which will encourage the replacement of high street retail in London with residential stock (Gardiner and Hopkirk, 2020). An obvious question arising, based on findings above, is: Where are new shops, which have a natural affinity to preurban routes/ along which retail uses have clustered for centuries, meant to go in future?
 
-## Using vectorised historical network data to generate draft building age data
 
-Generating open age data using semi-automated methods & geolocating ‘static’ tissue in London
-In this section, a method is developed to geolocate ‘static’ residential tissue in London and to estimate its date of construction. 
-‘Static’ tissue makes up most of Greater London; Smith and Crooks describe the city as being essentially suburban in character, ‘dominated by residential functions, with small-scale local retail and service centres’ (Smith and Crooks, 2010, p.39).  Masucci, Stanilov and Batty point out how spaces between the preurban/‘elastic’ network in London have been gradually filled by residential tissue, mainly from the centre outwards until constrained by the Green belt (Masucci et al., 2013). These residential streets function primarily as access routes to-and-from homes rather than as connectors, as in the case of ‘elastic’ tissue, between commercial locations. 
-In Figure 8.4, the growth of London between 1786 and 2010, is shown by visualising Stanilov’s historical street network data chronologically. A detailed web of routes can already be seen by 1786. Between 1786 and 1830, densification can be seen concentrated around the periphery of the ancient
-core (though expansion of medieval villages is not visible at this scale). Between 1830 and 1900, development can be seen occurring across Inner London, reflecting growth in population, and house building, during the Industrial Revolution. In the interwar period, rapid suburban development is visible in Outer London. From the post-war period, clear patterns of development can no longer be seen.
+## Using vectorised historical network data to generate draft building age datasets
+
+In this section, a method is described allowiing for the geolocation of residential tissue in London and estimation of building date of construction. Residential tissue, described as ‘Static’ tissue by Brenda case Scheer, makes up most of Greater London; Smith and Crooks describe the city as being ‘dominated by residential functions, with small-scale local retail and service centres’ (Smith and Crooks, 2010, p.39).  Masucci, Stanilov and Batty point out how spaces between the preurban/‘elastic’ network in London - described above- have been gradually filled by residential tissue, mainly from the centre outwards until constrained by the Green belt (Masucci et al., 2013). These residential streets function primarily as access routes to-and-from homes rather (than as connectors, as in the case of ‘elastic’ tissue, between commercial locations). 
+
+Below the growth of London between 1786 and 2010, is shown by visualising Kiril Stanilov’s vectorised historical street network data, chronologically. A detailed web of routes can already be seen by 1786. Between 1786 and 1830, densification can be seen concentrated around the periphery of the ancientcore (though expansion of medieval villages is not visible at this scale). Between 1830 and 1900, development can be seen occurring across Inner London, reflecting growth in population, and house building, during the Industrial Revolution. In the interwar period, rapid suburban development is visible in Outer London. From the post-war period, clear patterns of development can no longer be seen.
 In Figure 8.5, the location of new roads constructed during each survey interval is made clearer by erasing one network from the next, in chronological order. This is done using the Arc ‘erase’ tool, for example, the 1786 network is first erased from the 1830 network to generate only roads built between 1786 and 1829, the 1830 network erased from the 1880 network etc. The process, which took only a few hours to complete, and was able to generate a dataset showing the position of all new roads built in Greater London within eight temporal intervals, from 1786 to 2010.
+
+![image](https://user-images.githubusercontent.com/42236514/186453545-2fd29bdf-e0df-4600-8549-f7e7180868c8.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Based on Masucci et al.’s finding that residential tissue fills spaces between high accessibility older routes, it was felt it could be reasonably assumed that all routes other than pre-1786 routes would be likely to represent residential streets. Furthermore, that the majority of dwellings built along these could be reasonably expected to have been constructed at approximately the same time. Based on these assumptions it was hypothesised that if a 50m buffer was used to capture OSMM polygons/ buildings falling along these streets, then buildings could be approximately dated simply by assigning the street network date interval to each polygon/building. For example, a construction date interval of 1900–1919 would be assigned to buildings built along Stanilov’s 1920 network. This was also viewed a useful and quick method of geolocating ‘static’ tissue in The method was kindly tested for the whole of London by Flora Roumpani, using Stanilov’s street network data for 1900 (representing the interval 1880–1899 interval), for 1920 (the 1900–1919 interval) and 1940 (the 1920–1939 interval). This generated around 750,000 building age dates. These were later uploaded onto the Colouring London as described in Chapter 8, and a sample is shown in Figure 8.6. On the platform, estimated age is derived from the beginning of the interval, i.e. 1920, and the earliest and latest possible construction date given as 1920 and 1939 respectively
 
 Accuracy was checked in two limited ways owing to time constraints. Firstly arapid visual assessment was made using EDINA Digimap Ancient Roam, to see whether age generated for the selected time intervals roughly corresponded with blocks of new development arising on historical maps, within corresponding interval dates. Areas, in the north, south, west and east of London were spot checked, for each of the three time intervals. 
@@ -50,7 +65,7 @@ Three future areas of work arose. The first, in relation to tapping into the his
 
 
 
-![image](https://user-images.githubusercontent.com/42236514/186453545-2fd29bdf-e0df-4600-8549-f7e7180868c8.png)
+
 ![image](https://user-images.githubusercontent.com/42236514/186453588-e6db23a7-c312-4664-85d6-e19c3bdbfe95.png)
 
 Number of commercial and retail OSMM AddressBase Plus polygons found within London within a 50m and 75m buffer of 1786. 1830 and 1880 networks
