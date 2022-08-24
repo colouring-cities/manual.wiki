@@ -25,12 +25,12 @@ The five design stages for the CCRP are:
 * Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
 
 
-## Design stage 1: Prototype conceptualisation and assessment of need (2016-19)
+## Design stage 1 (DS1): Prototype conceptualisation and assessment of need (2016-19)
 
-### Objective
+### DSI Objective
 Design stage 1 (2016-2019) involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
-### Method
+### DSI Method
 Review of the following: 
 1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
 2.  UK recommendations in relation to New Urban Agenda draft; 
@@ -45,7 +45,7 @@ Review of the following:
 11. Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
 12. Potential advantages of using London as the city tested within the prototype
 
-### Resources/data accessed
+### DSI Resources/data accessed
 1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
 2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
 3.  UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
@@ -58,7 +58,7 @@ Review of the following:
 10. Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks; 
 11. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
-### Key outputs
+### DSI Key outputs
 1. Selection and tabulation of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
 2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
 3. Selection of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
@@ -69,11 +69,11 @@ Review of the following:
 
 
 
-## Design stage 2: Testing data capture methods (2015-ongoing)
-### Overall objective
+## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
+### DS2 Overall objective
 Between 2015 and 2022 the four data capture methods identified in Design Stage 1 have each begun to be tested to assess their potential contribution to database development. Tests on _crowdsourcing at building level_ and _ automated generation of bulk data using inference_ were tested pre-prototype platform set up. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of publisemi-c datasets began to be tested in 2022. 
 
-### Data capture method 1: Open bulk uploads
+### DS2 Data Capture Method 1: Open bulk uploads
 **Objectives**
 Assessment of the availability of open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed  those available - which included conservation area data for London derived from local authorities; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data- were manually uploaded to the platform.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
@@ -87,7 +87,7 @@ Assessment of the availability of open bulk uploads was initially made in Design
 * Open data availability assessment. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
 * Open code for automatic queuing system (due 2023)
 
-### Data capture Method 2; Manual upload of new data at building level/crowdsourcing (2015-2017)
+### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
 **Objectives**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -130,7 +130,7 @@ As well as providing open datasets that could be used and tested in the set-up o
 For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
 
-### Testing of semi-automated data capture methods (2018-19)
+### DS2 Data Capture Method 3: Testing of semi-automated data capture methods (2018-19)
 **Objectives**
 The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms. 
 
@@ -147,14 +147,15 @@ Resources/data
 ### Key findings
 
 
-### Data capture method: Testing of live streaming of public datasets
+### DS2 Data capture method 4: Testing of live streaming of public datasets
 ### Objectives
-For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Live streaming of demolition data and updated building footprint data are particularly important in updating current attribute datasets. additional work is also necessary to explore automatic (but also moderated) transferral, of attribute data for demolished buildings into the 'Dynamics'/site history section.
+For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Regarding live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
 ### Methods
-* Test, as an example, the live streaming of planning data into Colouring Cities platforms, using existing APIs, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884). 
-* Test live streaming of demolition data and attribute transferral for demolished buildings (planned 2023).
-Test live updating of building footprints.
+* Test live streaming of planning data into Colouring London, using an existing local government API, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
+* Test live streaming of demolition data and attribute transfer for demolished buildings (planned 2023)
+* Test live updating of OSMM building footprint updates (planned 2023)
+* Link to other relevant APIs (planned 2023).
 
 ### Outputs
 * Open code for live data streaming
