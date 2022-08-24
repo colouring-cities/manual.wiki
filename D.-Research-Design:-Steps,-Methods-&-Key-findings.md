@@ -103,7 +103,7 @@ Assessment of the availability of open bulk uploads was initially made in Design
 4. Spatial data visualisations were produced for age, storeys, land use and typology data.   
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
 5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)).
-6. Set up platform and enable footprints to be used to manual colour data (see 
+6. Set up platform and enable footprints to be used to manual colour data. See Design Stage 3 below and ([ interface design ](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.) 
 7. Publicise site through consultation channels and set up a test working group with historic environment specialists to assess value of working through  umbrella groups to elicit interest in voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks.  
 
 **Resources/data accessed**: 
