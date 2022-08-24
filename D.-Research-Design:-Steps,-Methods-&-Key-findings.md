@@ -83,8 +83,11 @@ Assessment of the availability of existing open bulk uploads was initially made 
 * Produce an initial assessment of open data availability for UK/London (see Design Stage 1);
 * Produce a detailed assessment for open data availability relating to selected to subcategories for the Uk/London; 
 * Check availability with consultees and collaborators representing specific sectors and discipline on open datasets;
-* Assess Develop academic network of building attribute dataset moderators;  
+* Develop academic network of building attribute dataset moderators;  
 * Develop an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
+
+**DSI Resources/data accessed**
+* Existing relevant open datasets for London 
 
 **Outputs**
 * Open data availability assessment. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
