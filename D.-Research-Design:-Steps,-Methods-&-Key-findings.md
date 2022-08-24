@@ -91,7 +91,6 @@ Review of the following:
 * **Four possible data capture methods**. Four possible data capture methods were were identified: moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
-
 ## Design stage 2: Testing data capture methods (2015-ongoing)
 ### Overall objective
 Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested in advance of development of the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Methods for distributed academic moderation of bulk upload of open datasets, and for live streaming of public datasets began to be tested in 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
@@ -113,7 +112,7 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 5. Testing of manual data capture was carried out in relation to building age, location, number of storeys, current land use and original/historical land use/building typology.
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
 
-### Resources/data accessed: 
+**Resources/data accessed**: 
 1. Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
 2. Arc GIS software licenced by University College London;
 3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebooks, Survey of London Volumes, National Heritage List for England, Camden history publications);
@@ -136,14 +135,14 @@ Instant colouring of footprints, colour choice, and the inclusion of a copy and 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
 For a more detailed summary of findings [see](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017))
 
-## Testing of semi-automated data capture methods (2018-19)
-### Objectives
+### Testing of semi-automated data capture methods (2018-19)
+**Objectives**
 The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms owing to the need for 100% data coverage and for cross checking mechanisms to maximise data accuracy. 
 
-### Method
+**Method**
 * Assess existing data availability generated using inference  
 
-### Resources/data
+Resources/data
 
 
 ### Key Outputs
