@@ -134,7 +134,7 @@ The CCRP promotes and supports [The Turing Way](https://the-turing-way.netlify.a
 
 ![turing way](https://user-images.githubusercontent.com/42236514/184396856-d71a488d-a51e-40dd-9769-0cd3432bae71.JPG)
 
-The CCRP also provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open data platform design. It is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, and within our contributors and audiences. The graphic below shows Turing core values which are advanced through the CCRP. 
+The CCRP also provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open data platform design. It is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, and within contributor groups and audiences. The graphic below shows Turing core values advanced through the CCRP. 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
