@@ -25,15 +25,6 @@ The AddressBase Plus dataset for London comprised (in 2017) 240,451 OSMM ‘comm
 
 ![Chapter 8 2](https://user-images.githubusercontent.com/42236514/186453289-51e652b5-5a67-44be-bb13-9763f0a07471.JPG)
 
-![image](https://user-images.githubusercontent.com/42236514/186453545-2fd29bdf-e0df-4600-8549-f7e7180868c8.png)
-![image](https://user-images.githubusercontent.com/42236514/186453588-e6db23a7-c312-4664-85d6-e19c3bdbfe95.png)
-
-Number of commercial and retail OSMM AddressBase Plus polygons found within London within a 50m and 75m buffer of 1786. 1830 and 1880 networks
-![image](https://user-images.githubusercontent.com/42236514/186453634-f2e34c6e-3073-46b5-a661-18aaf6a8050d.png)
-
-![image](https://user-images.githubusercontent.com/42236514/186453664-fe1ccb55-ce77-432d-9a7b-6bd49e3720bd.png)
-
-![image](https://user-images.githubusercontent.com/42236514/186453715-def8d727-88c8-4595-bae3-146739f7f942.png)
 
 Nearly 81% of all polygons classified in AddressBase Plus as ‘retail’ were found to fall within a seventy-five-metre buffer of the 1786 route, and 77% within the fifty-metre buffer. For ‘commercial’ buildings as a whole, this was slightly lower, with 71% found within the seventy-five-metre buffer and 65% within the fifty-metre buffer. Only around 6% more ‘commercial’ and ‘retail’ OSMM polygons were found on new road segments built between 1786 and 1830, for either of the buffer sizes, and only around 12% on segments built between 1786 and 1880. 
 The results confirmed that vectorised data for preurban routes has potential value in supporting the generation of open retail datsets. The method is considered sufficiently robust to warrant testing in other cities, and is easily reproducible where late-18th-century maps (from which streetnetworks can georeferenced and vectorised) and OSMM footprints are available. It is also considered useful for the rapid geolocation of ‘elastic’ tissue, and the capture and release of data on dynamic properties of buildings built along these routes (Chapter 4). 
@@ -56,6 +47,18 @@ A number of individual road segments in outer London were also analysed to gain 
 EDINA OS Historical Roam maps, this being considered the quickest method available (as identified in Chapter 5) of estimating approximate date. The author also used facade images from Google Street View, and knowledge of map footprint shape to assess whether buildings had been replaced. For Inner London areas, London County Council (LCC) bomb damage maps were also considered useful. The dating method was not as detailed as that described in Chapter 6. From these cursory assessments, it was observed that rebuilding and infilling, in a piecemeal fashion, at small-scale, was relatively common Outer London, between semi-detached and small-detached buildings. In Inner London (based on observation of the Camden/Westminster sample only), patterns of redevelopment were found to be different. Demolition of nineteenth- and early-twentieth-century streets tended to have occurred as groups, often as a result of bomb damage or social housing estate insertion. Where older terraces had managed to survive they appeared to also have often retained their integrity as a unit, with redevelopment and infilling seemingly inhibited by the tight row structure and sharing of party walls. Where small-scale demolition did occur, end of terraces appeared most vulnerable. Mid-terrace demolition in the sample, when checked against LCC bomb damage maps, was also found to often have been a result of bomb damage. 
 The test concluded that relatively reliable, baseline volume age data for ‘static’ residential tissue for London, could be generated using the semi-automated method extremely quickly. Roumpani estimates that it took around half a day to fully process data for each age interval, ready for upload to Colouring London. However it was concluded that to develop the most accurate datasets possible, all data may have to be checked to pick up later small infill and rebuilding. This process was found to be extremely time consuming, requiring expert knowledge, with the correcting of the Birkbeck Road sample alone taking around half a day, i.e. the same time it took Roumpani to auto-generate approximate data for an entire age interval. Finding methods of encouraging historians and building specialists to collaboratively check data at local level, for the city as a whole, was therefore confirmed as critical. Once auto-generated data have been checked by a network of historic environment specialists working at the local level, open age data of unprecedented accuracy and quality will be able to be, relatively quickly, produced for London. Furthermore open training data, able to be used in computational methods designed to reduce reliance on expert checking of age in other UK cities, will also be made available. Provided that Krenz’ method of spatially tracking demolition, or alternative approaches to demolition tracking can be applied, the age dataset’s shelf life will be unlimited, with historians also able to fine tune entries as-and-when new information becomes available. 
 Three future areas of work arose. The first, in relation to tapping into the historic environment ecosystem, to encourage checking of age entries at the earliest date; the second, to assess auto-generated data against the Camden/Westminster sample, for which the age of buildings has already been checked manually; the third, to explore ways in which feedback loops between historians, and data scientists could be supported and extended to include algorithm design. As Flora Roumpani has suggested, algorithms able to identify and classify buildings in the ‘static’ tissue, based on footprint shape and position, which do not match their neighbours would be very useful. However, though algorithms could potentially limit inaccuracies and narrow down the number of buildings needing to be manually verified, expert checking and enrichment of data categories, and the adding of links to sources of age information, will still be required.
+
+
+
+![image](https://user-images.githubusercontent.com/42236514/186453545-2fd29bdf-e0df-4600-8549-f7e7180868c8.png)
+![image](https://user-images.githubusercontent.com/42236514/186453588-e6db23a7-c312-4664-85d6-e19c3bdbfe95.png)
+
+Number of commercial and retail OSMM AddressBase Plus polygons found within London within a 50m and 75m buffer of 1786. 1830 and 1880 networks
+![image](https://user-images.githubusercontent.com/42236514/186453634-f2e34c6e-3073-46b5-a661-18aaf6a8050d.png)
+
+![image](https://user-images.githubusercontent.com/42236514/186453664-fe1ccb55-ce77-432d-9a7b-6bd49e3720bd.png)
+
+![image](https://user-images.githubusercontent.com/42236514/186453715-def8d727-88c8-4595-bae3-146739f7f942.png)
 
 
 
