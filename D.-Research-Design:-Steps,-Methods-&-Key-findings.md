@@ -68,9 +68,10 @@ Review of the following:
 6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference. 
 
 
+
 ## Design stage 2: Testing data capture methods (2015-ongoing)
 ### Overall objective
-Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested to assess their potential contribution to database development. These were _crowdsourcing at building level_ and _ automated generation of bulk data using inference_. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of public datasets did not begin to be tested until 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
+Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested to assess their potential contribution to database development. These were _crowdsourcing at building level_ and _ automated generation of bulk data using inference_. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of public datasets began to be tested in 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
 ### Testing of manual upload of new data at building level/crowdsourcing simulation (2015-2017)
 **Objectives**
@@ -84,13 +85,14 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 **Method**
 1. Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
 2. Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
-3. Data was capture building by building for 21,000 buildinhs in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
+3. Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
 4. Spatial data visualisations were produced for age, storeys, land use and typology data.   
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17). 
+5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)). 
 
 **Resources/data accessed**: 
 1. Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
-2. Arc GIS software licenced by University College London;
+2. Arc GIS software licenced by University College London from ESRI;
 3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebooks, Survey of London Volumes, National Heritage List for England, Camden history publications);
 4. Google Maps/Google Street View;
 5. Bing Maps;
@@ -99,7 +101,7 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 **Key outputs**
 1. c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
 2. Colour-coded visualisations of captured open building attribute data for use in consultation.
-3. Sample datasets able to made freely available to researchers to further explore specific areas of sustainability/resilience research.
+3. Sample datasets supplied to UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
@@ -109,7 +111,7 @@ Provided building footprints, a base map, a basic mapping interface, and access 
 Instant colouring of footprints, colour choice, and the inclusion of a copy and paste tool were all found to be important in maintaining user motivation. Demolition data were found to be critical for updating. Of the five datasets tested the order of difficulty in data capture was age (hardest), building typology/original use, address, number of storeys, land use. Involvement of historians and local conservation groups was identified as essential for the capture of high quality dynamics data, but also relevant to the collection of many attribute types owing to the interest of both in pasta and present construction and future adaptation within sites. Land use and number of storeys had the potential to encourage broad public engagement but the key conclusion was that input from specialist stakeholders inputting in their areas of specialism was required. Care also need to be taken to ensure sources were not subject to copyright restriction including in relation to derived data. The potential for condition assessment using up-to-date building imagery was also noted 
 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
-For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017))
+For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
 ### Testing of semi-automated data capture methods (2018-19)
 **Objectives**
