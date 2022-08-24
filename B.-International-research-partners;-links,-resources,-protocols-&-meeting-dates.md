@@ -10,10 +10,8 @@ Current CCRP partners are as follows. (All platforms are at different stages of 
 ![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
 
 > [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN): The University of Bahrain's Urban and Housing Lab
-* 
 
-> **COLOURING BRITAIN**: The Alan Turing Institute
-* https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN
+> [COLOURING BRITAIN]: The Alan Turing Institute ()
 * Colouring London live demo: [https://colouringlondon.org/](https://colouringlondon.org/)
 
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
