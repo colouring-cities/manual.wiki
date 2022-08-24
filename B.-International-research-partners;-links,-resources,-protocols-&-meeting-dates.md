@@ -47,7 +47,7 @@ Resources provided by the Alan Turing Institute for CCRP partners, in addition t
 * Use of the Colouring Cities Research Programme logo
 * Inclusion on the Alan Turing Institute [website](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 * Free use of the Colouring Cities domain name
-* Dedicated partner page on the Colouring Cities Wiki at https://github.com/colouring-cities/manual/wiki/ and Wiki co-editing rights 
+* Dedicated partner page on the Colouring Cities [Open Manual](https://github.com/colouring-cities/manual/wiki/) with editing rights 
 * Access to online CCRP partner meetings managed by The Alan Turing Institute (see meeting programme below)
 * Software engineering guidance for research software engineering teams for the first stage of platform development
 * Help-in-kind support for funding applications which relate platform setup 
