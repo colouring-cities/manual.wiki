@@ -92,11 +92,11 @@ Review of the following:
 
 
 
-## Design stage 2: Testing data capture methods (2016-ongoing)
+## Design stage 2: Testing data capture methods (2015-ongoing)
 ### Overall objective
-Design stage 2 tested two of the four data capture methods identified in Design Stage 1 to assess suitability as methods for the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Moderated bulk upload of open datasets did not require testing and live streaming of public datasets required additional funding/engineering input, unavailable at this design stage. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
+Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested in advance of development of the Colouring London prototype. These were _crowdsourcing at building level_ and _automated generation of bulk data using inference_. Methods for distributed academic moderation of bulk upload of open datasets, and for live streaming of public datasets began to be tested in 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
 
-### Testing of manual upload of new data at building level/crowdsourcing simulation
+### Testing of manual upload of new data at building level/crowdsourcing simulation (2015-2017)
 **Objectives**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -164,15 +164,17 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 * **Performance assessment**: Data captured were also found to be relevant to public auditing of local stocks and their performance.
 
-* **Contributors** The data collection process highlighted the need to engage diverse types contributors in uploading and updating specific data types e.g. the historic environment sector (in relation to age and lifespans), the construction industry (materials and construction systems), the planning authorities  (planning data). Age data for example is not suitable for collection by schools other than for very small areas with substantials supervision  The historic environment sector was identified as most important to target initially owing to its interest in composition, dynamic and performance at local and national level. Schools were also identified as potential uploaders of land use data.
+* **Contributors**: The data collection process highlighted the need to engage diverse types contributors in uploading and updating specific data types e.g. the historic environment sector (in relation to age and lifespans), the construction industry (materials and construction systems), the planning authorities  (planning data). Age data for example is not suitable for collection by schools other than for very small areas with substantials supervision  The historic environment sector was identified as most important to target initially owing to its interest in composition, dynamic and performance at local and national level. Schools were also identified as potential uploaders of land use data.
+
+* **Contributors**: Crowdsourcing on its own was considered insufficient to produce the coverage and quality of data required for academic use. 
 
 
 ## Testing of semi-automated data capture methods (2018-19)
 ### Objectives
-
+The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms. Crowdsourcing alone was considered insufficient to move towards 100% data coverage. Verification using different approaches to data capture was also identified as being required.
 
 ### Method
-
+* Assess existing data availability generated using inference  
 
 ### Resources/data
 
@@ -184,27 +186,30 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 ### Testing live streaming of public datasets
 ### Objectives
-* To live stream relevant public data into Colouring Cities platforms, using existing APIs, to create as up-to-date datasets as possible  
-* To, where possible, live stream updated building footprints into Colouring Cities platforms, and for replaced buildings to automatically be transferred, with attributes into the dynamics using existing APIs. 
+For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Live streaming of demolition data and updated building footprint data are particularly important in updating current attribute datasets. additional work is also necessary to explore automatic (but also moderated) transferral, of attribute data for demolished buildings into the 'Dynamics'/site history section.
+  
+### Methods
+* Test, as an example, the live streaming of planning data into Colouring Cities platforms, using existing APIs, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884). 
+* Test live streaming of demolition data and attribute transferral for demolished buildings (planned 2023).
+Test live updating of building footprints.
 
-### Method and Outputs
-* To live stream relevant public data into Colouring Cities platforms, using existing APIs, to create as up-to-date datasets as possible  
+### Outputs
+* Open code for live data streaming
+* Live planning application visualisation feature testing for Colouring Britain prototype 
+* Open code for live streaming of demolition data from planning applications and transferral of demolished building data within system 
 
 
 ### Testing Open bulk uploads
-### Objectives
-* To identify methods that allow bulk uploads to be moderated by academic institutions prior to being uploaded
+## Objectives
+Bulk uploads for the Colouring London prototype have since 2016 been added manually, with checks made on source. Current work involves identifying methods that allow bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
-### Method and Outputs
-* Bulk uploads for the Colouring London prototype are currently uploaded manually by Turing, with checks made on source.  
-* A queueing system for open bulk uploads, and a moderation system for these, using national academic networks is due to be tested for the London prototype in Autumn 2022 (add ref)
+## Method
+* Develop academic network of building attribute dataset moderators;  
+* Develop an automatic queueing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
 
-
-
-
-In 
-*  Selection of data capture methods to be tested and integrated
-*  Specification for technical input required and related funding requirements.
+## Outputs
+Open code for building footprint updating (under construction add GitHub REF) 
+Open code for live streaming planning data (under construction add GitHub REF)
 
 ## Design stage 4: Tool design, construction and testing.
 
