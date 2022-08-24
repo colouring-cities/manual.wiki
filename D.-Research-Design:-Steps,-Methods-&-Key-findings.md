@@ -71,14 +71,15 @@ Review of the following:
 
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
 ### DS2 Overall objective
-Between 2015 and 2022 the four data capture methods identified in Design Stage 1 have each begun to be tested to assess their potential contribution to database development. Tests on _crowdsourcing at building level_ and _ automated generation of bulk data using inference_ were tested pre-prototype platform set up. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of publisemi-c datasets began to be tested in 2022. 
+Data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development.  _manual upload at building level/crowdsourcing _ and _ automated generation of bulk data using inference_ were experimented with pre-prototype set up using ArcGIS software. Testing  live streaming of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023. 
 
-### DS2 Data Capture Method 1: Open bulk uploads
+### DS2 Data Capture Method 1: Existing open dataset bulk upload
 **Objectives**
-Assessment of the availability of open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed  those available - which included conservation area data for London derived from local authorities; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data- were manually uploaded to the platform.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
+Assessment of the availability of existing open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed  those available - which included conservation area data for London derived from local authorities; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data- were manually uploaded to the platform.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
 **Method**
-* Produce a detailed assessment for open data availability for the city. 
+* Produce an initial assessment of open data availability for UK/London (see Design Stage 1);
+* Produce a detailed assessment for open data availability relating to selected to subcategories for the Uk/London; 
 * Check availability with consultees and collaborators representing specific sectors and discipline on open datasets;
 * Assess Develop academic network of building attribute dataset moderators;  
 * Develop an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
