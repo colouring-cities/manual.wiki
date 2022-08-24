@@ -61,7 +61,7 @@ Review of the following:
 ### Key outputs
 1. Selection of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
 2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
-3. Selection of London as the prototype city (see also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
+3. Selection of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
 4. Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
 5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
 7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
