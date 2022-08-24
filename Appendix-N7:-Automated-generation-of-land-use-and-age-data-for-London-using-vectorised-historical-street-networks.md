@@ -65,12 +65,10 @@ Three future areas of work arose. The first, in relation to tapping into the his
 
 
 
-Number of commercial and retail OSMM AddressBase Plus polygons found within London within a 50m and 75m buffer of 1786. 1830 and 1880 networks
 
 
 
 
-![image](https://user-images.githubusercontent.com/42236514/186453715-def8d727-88c8-4595-bae3-146739f7f942.png)
 
 
 
