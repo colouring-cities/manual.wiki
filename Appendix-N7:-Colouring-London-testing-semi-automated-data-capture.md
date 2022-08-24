@@ -1,7 +1,7 @@
 
 In this section semi-automated methods of generating age and land-use data for London are described;
 
-## Using historical network data to draft open non-domestic land use datasets
+## Using vectorised historical network data to draft open non-domestic land use datasets
 
 The close association of retail buildings with high accessibility routes in London has been recorded in a number of studies (Hiller, 1996; Crook and Smith, 2010; Stanilov and Batty, 2011; Masucci et al.,2013). The geolocation of non-domestic and mixed-use buildings along high accessibility routes has been illustrated by the London Building Stock Model (add ref). Kiril Stanilov and Mike Batty have also identified links between high accessibility routes and preurban networks  describing these, in their work with Masucci, as forming the ‘backbone’ of London (Masucci, 2013, p.3). Brenda Case Scheer describes high accessibility routes as characterised by ‘elastic’ tissue, which is a heterogeneous dynamic tissue type along which retail clusters. Torma et al. have visualised, at building level, the ongoing cycle of incremental demolition and construction operating on London’s suburban high streets, and along this type of route. The association of retail with mixed use, and an illustration of the spatial distribution of retail/residential building along high accessibility/preurban routes in the London Borough of Camden is shown in Appendix 4, using manually captued data.
 
@@ -32,7 +32,7 @@ Suggested second stage work includes more detailed analysis of the number of pur
 
 Tracking fluctuations in the proportion of retail, and size of retail buildings falling along preurban routes, and the socio-economic impact of this, will also be important in future, particularly in the light of recent planning policies which will encourage the replacement of high street retail in London with residential stock (Gardiner and Hopkirk, 2020). An obvious question arising, based on findings above, is: Where are new shops, which have a natural affinity to preurban routes/ along which retail uses have clustered for centuries, meant to go in future?
 
-## Generating draft, open land use datasets
+## Using vectorised historical network data to generate draft building age data
 
 Generating open age data using semi-automated methods & geolocating ‘static’ tissue in London
 In this section, a method is developed to geolocate ‘static’ residential tissue in London and to estimate its date of construction. 
