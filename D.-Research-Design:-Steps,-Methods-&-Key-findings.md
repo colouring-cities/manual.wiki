@@ -135,7 +135,7 @@ To test of semi-automated methods of data capture, and the generation of data us
 
 **Method**
 * Assess existing data availability generated using inference 
-* 
+* use of vectorised historical street network data to produce draft land use and building age data. [See Appendix 7](https://github.com/colouring-cities/manual/wiki/Appendix-N7:-Automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks).
 
 Resources/data
 
