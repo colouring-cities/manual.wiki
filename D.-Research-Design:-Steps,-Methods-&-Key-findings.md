@@ -182,8 +182,22 @@ Design stage 2 tested two of the four data capture methods identified in Design 
 
 ### Key findings
 
+### Testing live streaming of public datasets
+### Objectives
+* To live stream relevant public data into Colouring Cities platforms, using existing APIs, to create as up-to-date datasets as possible  
+* To, where possible, live stream updated building footprints into Colouring Cities platforms, and for replaced buildings to automatically be transferred, with attributes into the dynamics using existing APIs. 
+
+### Method and Outputs
+* To live stream relevant public data into Colouring Cities platforms, using existing APIs, to create as up-to-date datasets as possible  
 
 
+### Testing Open bulk uploads
+### Objectives
+* To identify methods that allow bulk uploads to be moderated by academic institutions prior to being uploaded
+
+### Method and Outputs
+* Bulk uploads for the Colouring London prototype are currently uploaded manually by Turing, with checks made on source.  
+* A queueing system for open bulk uploads, and a moderation system for these, using national academic networks is due to be tested for the London prototype in Autumn 2022 (add ref)
 
 
 
