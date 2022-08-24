@@ -109,7 +109,7 @@ CCRP partners sign up to the following protocols. Protocols enable academic team
 **Justification**: An exit strategy minimising knowledge/data loss is required for CCRP partners wishing to withdraw from the programme for any reason. The Alan Turing Institute is responsible for quality controlling the research programme. As such it requires mechanisms to remove partners if protocols are being breached or ignored. The CCRP is also an _active_ programme that looks to support urban problem and address sustainability issues through the provision of open data. It therefore needs to ensure that energy and resources are directed active partners working collectively towards common goals, ensuring that the quality of the Colouring Cities brand is upheld, and that inactive Colouring Cities platforms do not exist in name only.
 
 ## **5. CCRP Meeting dates 2022**
-Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. 2 hour meetings are held, 3 times a year for CCRP members as a whole to which guest speakers are invited.
+Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. Longer meetings will be held twice a year for CCRP members, from 2023, to which guest speakers will also invited.
 
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
