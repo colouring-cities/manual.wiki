@@ -59,7 +59,7 @@ Review of the following:
 11. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
 
 ### Key outputs
-1. Selection of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
+1. Selection and tabulation of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
 2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
 3. Selection of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
 4. Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
@@ -71,9 +71,23 @@ Review of the following:
 
 ## Design stage 2: Testing data capture methods (2015-ongoing)
 ### Overall objective
-Between 2015 and 2018 two of the four data capture methods identified in Design Stage 1 were tested to assess their potential contribution to database development. These were _crowdsourcing at building level_ and _ automated generation of bulk data using inference_. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of public datasets began to be tested in 2022. More detailed information on data capture methods is also available in[Section F](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-%281%29%3A-Bulk-open-upload-%26-crowdsourcing/_edit))
+Between 2015 and 2022 the four data capture methods identified in Design Stage 1 have each begun to be tested to assess their potential contribution to database development. Tests on _crowdsourcing at building level_ and _ automated generation of bulk data using inference_ were tested pre-prototype platform set up. Tests on distributed academic moderation of bulk upload of open datasets, and live streaming of publisemi-c datasets began to be tested in 2022. 
 
-### Testing of manual upload of new data at building level/crowdsourcing simulation (2015-2017)
+### Data capture method 1: Open bulk uploads
+**Objectives**
+Assessment of the availability of open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed  those available - which included conservation area data for London derived from local authorities; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data- were manually uploaded to the platform.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
+
+**Method**
+* Produce a detailed assessment for open data availability for the city. 
+* Check availability with consultees and collaborators representing specific sectors and discipline on open datasets;
+*  Assess Develop academic network of building attribute dataset moderators;  
+* Develop an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
+
+**Outputs**
+* Open data availability assessment. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
+* Open code for automatic queuing system (due 2023)
+
+### Data capture Method 2; Manual upload of new data at building level/crowdsourcing (2015-2017)
 **Objectives**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -88,7 +102,9 @@ Between 2015 and 2018 two of the four data capture methods identified in Design 
 3. Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
 4. Spatial data visualisations were produced for age, storeys, land use and typology data.   
 * For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
-5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)). 
+5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)).
+6. Set up platform and enable footprints to be used to manual colour data
+7. Publicise site through consultation channels and set up a test working group with historic environment specialists to assess value of working through  umbrella groups to elicit iterest in voluntary data uploading. See  relating to specific areas of expertise to encourage data upload via their networks.  
 
 **Resources/data accessed**: 
 1. Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -113,6 +129,7 @@ Instant colouring of footprints, colour choice, and the inclusion of a copy and 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
 For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
+
 ### Testing of semi-automated data capture methods (2018-19)
 **Objectives**
 The testing of semi-automated methods of data capture, and the inclusion of datasets generated using inference, was explored with a view to increasing the speed, efficiency and volume of data able to be generated using Colouring Cities platforms. 
@@ -129,7 +146,8 @@ Resources/data
 
 ### Key findings
 
-### Testing live streaming of public datasets
+
+### Data capture method: Testing of live streaming of public datasets
 ### Objectives
 For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Live streaming of demolition data and updated building footprint data are particularly important in updating current attribute datasets. additional work is also necessary to explore automatic (but also moderated) transferral, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
@@ -144,19 +162,7 @@ Test live updating of building footprints.
 * Open code for live streaming of demolition data from planning applications and transferral of demolished building data within system 
 
 
-### Testing Open bulk uploads
-## Objectives
-Bulk uploads for the Colouring London prototype have since 2016 been added manually, with checks made on source. These range from conservation area data for London derived from local authorities; adjacency data generated automatically using inference by UCL Energy institute; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
-## Method
-* Assess data availability for required data categories identified. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) ; 
-* Request additional information from consultees and collaborators representing specific sectors and discipline on open datasets;
- Assess Develop academic network of building attribute dataset moderators;  
-* Develop an automatic queueing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
-
-## Outputs
-Open code for building footprint updating (under construction add GitHub REF) 
-Open code for live streaming planning data (under construction add GitHub REF)
 
 
 
