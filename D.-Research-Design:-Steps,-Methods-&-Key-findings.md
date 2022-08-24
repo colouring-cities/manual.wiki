@@ -149,7 +149,7 @@ Test live updating of building footprints.
 Bulk uploads for the Colouring London prototype have since 2016 been added manually, with checks made on source. These range from conservation area data for London derived from local authorities; adjacency data generated automatically using inference by UCL Energy institute; Open postcode data and land use data for public sites accessed from Ordnance Survey, and OpenStreetMap ID data.  Current work involves identifying methods that allow for all open bulk uploads to be moderated by a range of academic institutions prior to being uploaded. 
 
 ## Method
-* Assess data availability for required data categories identified. See Appendix ; 
+* Assess data availability for required data categories identified. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) ; 
 * Request additional information from consultees and collaborators representing specific sectors and discipline on open datasets;
  Assess Develop academic network of building attribute dataset moderators;  
 * Develop an automatic queueing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
