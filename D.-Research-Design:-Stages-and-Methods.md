@@ -16,13 +16,15 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The five design steps for the CCRP are as follows. These steps are not linear and work continues on all sections in collaboration with CCRP partners, including fine tuning of data subcategories:
+The six design steps for the CCRP are as follows. These steps are not linear and work continues on all sections in collaboration with CCRP partners, including fine tuning of data subcategories:
 
-* Design Stage 1: Colouring London prototype conceptualisation, assessment of need and identification of required data types (2016-2019)
-* Design Stage 2: Testing of data capture methods (2016-ongoing)
-* Design Stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
-* Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
-* Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing).
+* Design Stage 1: Colouring London prototype conceptualisation, assessment of need and identification of required data types (2016-2019);
+* Design Stage 2: Testing of data capture methods and potential for feedback loops between them (2016-ongoing);
+* Design Stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing);
+* Design Stage 4: Set-up of Colouring Cities Research Programme (CCRP) set-up & development of protocols and sustainable governance model (2020-ongoing);
+* Design Stage 5: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
+* Design Stage 6: Integration of features allowing knowledge sharing relating to applications and analysis across international platforms;
+* Design Stage 7: Testing of AI and machine learning approaches to explore stocks as dynamic systems, to better understand locked in patterns and underlying rules of operation an their impact on building quality, resilience and sustainability. 
 
 Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with country platforms development by individual [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
 
