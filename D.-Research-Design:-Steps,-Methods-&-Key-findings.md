@@ -46,8 +46,10 @@ Review of the following:
 *  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
 *  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
 *  The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
-*  Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
-*  Potential advantages of using London as the city tested within the prototype.
+*  Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950);
+*  Potential advantages of using London as the city tested within the prototype;
+*  Building-related open database initiatives;
+*  Potential funding sources for prototype set-up.
 
 ### DSI Resources/data accessed
 *  [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
@@ -75,7 +77,7 @@ Review of the following:
 ### DS2 Objectives
 In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
-### DS2 Data Capture Method 1: Open dataset bulk upload
+### DS2 Data Capture Method 1: Open data bulk upload
 **Objective**
 * To identify existing open datasets, relevant to the Colouring London prototype, to upload to the prototype, and record issues arising.
 
@@ -94,12 +96,13 @@ In this design stage data capture methods identified in Design Stage 1 are teste
 * Open building attribute data availability assessment for London UK. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
 * Informal network of academic/public institutions interested in regional/national engagement (including Universities of Loughborough, Birmingham, Portsmouth and Bradford).
 
-Planned outputs 2022/2
+**Planned outputs/Improvements 2022/3**
 * Open code for automatic queuing system for data moderation (due 2023)
-* National network of UK moderators offering CCRP template for institution-based moderator networks.
+* Construction of CCRP template for institution-based moderator networks, and testing in UK.
 
 **Comments**
-Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential malicious upload, inefficiency/cost cost for platform hosts of engineering time required. Distribution moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
+Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential for malicious upload, inefficient use of costly research engineering time. Distribution of moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
+
 
 ### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
 **Objective**
@@ -111,14 +114,16 @@ Once the prototype was developed, open datasets - were manually uploaded to the 
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
 **Method**
+**Pre-prototype platform set-up**
 *  Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
 *  Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
 *  Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
 *  Spatial data visualisations were produced for age, storeys, land use and typology data. For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
-*  Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)).
-*  Set up platform and enable footprints to be used to manual colour data. See Design Stage 3 below and ([ interface design ](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.) 
-*  Publicise site through consultation channels and set up a test working group with historic environment specialists to assess value of working through  umbrella groups to elicit interest in voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks.  
+*  Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142));
+* Academic studies on crowdsourcing reviewed.
 
+![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
+ 
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
 *  Arc GIS software licenced by University College London from ESRI;
@@ -131,8 +136,7 @@ Once the prototype was developed, open datasets - were manually uploaded to the 
 *  c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
 *  Colour-coded visualisations of captured open building attribute data for use in consultation.
 *  Sample datasets generated for use by UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
-
-![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
+*  Set up of Colouring London/Britain Historic Environment Advisory Group.
 
 **Comments**
 Provided that building footprints, a base map, a basic mapping interface, and access to Google Street View/Bing were available- and for age and original use historical maps and texts also - data capture through manual upload for each of the five data types tested was found to be possible. However it was concluded that crowdsourcing alone was likely to be insufficient to produce the coverage and quality of data required for academic use, at the required speed, and that other data capture methods would be required to accelerate progress and allow for cross checking would be required.  
@@ -141,13 +145,23 @@ Instant colouring of footprints, colour choice, and the inclusion of a copy and 
 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, the process of data upload, and the visualisation of spatial patterns was also important in understanding attribute relationships required in algorithm development for automated data capture methods. See also [N4 Appendix](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017)). 
 
+**Crowdourcing post prototype platform set-up**
+*  The Colouring London prototype platform was released live in 2018 and was officially launched by UCL in 2019 with footprints used to facilitate colouring by stakeholders. 
+*  The site continues to publicised in a limited way as an experimental platform owing to the fact that all data categories have not yet been implemented owing to the need for additional, funded research engineering time currently being sought (see also Design Stage 5 below); 
+*  A working group of national/regional historic environment specialists was assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
+
+**Planned outputs/improvements 2022/3**
+* Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
+* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
+
 
 ### DS2 Data Capture Method 3: Testing automated data capture using inference and computer vision (2018-19)
 **Objective**
 To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
-* Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) 
+* Review examples of attribute datasets generated using automated methods;
+Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) 
 * use of vectorised historical street network data to produce draft land use and building age data. [See Appendix 7](https://github.com/colouring-cities/manual/wiki/Appendix-N7:-Automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks).
 
 **Resources/data**
