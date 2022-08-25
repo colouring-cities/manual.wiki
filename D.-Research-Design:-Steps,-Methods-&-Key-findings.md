@@ -24,7 +24,7 @@ The five design steps for the CCRP are as follows. These steps are not linear an
 * Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
 * Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing).
 
-Research and development between 2015 and 2019 was undertaken at the Centre for Advanced Spatial Analysis, University College London. Subsequent R & D has been carried out at The Alan Turing Institute and within CCRP programmes run by international academic partners. 
+Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with programmes run by [CCRP international academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates) at country level. 
 
 
 
