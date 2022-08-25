@@ -97,7 +97,7 @@ Planned outputs 2022/2
 * National network of UK moderators offering CCRP template for institution-based moderator networks.
 
 **Comments**
-Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation. Distribution moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
+Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential malicious upload, inefficiency/cost cost for platform hosts of engineering time required. Distribution moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
 
 ### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
 **Objective**
