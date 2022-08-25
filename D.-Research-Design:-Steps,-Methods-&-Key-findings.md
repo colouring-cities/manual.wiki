@@ -73,16 +73,17 @@ Review of the following:
 ### DS2 Objectives
 In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
-### DS2 Data Capture Method 1: Existing open dataset bulk upload
-**Objectives**
-* To identify and upload all available open relevant datasets and test using the Colouring London prototype
+### DS2 Data Capture Method 1: Open dataset bulk upload
+**Objective**
+* To identify existing open datasets, relevant to the Colouring London prototype, to upload to the prototype, and record issues arising.
 
 **Method**
-* Produce an initial rapid assessment of open data availability for UK/London pre- data category selection(see Design Stage 1);
-* Produce a detailed assessment for open data availability relating for the UK/London relating to specific subcategories ; 
-* Check availability with consultees and collaborators representing specific sectors and discipline on open datasets;
-* Develop academic network of building attribute dataset moderators;  
-* Develop an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
+* Produce an initial rapid assessment of open data availability for UK/London (see Design Stage 1);
+* Produce a detailed assessment of open data availability relating for the UK/London relating to specific subcategories ; 
+* Also check availability with consultees and collaborators representing specific sectors and disciplines;
+* Begin to build relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) and explore ways of releasing/ accessing data in novel ways that benefit individual institutions and platform goals;  
+* Explore the potential of an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks and public institutions to select and moderate datasets within their area of expertise;
+* Work with specific national institutions to test the value to these of collaborative working on (See N8 Appendix 
 
 **DSI Resources/data accessed**
 * Existing relevant open datasets for London including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data.
@@ -99,7 +100,7 @@ Planned outputs 2022/2
 Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation. Distribution moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
 
 ### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
-**Objectives**
+**Objective**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
 * To generate a sufficiently large sample to test hypotheses that support semi-automated data generation;
@@ -136,12 +137,12 @@ Provided that building footprints, a base map, a basic mapping interface, and ac
 
 Instant colouring of footprints, colour choice, and the inclusion of a copy and paste tool were all found to be important in maintaining user motivation. Demolition data were found to be critical for updating. Of the five datasets tested the order of difficulty in data capture was age (hardest), building typology/original use, address, number of storeys, land use. Involvement of historians and local conservation groups was identified as essential for the capture of high quality dynamics data, but also relevant to the collection of many attribute types owing to the interest of both in pasta and present construction and future adaptation within sites. Land use and number of storeys had the potential to encourage broad public engagement but the key conclusion was that input from specialist stakeholders inputting in their areas of specialism was required. Care also need to be taken to ensure sources were not subject to copyright restriction including in relation to derived data. The potential for condition assessment using up-to-date building imagery was also noted. Sources were essential and in some cases single sources would be available for the entire dataset whereas for others such as age, hundreds of different sources would be required to be referred to with links included on the site.
 
-As well as providing open datasets that could be used and tested in the set-up of the prototype platform, the process of data upload, and the visualisation of spatial patterns was also important in understanding attribute relationships required in algorithm development for automated data capture methods. See also [N4 Appendix](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
+As well as providing open datasets that could be used and tested in the set-up of the prototype platform, the process of data upload, and the visualisation of spatial patterns was also important in understanding attribute relationships required in algorithm development for automated data capture methods. See also [N4 Appendix](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017)). 
 
 
 ### DS2 Data Capture Method 3: Testing automated data capture using inference and computer vision (2018-19)
-**Objectives**
-To test of automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
+**Objective**
+To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
 * Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) 
