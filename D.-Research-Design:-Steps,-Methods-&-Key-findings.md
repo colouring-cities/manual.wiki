@@ -69,8 +69,6 @@ Review of the following:
 6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 
 
-
-
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
 ### DS2 Objectives
 In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
@@ -135,12 +133,13 @@ Instant colouring of footprints, colour choice, and the inclusion of a copy and 
 As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
 For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
-### DS2 Data Capture Method 3: Testing of automated data capture methods using inference and computer vision(2018-19)
+
+### DS2 Data Capture Method 3: Testing automated data capture using inference and computer vision (2018-19)
 **Objectives**
-To test of semi-automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
+To test of automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
-* Assess existing data availability generated using inference 
+* Use historical network to infer land use and building age attribute. See N7 Appendix 
 * use of vectorised historical street network data to produce draft land use and building age data. [See Appendix 7](https://github.com/colouring-cities/manual/wiki/Appendix-N7:-Automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks).
 
 **Resources/data**
