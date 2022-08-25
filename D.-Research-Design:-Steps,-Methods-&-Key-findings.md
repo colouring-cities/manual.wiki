@@ -16,20 +16,20 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The five design stages for the CCRP are:
+The five design steps for the CCRP are as follows. These steps are not linear and work continues on all sections in collaboration with CCRP partners, including fine tuning of data subcategories:
 
-* Design Stage 1: Colouring London prototype conceptualisation, and assessment of need (2016-2019)
-* Design Stage 2: Testing data capture methods (2016-ongoing)
+* Design Stage 1: Colouring London prototype conceptualisation, assessment of need and identification of required data types (2016-2019)
+* Design Stage 2: Testing of data capture methods (2016-ongoing)
 * Design Stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
 * Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
 * Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
 
 
 
-## Design stage 1 (DS1): Prototype conceptualisation and assessment of need (2016-19)
+## Design stage 1 (DS1): Prototype conceptualisation, assessment of need and identification of required data types (2016-19)
 
-### DSI Objectives
-Design stage 1 (2016-2019) involved the development of a theoretical framework providing a rationale and context for the choice of data types; data structuring; data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. This was undertaken at The Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
+### DSI Objective
+* To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
 
 ### DSI Method
 Review of the following: 
@@ -67,7 +67,7 @@ Review of the following:
 5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
 7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
 6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
-
+(This section of the work was carried out at the Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
 ### DS2 Objectives
