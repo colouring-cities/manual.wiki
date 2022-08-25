@@ -33,40 +33,40 @@ The five design steps for the CCRP are as follows. These steps are not linear an
 
 ### DSI Method
 Review of the following: 
-1.  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
-2.  UK recommendations in relation to New Urban Agenda draft; 
-3.  UK progress on climate change mitigation;
-4.  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
-5.  Academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models; 
-6.  Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-7.  Open availability of geospatial building attribute data types identified as of relevance, for the UK/London; 
-8.  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
-9.  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
-10. The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
-11. Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
-12. Potential advantages of using London as the city tested within the prototype
+*  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
+*  UK recommendations in relation to New Urban Agenda draft; 
+*  UK progress on climate change mitigation;
+*  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
+*  Academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models; 
+*  Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
+*  Open availability of geospatial building attribute data types identified as of relevance, for the UK/London; 
+*  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
+*  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
+*  The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
+*  Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950).
+*  Potential advantages of using London as the city tested within the prototype.
 
 ### DSI Resources/data accessed
-1. [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
-2. [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
-3.  UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
-4.  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
-5.  Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
-6.  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
-7.  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations); 
-8.  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
-9.  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
-10. Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks; 
-11. Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
+*  [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
+*  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
+*  UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
+*  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
+*  Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
+*  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
+*  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations); 
+*  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
+*  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
+*  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks; 
+*  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
 ### DSI Key outputs
-1. Selection and tabulation of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
-2. Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
-3. Selection of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
-4. Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
-5. Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
-7. Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
-6. Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
+*  Selection and tabulation of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
+*  Identification of 12 main data category titles into which subcategories of data could be nested and first stage graphic representation of this;
+*  Selection of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
+*  Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
+*  Identification of building footprints of the highest quality current, updated, comprehensive building footprint data available is essential to produce open data platforms on stocks that provide accurate, comprehensive up-to-date data on all buildings, at building level;
+*  Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
+*  Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 (This section of the work was carried out at the Centre for Advanced Spatial Analysis, as part of doctoral research into integrated open building attribute data platforms, funded by the UK Engineering and Physical Research Council (EPSRC), Historic England and the MacArthur Foundation. 
 
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
@@ -109,26 +109,26 @@ Once the prototype was developed, open datasets - were manually uploaded to the 
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
 **Method**
-1. Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
-2. Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
-3. Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
-4. Spatial data visualisations were produced for age, storeys, land use and typology data. For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
-5. Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)).
-6. Set up platform and enable footprints to be used to manual colour data. See Design Stage 3 below and ([ interface design ](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.) 
-7. Publicise site through consultation channels and set up a test working group with historic environment specialists to assess value of working through  umbrella groups to elicit interest in voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks.  
+*  Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
+*  Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
+*  Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
+*  Spatial data visualisations were produced for age, storeys, land use and typology data. For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
+*  Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142)).
+*  Set up platform and enable footprints to be used to manual colour data. See Design Stage 3 below and ([ interface design ](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.) 
+*  Publicise site through consultation channels and set up a test working group with historic environment specialists to assess value of working through  umbrella groups to elicit interest in voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks.  
 
 **Resources/data accessed**: 
-1. Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
-2. Arc GIS software licenced by University College London from ESRI;
-3. Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebooks, Survey of London Volumes, National Heritage List for England, Camden history publications);
-4. Google Maps/Google Street View;
-5. Bing Maps;
-6. Ordnance Survey Open Maps (road names)
+*  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
+*  Arc GIS software licenced by University College London from ESRI;
+*  Historical gazetteers, scholarly historical guidebooks and historical maps (including Pevsner Guidebooks, Survey of London Volumes, National Heritage List for England, Camden history publications);
+*  Google Maps/Google Street View;
+*  Bing Maps;
+*  Ordnance Survey Open Maps (road names).
 
 **Key outputs**
-1. c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
-2. Colour-coded visualisations of captured open building attribute data for use in consultation.
-3. Sample datasets generated for use by UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
+*  c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
+*  Colour-coded visualisations of captured open building attribute data for use in consultation.
+*  Sample datasets generated for use by UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
