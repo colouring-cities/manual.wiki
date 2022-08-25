@@ -16,6 +16,8 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
+## Overview of Design Steps
+
 Seven CCRP design steps are outlined below:
 
 * **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-2019);
@@ -35,9 +37,7 @@ Seven CCRP design steps are outlined below:
 Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with country platforms development by individual [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
 
 
-
-
-## Design stage 1 (DS1): Prototype conceptualisation, assessment of need and identification of required data types (2016-19)
+## Design Step 1 (DS1): Prototype conceptualisation, assessment of need and identification of required data types (2016-19)
 
 ### DSI Objective
 * To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
@@ -72,7 +72,7 @@ Review of the following:
 *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks; 
 *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
-### DSI Key outputs
+### DSI outputs
 *  Identification and tabulation of over 50 draft subcategories of data for integration;
 *  Identification of 12 main data categories and draft graphic representation of these;
 *  Identification of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
@@ -83,18 +83,13 @@ Review of the following:
 * Identification of need for methods that facilitates multi-stakeholder engagement.
 
 
-
-
-
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
-### DS2 Objectives
+### Objective
 In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
-### DS2 Data Capture Method 1: Open data bulk upload
-**Objective**
-* To identify existing open datasets, relevant to the Colouring London prototype, to upload to the prototype, and record issues arising.
+### A. Open data bulk upload
 
-**Method/s**
+**Method**
 * Produce an initial rapid assessment of open data availability for UK/London (see Design Stage 1);
 * Produce a detailed assessment of open data availability relating for the UK/London relating to specific subcategories ; 
 * Also check availability with consultees and collaborators representing specific sectors and disciplines;
@@ -102,7 +97,7 @@ In this stage, data capture methods identified in Design Stage 1 are tested to a
 * Explore the potential of an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks and public institutions to select and moderate datasets within their area of expertise;
 * Work with specific national institutions to test the value to these of collaborative working on (See N8 Appendix 
 
-**DSI Resources/data accessed**
+**Resources/data accessed**
 * Existing relevant open datasets for London including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data.
 
 **Outputs**
@@ -117,7 +112,7 @@ In this stage, data capture methods identified in Design Stage 1 are tested to a
 Once the prototype was developed, open datasets were manually uploaded to the platform as time permitted. All bulk uploads are now considered to require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential for malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume through bulk uploads and sharing time/costs. 
 
 
-### DS2 Data capture Method 2: Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
+### B. Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
 **Objective**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -156,7 +151,7 @@ Once the prototype was developed, open datasets were manually uploaded to the pl
 *  The site continues to publicised in a limited way as an experimental platform owing to the fact that all data categories have not yet been implemented owing to the need for additional, funded research engineering time currently being sought (see also Design Stage 5 below); 
 *  A working group of national/regional historic environment specialists was assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
 
-### DS2 Data Capture Method 3: Testing automated data capture using inference and computer vision (2018-19)
+### C. Testing automated data capture using inference and computer vision (2018-19)
 **Objective**
 To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
@@ -173,11 +168,9 @@ To test automated methods of data capture, and the generation of data using infe
 * Crowdsourced Colouring London land use data
 Ordnance Survey historical maps
 
-
 **Key Outputs**
 
-
-### DS2 Data capture method 4: Testing of live streaming of public datasets
+### D: Testing of live streaming of public datasets
 **Objectives**
 For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Regarding live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
@@ -197,7 +190,7 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 
 
-## Design stage 4: Tool design, construction and testing.
+## Design Step 3: Prototype design, construction and testing.
 
 ### Objective
 To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
