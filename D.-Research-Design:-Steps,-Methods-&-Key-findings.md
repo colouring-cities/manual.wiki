@@ -22,7 +22,7 @@ The five design steps for the CCRP are as follows. These steps are not linear an
 * Design Stage 2: Testing of data capture methods (2016-ongoing)
 * Design Stage 3: Colouring London prototype design, construction and UK testing (2017-ongoing)
 * Design Stage 4: Open-source code application and validation by international academic partners (2019-ongoing)
-* Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing)
+* Design Stage 5: Colouring Cities Research Programme set-up & development of protocols and a sustainable governance model (2020-ongoing).
 
 
 
@@ -57,7 +57,7 @@ Review of the following:
 8.  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
 9.  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
 10. Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks; 
-11. [Expert interviews](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022) with UK/London stakeholders.
+11. Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
 ### DSI Key outputs
 1. Selection and tabulation of over 50 draft subcategories of data required to improve resilience, sustainability, quality and efficiency;
