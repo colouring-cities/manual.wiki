@@ -16,21 +16,21 @@ The Colouring Cities Research Programme (CCRP) has tested, and continues to test
 * Platforms increase openness, inclusivity and trustworthiness, and drive up ethical standards relating to data on buildings;
 * CCRP open-source code is able to be easily reproduced to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
-The six design steps for the CCRP are as follows. These steps are not linear and work continues on all sections in collaboration with CCRP partners, including fine tuning of data subcategories:
+Seven CCRP design steps are outlined below:
 
-* **Design Stage 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-2019);
+* **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-2019);
 
-* **Design Stage 2**: Data capture methods - testing (2016-ongoing);
+* **Design Step 2**: Data capture methods - testing (2016-ongoing);
 
-* **Design Stage 3**: Colouring London prototype design, construction and UK testing (2017-current);
+* **Design Step 3**: Colouring London prototype design, construction and UK testing (2017-ongoing);
 
-* **Design Stage 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols and sustainable governance model (2020-2021);
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols and sustainable governance model (2020-2021);
 
-* **Design Stage 5**: Application of prototype open-source code and validation by international academic partners (2019-current);
+* **Design Step 5**: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
 
-* **Design Stage 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications (Planned 2023);
+* **Design Step 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications (Planned 2023);
 
-* **Design Stage 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4). 
+* **Design Step 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4). 
 
 Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with country platforms development by individual [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
 
@@ -42,7 +42,7 @@ Research and development on the Colouring London prototype was undertaken, betwe
 ### DSI Objective
 * To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
 
-### DSI Method
+### DSI Method/s
 Review of the following: 
 *  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
 *  UK recommendations in relation to New Urban Agenda draft; 
@@ -81,6 +81,9 @@ Review of the following:
 *  Identification of the need for integration of short-term and long-term dynamics data and for performance assessment tools 
 *  Selection of 4 main data capture methods. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 
+### DS1 Status
+* Complete, other than fine tuning of data categories
+
 ## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
 ### DS2 Objectives
 In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
@@ -89,7 +92,7 @@ In this stage, data capture methods identified in Design Stage 1 are tested to a
 **Objective**
 * To identify existing open datasets, relevant to the Colouring London prototype, to upload to the prototype, and record issues arising.
 
-**Method**
+**Method/s**
 * Produce an initial rapid assessment of open data availability for UK/London (see Design Stage 1);
 * Produce a detailed assessment of open data availability relating for the UK/London relating to specific subcategories ; 
 * Also check availability with consultees and collaborators representing specific sectors and disciplines;
@@ -121,7 +124,7 @@ Once the prototype was developed, open datasets were manually uploaded to the pl
 * To demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
-**Method**
+**Method/s**
 **Pre-prototype platform set-up**
 *  Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
 *  Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
@@ -163,7 +166,8 @@ As well as providing open datasets that could be used and tested in the set-up o
 To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
-* Review examples of attribute datasets generated using automated methods;
+* Review current studies testing attribute generation using inference;
+* Identify and integrate any available open datasets used within these studies;
 * Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
 * Begin to explore feedback loops between automated approaches and manual crowdsourcing to improve data quality;
 * Begin to develop algorithms for typology capture using footprint only (add ref);
