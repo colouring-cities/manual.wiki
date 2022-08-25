@@ -74,23 +74,29 @@ Review of the following:
 In this design stage data capture methods identified in Design Stage 1 are tested to assess their contribution to database development. Methods of verification and accuracy improvement emerging through are also explored with a view to integration. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
 ### DS2 Data Capture Method 1: Existing open dataset bulk upload
-**Introduction**
-Assessment of the availability of existing open bulk uploads was initially made in Design Stage 1 to begin to understand the scale of the task involved in collecting and collating required datasets, with a more detailed study made in this second design stage (see Outputs). Once the prototype was developed open datasets - including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data- were manually uploaded to the platform.  Methods that allow for all open bulk uploads to be moderated by countrywide academic institutions prior to upload. 
+**Objectives**
+* To identify and upload all available open relevant datasets and test using the Colouring London prototype
 
 **Method**
-* Produce an initial assessment of open data availability for UK/London (see Design Stage 1);
-* Produce a detailed assessment for open data availability relating to selected to subcategories for the Uk/London; 
+* Produce an initial rapid assessment of open data availability for UK/London pre- data category selection(see Design Stage 1);
+* Produce a detailed assessment for open data availability relating for the UK/London relating to specific subcategories ; 
 * Check availability with consultees and collaborators representing specific sectors and discipline on open datasets;
 * Develop academic network of building attribute dataset moderators;  
 * Develop an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks to select daatsets of interest/relevance 
 
 **DSI Resources/data accessed**
-* Existing relevant open datasets for London 
+* Existing relevant open datasets for London including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data.
 
 **Outputs**
-* Open data availability assessment. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
-* Academic network of regional moderators (Under development)
-* Open code for automatic queuing system (due 2023)
+* Open building attribute data availability assessment for London UK. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
+* Informal network of academic/public institutions interested in regional/national engagement (including Universities of Loughborough, Birmingham, Portsmouth and Bradford).
+
+Planned outputs 2022/2
+* Open code for automatic queuing system for data moderation (due 2023)
+* National network of UK moderators offering CCRP template for institution-based moderator networks.
+
+**Comments**
+Once the prototype was developed, open datasets - were manually uploaded to the platform subject to software engineering time available. It was noted at this point that all bulk uploads would require moderation. Distribution moderation across academic and other public institutions is considered the most efficient and cost effective method of maximising data quality and volume through bulk uploads. 
 
 ### DS2 Data capture Method 2: Manual upload of new data at building level/crowdsourcing (2015-2017)
 **Objectives**
@@ -125,13 +131,12 @@ Assessment of the availability of existing open bulk uploads was initially made 
 
 ![Chapter 4 age image](https://user-images.githubusercontent.com/42236514/186126565-30a96569-85db-4f92-a51b-4936675db000.JPG)
 
-**Key findings**
+**Comments**
 Provided that building footprints, a base map, a basic mapping interface, and access to Google Street View/Bing were available- and for age and original use historical maps and texts also - data capture through manual upload for each of the five data types tested was found to be possible. However it was concluded that crowdsourcing alone was likely to be insufficient to produce the coverage and quality of data required for academic use, at the required speed, and that other data capture methods would be required to accelerate progress and allow for cross checking would be required.  
 
 Instant colouring of footprints, colour choice, and the inclusion of a copy and paste tool were all found to be important in maintaining user motivation. Demolition data were found to be critical for updating. Of the five datasets tested the order of difficulty in data capture was age (hardest), building typology/original use, address, number of storeys, land use. Involvement of historians and local conservation groups was identified as essential for the capture of high quality dynamics data, but also relevant to the collection of many attribute types owing to the interest of both in pasta and present construction and future adaptation within sites. Land use and number of storeys had the potential to encourage broad public engagement but the key conclusion was that input from specialist stakeholders inputting in their areas of specialism was required. Care also need to be taken to ensure sources were not subject to copyright restriction including in relation to derived data. The potential for condition assessment using up-to-date building imagery was also noted. Sources were essential and in some cases single sources would be available for the entire dataset whereas for others such as age, hundreds of different sources would be required to be referred to with links included on the site.
 
-As well as providing open datasets that could be used and tested in the set-up of the prototype platform, this process showed the importance of open spatial data in visualising spatial patterns and attribute relationships in developing hypotheses for automated data capture methods;
-For a more detailed summary of findings [see Appendix N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
+As well as providing open datasets that could be used and tested in the set-up of the prototype platform, the process of data upload, and the visualisation of spatial patterns was also important in understanding attribute relationships required in algorithm development for automated data capture methods. See also [N4 Appendix](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-to-2017). 
 
 
 ### DS2 Data Capture Method 3: Testing automated data capture using inference and computer vision (2018-19)
@@ -139,7 +144,7 @@ For a more detailed summary of findings [see Appendix N4](https://github.com/col
 To test of automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
 **Method**
-* Use historical network to infer land use and building age attribute. See N7 Appendix 
+* Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) 
 * use of vectorised historical street network data to produce draft land use and building age data. [See Appendix 7](https://github.com/colouring-cities/manual/wiki/Appendix-N7:-Automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks).
 
 **Resources/data**
