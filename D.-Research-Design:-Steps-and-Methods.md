@@ -24,7 +24,7 @@ Seven CCRP design steps are outlined below:
 
 * **Design Step 3**: Colouring London prototype design, construction and UK testing (2017-ongoing);
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols and sustainable governance model (2020-2021);
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2019-2022);
 
 * **Design Step 5**: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
 
@@ -300,8 +300,9 @@ Methods include:
 * Integrating principles of development for free, inclusive, collaboratively built, knowledge sharing centres on stocks, as successfully tested by The Building Exploratory using a combined arts/humanities/science model, incorporating hand-built physical exhibits, bespoke GIS, and other types of spatial data visualisations. [See here](https://github.com/colouring-cities/manual/wiki/D.-Influences:-CCRP-Programme-and-prototype-platform-design)  
 * Identifying, consulting with, and developing academic partnerships and developing ongoing relationship with stakeholders working across disciplines and sectors, to drive collaborative work and knowledge sharing, maximise trust, motivate engagement, ensure relevance and secure endorsement.[See here](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.)
 * Integrating principles and protocols advanced by the open knowledge/open data movements that promote inclusivity and transparency, making all code and data open and identifying limitations of this, and building a data ethics framework against which data capture and dissemination methods are assessed, by combining existing relevant principles and creating new principles where gaps exist and working alongside programmes specialising in this area [See here]
+
 * Assessing governance models and  the need for a branded programme to drive collaborative research and maintain platform quality; testing an academic governance model. [See here](https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding)
-* Engaging stakeholders in assess platform accessibility and design and providing feedback mechanisms for improvement.[See here](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement.)
+
 
 
 ## b) Collaborative maintenance and knowledge sharing
@@ -322,23 +323,6 @@ Steps taken in the selection of main data categories for the Colouring London pr
 
 See also [Section F. Data category selection](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection:-Choosing-and-structuring-data-types) 
 
-## d) Data capture methods
-Four methods are tested to maximise the quality of data, and the amount of data, and the speed at which it can be generated 
-* Bulk upload of existing open datasets
-* Live streaming of open data 
-* Crowdsourcing at building level
-* Computational approaches using inference: Semi automated and automated data  
-Testing also includes assessment of potential feedback loops between methods, relevance of methods for the capture of specific data types, and suitability for specific types of audience and stakeholder group 
-
-See also [Section G1] and [Section G2]
-
-## e) Data integration and visualisation methods
-
-See also Section H
-
-## f) Reproduction and dissemination of open-source code
-
-See also Section A, Section B, and Section C.
 
 
 
