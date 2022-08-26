@@ -73,7 +73,7 @@ Review of the following:
 *  Identification [London as the prototype city](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
 *  Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
 *  Identification of [building footprints] (https://github.com/colouring-cities/manual/wiki/M02.-CCRP-Building-Footprint-sources) as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
-*  Identification of the need to include short-term and long-term dynamics data and performance assessment tools; 
+*  Identification of the need to include short-term and long-term [dynamics data] (https://github.com/colouring-cities/manual/wiki/G3.-Data-Capture:-Dynamics-data and performance assessment tools); 
 *  Identification of 4 main data capture methods for testing. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 * Identification of need for methods that facilitates multi-stakeholder engagement.
 
