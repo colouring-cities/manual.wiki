@@ -40,14 +40,15 @@ Eight CCRP design steps are outlined below:
 Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with country platforms development by individual [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
 
 
-## Design Step 1 (DS1): Prototype conceptualisation, assessment of need and identification of required data types (2016-19)
+## Design Step 1 
 
-### DSI Objective
+### Prototype conceptualisation, assessment of need and identification of required data types (2016-19) Objective
+### Objective:
 * To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
 
-### DSI Method/s
-Review of the following: 
-*  Key areas of relevance in relation to the United Nation's Sustainable Development Goal no.11 and related UN New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
+### Method
+Review the following: 
+*  Relevance of data building attribute data release to the United Nation's Sustainable Development Goal no.11 and the New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
 *  UK recommendations in relation to New Urban Agenda draft; 
 *  UK progress on climate change mitigation;
 *  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
@@ -63,19 +64,11 @@ Review of the following:
 *  Potential funding sources for prototype set-up.
 
 ### DSI Resources/data accessed
-*  [United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/); 
-*  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling;
-*  UK government information on climate change targets and goals, and UK response to New urban Agenda draft;
-*  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms;
-*  Other UK organisations holding open and restricted building attribute data (third sector and private sector); 
-*  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
-*  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations); 
-*  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
-*  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps); 
-*  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks; 
-*  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
+United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/) *  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling *  UK government information on climate change targets and goals, and UK response to New urban Agenda draft *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms *  Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
+*  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations) *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
+*  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
-### DSI outputs
+### Outputs
 *  Identification and tabulation of over 50 draft subcategories of data for integration;
 *  Identification of 12 main data categories and draft graphic representation of these;
 *  Identification of London as the prototype city. See also [Appendix N5](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
@@ -86,8 +79,10 @@ Review of the following:
 * Identification of need for methods that facilitates multi-stakeholder engagement.
 
 
-## Design stage 2 (DS2): Testing data capture methods (2015-ongoing)
-### Objective
+## Design stage 2 
+
+Testing data capture methods (2015-ongoing)
+
 In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
 ### A. Open data bulk upload
