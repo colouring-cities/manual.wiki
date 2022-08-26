@@ -6,15 +6,18 @@ The principal research question posed by the Colouring Cities Research programme
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The Colouring Cities Research Programme (CCRP) has tested, and continues to test, multiple design, construction, reproduction and evaluation methods for integrated open data platforms on building stocks. The main research goals are as follows. That: 
-* Geospatial data on stocks, provided by CCRP platforms, are of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
-* Data are able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present,and predicted) dynamic behaviour; 
-* Data are of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
-* Platforms maximise openness and accessibility of geospatial data for all stakeholders;
-* Platforms increase opportunities for knowledge sharing about stocks, and collaborative working, at national and international level;
-* Platforms increase opportunites for integrating diverse geospatial data capture methods and testing feedback loops between these;
-* Platforms are open, inclusive, trustworthy, and drive up ethical standards relating to building attribute data and its application;
-* CCRP open-source code is able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
+The Colouring Cities Research Programme (CCRP) has tested, and continues to test, multiple design, construction, reproduction and evaluation methods for integrated open data platforms on building stocks. Research and development on the Colouring London prototype was first undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute which also manages development of prototype platform and Colouring London/Britain code. R&D work relating to Design Steps is also carried out by international [CCRP academic partners] with open-source code shared on GitHub for discussion and integration by the international group (https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
+
+The CCRP's main research goals are as follows.To produce: 
+
+* Geospatial data on stocks, provided by CCRP platforms, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
+* Data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present,and predicted) dynamic behaviour; 
+* Data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
+* Platforms that maximise openness and accessibility of geospatial data for all stakeholders;
+* Platforms that increase opportunities for knowledge sharing about stocks, and collaborative working, at national and international level;
+* Platforms that increase opportunites for integrating diverse geospatial data capture methods and testing feedback loops between these;
+* Platforms that are open, inclusive, trustworthy, and drive up ethical standards relating to building attribute data and its application;
+* CCRP open-source code that is able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
 
 ## Overview of Design Steps
@@ -37,7 +40,6 @@ Eight CCRP design steps are outlined below:
 
 * **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
-Research and development on the Colouring London prototype was undertaken, between 2015 and 2019, at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run at The Alan Turing Institute, with country platforms development by individual [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). 
 
 
 ## Design Step 1 
