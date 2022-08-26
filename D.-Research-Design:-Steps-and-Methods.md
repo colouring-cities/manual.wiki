@@ -24,13 +24,13 @@ The CCRP's main research goals are to produce:
 
 Eight CCRP design steps are outlined below:
 
-* **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-2019);
+* **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-19);
 
 * **Design Step 2**: Data capture methods - testing (2016-ongoing);
 
 * **Design Step 3**: Colouring London prototype design, construction and UK testing (2017-ongoing);
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2019-2022);
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2020-ongoing;
 
 * **Design Step 5**: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
 
