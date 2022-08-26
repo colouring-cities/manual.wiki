@@ -38,7 +38,7 @@ Eight CCRP design steps are outlined below:
 
 * **Design Step 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4).
 
-* **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
+* **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders (Planned 2023/4).
 
 
 
