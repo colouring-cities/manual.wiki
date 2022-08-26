@@ -45,30 +45,27 @@ Eight CCRP design steps are outlined below:
 ## Design Step 1 
 
 ### Prototype conceptualisation, assessment of need and identification of required data types (2016-19) Objective
-### Objective:
+### Objective
 * To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
 
-### Method
-Review the following: 
+### Method.
+Review of the following: 
 *  Relevance of data building attribute data release to the United Nation's Sustainable Development Goal no.11 and the New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
-*  UK recommendations in relation to New Urban Agenda draft; 
-*  UK progress on climate change mitigation;
+*  National progress on climate change mitigation;
 *  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
 *  Academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models; 
-*  Types of data sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public (UK focused); 
-*  Open availability of geospatial building attribute data types identified as of relevance, for the UK/London; 
-*  Spatial data maps/platforms visualising current and historical data on stocks at city/national level (national/international examples);
-*  Geographic Information Systems and role in collecting, collating and visualising data for cities at building level; 
-*  The Building Exploratory action research model, relevant in the development of collaboratively built knowledge exchange platforms about building stocks;
-*  Current and historical colour-coded maps of cities and towns, produced at building/block level with particularly focus London maps (1800-1950);
+*  Types of data typically sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public; 
+*  Open availability of geospatial building attribute data types identified as of relevance; 
+*  Examples of spatial data maps/platforms visualising current and historical data on stocks at city/national level;
+*  Geographic Information Systems software and its potential for the collection, collation and visualisation of data on stocks at building level; 
+*  The Building Exploratory action research model for collaboratively built knowledge exchange platforms about building stocks;
+*  Examples of current and historical colour-coded maps of cities and towns, produced at building/block level;
 *  Potential advantages of using London as the city tested within the prototype;
-*  Building-related open database initiatives;
-*  Potential funding sources for prototype set-up.
+*  Open database initiatives;
+*  Suitable funding sources for prototype/demonstration set-up.
 
-### DSI Resources/data accessed
-United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/) *  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) relating to building attribute requirements for analysis in areas of energy and waste reduction and flows, urban complexity, crowdsourcing, urban morphology and rule-based modelling *  UK government information on climate change targets and goals, and UK response to New urban Agenda draft *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage and energy departments; the Greater London authority Datastore, and local authority websites and data platforms *  Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); 
-*  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations) *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); 
-*  [Colour-coded maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
+### Resources/data accessed for UK prototype 'Colouring London'
+* United Nations Sustainable Development Goals ](https://habitat3.org/the-new-urban-agenda/) *  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) including in relation to building attribute requirements for studies into building sustainability, diversity and urban resilience, lifespan extension, urban complexity, urban morphology, and rule-based spatial modelling  *  UK government information on climate change targets and goals, and UK response to New Urban Agenda draft *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage, energy and environmental data provision *  Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona); *  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations) *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society); * Historical maps of London 1786-1990 and [Colour-coded building maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
 ### Outputs
 *  Identification and tabulation of over 50 draft subcategories of data for integration;
