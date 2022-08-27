@@ -40,7 +40,7 @@ Eight CCRP design steps are outlined below:
 
 * **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
-### 
+
 
 ## **Design Step 1. Prototype conceptualisation, assessment of need and identification of required data types**
 ### Introduction
@@ -79,16 +79,19 @@ Review of the following:
 ## Design Step 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Step 2 was to design, build and test a prototype/demonstration platform able to effectively capture and sharing open data, and knowledge, on building stocks. The prototype has been built and tested live for London since 2018. Between 2022 and 2023, a new model for co-working on generic prototype code across countries will be set up, as discussed in Design Step 4. 
+The objective of Design Step 2 was to design, build and test a prototype/demonstration platform . The prototype has been built and tested for London and has been developed live since 2018, first at UCL, and from 2020 at the Alan Turing Institute. A new model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
 
 ### Method:
-* Special negotiation to access detailed, comprehensive, updated building footprint data (Ordnance Survey MasterMap) for Greater London, for specific building attribute data capture purposes (2016);
-* Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
-* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
-* 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* Special negotiation to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for  building attribute data capture purposes, from Ordnance Survey, the UK's national mapping agency (2016) via a Greater London Authority Licence;
+* Applications for first stage funding for appointment of a technical architect to build platform (2017);
+* Appointment of software engineer and set-up of GitHub open-source coderespository; 
+* Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
+* Development of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and production of mock up main interface pages -how they should look and operate for consultation;
+* Consultation with stakeholders on first stage interface design- integration of feedback;
+*  request for logos from public institutions to increase trust in platform;* 
+
 * 8)    Technical implementation of mock-up designs
-* 9)    Consultation with stakeholders on first stage interface design- integration of feedback. request for logos from public institutions to increase trust in platform;
+
 * 10)   Application for second phase funding to support core team;  
 * 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
 * 12)   Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
