@@ -30,7 +30,7 @@ Eight CCRP design steps are outlined below:
 
 * **Design Step 3**: Colouring London prototype design, construction and UK testing (2017-ongoing);
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2020-ongoing;
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2020-ongoing);
 
 * **Design Step 5**: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
 
@@ -42,11 +42,9 @@ Eight CCRP design steps are outlined below:
 
 
 
-## Design Step 1 
-
-### Prototype conceptualisation, assessment of need and identification of required data types (2016-19) Objective
-### Objective
-* To develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and open data visualisation and release, and demonstrating the grounding of these choices in established ideas. 
+## **Design Step 1. Prototype conceptualisation, assessment of need and identification of required data types**
+### Introduction
+* The aim at this initial stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and the need open data visualisation and release, and to demonstrate the grounding of these choices in established ideas. This was completed between 2015 and 2019 though fine tuning and structurin of data classes, based on feedback from current and new CCRP partners will be ongoing.
 
 ### Method.
 Review of the following: 
@@ -78,11 +76,9 @@ Review of the following:
 *  Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
 
 
-## Design stage 2 
-
-Testing data capture methods (2015-ongoing)
-
-In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
+## **Design stage 2. Assessment of data capture methods**
+### Introduction
+Since 2015 four datacapture In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
 
 ### A. Open data bulk upload
 
