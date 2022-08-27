@@ -92,14 +92,13 @@ The objective of Design Step 2 was to design, build and test a prototype/demonst
 * Request for, and securing of logos from public institutions to increase trust in platform; 
 * Technical implementation of mock-up designs
 * Application for, and securing of funding to support ongoing work on prototype by core team- from CASA/The MacArthur Foundation;  
-* Live release of platform (2018), public release and incremental content development ongoing; 
-Testing of data capture methods (see Design Step 3). 
-* Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
-* 15)   Ongoing addition and improvement of categories
-* 16)   Integration of features allowing data quality to be assessed
-* 17)   Digital twins (infrastructure) and AI initiatives - add.
-* 18)   Use of colour- add and edit 
-* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
+* Live release of platform (2018), public release;
+* Ongoing feature design and implementation including application and securing of specific feature design related grants; 
+* Ongoing fundraising for secure team;
+* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
+* Technical preparation for scaling up to Colouring Britain;
+* Negotiations (ongoing) with Ordnance Survey re permissions for access to OS footprint access with Ordnance Survey (2020-onwards);
+
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
