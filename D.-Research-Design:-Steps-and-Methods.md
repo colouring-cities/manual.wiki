@@ -82,7 +82,7 @@ Review of the following:
 The objective of Design Step 2 was to design, build and test a prototype/demonstration platform . The prototype has been built and tested for London and has been developed live since 2018, first at UCL, and from 2020 at the Alan Turing Institute. A new model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
 
 ### Method:
-* Special negotiation to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for  building attribute data capture purposes, from Ordnance Survey, the UK's national mapping agency (2016) via a Greater London Authority Licence;
+* Special negotiation with Ordnance Survey, the UK's national mapping agency to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for building attribute data capture purposes, via a Greater London Authority Licence (2016);
 * Application submission and securing of first stage funding to allow for appointment of a technical architect to build platform (2017);
 * Appointment of software engineer and set-up of GitHub open-source coderespository; 
 * Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
