@@ -26,19 +26,19 @@ Eight CCRP design steps are outlined below:
 
 * **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-19);
 
-* **Design Step 2**: Data capture methods - testing (2016-ongoing);
+* **Design Step 2**: Data capture testing;
 
-* **Design Step 3**: Colouring London prototype design, construction and UK testing (2017-ongoing);
+* **Design Step 3**: Colouring London prototype design, construction and UK testing;
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model (2020-ongoing);
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model ;
 
-* **Design Step 5**: Application of prototype open-source code and validation by international academic partners (2019-ongoing);
+* **Design Step 5**: Application of prototype open-source code and validation by international academic partners;
 
-* **Design Step 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications (Planned 2023);
+* **Design Step 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications;
 
-* **Design Step 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4).
+* **Design Step 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation;
 
-* **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders (Planned 2023/4).
+* **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
 
 
