@@ -72,8 +72,8 @@ Review of the following:
 *  Identification of [building footprints](https://github.com/colouring-cities/manual/wiki/M02.-CCRP-Building-Footprint-sources) as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
 *  Identification of the need to include short-term and long-term [dynamics data](https://github.com/colouring-cities/manual/wiki/G3.-Data-Capture) and performance assessment tools; 
 *  Identification of 4 main [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) for testing. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
-* Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement). including the use of colour visualisations as a motivator for data contribution.
-*  Selection of open GIS style interface approach, to simultaneously visualise, collate, and allow access data at building level;
+* Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement) including the use of colour visualisations as a motivator for data contribution.
+*  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
 
 
 ## **Design stage 2. Assessment of data capture methods**
