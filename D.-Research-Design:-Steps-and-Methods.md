@@ -24,13 +24,13 @@ The CCRP's main research goals are to produce:
 
 Eight CCRP design steps are outlined below:
 
-* **Design Step 1**: Colouring London prototype conceptualisation, assessment of need, and identification of required data types (2016-19);
+* **Design Step 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
 
-* **Design Step 2**: Data capture testing;
+* **Design Step 2**: Colouring London prototype design: footprint access, construction and funding and acivation;
 
-* **Design Step 3**: Colouring London prototype design, construction and UK testing;
+* **Design Step 3**: Data capture and data quality: methods and testing;
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP) & development of protocols, ethics framework and sustainable governance model ;
+* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
 
 * **Design Step 5**: Application of prototype open-source code and validation by international academic partners;
 
@@ -74,6 +74,49 @@ Review of the following:
 *  Identification of 4 main [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) for testing. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 * Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement) including the use of colour visualisations as a motivator for data contribution.
 *  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
+
+
+## Design Step 2: Prototype/demonstration model design, construction and testing.
+
+### Introduction
+The objective of Design Step 2 was to design, build and test a prototype/demonstration platform able to effectively capture and sharing open data, and knowledge, on building stocks. The prototype has been built and tested live for London since 2018. Between 2022 and 2023, a new model for co-working on generic prototype code across countries will be set up, as discussed in Design Step 4. 
+
+### Method:
+* Negotiation with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on [technical design features](https://github.com/colouring-cities/manual/wiki/J.-Technical-specification-and-technical-meeting-notes)necessary to protect OSMM copyright;
+* 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
+* 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
+* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
+* 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
+* 8)    Technical implementation of mock-up designs
+* 9)    Consultation with stakeholders on first stage interface design- integration of feedback. request for logos from public institutions to increase trust in platform;
+* 10)   Application for second phase funding to support core team;  
+* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
+* 12)   Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
+* 13)   Testing of interoperability of data;  
+* 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
+* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
+* 15)   Ongoing addition and improvement of categories
+* 16)   Integration of features allowing data quality to be assessed
+* 17)   Digital twins (infrastructure) and AI initiatives - add.
+* 18)   Use of colour- add and edit 
+* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
+
+### Resources/data 
+100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
+
+### Key outputs 
+* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
+* Operational prototype platform; 
+* Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
+* Open code availability on GitHub
+* Archiving of iterations on GitHub. 
+* New methods of capturing of dynamics data including New tools allowing for direct transfer of knowledge and data between historic environment specialists and scientists through the simple transposition of text based information into spatial statistics
+* Development of a framework allowing for testing of data structuring; 
+* Development of a low cost operational model
+
+
+## **Design stage 2. Assessment of data capture and verification methods**
+### Introduction
 
 
 ## **Design stage 2. Assessment of data capture and verification methods**
@@ -182,47 +225,6 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 * Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 
-
-## Design Step 3: Prototype design, construction and testing.
-
-### Objective
-To design, build and test the prototype interactive digital platform/interface for the effective sharing of open data on building stocks
-
-### Method:
- Small number of categories (12) able to represent all types of data required 
-* 1)    Capture and visualise sample for over 100,000 date entries for data types for London where known open data gaps identified in literature review exist, using licenced ArcGis software;
-* 2)    Experiment with methods of capturing and visualising dynamics data for London (2009-19 and 1875-2016) using licenced ArcGIS software;  
-* 3)    Negotiate with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on [technical design features](https://github.com/colouring-cities/manual/wiki/J.-Technical-specification-and-technical-meeting-notes)necessary to protect OSMM copyright;
-* 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
-* 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
-* 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
-* 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
-* 8)    Technical implementation of mock-up designs
-* 9)    Consultation with stakeholders on first stage interface design- integration of feedback. request for logos from public institutions to increase trust in platform;
-* 10)   Application for second phase funding to support core team;  
-* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
-* 12)   Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
-* 13)   Testing of interoperability of data;  
-* 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
-* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
-* 15)   Ongoing addition and improvement of categories
-* 16)   Integration of features allowing data quality to be assessed
-* 17)   Digital twins (infrastructure) and AI initiatives - add.
-* 18)   Use of colour- add and edit 
-* **The Building Exploratory**: Opportunities exist to integrate learning from the Building Exploratory model (for low cost collaboratively maintained combined physical and digital centres on stocks) in terms of both content and stakeholder engagement and use of a live action model that explores long-term, collaborative,creative incremental development of resources necessary to create a multifaceted, resilient platform design and to engage multiple stakeholders;
-
-### Resources/data 
-100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
-
-### Key outputs 
-* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
-* Operational prototype platform; 
-* Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
-* Open code availability on GitHub
-* Archiving of iterations on GitHub. 
-* New methods of capturing of dynamics data including New tools allowing for direct transfer of knowledge and data between historic environment specialists and scientists through the simple transposition of text based information into spatial statistics
-* Development of a framework allowing for testing of data structuring; 
-* Development of a low cost operational model
 
 
 ## Design Stage 5. Tool application and validation.
