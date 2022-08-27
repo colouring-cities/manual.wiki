@@ -44,7 +44,7 @@ Eight CCRP design steps are outlined below:
 
 ## **Design Step 1. Prototype conceptualisation, assessment of need and identification of required data types**
 ### Introduction
-* The objective of Design Step 1 was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and the need open data visualisation and release, and to demonstrate the grounding of these choices in established ideas. This was mainly undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London. Since 2020 feedback on, and fine tuning to, data classes has taken place. In 2022/23 Colouring London prototype will be  will be de and began based on feedback from current and new CCRP partners. This process is ongoing.
+* The objective of Design Step 1 was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and the need open data visualisation and release, and to demonstrate the grounding of these choices in established ideas. This was mainly undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London funded by an Engineering and Physical Sciences Research Council doctoral grant. Since 2020 feedback on data subcategories has been able to take place as CCRP international partners set up their own demonstration models. In 2022/23 Colouring London prototype will be  will be de and began based on feedback from current and new CCRP partners. This process is ongoing.
 
 ### Method.
 Review of the following: 
@@ -83,12 +83,12 @@ The objective of Design Step 2 was to design, build and test a prototype/demonst
 
 ### Method:
 * Special negotiation to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for  building attribute data capture purposes, from Ordnance Survey, the UK's national mapping agency (2016) via a Greater London Authority Licence;
-* Applications for first stage funding for appointment of a technical architect to build platform (2017);
+* Application submission and securing of first stage funding to allow for appointment of a technical architect to build platform (2017);
 * Appointment of software engineer and set-up of GitHub open-source coderespository; 
 * Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
 * Development of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and production of mock up main interface pages -how they should look and operate for consultation;
 * Consultation with stakeholders on first stage interface design- integration of feedback;
-*  request for logos from public institutions to increase trust in platform;* 
+* Request for logos from public institutions to increase trust in platform;* 
 
 * 8)    Technical implementation of mock-up designs
 
@@ -118,11 +118,7 @@ The objective of Design Step 2 was to design, build and test a prototype/demonst
 * Development of a low cost operational model
 
 
-## **Design stage 2. Assessment of data capture and verification methods**
-### Introduction
-
-
-## **Design stage 2. Assessment of data capture and verification methods**
+## **Design stage 3. Assessment of data capture and verification methods**
 ### Introduction
 Since 2015 four data capture methods have been tested. These are: open bulk upload of existing data; crowdsouring/manual data upload of new data at building level; automated generation of new data using inference or other computational methods; and live streaming of public datasets using existing APIs. Work has not been undertaken in a linear way and all methods continue to be experimented with and improved.  Experimentation has concluded that all data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
 
