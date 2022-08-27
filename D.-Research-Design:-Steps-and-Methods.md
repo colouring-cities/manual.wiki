@@ -1,6 +1,6 @@
 In process of being edited. Editor Polly Hudson
 
-## Introduction and Summary of Research Goals
+## Summary of Research Goals
 
 The principal research question posed by the Colouring Cities Research programme asks:
 
@@ -76,17 +76,17 @@ Review of the following:
 *  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
 
 
-## **Design stage 2. Assessment of data capture methods**
+## **Design stage 2. Assessment of data capture and verification methods**
 ### Introduction
-Since 2015 four datacapture In this stage, data capture methods identified in Design Stage 1 are tested to assess their potential contribution to database development. Methods of verification and accuracy improvement emerging through are also explored. (Note: Manual upload at building level/crowdsourcing  simulation, and automated generation of data using inference, were methods experimented with pre-prototype set-up, using ArcGIS software. Available open datasets began to be uploaded to the Colouring London platform from 2018. Live stream testing of planning datasets began in 2022. Work on distributed academic moderation of bulk upload of open datasets is planned for 2023). 
+Since 2015 four data capture methods have been tested. These are: open bulk upload of existing data; crowdsouring/manual data upload of new data at building level; automated generation of new data using inference or other computational methods; and live streaming of public datasets using existing APIs. Work has not been undertaken in a linear way and all methods continue to be experimented with and improved.  Experimentation has concluded that all data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
 
-### A. Open data bulk upload
+
+### A. Open data bulk upload of existing data
 
 **Method**
-* Produce an initial rapid assessment of open data availability for UK/London (see Design Stage 1);
-* Produce a detailed assessment of open data availability relating for the UK/London relating to specific subcategories ; 
-* Also check availability with consultees and collaborators representing specific sectors and disciplines;
-* Begin to build relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) and explore ways of releasing/ accessing data in novel ways that benefit individual institutions and platform goals;  
+* Produce an initial rapid assessment of open data availability for UK/London for prototype development;
+* Produce a detailed assessment of open data availability for the UK/London for prototype development (including consultation with stakeholders); 
+* Build relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) required for prototype development and explore ways of releasing/accessing data in novel ways that benefit individual institutions and platform goals;  
 * Explore the potential of an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks and public institutions to select and moderate datasets within their area of expertise;
 * Work with specific national institutions to test the value to these of collaborative working on (See N8 Appendix 
 
