@@ -44,7 +44,7 @@ Eight CCRP design steps are outlined below:
 
 ## **Design Step 1. Prototype conceptualisation, assessment of need and identification of required data types**
 ### Introduction
-* The objective of Design Step 1 was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and the need open data visualisation and release, and to demonstrate the grounding of these choices in established ideas. This was completed, between 2015 and 2019. Since 2020 feedback on, and fine tuning to, data classes has taken place. In 2022/23 Colouring London prototype will be  will be de and began based on feedback from current and new CCRP partners. This process is ongoing.
+* The objective of Design Step 1 was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, and the need open data visualisation and release, and to demonstrate the grounding of these choices in established ideas. This was mainly undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London. Since 2020 feedback on, and fine tuning to, data classes has taken place. In 2022/23 Colouring London prototype will be  will be de and began based on feedback from current and new CCRP partners. This process is ongoing.
 
 ### Method.
 Review of the following: 
@@ -82,8 +82,8 @@ Review of the following:
 The objective of Design Step 2 was to design, build and test a prototype/demonstration platform able to effectively capture and sharing open data, and knowledge, on building stocks. The prototype has been built and tested live for London since 2018. Between 2022 and 2023, a new model for co-working on generic prototype code across countries will be set up, as discussed in Design Step 4. 
 
 ### Method:
-* Negotiation with the UK's national mapping agency, Ordnance Survey (OS), and secure unique permission (in 2016) to use its most detailed, comprehensive, updated building footprint data (OS Mastermap) for Greater London to allow for the capture/integrate/visualisation, enrichment and verification of geospatial building attribute data. Agree on [technical design features](https://github.com/colouring-cities/manual/wiki/J.-Technical-specification-and-technical-meeting-notes)necessary to protect OSMM copyright;
-* 4)    Application for first stage funding for  appointment of a technical architect to build platform (2017);
+* Special negotiation to access detailed, comprehensive, updated building footprint data (Ordnance Survey MasterMap) for Greater London, for specific building attribute data capture purposes (2016);
+* Application for first stage funding for  appointment of a technical architect to build platform (2017);
 * 5)    Technical design and approval for transformation of vectorised footprint data into raster tiles to both protect OS copyright and  facilitate live colouring and data visualisation;
 * 6)    Drafting of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and roduction of mock up main interface pages -how they should look and operate;
 * 7)    Set up of GitHub as the main design/communication interface between non-technical and technical team members- used to implement and test interface design and content;
