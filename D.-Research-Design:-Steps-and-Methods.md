@@ -11,7 +11,7 @@ The Colouring Cities Research Programme (CCRP) tests multiple methods relating t
 The CCRP's main research goals are to produce: 
 
 * Geospatial data on stocks, provided by CCRP platforms, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
-* Data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present,and predicted) dynamic behaviour; 
+* Data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
 * Data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
 * Platforms that maximise openness and accessibility of geospatial data for all stakeholders;
 * Platforms that increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
@@ -83,8 +83,8 @@ The objective of Design Step 2 was to design, build and test a prototype/demonst
 
 ### Method:
 * Special negotiation with Ordnance Survey, the UK's national mapping agency to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for building attribute data capture purposes, via a Greater London Authority Licence (2016);
-* Application submission and securing of first stage funding to allow for appointment of a technical architect to build platform (2017);
-* Appointment of software engineer and set-up of GitHub open-source coderespository; 
+* Application submission for, and securing of first stage funding to allow for appointment of a technical architect to build platform (2017);
+* Set-up of GitHub open code respository and working environment for prototype development team. including non-coder researcher training in using GitHib to raise issues, write design briefs and collaborate on feature development; 
 * Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
 * Development of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and production of mock up main interface pages -how they should look and operate for consultation;
 * Consultation with stakeholders on first stage interface design- integration of feedback;
