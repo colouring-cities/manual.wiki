@@ -79,25 +79,22 @@ Review of the following:
 ## Design Step 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Step 2 was to design, build and test a prototype/demonstration platform . The prototype has been built and tested for London and has been developed live since 2018, first at UCL, and from 2020 at the Alan Turing Institute. A new model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
+The objective of Design Step 2 was to design, build and test a prototype/demonstration platform. The prototype has been built and tested for London and has been developed live since 2018, first at UCL, and from 2020 at the Alan Turing Institute. Prototype design is still not complete.  A new model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. This will accelerate this process as well as allowing for improvements and feedback from CCRP partners. 
 
 ### Method:
 * Special negotiation with Ordnance Survey, the UK's national mapping agency to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for building attribute data capture purposes, via a Greater London Authority Licence (2016);
-* Application submission for, and securing of first stage funding to allow for appointment of a technical architect to build platform (2017);
+* Application submission for, and securing of first stage funding to allow for appointment of a technical architect to build platform and a graphic designer to work on interface graphic design- from Historic England (2017);
 * Set-up of GitHub open code respository and working environment for prototype development team. including non-coder researcher training in using GitHib to raise issues, write design briefs and collaborate on feature development; 
 * Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
-* Development of main data category graphic - operating as interface keypad and as platform logo-and graphics for interface, with graphic designer and production of mock up main interface pages -how they should look and operate for consultation;
-* Consultation with stakeholders on first stage interface design- integration of feedback;
-* Request for logos from public institutions to increase trust in platform;* 
-
-* 8)    Technical implementation of mock-up designs
-
-* 10)   Application for second phase funding to support core team;  
-* 11)   Live release of platform (2018) and incremental content development, data category iteration and feedback from users/collaborators (ongoing);
-* 12)   Testing of data capture methods, semi-automated methods of building age data production (2019-20), development of initial rule for algorithms;
-* 13)   Testing of interoperability of data;  
-* 13)   Development of strategy, and initiation, for research collaborations/platform enrichment/collaborative maintenance and joint funding bids with academic partners- national level (2020);
-* 14)   Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
+* Development of main data category graphic with graphic designer- operating as interface keypad and as platform logo-and graphics for interface
+* Develop of mock up main interface pages - look and operation with graphic designer;
+* Consultation with technical architect and stakeholders on mocks ups and integration of feedback into interface design;
+* Request for, and securing of logos from public institutions to increase trust in platform; 
+* Technical implementation of mock-up designs
+* Application for, and securing of funding to support ongoing work on prototype by core team- from CASA/The MacArthur Foundation;  
+* Live release of platform (2018), public release and incremental content development ongoing; 
+Testing of data capture methods (see Design Step 3). 
+* Technical preparation for scaling up to Colouring Britain, and discussions re permissions for footprint access with Ordnance Survey (2021- 22);
 * 15)   Ongoing addition and improvement of categories
 * 16)   Integration of features allowing data quality to be assessed
 * 17)   Digital twins (infrastructure) and AI initiatives - add.
