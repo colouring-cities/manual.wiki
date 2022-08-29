@@ -2,11 +2,11 @@ In process of being edited. Editor Polly Hudson
 
 ## Summary of Research Goals
 
-The principal research question posed by the Colouring Cities Research programme asks:
+The principal research question posed by the Colouring Cities Research Programme asks:
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The Colouring Cities Research Programme (CCRP) tests multiple methods relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks. Research and development on the Colouring London prototype was initially undertaken (2015 and 2019) at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the Colouring Cities Research Programme has been run by The Alan Turing Institute and also includes management of the Colouring London and Colouring Britain platforms. R&D work relating to specific Design Steps is also carried out in parallel by international [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates), with resulting open-source code shared on GitHub for integration and testing by the group. 
+The Colouring Cities Research Programme (CCRP) tests multiple methods relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks. Research and development on the Colouring London prototype was initially undertaken (2015 and 2019) at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the CCRP has been run by The Alan Turing Institute and also includes management of the Colouring London and Colouring Britain platforms. R&D work relating to specific Design Steps is also carried out in parallel by international [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates), with resulting open-source code shared on GitHub for integration and testing by the group. 
 
 The CCRP's main research goals are to produce: 
 
@@ -161,7 +161,7 @@ Summary: This relates to
 Once the prototype was developed, open datasets were manually uploaded to the platform as time permitted. All bulk uploads are now considered to require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential for malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume through bulk uploads and sharing time/costs. 
 
 
-### B. Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
+### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
 **Objective**
 * To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
 * To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
@@ -200,7 +200,7 @@ Once the prototype was developed, open datasets were manually uploaded to the pl
 *  The site continues to publicised in a limited way as an experimental platform owing to the fact that all data categories have not yet been implemented owing to the need for additional, funded research engineering time currently being sought (see also Design Stage 5 below); 
 *  A working group of national/regional historic environment specialists was assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
 
-### C. Testing automated data capture using inference and computer vision (2018-19)
+### 2b.3. Testing automated data capture using inference and computer vision (2018-19)
 **Objective**
 To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
 
@@ -219,7 +219,7 @@ Ordnance Survey historical maps
 
 **Key Outputs**
 
-### D: Testing of live streaming of public datasets
+### 2b.4: Testing of live streaming of public datasets
 **Objectives**
 For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Regarding live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
@@ -238,11 +238,13 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 * Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 
+2b.5 Verification 
+
 
 ***
 
 
-## Design Stage 5. Tool application and validation.
+## Design Stage 3. Tool application and validation.
 * Development of a framework allowing for testing of data structuring; 
 * Development of a low cost operational model
 
@@ -280,7 +282,7 @@ Github entries
 ***
 
 
-## Design Stage 6: Tool sustainability
+## Design Stage 4: Tool sustainability
 
 ## Objective 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
