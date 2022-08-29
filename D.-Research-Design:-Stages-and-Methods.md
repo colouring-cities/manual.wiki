@@ -27,21 +27,21 @@ The CCRP's main research goals are to produce:
 
 CCRP design stages are outlined below:. Stages 1 to 4 are complete or in the process of testing. Stages 5-7 are planned for testing 2023/4.
 
-* **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
+* **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2015-18);
 
-* **Design Stage 2a**: Colouring London prototype design: footprint access, construction and funding and activation;
+* **Design Stage 2a**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
 
-* **Design Stage 2b**: Prototype testing and evaluation of data capture and verification methods;
+* **Design Stage 2b**: Evaluation of data capture and verification methods and prototype testing (2015 to current);
 
-* **Design Stage 3**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model (2020-current);
+* **Design Stage 3**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model (2020-current);
 
 * **Design Stage 4**: Application of prototype open-source code and validation by international academic partners (2019 to current);
 
-* **Design Stage 5**: Integration of 'Showcase' features facilitating  knowledge sharing relating to data applications (Planned);
+* **Design Stage 5**: Integration of 'Showcase' features facilitating  knowledge sharing relating to data applications (Planned 2023);
 
-* **Design Stage 6**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned);
+* **Design Stage 6**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4);
 
-* **Design Stage 7**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders (Planned).
+* **Design Stage 7**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders (Planned 2023/4).
 
 
 ***
