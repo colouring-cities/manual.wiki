@@ -20,31 +20,31 @@ The CCRP's main research goals are to produce:
 * CCRP open-source code that is able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
 
-## Overview of Design Steps
+## Overview of Design Stages
 
 Eight CCRP design steps are outlined below:
 
-* **Design Step 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
+* **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
 
-* **Design Step 2**: Colouring London prototype design: footprint access, construction and funding and acivation;
+* **Design Stage 2**: Colouring London prototype design: footprint access, construction and funding and acivation;
 
-* **Design Step 3**: Data capture and data quality: methods and testing;
+* **Design Stage 3**: Data capture and data quality: methods and testing;
 
-* **Design Step 4**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
+* **Design Stage 4**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
 
-* **Design Step 5**: Application of prototype open-source code and validation by international academic partners;
+* **Design Stage 5**: Application of prototype open-source code and validation by international academic partners;
 
-* **Design Step 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications;
+* **Design Stage 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications;
 
-* **Design Step 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation;
+* **Design Stage 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation;
 
-* **Design Step 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
+* **Design Stage 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
 
 
-## **Design Step 1. Prototype conceptualisation, assessment of need and identification of required data types**
+## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
 ### Introduction
-* The objective of Design Step 1 was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. Work on this step was mainly undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London funded by an Engineering and Physical Sciences Research Council doctoral grant. 
+* The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review involving over 400 sources undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London funded by an Engineering and Physical Sciences Research Council doctoral grant. 
 
 ### Method.
 Review of the following: 
@@ -86,22 +86,19 @@ The objective of Design Step 2 was to set-up and test a live prototype/demonstra
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
 * Negotiation with the Greater London Authority regarding access to OSMasterMap via its public sector mapping agreement Licence (2016);
-* Pre-Application discussion and submission of applications for funding for appointment of a technical architect to build platform, plus design support to work on interface graphic design (2017);
+* Applications for first stage funding for appointment of a technical architect to build platform, plus design support to work on interface graphic design (2017);
 * Set-up of GitHub open code respository and working environment by technical architect;
 * Training of non-technical researchers on GitHib - re raising issue and design briefs, and co-working on interface feature development; 
 * Transformation by techanical architect of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
 * Fine tuning of main category selection by research lead and representation, working with graphic designer, as simple, striking, colour graphic able to operate as the interface keypad visual, and as the platform logo; 
-* Develop of mock up main interface pages - look and operation with graphic designer;
-* Consultation with technical architect and stakeholders on mocks ups and integration of feedback into interface design;
-* Request for, and securing of logos from public institutions to increase trust in platform; 
-* Technical implementation of mock-up designs
-* Application for, and securing of funding to support ongoing work on prototype by core team- from CASA/The MacArthur Foundation;  
+* Develop of mock up main interface pages with graphic designer;
+* Consultation with technical architect and stakeholders on proposed interface design;
+* Securing of logos from public institutions to increase trust in platform; 
+* Technical implementation of mock-up designs;
+* Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
 * Live release of platform (2018), public release;
-* Ongoing feature design and implementation including application and securing of specific feature design related grants; 
-* Ongoing fundraising for secure team;
-* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
-* Technical preparation for scaling up to Colouring Britain;
-* Negotiations (ongoing) with Ordnance Survey re permissions for access to OS footprint access with Ordnance Survey (2020-onwards);
+* testing of feature design and implementation including application and securing of specific feature design related grants;
+* Testing of design capture methods (see Design Stage 3). 
 
 
 ### Resources/data 
@@ -156,7 +153,7 @@ Once the prototype was developed, open datasets were manually uploaded to the pl
 * To demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
 * To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
 
-**Method/s**
+**Method**
 **Pre-prototype platform set-up**
 *  Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
 *  Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
@@ -227,6 +224,11 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 
 
 ## Design Stage 5. Tool application and validation.
+
+* Ongoing fundraising for secure team;
+* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
+* Technical preparation for scaling up to Colouring Britain;
+* Negotiations (ongoing) with Ordnance Survey re permissions for access to OS footprint access with Ordnance Survey (2020-onwards);
 
 ### Objective
 To assess the feasibility of replicating the Colouring London prototype in other international contexts.
