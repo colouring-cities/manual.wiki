@@ -25,7 +25,7 @@ The CCRP's main research goals are to produce:
 
 ## Overview of Design Stages
 
-CCRP design steps are outlined below. Investigations relating to Stages 2b onwards are ongoing:
+CCRP design steps are outlined below:
 
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
 
