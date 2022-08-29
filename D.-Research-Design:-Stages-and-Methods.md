@@ -44,7 +44,7 @@ Eight CCRP design steps are outlined below:
 
 ## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
 ### Introduction
-* The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review involving over 400 sources undertaken, between 2015 and 2018 at the Centre for Advance Spatial Analysis, University College London funded by an Engineering and Physical Sciences Research Council doctoral grant. 
+* The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review of 350 papers, websites and other relevant documents, undertaken between 2015 and 2018, by the Centre for Advance Spatial Analysis, University College London, and funded by an Engineering and Physical Sciences Research Council doctoral grant. 
 
 ### Method.
 Review of the following: 
@@ -81,7 +81,7 @@ Review of the following:
 ## Design Step 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Step 2 was to set-up and test a live prototype/demonstration model for an open data platform/visual database providing building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
+The objective of Design Step 2 was to set-up and test the live prototype/demonstration model and begin to provide access to open building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
 
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
@@ -98,8 +98,7 @@ The objective of Design Step 2 was to set-up and test a live prototype/demonstra
 * Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
 * Live release of platform (2018), public release;
 * testing of feature design and implementation including application and securing of specific feature design related grants;
-* Testing of design capture methods (see Design Stage 3). 
-
+* Testing of design capture methods and of application of specific captured data types in specific research contexts (see Design Stage 3). 
 
 ### Resources/data 
 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
