@@ -128,7 +128,7 @@ The objective of Design Stage 2 was to set-up and test the live prototype/demons
 ## **Design stage 2b. Testing and evaluation of data capture and verification methods**
 ### Introduction
 Since 2015, four methods of capture and integration of data on stocks have begun to be tested. Further information these are provided in the [Data Capture](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods section of the manual). These are: 
-* Open bulk upload of existing datasets (current composition and performance data); 
+* Bulk upload of existing open datasets (current composition and performance data); 
 * Crowdsouring/manual upload of new data building-by-building (current composition, performance and dynamics data); 
 * Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
 * Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data).
@@ -136,15 +136,18 @@ Since 2015, four methods of capture and integration of data on stocks have begun
 Work has not been linear and methods continue to be experimented, with a key area of future work identified as necessary to improve data accuracy and coverage being feedback loops between methods. Methods used to-date as well as those planned for testing in 2022/23 are summarised below.
 
 
-### 2b.1. Open bulk upload of existing datasets
-Summary: This relates to 
+### 2b.1 Bulk upload of existing datasets
+**Summary**
+Existing open datasets were first identified and uploaded manually, where data did not heave to be cleaned. 
 
 **Method**
-* Produce an initial rapid assessment of open data availability for UK/London for prototype development;
-* Produce a detailed assessment of open data availability for the UK/London for prototype development (including consultation with stakeholders); 
-* Build relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) required for prototype development and explore ways of releasing/accessing data in novel ways that benefit individual institutions and platform goals;  
-* Explore the potential of an automatic queuing system for open bulk uploads, and a moderation system allowing national academic networks and public institutions to select and moderate datasets within their area of expertise;
+* Initial rapid assessment of open data availability for UK/London for prototype development;
+* Detailed assessment of open data availability for the UK/London for prototype development (including consultation with stakeholders); 
+* Development of relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) required for prototype development and explore ways of releasing/accessing data in novel ways that benefit individual institutions and platform goals;  
+* First step to semi automated process of upload;
+First stage development of national networks of acadaemic and other and public institutions interested in moderating datasets within their remit or relevant to their research of relevance;
 * Work with specific national institutions to test the value to these of collaborative working on (See N8 Appendix 
+* Exploration the potential of an automatic queuing system for open bulk uploads, a
 
 **Resources/data accessed**
 * Existing relevant open datasets for London including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data.
