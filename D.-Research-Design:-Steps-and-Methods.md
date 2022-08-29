@@ -79,8 +79,7 @@ Review of the following:
 ## Design Step 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Step 2 was to set-up and test a live prototype/demonstration model for an open data platforms/visual database providing building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has continued to be developed incrementally, live, since this time, from 2020 at the Alan Turing Institute. Prototype interface design and subcategory is still not yet completed. This is largely as a result of difficulties in securing funding for a sufficient amount of research software engineering to not only implement feature design briefs but deal with issues arising with these, and increasing technical enquiries from CCRP.  A new model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. This will accelerate completion of core prototype components,  allowing for onging improvements from CCRP partners, and enable research engineering time to be efficiently shared. 
-
+The objective of Design Step 2 was to set-up and test a live prototype/demonstration model for an open data platform/visual database providing building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
 ### Method:
 * Special negotiation with UK's national mapping agency, Ordnance Survey, to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for building attribute data capture purposes, via a Greater London Authority Licence (2016);
 * Application submission for, and securing of first stage funding to allow for appointment of a technical architect to build platform and a graphic designer to work on interface graphic design- from Historic England (2017);
@@ -225,7 +224,7 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 ## Design Stage 5. Tool application and validation.
 
 ### Objective
-To assess the feasibility of replicating the Colouring London prototype in other international contexts
+To assess the feasibility of replicating the Colouring London prototype in other international contexts.
 
 ### Methods
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
@@ -252,7 +251,8 @@ Github entries
 ## Design Stage 6: Tool sustainability
 
 ## Objective 
-To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward
+To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
+
 
 
 
