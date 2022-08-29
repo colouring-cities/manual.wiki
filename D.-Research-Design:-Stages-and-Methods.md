@@ -127,7 +127,7 @@ The objective of Design Stage 2 was to set-up and test the live prototype/demons
 
 ## **Design stage 2b. Testing and evaluation of data capture and verification methods**
 ### Introduction
-Since 2015, four methods of capture and integration of data on stocks have begun to be tested. Further information these are provided in the [Data Capture] (https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods section of the manual). These are: 
+Since 2015, four methods of capture and integration of data on stocks have begun to be tested. Further information these are provided in the [Data Capture](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods section of the manual). These are: 
 * Open bulk upload of existing datasets (current composition and performance data); 
 * Crowdsouring/manual upload of new data building-by-building (current composition, performance and dynamics data); 
 * Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
