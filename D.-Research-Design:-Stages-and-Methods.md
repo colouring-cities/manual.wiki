@@ -26,9 +26,9 @@ CCRP design steps are outlined below:
 
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
 
-* **Design Stage 2a**: Colouring London prototype design: footprint access, construction and funding and acivation;
+* **Design Stage 2a**: Colouring London prototype design: footprint access, construction and funding and activation;
 
-* **Design Stage 2b**: Data capture and data quality: methods and testing;
+* **Design Stage 2b**: Testing and evaluation of data capture and verification methods;
 
 * **Design Stage 3**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
 
@@ -115,8 +115,7 @@ Securing of first & second stage funding at UCL: First stage Historic England. S
 * Testing of data capture and verification methods.
 
 
-
-## **Design stage 3. Assessment of data capture and verification methods**
+## **Design stage 2b. Testing and evaluation of data capture and verification methods**
 ### Introduction
 Since 2015 four data capture methods have been tested. These are: open bulk upload of existing data; crowdsouring/manual data upload of new data at building level; automated generation of new data using inference or other computational methods; and live streaming of public datasets using existing APIs. Work has not been undertaken in a linear way and all methods continue to be experimented with and improved.  Experimentation has concluded that all data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
 
