@@ -59,8 +59,9 @@ Review of the following:
 *  GIS interface and public exhibition design employed in the The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks;
 *  Examples of current and historical colour-coded maps of cities and towns, produced at building/block level London/international;
 *  Examples of successful open database initiatives;
-* Options for accessing/generating new building attribute data;
-*  Suitable funding sources for prototype/demonstration set-up.
+*  Options for accessing/generating new building attribute data;
+*  Suitable funding sources for prototype/demonstration set-up;
+*  Suitable prototype names able to stimulate interest from diverse stakeholders in actively engaging in knowledge exchange about buildings and cities.
 
 ### Resources/data accessed for UK prototype 'Colouring London'
 * United Nations Sustainable Development Goals](https://habitat3.org/the-new-urban-agenda/) *  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) including those relation to building attribute requirements for studies into building sustainability, diversity and urban resilience, lifespan extension, urban complexity, urban morphology, and rule-based spatial modelling, and automated methods of attribute data geneneration *  UK government information on climate change targets and goals, and UK response to New Urban Agenda draft  *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage, energy and environmental data provision  * Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona) *  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations) * Information on London as global hub  *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society) *  Historical maps of London 1786-1990 and [Colour-coded building maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks  *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
@@ -74,18 +75,22 @@ Review of the following:
 *  Identification of 4 main [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) for testing. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
 * Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement) including the use of colour visualisations as a motivator for data contribution.
 *  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
+*  Section of prototype name.
 
 
 ## Design Step 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
 The objective of Design Step 2 was to set-up and test a live prototype/demonstration model for an open data platform/visual database providing building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
+
 ### Method:
-* Special negotiation with UK's national mapping agency, Ordnance Survey, to access restricted, detailed, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for building attribute data capture purposes, via a Greater London Authority Licence (2016);
-* Application submission for, and securing of first stage funding to allow for appointment of a technical architect to build platform and a graphic designer to work on interface graphic design- from Historic England (2017);
-* Set-up of GitHub open code respository and working environment for prototype development team. including non-coder researcher training in using GitHib to raise issues, write design briefs and collaborate on feature development; 
-* Open code development to allow for transformation of OS MasterMap vectorised footprint data into raster tiles, to both protect OS copyright and allow for data capture, collation and visualisation to begin;
-* Development of main data category graphic with graphic designer- operating as interface keypad and as platform logo-and graphics for interface
+* Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
+* Negotiation with the Greater London Authority regarding access to OSMasterMap via its public sector mapping agreement Licence (2016);
+* Pre-Application discussion and submission of applications for funding for appointment of a technical architect to build platform, plus design support to work on interface graphic design (2017);
+* Set-up of GitHub open code respository and working environment by technical architect;
+* Training of non-technical researchers on GitHib - re raising issue and design briefs, and co-working on interface feature development; 
+* Transformation by techanical architect of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
+* Fine tuning of main category selection by research lead and representation, working with graphic designer, as simple, striking, colour graphic able to operate as the interface keypad visual, and as the platform logo; 
 * Develop of mock up main interface pages - look and operation with graphic designer;
 * Consultation with technical architect and stakeholders on mocks ups and integration of feedback into interface design;
 * Request for, and securing of logos from public institutions to increase trust in platform; 
