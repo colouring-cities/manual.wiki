@@ -117,11 +117,12 @@ Securing of first & second stage funding at UCL: First stage Historic England. S
 
 ## **Design stage 2b. Testing and evaluation of data capture and verification methods**
 ### Introduction
-Since 2015, six data capture methods have begun to be tested. These are: 
-* open bulk upload of existing datasets; 
-* crowdsouring/manual data upload of new data at building level; 
-automated generation of new data using inference or other computational methods;
-live streaming of public datasets using existing APIs. Work has not been linear and all methods continue to be experimented with and improved.  Experimentation has concluded that each of the fou data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
+Since 2015, four methods of capture and integration of data on stocks have begun to be tested. Further information these are provided in the Data Capture section of the manual These are: 
+* Open bulk upload of existing datasets (current composition and performance data); 
+* Crowdsouring/manual upload of new data building-by-building (current composition, performance and dynamics data); 
+* Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
+* Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data).
+ Work has not been linear and all methods continue to be experimented with and improved.  Experimentation has concluded that each of the fou data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
 
 
 ### A. Open data bulk upload of existing data
