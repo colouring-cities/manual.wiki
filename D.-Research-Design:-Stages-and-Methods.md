@@ -78,7 +78,7 @@ Review of the following:
 *  Section of prototype name.
 
 
-## Design Step 2: Prototype/demonstration model design, construction and testing.
+## Design Stage 2: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
 The objective of Design Step 2 was to set-up and test the live prototype/demonstration model and begin to provide access to open building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
@@ -104,8 +104,9 @@ The objective of Design Step 2 was to set-up and test the live prototype/demonst
 * 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
 
 ### Key outputs 
-* Operational prototype platform; 
-* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
+* Unique agreement to use highest quality building footprints available for Greater London to experiment with data capture and release method;
+* Colouring London operational prototype platform https://colouringlondon.org/; 
+Colouring London GitHub site 
 * Activation of all 12 main data categories and over 50% of planned subcategories; 
 * Open code release on GitHub;
 * Archiving of iterations on GitHub. 
