@@ -72,7 +72,7 @@ Review of the following:
 *  Section of [London as the prototype city](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city);
 *  Identification of [building footprints](https://github.com/colouring-cities/manual/wiki/M02.-CCRP-Building-Footprint-sources) as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
 *  Identification of the need to include short-term and long-term [dynamics data](https://github.com/colouring-cities/manual/wiki/G3.-Data-Capture) and performance assessment tools; 
-*  Identification of 4 main [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) for testing. Moderated bulk upload of open datasets (manual updating); live streaming of public datasets using existing APIs; crowdsourcing at building level; and automated generation of bulk data using inference and computer vision. 
+*  Identification of six key [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) to be tested.
 * Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement) including the use of colour visualisations as a motivator for data contribution.
 *  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
 *  Section of prototype name.
@@ -117,7 +117,11 @@ Securing of first & second stage funding at UCL: First stage Historic England. S
 
 ## **Design stage 2b. Testing and evaluation of data capture and verification methods**
 ### Introduction
-Since 2015 four data capture methods have been tested. These are: open bulk upload of existing data; crowdsouring/manual data upload of new data at building level; automated generation of new data using inference or other computational methods; and live streaming of public datasets using existing APIs. Work has not been undertaken in a linear way and all methods continue to be experimented with and improved.  Experimentation has concluded that all data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
+Since 2015, six data capture methods have begun to be tested. These are: 
+* open bulk upload of existing datasets; 
+* crowdsouring/manual data upload of new data at building level; 
+automated generation of new data using inference or other computational methods;
+live streaming of public datasets using existing APIs. Work has not been linear and all methods continue to be experimented with and improved.  Experimentation has concluded that each of the fou data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
 
 
 ### A. Open data bulk upload of existing data
