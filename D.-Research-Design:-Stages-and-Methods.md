@@ -20,6 +20,9 @@ The CCRP's main research goals are to produce:
 * CCRP open-source code that is able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
 
+***
+
+
 ## Overview of Design Stages
 
 CCRP design steps are outlined below:
@@ -40,6 +43,8 @@ CCRP design steps are outlined below:
 
 * **Design Stage 7**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
+
+***
 
 
 ## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
@@ -78,6 +83,9 @@ Review of the following:
 *  Section of prototype name.
 
 
+***
+
+
 ## Design Stage 2a: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
@@ -111,8 +119,10 @@ The objective of Design Stage 2 was to set-up and test the live prototype/demons
 * Colouring London Logo design;
 * Activation of all 12 main data categories and over 50% of planned subcategories; 
 * Archiving of iterations on GitHub;
-Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK);
-* Testing of data capture and verification methods.
+* Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
+
+
+***
 
 
 ## **Design stage 2b. Testing and evaluation of data capture and verification methods**
@@ -229,6 +239,8 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 
 
+***
+
 
 ## Design Stage 5. Tool application and validation.
 * Development of a framework allowing for testing of data structuring; 
@@ -264,6 +276,10 @@ Github entries
 * testing of low cost operational model
 * Open manual with individually edited country pages
 
+
+***
+
+
 ## Design Stage 6: Tool sustainability
 
 ## Objective 
@@ -281,6 +297,8 @@ To reflect on the process of creating Colouring London, its potential value and 
 
 
 
+
+***
 
 
 
