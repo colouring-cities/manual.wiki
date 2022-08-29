@@ -122,10 +122,12 @@ Since 2015, four methods of capture and integration of data on stocks have begun
 * Crowdsouring/manual upload of new data building-by-building (current composition, performance and dynamics data); 
 * Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
 * Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data).
- Work has not been linear and all methods continue to be experimented with and improved.  Experimentation has concluded that each of the fou data capture methods are required to maximise quality and coverage of datasets and that feedback loops between methods are essential in this process. Work in this areas has also includes the introduction over time of mechanisms designed to improve, and allow for assessment of, data accuracy. Methods experimented with, for each, to-date, are recorded below, with work planned for 2022/23 also included.
+* In addition work has been undertaken on verification methods.
+Work has not been linear and methods continue to be experimented, with a key area of future work identified as necessary to improve data accuracy and coverage being feedback loops between methods. Methods used to-date as well as those planned for testing in 2022/23 are summarised below.
 
 
-### A. Open data bulk upload of existing data
+### 2b.1. Open bulk upload of existing datasets
+Summary: This relates to 
 
 **Method**
 * Produce an initial rapid assessment of open data availability for UK/London for prototype development;
