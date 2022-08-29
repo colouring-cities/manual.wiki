@@ -46,7 +46,7 @@ Eight CCRP design steps are outlined below:
 ### Introduction
 * The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review of 350 papers, websites and other relevant documents, undertaken between 2015 and 2018, by the Centre for Advance Spatial Analysis, University College London, and funded by an Engineering and Physical Sciences Research Council doctoral grant. 
 
-### Method.
+### Method
 Review of the following: 
 *  Relevance of open building attribute data release to the United Nation's Sustainable Development Goal no.11 and the New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
 *  Academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
@@ -63,7 +63,7 @@ Review of the following:
 *  Suitable funding sources for prototype/demonstration set-up;
 *  Suitable prototype names able to stimulate interest from diverse stakeholders in actively engaging in knowledge exchange about buildings and cities.
 
-### Resources/data accessed for UK prototype 'Colouring London'
+### Resources/data accessed
 * United Nations Sustainable Development Goals](https://habitat3.org/the-new-urban-agenda/) *  [Academic publication and other documents](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References) including those relation to building attribute requirements for studies into building sustainability, diversity and urban resilience, lifespan extension, urban complexity, urban morphology, and rule-based spatial modelling, and automated methods of attribute data geneneration *  UK government information on climate change targets and goals, and UK response to New Urban Agenda draft  *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage, energy and environmental data provision  * Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona) *  [International property tax building age visualisations] (https://github.com/colouring-cities/manual/wiki/N9-Appendix.-International-property-tax-visualisations) * Information on London as global hub  *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society) *  Historical maps of London 1786-1990 and [Colour-coded building maps of London 1800-1950](https://github.com/colouring-cities/manual/wiki/N5:-Appendix-5.-Colouring-London.-Choice-of-London-as-CCRP-prototype-city) (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the [Building Exploratory](https://github.com/colouring-cities/manual/wiki/N6.-Appendix-6.-The-Building-Exploratory)'s model for local physical/digital knowledge exchange centres on stocks  *  Expert interviews with [UK/London stakeholders](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022).
 
 ### Outputs
@@ -101,7 +101,17 @@ The objective of Design Step 2 was to set-up and test the live prototype/demonst
 * Testing of design capture methods and of application of specific captured data types in specific research contexts (see Design Stage 3). 
 
 ### Resources/data 
-100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough; 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs; comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs; OS MasterMap polygons for UK; Open OS map layers for Britain; Arc GIS licenced software; InDesign licenced software; the GitHub open repository; VU.CITY 3D model of London; Historical OS maps for London (1875, 1890, 1960). 
+* 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough
+* 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs 
+* comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs
+* Historical OS maps for London (1875, 1890, 1960)
+* OS MasterMap footprints for London
+* Open OS map layers for Britain
+* ESRI Arc GIS licenced software
+* InDesign licenced software
+* GitHub open repository
+* Testing of data value by collaborators using UCL Building stock model for London, VU.CITY 3D model of London, Procedural London (Dr Flora Roumpani).
+
 
 ### Key outputs 
 * Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
