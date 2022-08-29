@@ -22,23 +22,23 @@ The CCRP's main research goals are to produce:
 
 ## Overview of Design Stages
 
-Eight CCRP design steps are outlined below:
+CCRP design steps are outlined below:
 
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2016-19);
 
-* **Design Stage 2**: Colouring London prototype design: footprint access, construction and funding and acivation;
+* **Design Stage 2a**: Colouring London prototype design: footprint access, construction and funding and acivation;
 
-* **Design Stage 3**: Data capture and data quality: methods and testing;
+* **Design Stage 2b**: Data capture and data quality: methods and testing;
 
-* **Design Stage 4**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
+* **Design Stage 3**: Set-up of Colouring Cities Research Programme (CCRP): development of protocols, ethics framework and sustainable governance model ;
 
-* **Design Stage 5**: Application of prototype open-source code and validation by international academic partners;
+* **Design Stage 4**: Application of prototype open-source code and validation by international academic partners;
 
-* **Design Stage 6**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications;
+* **Design Stage 5**: Integration of 'Showcase' features facilitating  knowledge sharing across countries in relation to data applications;
 
-* **Design Stage 7**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation;
+* **Design Stage 6**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation;
 
-* **Design Stage 8**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
+* **Design Stage 7**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders.
 
 
 
@@ -78,10 +78,10 @@ Review of the following:
 *  Section of prototype name.
 
 
-## Design Stage 2: Prototype/demonstration model design, construction and testing.
+## Design Stage 2a: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Step 2 was to set-up and test the live prototype/demonstration model and begin to provide access to open building attribute data at building level. The prototype, [Colouring London] (https://colouringlondon.org/) was built at University College from 2017, and its first iteration released live in 2018. It has since been developed incrementally, live; from 2020 moving to the Alan Turing Institute.  Interface design features and subcategory are however not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries is currently being set up, as discussed in Design Step 4. 
+The objective of Design Stage 2 was to set-up and test the live prototype/demonstration model and begin to provide access to open building attribute data at building level. The stage, for clarity, has been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which describes the testing and of specific data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features built incrementally and tested live. From 2020 r & d work on the prototype moved to the Alan Turing Institute.  NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
 
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
@@ -98,19 +98,21 @@ The objective of Design Step 2 was to set-up and test the live prototype/demonst
 * Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
 * Live release of platform (2018), public release;
 * testing of feature design and implementation including application and securing of specific feature design related grants;
-* Testing of design capture methods and of application of specific captured data types in specific research contexts (see Design Stage 3). 
+* Testing of design capture methods and verification methods;
+* Application of specific captured data types in specific research contexts (see Design Stage 3 ADD). 
 
 ### Resources/data 
 * 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
 
 ### Key outputs 
-* Unique agreement to use highest quality building footprints available for Greater London to experiment with data capture and release method;
 * Colouring London operational prototype platform https://colouringlondon.org/; 
-Colouring London GitHub site 
+* Colouring London GitHub site providing open-source code: https://github.com/colouring-cities/colouring-london;
+* Unique agreement with Ordnance Survey to use highest quality building footprints available for Greater London to experiment with data capture and release method;
+* Colouring London Logo design;
 * Activation of all 12 main data categories and over 50% of planned subcategories; 
-* Open code release on GitHub;
-* Archiving of iterations on GitHub. 
-* Development of new methods of capturing of dynamics data through transposition of text based information into spatial statistics
+* Archiving of iterations on GitHub;
+Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK);
+* Testing of data capture and verification methods.
 
 
 
