@@ -101,27 +101,16 @@ The objective of Design Step 2 was to set-up and test the live prototype/demonst
 * Testing of design capture methods and of application of specific captured data types in specific research contexts (see Design Stage 3). 
 
 ### Resources/data 
-* 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough
-* 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs 
-* comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs
-* Historical OS maps for London (1875, 1890, 1960)
-* OS MasterMap footprints for London
-* Open OS map layers for Britain
-* ESRI Arc GIS licenced software
-* InDesign licenced software
-* GitHub open repository
-* Testing of data value by collaborators using UCL Building stock model for London, VU.CITY 3D model of London, Procedural London (Dr Flora Roumpani).
-
+* 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
 
 ### Key outputs 
-* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
 * Operational prototype platform; 
-* Activation of all 12 main data categories and of over 50% of planned subcategories - (delays on full activation continue to be affected by funding required for software engineering time); 
-* Open code availability on GitHub
+* Permissions for access to the highest quality building footprints available for Greater London - first time permitted for use in this way;
+* Activation of all 12 main data categories and over 50% of planned subcategories; 
+* Open code release on GitHub;
 * Archiving of iterations on GitHub. 
-* New methods of capturing of dynamics data including New tools allowing for direct transfer of knowledge and data between historic environment specialists and scientists through the simple transposition of text based information into spatial statistics
-* Development of a framework allowing for testing of data structuring; 
-* Development of a low cost operational model
+* Development of new methods of capturing of dynamics data through transposition of text based information into spatial statistics
+
 
 
 ## **Design stage 3. Assessment of data capture and verification methods**
@@ -233,6 +222,8 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 
 
 ## Design Stage 5. Tool application and validation.
+* Development of a framework allowing for testing of data structuring; 
+* Development of a low cost operational model
 
 * Ongoing fundraising for secure team;
 * 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
