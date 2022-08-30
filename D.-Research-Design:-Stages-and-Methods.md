@@ -2,16 +2,16 @@ In process of being edited. Editor Polly Hudson
 
 ## Summary of Research Goals
 
-The principal research question posed by the Colouring Cities Research Programme asks:
+The Colouring Cities Research Programme (CCRP) is an academic research programme designed to support the release of open data about the building stock, and to advance [reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome.htmlsupport). The specific research question posed by the Programme is as follows:
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The Colouring Cities Research Programme (CCRP) tests multiple methods relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks. Research and development on the Colouring London prototype was initially undertaken (2015 and 2019) at the Centre for Advanced Spatial Analysis, University College London. Since 2020 the CCRP has been run by The Alan Turing Institute and also includes management of the Colouring London and Colouring Britain platforms. R&D work relating to specific Design Steps is also carried out in parallel by international [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates), with resulting open-source code shared on GitHub for integration and testing by the group. 
+The CCRP tests multiple methods relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks. A summary of these, as well as planed development steps is set out below. Research and development on its Colouring London prototype was initially undertaken (2015 and 2019) at the Centre for Advanced Spatial Analysis, University College London. Since 2020 prototype development and the CCRP have been managed by The Alan Turing Institute. R&D work relating to specific Design Steps is also carried out in parallel by international [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates), with resulting open-source code shared on GitHub for integration and testing by the group. 
 
 The CCRP's main research goals are to produce: 
 
-* Geospatial data on stocks, provided by CCRP platforms, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and to help advance the United Nation's New Urban Agenda;
-* Data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
+* Open geospatial data on stocks, accessible via CCRP platforms, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
+* Open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
 * Data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
 * Platforms that maximise openness and accessibility of geospatial data for all stakeholders;
 * Platforms that increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
@@ -25,7 +25,7 @@ The CCRP's main research goals are to produce:
 
 ## Overview of Design Stages
 
-CCRP design stages are outlined below:. Stages 1 to 4 are complete or in the process of testing. Stages 5-7 are planned for testing 2023/4.
+CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process of testing. Stages 5-7 are planned for 2023/4.
 
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2015-18);
 
@@ -89,7 +89,7 @@ Review of the following:
 ## Design Stage 2a: Prototype/demonstration model design, construction and testing.
 
 ### Introduction
-The objective of Design Stage 2 was to set-up and test the live prototype/demonstration model and begin to provide access to open building attribute data at building level. The stage, for clarity, has been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which describes the testing and of specific data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features built incrementally and tested live. From 2020 r & d work on the prototype moved to the Alan Turing Institute.  NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
+The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage has, for clarity, been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which summarises methods for testing of four data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
 
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
@@ -138,14 +138,14 @@ Work has not been linear and methods continue to be experimented, with a key are
 
 ### 2b.1 Bulk upload of existing datasets
 **Summary**
-Existing open datasets were first identified and uploaded manually, where data did not heave to be cleaned. 
+Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available and often required extensive cleaning [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021). Specific datasets, such as protected buildings, known to be difficult to integrate were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
 **Method**
-* Initial rapid assessment of open data availability for UK/London for prototype development;
+* Rapid assessment of open data availability for UK/London for prototype development;
 * Detailed assessment of open data availability for the UK/London for prototype development (including consultation with stakeholders); 
-* Development of relationships with public institutions holding necessary but restricted datasets (e.g. Ordnance Survey) required for prototype development and explore ways of releasing/accessing data in novel ways that benefit individual institutions and platform goals;  
-* First step to semi automated process of upload;
-First stage development of national networks of acadaemic and other and public institutions interested in moderating datasets within their remit or relevant to their research of relevance;
+* Development of relationships with public institutions either holding necessary but restricted datasets (e.g. Ordnance Survey), or that hold specific  datasets that require extensive work to map (e.g. Historic England), and explore ways of releasing/accessing data in novel ways that help meet goals for both parties;  
+* Technical work on code to facilitate bulk upload;
+Development of national networks of acadaemic and other and public institutions interested in moderating datasets within their remit or relevant to their research of relevance;
 * Work with specific national institutions to test the value to these of collaborative working on (See N8 Appendix 
 * Exploration the potential of an automatic queuing system for open bulk uploads, a
 
@@ -153,15 +153,14 @@ First stage development of national networks of acadaemic and other and public i
 * Existing relevant open datasets for London including conservation area data for London derived from local authorities, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap ID data.
 
 **Outputs**
-* Assessment of open building attribute data availability for London and UK. See [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
+* Assessment of open building attribute data availability for London and UK. 
 * Set-up of informal network of academic/public institutions interested in regional/national engagement (including Universities of Loughborough, Birmingham, Portsmouth and Bradford).
 
 **Planned outputs/Improvements 2022/3**
 * Open code for automatic queuing system for data moderation (due 2023)
 * Construction of CCRP template for institution-based moderator networks, and testing in UK.
 
-**Comments**
-Once the prototype was developed, open datasets were manually uploaded to the platform as time permitted. All bulk uploads are now considered to require moderation owing to the potential for high quality data to be overwritten with poorer quality data, potential for malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume through bulk uploads and sharing time/costs. 
+
 
 
 ### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
