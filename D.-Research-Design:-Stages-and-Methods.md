@@ -138,7 +138,7 @@ Work has not been linear and methods continue to be experimented, with a key are
 
 ### 2b.1 Bulk upload of existing datasets
 **Summary**
-Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/listed buildings. Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
+Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/[listed buildings](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
 **Method**
 * Rapid assessment of open data availability for UK/London for prototype development;
@@ -150,7 +150,7 @@ Identification and upload of existing open datasets were the obvious starting po
 * Initial exploration of the potential of an automatic queuing system for open bulk uploads.
 
 **Resources/data accessed**
-* Websites and other sources providing information on open data availability for London see [Appendix 3] (https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021)
+* Websites and other sources providing information on open data availability for London see [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021);
 * Open datasets for London including conservation area data, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap IDs.
 
 **Outputs**
@@ -180,7 +180,7 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 **Post prototype set-up testing**
 *  Integration of features including  instant colouring of footprints, copy and dynamic data capture tools  to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
 Capture of data by Colouring London contributors;
-*  Working group of national/regional historic environment specialists assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
+*  Working group of national/regional historic environment specialists assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703)relating to specific areas of expertise to encourage data upload via their networks. 
  
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -210,7 +210,7 @@ Automated methods of data capture were identified in Design Stage 1 as neing The
 **Method**
 * Review current studies testing attribute generation using inference;
 * Identify and integrate any available open datasets used within these studies;
-* Use historical network to infer land use and building age attribute. See [N7 Appendix] (https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
+* Use historical network to infer land use and building age attribute. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
 * Begin to explore feedback loops between automated approaches and manual crowdsourcing to improve data quality;
 * Begin to develop algorithms for typology capture using footprint only (add ref);
 * Set up informal international partnerships with a view to extraction of historical footprint data using computer vision approaches working with the Alan Turing Institute [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage).
