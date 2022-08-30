@@ -6,18 +6,18 @@ The Colouring Cities Research Programme (CCRP) is an academic research programme
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
-The CCRP tests multiple methods relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks. A summary of these, as well as planed development steps is set out below. Research and development on its Colouring London prototype was initially undertaken (2015 and 2019) at the Centre for Advanced Spatial Analysis, University College London. Since 2020 prototype development and the CCRP have been managed by The Alan Turing Institute. R&D work relating to specific Design Steps is also carried out in parallel by international [CCRP academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates), with resulting open-source code shared on GitHub for integration and testing by the group. 
+In this section methods tested relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks are summarised along with future planed development steps. Research and development on the CCRP prototype, Colouring London, was undertaken  between 2015 and 2019 at University College London and since 2020, has been managed by The Alan Turing Institute and continued to be developed as part of the international Colouring Cities research programme in collaboration with CCRP academic partners. 
 
-The CCRP's main research goals are to produce: 
+The CCRP's main research goals in terms of Colouring Cities platform design can be summarised as follows. To produce platforms that: 
 
-* Open geospatial data on stocks, accessible via CCRP platforms, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
-* Open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
-* Data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
-* Platforms that maximise openness and accessibility of geospatial data for all stakeholders;
-* Platforms that increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
-* Platforms that increase opportunites for integrating diverse geospatial data capture methods and testing feedback loops between these;
-* Platforms that are open, inclusive, trustworthy, and drive up ethical standards relating to building attribute data and its application;
-* CCRP open-source code that is able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
+* Release open geospatial data on building stock, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
+* Release open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
+* Release ata of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
+* Maximise accessibility for all stakeholders;
+* Increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
+* Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
+* Are open, inclusive, trustworthy, and drive up ethical standards relating to building attribute data and its application;
+* Are built using open-source able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
 
 
 ***
