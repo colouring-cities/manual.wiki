@@ -164,27 +164,23 @@ Identification and upload of existing open datasets were the obvious starting po
 * Operational moderator system for UK prototype;
 * Construction of CCRP template for moderator networks and testing with CCRP partners.
 
-### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing (2015-2017)
+### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing and data quality assessment (2015-2017)
 **Summary**
-Testing of manual upload, and crowdsourcing, at building level was undertaken in two stages. The first was undertaken before platform development  platform . In BetweeThe objective of testing To assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype;
-* To define and address potential problems, and assess feature requirements in relation to contributor skills, knowledge and needs;
-* To generate a sufficiently large sample to test hypotheses that support semi-automated data generation;
-* To generate a unique sample of building age data for London, to allow academic colleagues to experiment with this in a variety of ways;
-* To demonstrate that high-quality building attribute data can be easily generated through crowdsourcing at low cost;
-* To produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development.
+Crowdsourcing of building attribute data was identified in Design Stage 1 as an essential data capture method owing to high levels of fragmentation of knowledge/information about the building stock, and the fact that detailed information on specific building attributes such as building age, user feedback on quality, an information long-term dynamics can only be collected on a building-by-building basis. Testing of manual upload at building level has been undertaken in two stages. The first stage (2015-17) involved pre-prototype data capture for five datatypes using ArcGIS. The main objectives were to assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype; to define and address potential problems; to assess feature requirements in relation to contributor skills, knowledge and needs; and to generate a sufficiently large sample to test semi-automated data generation. This stage also looked to assess whether high-quality building attribute data can be easily generated through crowdsourcing at low cost, and to produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development, to generate a unique sample of building age data for London the value of which could be assessed through interest in use in various academic and commercial research contexts. Since the release of the prototype platform live in 2018 work has focused on response to feedback on the live site and the upload of new subcategories and improvement features. P
 
 **Method**
-**ArcGIS testing**
-*  Five data types were first selected for capture based on lack of open accessibility and relevance to 3D stock modelling for energy purposes, resilience analysis and the study of urban complexity. These were building age, location, number of storeys, current land use and original/historical land use/building typology.
-*  Building footprints and ArcGIS software were accessed via academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively. 
-*  Data was capture building by building for 21,000 buildings in the London Borough of Camden and c2,000 building in the adjacent City of Westminster over a two year period; 
-*  Spatial data visualisations were produced for age, storeys, land use and typology data. For further information see [Section N4](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17)). 
-*  Usefulness of datasets for specific applications were tested working with two UCL academic partners- UCL Energy Institute ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)), and Dr Flora Roumpani ([3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142));
-* Academic studies on crowdsourcing reviewed.
-**Crowdsourcing post prototype platform set-up**
-*  The Colouring London prototype platform was released live in 2018 and was officially launched by UCL in 2019 with footprints used to facilitate colouring by stakeholders. 
-*  The site continues to publicised in a limited way as an experimental platform owing to the fact that all data categories have not yet been implemented owing to the need for additional, funded research engineering time currently being sought (see also Design Stage 5 below); 
-*  A working group of national/regional historic environment specialists was assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
+**Pre-prototype set-up testing**
+*  Five data types were first selected for capture for which UK open datasets were not available (as part of data review as noted in 2b.1). These were building age, location, number of storeys, current land use and original/historical land use/building typology. Data were selected based on relevance to 3D stock modelling for energy and procedural modelling purposes, to resilience assessment and analysis of role of diversity of form, and to study of urban complexity within urban science; 
+*  OSMasterMap building footprints, and ArcGIS software, were accessed via UCL academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively; 
+*  Data was captured building by building for 21,000 buildings in the London Borough of Camden and c2,000 buildings in the adjacent City of Westminster over a two year period; 
+*  Spatial data visualisations were produced for age, storeys, land use and typology data; 
+*  Usefulness of datasets for specific applications were tested working with two UCL academic partners;
+*  Academic studies on crowdsourcing were reviewed to gain insight into contributor motivation and needs. 
+
+**Post prototype set-up testing**
+*  Integration of features including  instant colouring of footprints, copy and dynamic data capture tools  to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
+Capture of data by Colouring London contributors;
+*  Working group of national/regional historic environment specialists assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703) relating to specific areas of expertise to encourage data upload via their networks. 
  
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -195,15 +191,21 @@ Testing of manual upload, and crowdsourcing, at building level was undertaken in
 *  Ordnance Survey Open Maps (road names).
 
 **Outputs**
-*  Database development - c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
-*  Colour-coded visualisations of captured open building attribute data for use in consultation.
-*  Sample datasets generated for use by UCL Energy Institute and Dr Flora Roumpani (CASA, UCL) for testing (See paper references above).
-*  Colouring London/Britain Historic Environment Advisory Group.
+*  Open datasets produced by research team- c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
+* Open contributions from contributors ADD number - including over 40,000 age data entries from a single contributor account; 
+*  Colour-coded visualisations of captured open building attribute data for use in consultation;
+*  Academic paper reference re value of age data by UCL Energy Institute in context of energy modelling ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
+* Academic paper reference re value of age and land use data in context of 3D Procedural models by Dr Flora Roumpani [3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142);
+* Integration of data into VU.CITY commercial 3D planning models;
+
+**Planned outputs/Improvements 2022/3**
+* UK national publicity drives to increase stakeholder input involving moderator network
+Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features.    
 
 
-### 2b.3. Testing automated data capture using inference and computer vision (2018-19)
-**Objective**
-To test automated methods of data capture, and the generation of data using inference and computer vision, with a view to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to be verified by the crowd. 
+### 2b.3. Automated and semi-automated data capture using inference and computer vision (2018-19)
+**Summary**
+Automated methods of data capture were identified in Design Stage 1 as neing The main objective was to test methods of producing new bulk uploads to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to then be verified a building level by the crowd. The est a variety automated methods of data capture, and the generation of data using inference and computer vision, with a view
 
 **Method**
 * Review current studies testing attribute generation using inference;
