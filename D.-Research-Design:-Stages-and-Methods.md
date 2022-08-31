@@ -172,6 +172,9 @@ Identification and upload of existing open datasets were the obvious starting po
 * Use of examples of international CCRP platforms integrating open government datasets to drive open release of similar datasets in countries where access restrictions still apply. 
 
 
+![bulk upload](https://user-images.githubusercontent.com/42236514/187676819-637df603-8f2f-4bf4-b8d0-2b2fd6985a12.JPG)
+_Open bulk upload of UK DEC data (non-domestic energy performance ratings) _
+
 ***
 
 ### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing and data quality assessment (2015-2017)
@@ -218,6 +221,8 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 * Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features;
 * Testing of integration of historical building footprints on Colouring London, to facilitate crowdsourcing of dynamics data from historians.    
 
+![age open manual](https://user-images.githubusercontent.com/42236514/187676150-cbc465d0-079b-41bd-9fe2-f46794aeb9a4.JPG)
+_Building age data from UCL study combined with data crowdsourced using Colouring London from professional and non-professional historians_
 
 ***
 
