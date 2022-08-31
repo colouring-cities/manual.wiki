@@ -80,7 +80,7 @@ Review of the following:
 *  Identification of six key [data capture methods](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods) to be tested.
 *  Identification of need for features and mechanisms that facilitate [multi-stakeholder engagement](https://github.com/colouring-cities/manual/wiki/H.-Inclusive-interface-design-and-diverse-audience-engagement) including the use of colour visualisations as a motivator for data contribution.
 *  Selection of open GIS based interface using building footprints to capture, collate and visualise attribute data at building level;
-*  Section of prototype name.
+*  Selection of prototype name.
 
 
 ***
