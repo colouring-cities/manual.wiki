@@ -48,7 +48,7 @@ CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process
 
 
 ## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
-### Overview
+### Overview and objectives
 * The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review of 350 papers, websites and other relevant documents, undertaken between 2015 and 2018, by the Centre for Advance Spatial Analysis, University College London, and funded by an Engineering and Physical Sciences Research Council doctoral grant. 
 
 ### Method
@@ -88,7 +88,7 @@ Review of the following:
 
 ## Design Stage 2a: Prototype/demonstration model design, construction and testing.
 
-### Overview
+### Overview and objectives
 The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage has, for clarity, been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which summarises methods for testing of four data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
 
 ### Method:
@@ -140,7 +140,7 @@ Work has not been linear and methods continue to be experimented, with a key are
 
 
 ### 2b.1 Bulk upload of existing datasets
-**Overview**
+**Overview and Objectives**
 Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/[listed buildings](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
 **Method**
@@ -169,8 +169,11 @@ Identification and upload of existing open datasets were the obvious starting po
 * Construction of CCRP template for moderator networks and testing with CCRP partners;
 * Use of examples of international CCRP platforms integrating open government datasets to drive open release of similar datasets in countries where access restrictions still apply. 
 
+
+***
+
 ### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing and data quality assessment (2015-2017)
-**Summary**
+**Overview and Objectives**
 Crowdsourcing of building attribute data was identified in Design Stage 1 as an essential data capture method owing to high levels of fragmentation of knowledge/information about the building stock, and the fact that detailed information on specific building attributes such as building age, user feedback on quality, an information long-term dynamics can only be collected on a building-by-building basis. Testing of manual upload at building level has been undertaken in two stages. The first stage (2015-17) involved pre-prototype data capture for five datatypes using ArcGIS. The main objectives were to assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype; to define and address potential problems; to assess feature requirements in relation to contributor skills, knowledge and needs; and to generate a sufficiently large sample to test semi-automated data generation. This stage also looked to assess whether high-quality building attribute data can be easily generated through crowdsourcing at low cost, and to produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development, to generate a unique sample of building age data for London the value of which could be assessed through interest in use in various academic and commercial research contexts. Since the release of the prototype platform live in 2018 work has focused on response to feedback on the live site and the upload of new subcategories and improvement features. P
 
 **Method**
@@ -214,8 +217,11 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 * Testing of integration of historical building footprints on Colouring London, to facilitate crowdsourcing of dynamics data from historians.    
 
 
+***
+
+
 ### 2b.3. Automated and semi-automated data capture (2018-19)
-**Summary**
+**Overview and objectives**
 A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
@@ -243,15 +249,17 @@ A number of methods of potential value relating to the automated capture of new 
 
 
 **Planned outputs/Improvements 2022/3**
-* Upload and checking of inferred data for multiple current attributes;
-* Experimentation with vectorisation of historical maps and generation of open historical footprints;
-* Development of algorithms designed to geolocate and classify typologies using building footprint data;
+* Upload and checking of inferred data for multiple attributes across countries;
+* Experimentation with vectorisation of historical maps and generation of open historical footprints using the Colouring London prototype;
+* Development of algorithms with research collaborators to geolocate and classify typologies, using building footprint data, across countries.
 
 
+
+***
 
 
 ### 2b.4: Testing of live streaming of public datasets
-**Objectives**
+**Overview and objectives**
 For certain datasets, where APIs already exist, live streaming of datasets is possible. This maximises efficiency in integration of datasets and is particularly important for those datasets likely to quickly go out of date.  Examples for datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Regarding live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
 **Methods**
@@ -268,6 +276,10 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 ### Planned outputs/improvements relating to data capture methods 2022/3
 * Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
+
+
+***
+
 
 2b.5 Verification 
 
