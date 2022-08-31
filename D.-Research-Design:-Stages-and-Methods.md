@@ -48,7 +48,7 @@ CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process
 
 
 ## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
-### Introduction
+### Overview
 * The objective of the first design stage was to develop a theoretical framework providing a rationale and context for the choice of data types, data structuring, data capture methods, visualisation and open release, and to demonstrate the grounding of these choices in established ideas. This involved an extensive literature review of 350 papers, websites and other relevant documents, undertaken between 2015 and 2018, by the Centre for Advance Spatial Analysis, University College London, and funded by an Engineering and Physical Sciences Research Council doctoral grant. 
 
 ### Method
@@ -88,7 +88,7 @@ Review of the following:
 
 ## Design Stage 2a: Prototype/demonstration model design, construction and testing.
 
-### Introduction
+### Overview
 The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage has, for clarity, been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which summarises methods for testing of four data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
 
 ### Method:
@@ -140,7 +140,7 @@ Work has not been linear and methods continue to be experimented, with a key are
 
 
 ### 2b.1 Bulk upload of existing datasets
-**Summary**
+**Overview**
 Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/[listed buildings](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
 **Method**
@@ -206,14 +206,14 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 * Integration of data into VU.CITY commercial 3D planning models.
 
 **Planned outputs/Improvements 2022/3**
-* Development of UK model for academic/institutional moderator networks able to harness stakeholder knowledge and increase crowdsourced input;
+* Development of model for academic/institutional moderator networking to facilitate harnessing of stakeholder knowledge and increase crowdsourced input;
 * Improvement of interface features to make the process of contributing data more interesting, particularly verification;
 Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features.    
 
 
-### 2b.3. Automated and semi-automated data capture using inference and computer vision (2018-19)
+### 2b.3. Automated and semi-automated data capture (2018-19)
 **Summary**
-Automated methods of data capture were identified in Design Stage 1 as neing The main objective was to test methods of producing new bulk uploads to increasing the speed, efficiency and volume of data, and to producing large-scale draft datasets able to then be verified a building level by the crowd. The est a variety automated methods of data capture, and the generation of data using inference and computer vision, with a view
+A number of automated methods of data capture were identified in Design Stage 1 as of relevance. These included data generated using computer vision (i.e. the automated extraction of data from images), inference from other attributes (e.g. simply inferring a specific roofshape for all buldings with a certain building footprint and of a certain age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedbackloop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
 * Review current studies testing attribute generation using inference;
