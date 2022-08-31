@@ -146,8 +146,9 @@ Identification and upload of existing open datasets were the obvious starting po
 * Development of relationships with public institutions either holding necessary but restricted datasets (e.g. Ordnance Survey), or that hold specific  datasets that require extensive work to map (e.g. Historic England), and explore ways of releasing/accessing data in novel ways that help meet goals for both parties;  
 * Work on open code to facilitate bulk upload;
 * Development of national networks of academic and other and public institutions interested in moderating datasets within their remit or relevant to their research of relevance;
-* Co-working with national institutions to integrate complex datasets and assess the value of collaborative working (ADD Appendix) 
+* Co-working with national institutions to integrate complex datasets and assess the value of collaborative working (ADD Appendix); 
 * Initial exploration of the potential of an automatic queuing system for open bulk uploads.
+* Evaluation and design of relevant new platform features.
 
 **Resources/data accessed**
 * Websites and other sources providing information on open data availability for London see [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021);
@@ -170,17 +171,20 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 
 **Method**
 **Pre-prototype set-up testing**
-*  Five data types were first selected for capture for which UK open datasets were not available (as part of data review as noted in 2b.1). These were building age, location, number of storeys, current land use and original/historical land use/building typology. Data were selected based on relevance to 3D stock modelling for energy and procedural modelling purposes, to resilience assessment and analysis of role of diversity of form, and to study of urban complexity within urban science; 
-*  OSMasterMap building footprints, and ArcGIS software, were accessed via UCL academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively; 
-*  Data was captured building by building for 21,000 buildings in the London Borough of Camden and c2,000 buildings in the adjacent City of Westminster over a two year period; 
-*  Spatial data visualisations were produced for age, storeys, land use and typology data; 
-*  Usefulness of datasets for specific applications were tested working with two UCL academic partners;
-*  Academic studies on crowdsourcing were reviewed to gain insight into contributor motivation and needs. 
+*  Selection of five data types for capture at building level, for which UK open datasets were not available (as part of data review as noted in 2b.1): Building age, location, number of storeys, current land use and original/historical land use/building typology. Selection based on relevance to 3D stock modelling for energy and procedural modelling purposes, to resilience assessment and analysis of role of diversity of form, and to study of urban complexity within urban science; 
+*  Accessing of OSMasterMap building footprints, and ArcGIS software, were accessed via UCL academic licences from Ordnance Survey (the UK's national mapping agency) and ESRI respectively; 
+*  Captured of new building level data for c21,000 buildings in the London Borough of Camden and c2,000 buildings in the adjacent City of Westminster over a two year period; 
+*  Visualisation of captured data for age, storeys, land use and typology data; 
+*  Assessment of usefulness of building age data captured by selected academic and commercial partners;
+*  Review of academic studies on crowdsourcing to gain insight into contributor motivation and needs.
+*  Evaluation and design of relevant new platform features to support crowdsourcing and verification of attribute data particularly by local civic groups and the historic environment sector. 
 
 **Post prototype set-up testing**
-*  Integration of features including  instant colouring of footprints, copy and dynamic data capture tools  to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
-Capture of data by Colouring London contributors;
-*  Working group of national/regional historic environment specialists assembled to facilitate publicity with voluntary data uploading. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703)relating to specific areas of expertise to encourage data upload via their networks. 
+*  Integration of features including instant colouring of footprints, copy and dynamic data capture tools  to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
+* Integration and testing of data verification tools;
+* Capture of data for multiple categories by Colouring London contributors from 2018- with subcategories added and tested incrementally as engineering time permitted;
+* Set-up of Working group of national/regional historic environment specialists assembled as a test case for moderation of data and to facilitate publicity across voluntary groups to encourage data inout. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703)relating to specific areas of expertise to encourage data upload via their networks. 
+* Expansion of data contributor networks across sectors and ongoing consultation/discussion on relevant new subcategories and features.
  
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -191,15 +195,16 @@ Capture of data by Colouring London contributors;
 *  Ordnance Survey Open Maps (road names).
 
 **Outputs**
-*  Open datasets produced by research team- c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
-* Open contributions from contributors ADD number - including over 40,000 age data entries from a single contributor account; 
+*  Open datasets produced at UCL for c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
+*  Open contributions from contributors ADD stats - including over 40,000 age data entries from a single contributor account; 
 *  Colour-coded visualisations of captured open building attribute data for use in consultation;
-*  Academic paper reference re value of age data by UCL Energy Institute in context of energy modelling ([energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
+*  Academic paper references re value of age data by UCL Energy Institute in context of energy modelling [energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
 * Academic paper reference re value of age and land use data in context of 3D Procedural models by Dr Flora Roumpani [3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142);
-* Integration of data into VU.CITY commercial 3D planning models;
+* Integration of data into VU.CITY commercial 3D planning models.
 
 **Planned outputs/Improvements 2022/3**
-* UK national publicity drives to increase stakeholder input involving moderator network
+* Development of UK model for academic/institutional moderator networks able to harness stakeholder knowledge and increase crowdsourced input;
+* Improvement of interface features to make the process of contributing data more interesting, particularly verification;
 Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features.    
 
 
