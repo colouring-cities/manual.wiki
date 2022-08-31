@@ -33,15 +33,17 @@ CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process
 
 * **Design Stage 2b**: Evaluation of data capture and verification methods and prototype testing (2015 to current);
 
-* **Design Stage 3**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model (2020-current);
+* **Design Stage 3**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model to allow for efficient, low cost programme management and easy international expansion (2020-current);
 
 * **Design Stage 4**: Application of prototype open-source code and validation by international academic partners (2019 to current);
 
-* **Design Stage 5**: Integration of 'Showcase' features facilitating  knowledge sharing relating to data applications (Planned 2023);
+* **Design Stage 5**: Co-development of features with CCRP partners (Planned 2023);
 
-* **Design Stage 6**: Exploration of data using AI and machine learning approaches to explore stocks as dynamic systems, locked-in patterns and rules of operation (Planned 2023/4);
+* **Design Stage 6**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
-* **Design Stage 7**: Integration of other types of national infrastructure data in collaboration with relevant stakeholders (Planned 2023/4).
+* **Design Stage 7**: Integration of data animations and simulations and development and integration 3D rule-based open models;
+
+* **Design Stage 8**: Open-source code development to support integration of open data for other areas of national infrastructure (Planned 2023/4).
 
 
 ***
