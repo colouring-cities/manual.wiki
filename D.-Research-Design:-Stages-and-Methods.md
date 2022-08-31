@@ -41,7 +41,7 @@ CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process
 
 * **Design Stage 6**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
-* **Design Stage 7**: Integration of data animations and simulations and development and integration 3D rule-based open models;
+* **Design Stage 7**: Integration of data animations and simulations and development and integration 3D rule-based open models (Planned 2023/4;
 
 * **Design Stage 8**: Open-source code development to support integration of open data for other areas of national infrastructure (Planned 2023/4).
 
@@ -255,6 +255,8 @@ A number of methods of potential value relating to the automated capture of new 
 * Experimentation with vectorisation of historical maps and generation of open historical footprints using the Colouring London prototype;
 * Development of algorithms with research collaborators to geolocate and classify typologies, using building footprint data, across countries.
 
+![adjacency](https://user-images.githubusercontent.com/42236514/187675106-6fbd4ef8-6a1d-4457-97aa-7a8baf497710.JPG)
+_Adjacency data provided by UCL Energy Institute and uploaded to Colouring London_
 
 
 ***
