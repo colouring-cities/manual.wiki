@@ -186,8 +186,8 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 *  Integration of features including instant colouring of footprints, copy and dynamic data capture tools  to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
 * Integration and testing of data verification tools;
 * Capture of data for multiple categories by Colouring London contributors from 2018- with subcategories added and tested incrementally as engineering time permitted;
-* Set-up of Working group of national/regional historic environment specialists assembled as a test case for moderation of data and to facilitate publicity across voluntary groups to encourage data inout. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703)relating to specific areas of expertise to encourage data upload via their networks. 
-* Expansion of data contributor networks across sectors and ongoing consultation/discussion on relevant new subcategories and features.
+* Set-up of Working group of national/regional historic environment specialists assembled as a test case for moderation of data and to facilitate publicity across voluntary groups to encourage data input. See [GitHub Issue 703](https://github.com/colouring-cities/colouring-london/issues/703)relating to specific areas of expertise to encourage data upload via their networks. 
+* Expansion of data contributor networks across sectors and ongoing consultation/discussion on relevant new subcategories and features (e.g.work with Historic England on listed building data (2020/21) and University of Birmingham on Energy Performance Certificate Data (Current).
  
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -213,22 +213,25 @@ Co-working with CCRP partners to improving  global crowdsourcing networks and co
 
 ### 2b.3. Automated and semi-automated data capture (2018-19)
 **Summary**
-A number of automated methods of data capture were identified in Design Stage 1 as of relevance. These included data generated using computer vision (i.e. the automated extraction of data from images), inference from other attributes (e.g. simply inferring a specific roofshape for all buldings with a certain building footprint and of a certain age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedbackloop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
+A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images), inference from other attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
-* Review current studies testing attribute generation using inference;
+* Review current studies testing building attribute generation using inference;
 * Identify and integrate any available open datasets used within these studies;
-* Use historical network to infer land use and building age attribute. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
-* Begin to explore feedback loops between automated approaches and manual crowdsourcing to improve data quality;
-* Begin to develop algorithms for typology capture using footprint only (add ref);
+* Test potential of historical street network data to infer land use and building age attribute data. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
+* Test feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
+* Begin to develop academic partnership interested in co-working on algorithms for typology capture using footprint only (add ref);
 * Set up informal international partnerships with a view to extraction of historical footprint data using computer vision approaches working with the Alan Turing Institute [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage).
 
 **Resources/data**
-* Vectorised historical network data supplied by Dr Kiril Stanilov. 
-* Crowdsourced Colouring London land use data
-Ordnance Survey historical maps
+* Vectorised historical network data supplied by Dr Kiril Stanilov; 
+* Crowdsourced Colouring London land use data;
+* Ordnance Survey historical maps.
 
-**Key Outputs**
+**Planned outputs/Improvements 2022/3**
+* Open
+
+
 
 ### 2b.4: Testing of live streaming of public datasets
 **Objectives**
