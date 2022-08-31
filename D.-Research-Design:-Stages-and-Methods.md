@@ -122,7 +122,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/Improvements 2022/3
-* Transition from development of Colouring London prototype code by The Alan Turing Institute to new CCRP model in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
+* Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
 
 
 ***
@@ -208,12 +208,12 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 **Planned outputs/Improvements 2022/3**
 * Development of model for academic/institutional moderator networking to facilitate harnessing of stakeholder knowledge and increase crowdsourced input;
 * Improvement of interface features to make the process of contributing data more interesting, particularly verification;
-Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features.    
+* Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features.    
 
 
 ### 2b.3. Automated and semi-automated data capture (2018-19)
 **Summary**
-A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images), inference from other attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
+A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
 * Review current studies testing building attribute generation using inference;
