@@ -122,7 +122,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/Improvements 2022/3
-* Transition from testing of Colouring London prototype code and forking by CCRP partners to long-term CCRP model whereby core Colouring Cities features and code are worked on collaboratively by CCRP partners, as diagram shown in [Section A](https://github.com/colouring-cities/manual/wiki/A.-Overview-and-research-questions).
+* Transition from development of Colouring London prototype code by The Alan Turing Institute to new CCRP model whereby features and open code for the prototype are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
 
 
 ***
@@ -134,8 +134,8 @@ Since 2015, four methods of capture and integration of data on stocks have begun
 * Bulk upload of existing open datasets (current composition and performance data); 
 * Crowdsourcing/manual upload of new data building-by-building (current composition, performance and dynamics data); 
 * Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
-* Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data).
-* In addition work has been undertaken on verification methods.
+* Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data);
+* In addition work has been undertaken on verification methods;
 Work has not been linear and methods continue to be experimented, with a key area of future work identified as necessary to improve data accuracy and coverage being feedback loops between methods. Methods used to-date as well as those planned for testing in 2022/23 are summarised below.
 
 
