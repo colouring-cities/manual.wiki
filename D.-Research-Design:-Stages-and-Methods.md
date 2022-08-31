@@ -12,7 +12,7 @@ The CCRP's main research goals in terms of Colouring Cities platform design can 
 
 * Release open geospatial data on building stock, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
 * Release open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
-* Release ata of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
+* Release data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
 * Maximise accessibility for all stakeholders;
 * Increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
 * Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
@@ -122,7 +122,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/Improvements 2022/3
-* Transition from development of Colouring London prototype code by The Alan Turing Institute to new CCRP model whereby features and open code for the prototype are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
+* Transition from development of Colouring London prototype code by The Alan Turing Institute to new CCRP model in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
 
 
 ***
