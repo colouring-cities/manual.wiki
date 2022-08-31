@@ -179,6 +179,7 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 *  Captured of new building level data for c21,000 buildings in the London Borough of Camden and c2,000 buildings in the adjacent City of Westminster over a two year period; 
 *  Visualisation of captured data for age, storeys, land use and typology data; 
 *  Assessment of usefulness of building age data captured by selected academic and commercial partners;
+*  Assessment of opportunities and ethical issues relating to citizen input on building quality/performance;  
 *  Review of academic studies on crowdsourcing to gain insight into contributor motivation and needs.
 *  Evaluation and design of relevant new platform features to support crowdsourcing and verification of attribute data particularly by local civic groups and the historic environment sector. 
 
@@ -221,7 +222,7 @@ A number of methods of potential value relating to the automated capture of new 
 * Test potential of historical street network data to infer land use and building age attribute data. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks);
 * Test feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
 * Begin to develop academic partnership interested in co-working on algorithms for typology capture using footprint only (add ref);
-* Set up informal international partnerships with a view to extraction of historical footprint data using computer vision approaches working with the Alan Turing Institute [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage).
+* Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historican of historical/dynamics data.  
 
 **Resources/data**
 * Manually vectorised historical street network data, derived from Ordnance Survey historical maps (20 year increments 1860s-1980s). Courtesy Dr Kiril Stanilov and Professor Mike Batty. 'Exploring the Historical Determinants of Urban Growth Patterns through Cellular Automata.'https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9671.2011.01254.x). 
