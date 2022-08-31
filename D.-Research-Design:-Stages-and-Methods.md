@@ -225,7 +225,8 @@ A number of methods of potential value relating to the automated capture of new 
 * Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historican of historical/dynamics data.  
 
 **Resources/data**
-* Manually vectorised historical street network data, derived from Ordnance Survey historical maps (20 year increments 1860s-1980s). Courtesy Dr Kiril Stanilov and Professor Mike Batty. 'Exploring the Historical Determinants of Urban Growth Patterns through Cellular Automata.'https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9671.2011.01254.x). 
+* Academic studies recording methods of inferring building attribute data [See N1. Appendix]
+* Manually vectorised historical street network data, derived from Ordnance Survey historical maps (20 year increments 1860s-1980s). Courtesy Dr Kiril Stanilov and Professor Mike Batty. 'Exploring the Historical Determinants of Urban Growth Patterns through Cellular Automata.'https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9671.2011.01254.x);
 * Inferred data for building adjacency. Courtesy of UCL Energy Institute. Produced as part of the development of [The London Building Stock Model] (https://www.ucl.ac.uk/bartlett/energy/research-projects/2021/sep/london-building-stock-model); 
 * Crowdsourced Colouring London land use data;
 * 
