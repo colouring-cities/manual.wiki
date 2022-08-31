@@ -121,6 +121,9 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Archiving of iterations on GitHub;
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
+**Planned outputs/Improvements 2022/3**
+* Transition from testing of Colouring London prototype code and forking by CCRP partners to core Colouring Cities cide 
+
 
 ***
 
