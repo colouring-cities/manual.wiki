@@ -287,6 +287,7 @@ For certain datasets, where APIs already exist, live streaming of datasets is po
 * Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 
+![planning image](https://user-images.githubusercontent.com/42236514/187678102-4b8cb96d-5362-4be5-acd3-6ca4489c4222.JPG)
 
 ***
 
@@ -324,7 +325,9 @@ Github entries
 ### Key outputs
 * 7 international case studies currently working on reproduction;
 * Live site development and testing;
-* Governance model development and testing;
+* Governance mod
+
+el development and testing;
 * Protocol development (first iteration);
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
