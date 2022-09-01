@@ -297,8 +297,13 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 2b.5 Verification 
 
 **Overview and objectives**
-Methods that improve data accuracy are a core area of research interest for the CCRP. The question most frequently asked by Colouring London prototype consultees is 'How do you ensure accuracy of the data?'  However a critical issues 
+The development and testing of methods able to increase the accuracy of Colouring Cities datas is a core area of research for the CCRP. 'How do you ensure accuracy of the data?' is also a question commonly asked by Colouring Cities consultees. Key to understanding issues to relating to accuracy of data 
 
+**Methods**
+* Identify methods successfully used by open database initiatives such as Wikipedia and OpenStreeMap;
+* 
+
+***
 
 
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
