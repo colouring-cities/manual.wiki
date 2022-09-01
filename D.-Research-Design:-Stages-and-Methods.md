@@ -275,17 +275,19 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 **Methods**
 * Test live streaming of planning data into Colouring London, using an existing local government API, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
 * Test live streaming of demolition data and attribute transfer for demolished buildings (planned 2023)
-* Test live updating of OSMM building footprint updates (planned 2023)
-* Link to other relevant APIs (planned 2023).
+* Link to other relevant APIs (planned 2023);
+* Assessment of alternative sources of planning data for London prototype owing to limitations of API;
+* Discussion with prototype UK partners regarding integration of APIs enabling live streaming/updating of relevant government data.
 
-** Outputs- expected 2022/3**
-* Open code for live data streaming
-* Live planning application visualisation feature testing for Colouring Britain prototype 
-* Open code for live streaming of demolition data from planning applications and transferral of demolished building data within system 
+** Outputs**
+* Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
+* Visualisation of colour-coded traffic light system using Greater London Authority data feature testing for Colouring Britain prototype. Currently on staging (non-public site); 
+* Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system 
 
-### Planned outputs/improvements relating to data capture methods 2022/3
-* Publicity campaign, in collaboration with UK regional/national moderators/collaborating institutions, to increase input and feedback from stakeholders;
-* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
+### Planned outputs/improvements 2022/3
+* Test live updating of OSMM building footprints for UK prototype (planned 2023);
+* Co-working on features to live streaming/updating of public data with ivternational CCRP partners.
+
 
 ![planning image](https://user-images.githubusercontent.com/42236514/187678102-4b8cb96d-5362-4be5-acd3-6ca4489c4222.JPG)
 
@@ -294,10 +296,12 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 2b.5 Verification 
 
+**Overview and objectives**
+Methods that improve data accuracy are a core area of research interest for the CCRP. The question most frequently asked by Colouring London prototype consultees is 'How do you ensure accuracy of the data?'  However a critical issues 
 
-***
 
 
+* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 ## Design Stage 3. Tool application and validation.
 * Development of a framework allowing for testing of data structuring; 
 * Development of a low cost operational model
