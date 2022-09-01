@@ -122,7 +122,9 @@ Examples of questions the CCRP aims to answer as data are captured include:
 
 ## **4. Promoting collaborative, trustworthy research in the field of data science at the Alan Turing Institute**
 
-The CCRP is managed by the Alan Turing Institute based in the UK. Turing's mission is to make great leaps in data science and artificial intelligence research in order to solve knotty problems to help change the world for the better. Research excellence is the foundation of the Institute. Turing researchers collaborate across disciplines to generate impact, both through theoretical development and application to real-world problems. The Institute is fuelled by the desire to innovate and add value. Its [goals](https://www.turing.ac.uk/about-us) are to:
+The CCRP is managed by the Alan Turing Institute, which was et up in 2015 as the Uk's National Institute of Data Science and in 2017 Artificial Intelligence was added to its remit. It collaborates with 13 universities across the UK and  500 research fellows working in diverse areas of research.
+
+Turing's mission is to make great leaps in data science and artificial intelligence research in order to solve knotty problems to help change the world for the better. Research excellence is the foundation of the Institute. Turing researchers collaborate across disciplines to generate impact, both through theoretical development and application to real-world problems. The Institute is fuelled by the desire to innovate and add value. Its [goals](https://www.turing.ac.uk/about-us) are to:
 
 * Advance world-class research and apply it to real-world problems: innovate and develop world-class research in data science and artificial intelligence that supports next generation theoretical developments and is applied to real-world problems, generating the creation of new businesses, services, and jobs.
 * Train the leaders of the future: train new generations of data science and AI leaders with the necessary breadth and depth of technical and ethical skills to match the UK’s growing industrial and societal needs.
