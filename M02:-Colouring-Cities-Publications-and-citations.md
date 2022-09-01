@@ -4,7 +4,7 @@ Currently being edited
 
 **Articles/Papers**
 
- Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
+*  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
 
 **Citations**
 
@@ -12,11 +12,11 @@ Currently being edited
 
 **Article/Papers/Online Presentations**
 
-Buildings and Cities Research pathways, August 2022: https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html
+* Buildings and Cities Research pathways, August 2022: https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html
 
-Made at UCL Interview, August 2022: https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1
+* Made at UCL Interview, August 2022: https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1
 
-Open Data Institute lunchtime lecture: https://www.youtube.com/watch?v=AiJFvYjxSn0
+* Open Data Institute lunchtime lecture: https://www.youtube.com/watch?v=AiJFvYjxSn0
 
     Hudson, Polly. ‘Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–327.
 
