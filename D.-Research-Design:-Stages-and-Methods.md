@@ -220,7 +220,8 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 * Development of model for academic/institutional moderator networking to facilitate harnessing of stakeholder knowledge and increase crowdsourced input;
 * Improvement of interface features to make the process of contributing data more interesting, particularly verification;
 * Co-working with CCRP partners to improving  global crowdsourcing networks and core platform crowdsourcing features;
-* Testing of integration of historical building footprints on Colouring London, to facilitate crowdsourcing of dynamics data from historians.    
+* Testing of integration of historical building footprints on Colouring London, to facilitate crowdsourcing of dynamics data from historians;
+* Testing of visual prompts with CCRP partners.    
 
 ![age open manual](https://user-images.githubusercontent.com/42236514/187676150-cbc465d0-079b-41bd-9fe2-f46794aeb9a4.JPG)
 _Building age data from UCL study combined with data crowdsourced using Colouring London from professional and non-professional historians_
@@ -282,14 +283,16 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 ** Outputs**
 * Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
 * Visualisation of colour-coded traffic light system using Greater London Authority data feature testing for Colouring Britain prototype. Currently on staging (non-public site); 
-* Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system 
+* Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system;
+* First stage development of algorithm designed to test capture commercial/high street building footprints within the London prptotype. 
 
 ### Planned outputs/improvements 2022/3
 * Test live updating of OSMM building footprints for UK prototype (planned 2023);
-* Co-working on features to live streaming/updating of public data with ivternational CCRP partners.
+* Co-working on features to live streaming/updating of public data with international CCRP partners.
 
 
 ![planning image](https://user-images.githubusercontent.com/42236514/187678102-4b8cb96d-5362-4be5-acd3-6ca4489c4222.JPG)
+
 
 ***
 
@@ -300,20 +303,22 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 The development and testing of methods able to increase the accuracy of Colouring Cities data is a core area of research for the CCRP. 'How do you ensure accuracy of the data?' is also a question commonly asked by Colouring Cities consultees. Key to understanding issues to relating to accuracy of data 
 
 **Methods**
-* Identify and integrate features identifying data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreeMap 'Edit history'; 
-* Experiment with uncertainty measures e.g. subcategories indicating for example earliest and latest possible construction dates; 
-* Experimention with disclaimers and Menu information on accuracy for platform users;
+* Identify and integrate features identifying data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreetMap 'Edit history'; 
+* Experimentation with greater visibility of last editor;  
+* Experimentation with uncertainty measures e.g. subcategories indicating for example earliest and latest possible construction dates; 
+* Experimentation with disclaimers and Menu information on accuracy for platform users;
 * Integration of verification button for data entries;
 * Integration of verification manual copy tool;
 * Experimentation with feedback loops between automated dataset generation using inference, and verification/correction by experts within the crowd. disclaimers and Menu information on accuracy for platform users;
+* Identification of data subcategories where accuracy disclaimers are specifically required. 
 
 **Outputs**
-
-
-
+* Edit history, source, verification, and uncertainty features and verification copy tool;
+* Menu information page on data accuracy;
+* Data accuracy disclaimers relating to planning information;
+* Automated data sample checked using manual verification.
 
 ***
-
 
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 ## Design Stage 3. Tool application and validation.
@@ -377,8 +382,6 @@ To reflect on the process of creating Colouring London, its potential value and 
 ***
 
 
-
-## Introduction 
 
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
