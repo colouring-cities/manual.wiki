@@ -287,7 +287,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 * Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system;
 * First stage development of algorithm designed to test capture commercial/high street building footprints within the London prptotype. 
 
-### Planned outputs/improvements 2022/3
+**Planned outputs/improvements 2022/3**
 * Test live updating of OSMM building footprints for UK prototype (planned 2023);
 * Co-working on features to live streaming/updating of public data with international CCRP partners.
 
