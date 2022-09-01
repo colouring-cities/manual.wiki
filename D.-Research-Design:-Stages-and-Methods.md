@@ -300,7 +300,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 2b.5 Verification 
 
 **Overview and objectives**
-The development and testing of methods able to increase the accuracy of Colouring Cities data is a core area of research for the CCRP. 'How do you ensure accuracy of the data?' is also a question commonly asked by Colouring Cities consultees. Key to understanding issues to relating to accuracy of data 
+'How do you ensure accuracy of the data?' is the question most commonly asked by Colouring Cities consultees. Development of features and processes able to help increase accuracy of Colouring Cities data is a core area of research for the CCRP. However platforms also place responsibility on individual users with regard to the suitability of data as the level of accuracy required will vary considerably depending Whether they are used, for example, in a primary school project or to justify change in government policy.  
 
 **Methods**
 * Identify and integrate features identifying data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreetMap 'Edit history'; 
@@ -323,6 +323,10 @@ The development and testing of methods able to increase the accuracy of Colourin
 * Improved data accuracy through greater use of feedback loops, tested with CCRP partners.
 
 ***
+
+* **Design Stage 4**: Application of open-source code and validation by international academic partners (2019 to current)
+**Overview and objectives**
+Design Stage 4 involves validation of Colouring London's oen source code intended to ensure a product, service, or system (or portion thereof, or set thereof) results in a product, service, or system (or portion thereof, or set thereof) that meets the operational needs of the user.The application of open source code developed for the Colouring London prototype
 
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 ## Design Stage 3. Tool application and validation.
