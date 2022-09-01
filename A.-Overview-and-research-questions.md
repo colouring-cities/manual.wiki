@@ -120,7 +120,7 @@ Examples of questions the CCRP aims to answer as data are captured include:
 * How can we rapidly expand the volume of data and increase the scale of analysis using AI and machine learning?
 
 
-## **4. Promoting collaborative, trustworthy research in the field of data science at the Alan Turing Institute**
+## **4. Promoting collaborative, trustworthy research in the field of data science and AI at the Alan Turing Institute**
 
 The CCRP is managed by the Alan Turing Institute, which was et up in 2015 as the Uk's National Institute of Data Science and in 2017 Artificial Intelligence was added to its remit. It collaborates with 13 UK universities, with over 500 Turing research fellows working in diverse areas of research.
 
