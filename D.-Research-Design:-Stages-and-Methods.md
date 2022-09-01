@@ -35,9 +35,9 @@ CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process
 
 * **Design Stage 3**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model to allow for efficient, low cost programme management and easy international expansion (2020-current);
 
-* **Design Stage 4**: Application of prototype open-source code and validation by international academic partners (2019 to current);
+* **Design Stage 4**: Application of prototype open-source code and validation and improvement by international academic partners (2019 to current);
 
-* **Design Stage 5**: Co-development of features with CCRP partners (Planned 2023);
+* **Design Stage 5**: 
 
 * **Design Stage 6**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
@@ -124,6 +124,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/Improvements 2022/3
+* Scaling up of Colouring London proottype testing to Colouring Britain
 * Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
 
 ![image test](https://user-images.githubusercontent.com/42236514/187677176-bc926638-3811-4eb3-895d-3ec995a0ba90.JPG)
@@ -303,7 +304,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 'How do you ensure accuracy of the data?' is the question most commonly asked by Colouring Cities consultees. Development of features and processes able to help increase accuracy of Colouring Cities data is a core area of research for the CCRP. However platforms also place responsibility on individual users with regard to the suitability of data as the level of accuracy required will vary considerably depending Whether they are used, for example, in a primary school project or to justify change in government policy.  
 
 **Methods**
-* Identify and integrate features identifying data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreetMap 'Edit history'; 
+* Identify and integrate features relating to data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreetMap 'Edit history'; 
 * Experimentation with greater visibility of last editor;  
 * Experimentation with uncertainty measures e.g. subcategories indicating for example earliest and latest possible construction dates; 
 * Experimentation with disclaimers and Menu information on accuracy for platform users;
@@ -326,17 +327,15 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 * **Design Stage 4**: Application of open-source code and validation by international academic partners (2019 to current)
 **Overview and objectives**
-Design Stage 4 involves validation of Colouring London's oen source code intended to ensure a product, service, or system (or portion thereof, or set thereof) results in a product, service, or system (or portion thereof, or set thereof) that meets the operational needs of the user.The application of open source code developed for the Colouring London prototype
+Design Stage 4 involves the serting up of a research programme enabling the validation of Colouring London open source code by international academic partners, and collaborative enrichment this code. The objective of this phase is to ensure the system  architecture meets the operational needs of the users across countries; that large-scale high quality datasets can be produced and compared across countries; and that research progamme design facilitates and supports international, multidisciplinary knowledge exchange on building stocks. 
 
-* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
-## Design Stage 3. Tool application and validation.
+
 * Development of a framework allowing for testing of data structuring; 
 * Development of a low cost operational model
-
+* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 * Ongoing fundraising for secure team;
 * 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
 * Technical preparation for scaling up to Colouring Britain;
-* Negotiations (ongoing) with Ordnance Survey re permissions for access to OS footprint access with Ordnance Survey (2020-onwards);
 
 ### Objective
 To assess the feasibility of replicating the Colouring London prototype in other international contexts.
@@ -350,15 +349,10 @@ To assess the feasibility of replicating the Colouring London prototype in other
 * Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
 * Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
 
-### Data
-Github entries
-
 ### Key outputs
 * 7 international case studies currently working on reproduction;
 * Live site development and testing;
-* Governance mod
-
-el development and testing;
+* Governance model development and testing;
 * Protocol development (first iteration);
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
@@ -369,7 +363,7 @@ el development and testing;
 ***
 
 
-## Design Stage 4: Tool sustainability
+## Design Stage 5: Tool sustainability
 
 ## Objective 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
