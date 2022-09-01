@@ -297,11 +297,20 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 2b.5 Verification 
 
 **Overview and objectives**
-The development and testing of methods able to increase the accuracy of Colouring Cities datas is a core area of research for the CCRP. 'How do you ensure accuracy of the data?' is also a question commonly asked by Colouring Cities consultees. Key to understanding issues to relating to accuracy of data 
+The development and testing of methods able to increase the accuracy of Colouring Cities data is a core area of research for the CCRP. 'How do you ensure accuracy of the data?' is also a question commonly asked by Colouring Cities consultees. Key to understanding issues to relating to accuracy of data 
 
 **Methods**
-* Identify methods successfully used by open database initiatives such as Wikipedia and OpenStreeMap;
-* 
+* Identify and integrate features identifying data provenance developed and successfully tested by open database initiatives such as Wikipedia 'Source' information and OpenStreeMap 'Edit history'; 
+* Experiment with uncertainty measures e.g. subcategories indicating for example earliest and latest possible construction dates; 
+* Experimention with disclaimers and Menu information on accuracy for platform users;
+* Integration of verification button for data entries;
+* Integration of verification manual copy tool;
+* Experimentation with feedback loops between automated dataset generation using inference, and verification/correction by experts within the crowd. disclaimers and Menu information on accuracy for platform users;
+
+**Outputs**
+
+
+
 
 ***
 
