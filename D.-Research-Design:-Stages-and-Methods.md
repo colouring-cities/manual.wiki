@@ -251,7 +251,7 @@ A number of methods of potential value relating to the automated capture of new 
 * Open OS historical maps, accessed courtesy of the [National Library of Scotland](https://maps.nls.uk/);
 * QGIS open-source software.
 
-**Outputs
+**Outputs**
 * Integration of adjacency data from UCL Energy Institute into Colouring London's'Typology' category;
 * Integration into Colouring London of 750,000 building age data entries into Colouring London's 'Age' category;
 * Sample of inferred age data (datasets generated using historic network data) and verified using manual methods;
@@ -298,7 +298,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 ***
 
 
-2b.5 Verification 
+### 2b.5 Verification 
 
 **Overview and objectives**
 'How do you ensure accuracy of the data?' is the question most commonly asked by Colouring Cities consultees. Development of features and processes able to help increase accuracy of Colouring Cities data is a core area of research for the CCRP. However platforms also place responsibility on individual users with regard to the suitability of data as the level of accuracy required will vary considerably depending Whether they are used, for example, in a primary school project or to justify change in government policy.  
