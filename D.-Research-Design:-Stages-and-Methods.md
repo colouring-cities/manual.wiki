@@ -318,6 +318,10 @@ The development and testing of methods able to increase the accuracy of Colourin
 * Data accuracy disclaimers relating to planning information;
 * Automated data sample checked using manual verification.
 
+### Planned outputs/improvements 2022/3
+* New/improved verification features designed with CCRP partners;
+* Improved data accuracy through greater use of feedback loops, tested with CCRP partners.
+
 ***
 
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
