@@ -107,9 +107,10 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Technical implementation of mock-up designs;
 * Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
 * Live release of platform (2018), public release;
-* testing of feature design and implementation including application and securing of specific feature design related grants;
+* Testing of feature design and implementation including application and securing of specific feature design related grants;
 * Testing of design capture methods and verification methods;
-* Application of specific captured data types in specific research contexts (see Design Stage 3 ADD). 
+* Application of specific captured data types in specific research contexts (see Design Stage 3 ADD)
+* Draft design for the ['Showcase' section](https://github.com/colouring-cities/colouring-london/issues/644) enabling information and visuals showing the application of Colouring London data, and similar types of data to be easily uploaded and accessed. 
 
 ### Resources/data 
 * 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
@@ -327,7 +328,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 ## Design Stage 4: Open platform reproducibility and validation (2019 to current)
 ### Overview and objectives
-Design Stage 4 involved assessment of the most efficient way to test ease of reproducibility of Colouring London open-source code; validation of open code to ensure the system architecture could meet the operational needs of platform managers and users for other cities; and validation of data categories. 
+Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code with a number of international academic partners; validation of open code to ensure the system architecture could meet the operational needs of platform managers and users for other cities; and validation of data categories and understanding potential applications. 
 
 ### Method/s
 * Assessment of efficiency of UK rollout using centralised technical management of national platforms, against platform set-up for individual city set-up
