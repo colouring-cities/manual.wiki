@@ -12,7 +12,7 @@ Currently being edited
 
 **Article/Papers/Online Presentations**
 
-* [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html)  Research pathways Buildings and Cities https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html, August 2022
+* [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html, Research pathways Buildings and Cities, August 2022
 
 * [Made at UCL](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify August 2022
 
