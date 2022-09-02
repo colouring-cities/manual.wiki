@@ -39,15 +39,15 @@ CCRP design stages are as follows:
 
 * **Design Stage 5**: Application of prototype open-source code and validation and improvement by international academic partners (2019 to current);
 
-* **Design Stage 6**: 
+* **Design Stage 6**: Tool sustainability
 
 ### Planned
 
-* **Design Stage 6**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
+* **Design Stage 7**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
-* **Design Stage 7**: Integration of data animations and simulations and development and integration 3D rule-based open models (Planned 2023/4;
+* **Design Stage 8**: Integration of data animations and simulations and development and integration 3D rule-based open models (Planned 2023/4;
 
-* **Design Stage 8**: Open-source code development to support integration of open data for other areas of national infrastructure (Planned 2023/4).
+* **Design Stage 9**: Open-source code development to support integration of open data for other areas of national infrastructure (Planned 2023/4).
 
 
 ***
@@ -92,7 +92,7 @@ Review of the following:
 ***
 
 
-## Design Stage 2a: Prototype/demonstration model design, construction and testing.
+## Design Stage 2: Prototype/demonstration model design, construction and testing.
 
 ### Overview and objectives
 The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage has, for clarity, been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which summarises methods for testing of four data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step ADD ADD XXX. 
@@ -137,7 +137,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 ***
 
 
-## **Design stage 2b. Testing and evaluation of data capture and verification methods**
+## **Design stage 3. Testing and evaluation of data capture and verification methods**
 ### Introduction
 Since 2015, four methods of capture and integration of data on stocks have begun to be tested. Further information these are provided in the [Data Capture](https://github.com/colouring-cities/manual/wiki/G1.-Data-capture-methods section of the manual). These are: 
 * Bulk upload of existing open datasets (current composition and performance data); 
@@ -148,7 +148,7 @@ Since 2015, four methods of capture and integration of data on stocks have begun
 Work has not been linear and methods continue to be experimented, with a key area of future work identified as necessary to improve data accuracy and coverage being feedback loops between methods. Methods used to-date as well as those planned for testing in 2022/23 are summarised below.
 
 
-### 2b.1 Bulk upload of existing datasets
+### 3.1 Bulk upload of existing datasets
 **Overview and Objectives**
 Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/[listed buildings](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
@@ -184,7 +184,7 @@ _Open bulk upload of UK DEC data (non-domestic energy performance ratings) _
 
 ***
 
-### 2b.2. Manual upload of new data at the microscale/building level crowdsourcing and data quality assessment (2015-2017)
+### 3.2 Manual upload of new data at the microscale/building level crowdsourcing and data quality assessment (2015-2017)
 **Overview and Objectives**
 Crowdsourcing of building attribute data was identified in Design Stage 1 as an essential data capture method owing to high levels of fragmentation of knowledge/information about the building stock, and the fact that detailed information on specific building attributes such as building age, user feedback on quality, an information long-term dynamics can only be collected on a building-by-building basis. Testing of manual upload at building level has been undertaken in two stages. The first stage (2015-17) involved pre-prototype data capture for five datatypes using ArcGIS. The main objectives were to assess the feasibility of capturing/crowdsourcing specific data types within the Colouring London prototype; to define and address potential problems; to assess feature requirements in relation to contributor skills, knowledge and needs; and to generate a sufficiently large sample to test semi-automated data generation. This stage also looked to assess whether high-quality building attribute data can be easily generated through crowdsourcing at low cost, and to produce colour-coded data visualisations of London able to be used during the consultation process to interest diverse stakeholders and potential audiences to engage with platform development, to generate a unique sample of building age data for London the value of which could be assessed through interest in use in various academic and commercial research contexts. Since the release of the prototype platform live in 2018 work has focused on response to feedback on the live site and the upload of new subcategories and improvement features. P
 
@@ -235,7 +235,7 @@ _Building age data from UCL study combined with data crowdsourced using Colourin
 ***
 
 
-### 2b.3. Automated and semi-automated data capture (2018-19)
+### 3.3 Automated and semi-automated data capture (2018-19)
 **Overview and objectives**
 A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
@@ -275,7 +275,7 @@ _Adjacency data, courtesy UCL Energy Institute, uploaded to Colouring London_.
 ***
 
 
-### 2b.4: Testing of live streaming of public datasets
+### 3.4 Testing of live streaming of public datasets
 **Overview and objectives**
 For certain datasets, where APIs already exist, live streaming of datasets may be possible. This maximises efficiency as these will be updated at source, and is particularly important for datasets where data are statutory or require frequent updating.  Examples of datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Though live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
@@ -286,7 +286,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 * Assessment of alternative sources of planning data for London prototype owing to limitations of API;
 * Discussion with prototype UK partners regarding integration of APIs enabling live streaming/updating of relevant government data.
 
-** Outputs**
+**Outputs**
 * Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
 * Visualisation of colour-coded traffic light system using Greater London Authority data feature testing for Colouring Britain prototype. Currently on staging (non-public site); 
 * Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system;
@@ -303,7 +303,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 ***
 
 
-### 2b.5 Verification 
+### 3.5 Verification 
 
 **Overview and objectives**
 'How do you ensure accuracy of the data?' is the question most commonly asked by Colouring Cities consultees. Development of features and processes able to help increase accuracy of Colouring Cities data is a core area of research for the CCRP. However platforms also place responsibility on individual users with regard to the suitability of data as the level of accuracy required will vary considerably depending Whether they are used, for example, in a primary school project or to justify change in government policy.  
@@ -324,7 +324,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 * Data accuracy disclaimers relating to planning information;
 * Automated data sample checked using manual verification.
 
-### Planned outputs/improvements 2022/3
+**Planned outputs/improvements 2022/3**
 * New/improved verification features designed with CCRP partners;
 * Improved data accuracy through greater use of feedback loops, tested with CCRP partners.
 
@@ -341,15 +341,6 @@ centralised technical management selected but with distributed responsibility fo
 Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
 * Testing relevance for academic research relating to stock- see AUB paper 
 * Set up of an academic research programme 
-
-* Development of a low cost operational model
-* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
-* Ongoing fundraising for secure team;
-* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
-*  https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding
-
-
-### Methods
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
 * Test an academic governance model; 
 * Create a tightly branded academic research programme to allow for quality control over reproduction - (open-code release on GitHub means other applications are not able/desired to be controlled);
@@ -374,10 +365,15 @@ Testing forking of Colouring London prototpe code by The American University of 
 
 ## Design Stage 5: Tool sustainability
 
-## Objective 
+Objective 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
 
 
+* Development of a low cost operational model
+* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
+* Ongoing fundraising for secure team;
+* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
+*  https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding
 
 This that large-scale high quality datasets can be produced and compared across countries; and that research progamme design facilitates and supports international, multidisciplinary knowledge exchange on building stocks. 
 12. Existing ethical frameworks and protocols for open data collection;
