@@ -257,9 +257,9 @@ A number of methods of potential value relating to the automated capture of new 
 * QGIS open-source software.
 
 **Outputs**
-* Integration of adjacency data from UCL Energy Institute into Colouring London's'Typology' category;
-* Integration into Colouring London of 750,000 building age data entries into Colouring London's 'Age' category;
-* Sample of inferred age data (datasets generated using historic network data) and verified using manual methods;
+* Integration of adjacency data from UCL Energy Institute into Colouring London's{'Typology' category](https://colouringlondon.org/view/type);
+* Integration into Colouring London of 750,000 building age data entries into Colouring London's ['Age' category](https://colouringlondon.org/view/age);
+* Sample of inferred age data (datasets generated using historic network data) and verified using manual methods ADD APPENDIX REF;
 * New Colouring London subcategory for land use 'Unclassified presumed residential' [accessible at](https://cl-staging.uksouth.cloudapp.azure.com/view/use/1066585) - allows for data presumed to represent non-domestic stock, generated through automated processes, to be uploaded ready to feedback confirmation or need for method correction;  
 
 **Planned outputs/Improvements 2022/3**
@@ -288,7 +288,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 **Outputs**
 * Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
 * Visualisation of colour-coded traffic light system using Greater London Authority data feature testing for Colouring Britain prototype. Currently on staging (non-public site); 
-* Open code for crowdsourcing for sites of demolition data from planning applications and transferral of demolished building data within system;
+* Open code for crowdsourcing for sites of demolition data from planning applications and transfer of demolished building data within system;
 * First stage development of algorithm designed to test capture commercial/high street building footprints within the London prptotype. 
 
 **Planned outputs/improvements 2022/3**
