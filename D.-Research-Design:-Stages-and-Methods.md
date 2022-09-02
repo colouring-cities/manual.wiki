@@ -33,13 +33,13 @@ CCRP design stages are as follows:
 
 * **Design Stage 2**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
 
-* **Design Stage 3**: Evaluation of data capture and verification methods and prototype testing (2015 to current);
+* **Design Stage 3**: Testing data capture and verification methods and live prototype testing (2015 to current);
 
-* **Design Stage 4**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model to allow for efficient, low cost programme management and easy international expansion (2020-current);
+* **Design Stage 4**: Validation of prototype code by international academic partners (2019 to current);
 
-* **Design Stage 5**: Application of prototype open-source code and validation and improvement by international academic partners (2019 to current);
+* **Design Stage 5**: Development of a sustainable academic model for global building attribute data capture, collation, release and analysis;
 
-* **Design Stage 6**: Tool sustainability
+* **Design Stage 6**: Identification and joint recording of applications and impact.
 
 ### Planned
 
@@ -297,7 +297,7 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 
 ![planning image](https://user-images.githubusercontent.com/42236514/187678102-4b8cb96d-5362-4be5-acd3-6ca4489c4222.JPG)
-
+_Colouring London planning section showing live streamed data_
 
 ***
 
@@ -328,15 +328,12 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 
 ![verification](https://user-images.githubusercontent.com/42236514/188191383-9d59e3c8-9679-4f58-a1fc-1115c3ae45bd.JPG)
-
-
-
-Examples of accuracy features shown on Colouring London interface 
+_Examples of accuracy features shown on Colouring London interface_ 
 ***
 
-## Design Stage 4: Open platform reproducibility and validation (2019 to current)
+## Design Stage 4: * **Design Stage 4**: Validation of reproducible prototype code by international academic partners (2019 to current)
 ### Overview and objectives
-Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code with a number of international academic partners; validation of open code to ensure the system architecture could meet the operational needs of platform managers and users for other cities; and validation of data categories and understanding potential applications. 
+Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code with international academic partners. The first stage of testing in Lebanon, Bahrain, Australia and Greece. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as additional required resources, protocols for collaborative working and more efficient methods of code development were all identified. 
 
 ### Method
 * Assessment of efficiency of UK rollout using centralised technical management of national platforms, against platform set-up for individual city set-up
@@ -367,7 +364,8 @@ Testing forking of Colouring London prototpe code by The American University of 
 
 ***
 
-## Design Stage 5: Tool sustainability
+## Design Stage 5: Development of a sustainable international academic programme for global building attribute data capture, collation, release and analysis;
+
 ### Overview and objectives 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
 
@@ -389,11 +387,14 @@ This that large-scale high quality datasets can be produced and compared across 
 
 ![CCRP technical development](https://user-images.githubusercontent.com/42236514/188192270-7feb7001-28fc-4be7-9e43-6ec8aea33ec7.JPG)
 
+
+
 ***
 
-
+## Design Stage 6: Identification and joint recording of applications and impact.
 
 ![impact diagram](https://user-images.githubusercontent.com/42236514/188192370-7f0a2668-9fef-48c2-ad96-b11fa7f674a6.JPG)
+
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
