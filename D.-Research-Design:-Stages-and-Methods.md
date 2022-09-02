@@ -257,10 +257,10 @@ A number of methods of potential value relating to the automated capture of new 
 * QGIS open-source software.
 
 **Outputs**
-* Integration of adjacency data from UCL Energy Institute into Colouring London's{'Typology' category](https://colouringlondon.org/view/type);
-* Integration into Colouring London of 750,000 building age data entries into Colouring London's ['Age' category](https://colouringlondon.org/view/age);
+* Integration of adjacency data from UCL Energy Institute into Colouring London's [_Typology_category](https://colouringlondon.org/view/type);
+* Integration into Colouring London of 750,000 building age data entries into Colouring London's [_'Age'_category](https://colouringlondon.org/view/age);
 * Sample of inferred age data (datasets generated using historic network data) and verified using manual methods ADD APPENDIX REF;
-* New Colouring London subcategory for land use 'Unclassified presumed residential' [accessible at](https://cl-staging.uksouth.cloudapp.azure.com/view/use/1066585) - allows for data presumed to represent non-domestic stock, generated through automated processes, to be uploaded ready to feedback confirmation or need for method correction;  
+* New Colouring London subcategory _Unclassified presumed residential_ within [land use category](https://colouringlondon.org/view/use) - allows for data presumed to represent non-domestic stock, generated through automated processes, to be uploaded ready to feedback confirmation or need for method correction;  
 
 **Planned outputs/Improvements 2022/3**
 * Upload and checking of inferred data for multiple attributes across countries;
