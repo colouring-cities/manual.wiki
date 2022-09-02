@@ -274,9 +274,9 @@ _Adjacency data, courtesy UCL Energy Institute, uploaded to Colouring London_.
 ***
 
 
-### 3.4 Testing of live streaming of public datasets
+### 3.4 Testing of live streaming of public datasets (2022)
 **Overview and objectives**
-For certain datasets, where APIs already exist, live streaming of datasets may be possible. This maximises efficiency as these will be updated at source, and is particularly important for datasets where data are statutory or require frequent updating.  Examples of datasets for which live streaming is particularly relevant include planning application data, demolition data, energy performance certificate data, and land use data. Though live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
+For certain datasets, where APIs already exist, live streaming of datasets will be possible. This maximises efficiency especially as it allows for the most updated version of data held by government, and other owners, to be accessed by users. This is particularly relevant where data are statutory or require frequent updatingi.e.  planning application data, demolition data, energy performance certificate data, and land use data. Though live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
 **Method**
 * Test live streaming of planning data into Colouring London, using an existing local government API, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
