@@ -331,7 +331,7 @@ _Colouring London planning section showing live streamed data_
 _Examples of accuracy features shown on Colouring London interface_ 
 ***
 
-## Design Stage 4: * **Design Stage 4**: Validation of reproducible prototype code by international academic partners (2019 to current)
+## Design Stage 4: Validation of reproducible prototype code by international academic partners (2019 to current)
 ### Overview and objectives
 Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code with international academic partners. The first stage of testing in Lebanon, Bahrain, Australia and Greece. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as additional required resources, protocols for collaborative working and more efficient methods of code development were all identified. 
 
