@@ -12,13 +12,13 @@ Currently being edited
 
 **Article/Papers/Online Presentations**
 
-* [Buildings and Cities Research pathways, August 2022](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html)
+* Research pathways [Buildings and Cities](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html) August 2022
 
-* [Made at UCL Interview, August 2022](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1)
+* [Made at UCL Interview on Spotify](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1), August 2022
 
-* [‘Mapping History.’ The Bartlett Review 2019](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history)
+* [‘Mapping History.’ The Bartlett Review](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history) ,  2019
 
-* [Colouring London. Open Data Institute lunchtime lecture 2019](https://www.youtube.com/watch?v=AiJFvYjxSn0)
+* [Colouring London. Open Data Institute lunchtime lecture. Youtube](https://www.youtube.com/watch?v=AiJFvYjxSn0) 2019
 
 * Hudson, Polly. ‘Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–327.
 
