@@ -130,7 +130,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 
 ### Planned outputs/improvements 2022/3
 * Scaling up of Colouring London prototype testing to Colouring Britain
-* Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
+* Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage 5).
 
 ![image test](https://user-images.githubusercontent.com/42236514/187677176-bc926638-3811-4eb3-895d-3ec995a0ba90.JPG)
 
