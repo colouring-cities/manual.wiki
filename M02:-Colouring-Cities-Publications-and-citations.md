@@ -18,7 +18,7 @@ Currently being edited
 
 * Bull, George. ‘Mapping History.’ The Bartlett Review 2019. https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history
 
-* Open Data Institute lunchtime lecture: https://www.youtube.com/watch?v=AiJFvYjxSn0
+* [Open Data Institute lunchtime lecture](https://www.youtube.com/watch?v=AiJFvYjxSn0)
 
 * Hudson, Polly. ‘Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–327.
 
