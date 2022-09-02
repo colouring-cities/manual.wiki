@@ -124,7 +124,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/Improvements 2022/3
-* Scaling up of Colouring London proottype testing to Colouring Britain
+* Scaling up of Colouring London prototype testing to Colouring Britain
 * Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage x BELOW).
 
 ![image test](https://user-images.githubusercontent.com/42236514/187677176-bc926638-3811-4eb3-895d-3ec995a0ba90.JPG)
@@ -325,20 +325,24 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 
 ***
 
-* **Design Stage 4**: Application of open-source code and validation by international academic partners (2019 to current)
-**Overview and objectives**
-Design Stage 4 involves the serting up of a research programme enabling the validation of Colouring London open source code by international academic partners, and collaborative enrichment this code. The objective of this phase is to ensure the system  architecture meets the operational needs of the users across countries; that large-scale high quality datasets can be produced and compared across countries; and that research progamme design facilitates and supports international, multidisciplinary knowledge exchange on building stocks. 
+## Design Stage 4: Open platform reproducibility and validation (2019 to current)
+### Overview and objectives
+Design Stage 4 involved assessment of the most efficient way to test ease of reproducibility of Colouring London open-source code; validation of open code to ensure the system architecture could meet the operational needs of platform managers and users for other cities; and validation of data categories. 
 
+### Method/s
+* Assessment of efficiency of UK rollout using centralised technical management of national platforms, against platform set-up for individual city set-up
+centralised technical management selected but with distributed responsibility for data upload and quality;
+* Development of branded programme to differentiate open code use;
+Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
+* Testing relevance for academic research relating to stock- see AUB paper 
+* Set up of an academic research programme 
 
-* Development of a framework allowing for testing of data structuring; 
 * Development of a low cost operational model
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 * Ongoing fundraising for secure team;
 * 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
-* Technical preparation for scaling up to Colouring Britain;
+*  https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding
 
-### Objective
-To assess the feasibility of replicating the Colouring London prototype in other international contexts.
 
 ### Methods
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
@@ -370,7 +374,7 @@ To reflect on the process of creating Colouring London, its potential value and 
 
 
 
-
+This that large-scale high quality datasets can be produced and compared across countries; and that research progamme design facilitates and supports international, multidisciplinary knowledge exchange on building stocks. 
 12. Existing ethical frameworks and protocols for open data collection;
 13. Governance models for Wikipedia and OpenStreetMap and Citizen Science open data platforms'
 
