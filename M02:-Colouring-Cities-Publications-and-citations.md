@@ -12,9 +12,9 @@ Currently being edited
 
 **Article/Papers/Online Presentations**
 
-* Buildings and Cities Research pathways, August 2022: https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html
+* [Buildings and Cities Research pathways, August 2022](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html)
 
-* Made at UCL Interview, August 2022: https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1
+* [Made at UCL Interview, August 2022](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1)
 
 * Bull, George. ‘Mapping History.’ The Bartlett Review 2019. https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history
 
