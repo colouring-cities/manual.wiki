@@ -2,7 +2,7 @@ In process of being edited. Editor Polly Hudson
 
 ## Summary of Research Goals
 
-The Colouring Cities Research Programme (CCRP) is an academic research programme designed to support the release of open data about the building stock, and to advance [reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome.htmlsupport). The specific research question posed by the Programme is as follows:
+The Colouring Cities Research Programme (CCRP) is an academic research programme run by the Alan Turing Institute, designed to support the development of open data platforms about the building stock and to promote and advance [reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome.htmlsupport). The specific research question posed by the Programme is:
 
 _Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
 
