@@ -367,7 +367,6 @@ Testing forking of Colouring London prototpe code by The American University of 
 
 ***
 
-
 ## Design Stage 5: Tool sustainability
 ### Overview and objectives 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
@@ -384,13 +383,17 @@ This that large-scale high quality datasets can be produced and compared across 
 11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
 12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
 
-### Ouputs
+### Outputs
 
+![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/188192491-f0c90e24-e8c3-420a-bcb0-7c8eb8bc4858.JPG)
+
+![CCRP technical development](https://user-images.githubusercontent.com/42236514/188192270-7feb7001-28fc-4be7-9e43-6ec8aea33ec7.JPG)
 
 ***
 
 
 
+![impact diagram](https://user-images.githubusercontent.com/42236514/188192370-7f0a2668-9fef-48c2-ad96-b11fa7f674a6.JPG)
 
 Methods tested are summarised below with links to relevant sections of the manual also provided. 
 
