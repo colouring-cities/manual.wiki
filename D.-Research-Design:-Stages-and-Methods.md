@@ -119,7 +119,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 ### Resources/data 
 * 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
 
-### Key outputs 
+### Outputs 
 * Colouring London operational prototype platform https://colouringlondon.org/; 
 * Colouring London GitHub site providing open-source code: https://github.com/colouring-cities/colouring-london;
 * Unique agreement with Ordnance Survey to use highest quality building footprints available for Greater London to experiment with data capture and release method;
