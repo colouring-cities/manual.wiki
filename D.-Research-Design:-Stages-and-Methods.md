@@ -27,17 +27,21 @@ The CCRP's main research goals in terms of Colouring Cities platform design can 
 
 CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process of testing. Stages 5-7 are planned for 2023/4.
 
+### Completed/In progress
+
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2015-18);
 
-* **Design Stage 2a**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
+* **Design Stage 2**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
 
-* **Design Stage 2b**: Evaluation of data capture and verification methods and prototype testing (2015 to current);
+* **Design Stage 3**: Evaluation of data capture and verification methods and prototype testing (2015 to current);
 
-* **Design Stage 3**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model to allow for efficient, low cost programme management and easy international expansion (2020-current);
+* **Design Stage 4**: Colouring Cities Research Programme (CCRP) set-up: development of protocols, ethics framework and sustainable governance model to allow for efficient, low cost programme management and easy international expansion (2020-current);
 
-* **Design Stage 4**: Application of prototype open-source code and validation and improvement by international academic partners (2019 to current);
+* **Design Stage 5**: Application of prototype open-source code and validation and improvement by international academic partners (2019 to current);
 
-* **Design Stage 5**: 
+* **Design Stage 6**: 
+
+### Planned
 
 * **Design Stage 6**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
