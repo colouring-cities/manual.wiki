@@ -16,7 +16,7 @@ Currently being edited
 
 * [Made at UCL](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify August 2022
 
-Case Study [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london) Centre for Digital Built Britai/University of Cambridge, January 2021
+* Case Study [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london) Centre for Digital Built Britai/University of Cambridge, January 2021
 
 * [‘Mapping History.’ The Bartlett Review](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history) ,  2019
 
