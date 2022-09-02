@@ -316,15 +316,22 @@ For certain datasets, where APIs already exist, live streaming of datasets may b
 * Identification of data subcategories where accuracy disclaimers are specifically required. 
 
 **Outputs**
-* Edit history, source, verification, and uncertainty features and verification copy tool;
+* Edit history, source, verification, and uncertainty features integration into Colouring London e.g. see Age(https://colouringlondon.org/view/age);
 * Menu information page on data accuracy;
 * Data accuracy disclaimers relating to planning information;
 * Automated data sample checked using manual verification.
 
 **Planned outputs/improvements 2022/3**
+* Verification copy tool;
 * New/improved verification features designed with CCRP partners;
 * Improved data accuracy through greater use of feedback loops, tested with CCRP partners.
 
+
+![verification](https://user-images.githubusercontent.com/42236514/188191383-9d59e3c8-9679-4f58-a1fc-1115c3ae45bd.JPG)
+
+
+
+Examples of accuracy features shown on Colouring London interface 
 ***
 
 ## Design Stage 4: Open platform reproducibility and validation (2019 to current)
@@ -356,6 +363,7 @@ Testing forking of Colouring London prototpe code by The American University of 
 * testing of low cost operational model
 * Open manual with individually edited country pages
 
+![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
 
 ***
 
