@@ -25,7 +25,7 @@ The CCRP's main research goals in terms of Colouring Cities platform design can 
 
 ## Overview of Design Stages
 
-CCRP design stages are as follows:. Stages 1 to 4 are complete or in the process of testing. Stages 5-7 are planned for 2023/4.
+CCRP design stages are as follows:
 
 ### Completed/In progress
 
