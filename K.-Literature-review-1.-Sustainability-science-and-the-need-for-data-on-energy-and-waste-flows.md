@@ -1,7 +1,6 @@
 Literature review. Author Polly Hudson, 2020. 
 
-## 1. Sustainability science and the need for data on energy and waste flows. 
-### 1.1 Introduction 
+## 1.1 Introduction 
 In the following three sections the choice of types of data on the composition, operation and performance, and dynamics of building stocks to be included in the platform prototype is described. In the first,  attention is paid to what are data required to support the analysis of stock dynamics and energy and waste flows, and why. 
 
 ## 1.2 The building stock and energy and waste flows
