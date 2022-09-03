@@ -1,18 +1,6 @@
 Currently being edited
 
-## Colouring Australia
-
-### Articles, academic papers, online interviews and presentations
-
-*  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
-
-### Citations
-
-
-***
-
-
-## Colouring London/Britain
+## Colouring Cities Research Programme & Colouring London prototype & 
 
 ### Articles, academic papers, online interviews and presentations
 
@@ -54,9 +42,27 @@ Currently being edited
 
 ***
 
+## Colouring Australia
+
+### Articles, academic papers, online interviews and presentations
+
+*  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
+
+### Citations
+
+
+***
 
 ## Colouring Bahrain
 ### Articles, academic papers, online interviews and presentations
+
+### Citations
+
+***
+
+## Colouring Britain 
+### Articles, academic papers, online interviews and presentations
+(See also Colouring London above)
 
 ### Citations
 
