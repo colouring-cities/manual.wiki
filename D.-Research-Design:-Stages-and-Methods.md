@@ -74,6 +74,7 @@ CCRP design stages are as follows:
 *  Options for accessing/generating new building attribute data;
 *  Identification of suitable funding sources for application for technical costs of prototype set-up;
 *  Review of potential prototype names likely to stimulate interest from diverse stakeholders in actively engaging in knowledge exchange about buildings and cities.
+* Development of a conceptual model to explore the potential of platforms to produce microspatial lifespan simulations and forecasting models (ADD LINK).
 
 
 ### Resources/data accessed
