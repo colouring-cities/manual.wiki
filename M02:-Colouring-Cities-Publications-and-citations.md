@@ -14,13 +14,13 @@ Currently being edited
 
 * [Colouring London. Open Data Institute lunchtime lecture. Youtube](https://www.youtube.com/watch?v=AiJFvYjxSn0) 2019;
 
-* Hudson, Polly. ‘[_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
+* Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
 * Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
 
-* Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock.’ Winner of best paper at GISRUK2019;
+* Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: [A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
 
-* Hudson, Polly. ‘Using new technologies to analyse and forecast change in the building stock.’ Conservation Bulletin (Historic England) 75 (March 16, 2016): 8–12.
+* Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
 
 
 ### Citations
