@@ -10,7 +10,7 @@ Currently being edited
 
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Case Study for the Centre for Digital Built Britain, University of Cambridge, January 2021;
 
-* [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). The Bartlett Review article, 2019;
+* [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
 * [Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Open Data Institute lunchtime lecture. Youtube, 2019;
 
