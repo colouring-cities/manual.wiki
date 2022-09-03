@@ -35,7 +35,7 @@ Currently being edited
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
-* Other references of relevance
+### Other known references of relevance
 
 * https://twitter.com/VUCITY_/status/1290941995079348224
 
