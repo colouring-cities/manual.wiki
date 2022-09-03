@@ -14,9 +14,9 @@ Currently being edited
 
 * [Colouring London. Open Data Institute lunchtime lecture. Youtube](https://www.youtube.com/watch?v=AiJFvYjxSn0) 2019;
 
-* Hudson, Polly. ‘[_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776 The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
+* Hudson, Polly. ‘[_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
-* Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. ‘The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
+* Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
 
 * Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock.’ Winner of best paper at GISRUK2019;
 
