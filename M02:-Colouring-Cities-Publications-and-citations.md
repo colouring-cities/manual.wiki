@@ -14,7 +14,7 @@ Currently being edited
 
 * [Colouring London. Open Data Institute lunchtime lecture. Youtube](https://www.youtube.com/watch?v=AiJFvYjxSn0) 2019;
 
-* Hudson, Polly. ‘Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–327;
+* Hudson, Polly. ‘[_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776 The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
 * Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. ‘The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock.’ The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
 
