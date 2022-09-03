@@ -4,15 +4,15 @@ Currently being edited
 
 ### Articles, academic papers, online interviews and presentations
 
-* [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html), Research pathways Buildings and Cities, August 2022;
+* [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
-* [Made at UCL Interview](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify August 2022;
+* [Made at UCL Interview](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
 
-* [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london) Centre for Digital Built Britain Case Study, University of Cambridge, January 2021;
+* [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Case Study for the Centre for Digital Built Britain, University of Cambridge, January 2021;
 
-* [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history), The Bartlett Review 2019;
+* [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). The Bartlett Review article, 2019;
 
-* [Colouring London. Open Data Institute lunchtime lecture. Youtube](https://www.youtube.com/watch?v=AiJFvYjxSn0) 2019;
+* [Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Open Data Institute lunchtime lecture. Youtube, 2019;
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
