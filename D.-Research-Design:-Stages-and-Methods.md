@@ -103,10 +103,11 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Applications for first stage funding for appointment of a technical architect to build platform, plus design support to work on interface graphic design (2017);
 * Set-up of GitHub open code respository and working environment by technical architect;
 * Training of non-technical researchers on GitHib - re raising issue and design briefs, and co-working on interface feature development; 
-* Transformation by techanical architect of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
+* Transformation by technical architect of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
 * Fine tuning of main category selection by research lead and representation, working with graphic designer, as simple, striking, colour graphic able to operate as the interface keypad visual, and as the platform logo; 
 * Develop of mock up main interface pages with graphic designer;
-* Consultation with technical architect and stakeholders on proposed interface design;
+* Co-working with technical architect on feasibility of proposed interface design and adjustment where necessary;
+* Consultation with stakeholders;
 * Securing of logos from public institutions to increase trust in platform; 
 * Technical implementation of mock-up designs;
 * Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
@@ -240,11 +241,13 @@ _Building age data from UCL study combined with data crowdsourced using Colourin
 A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
-* Review current studies testing building attribute generation using inference;
-* Identify and integrate any available open datasets used within these studies;
-* Test potential of historical street network data to infer land use and building age attribute data. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) ( P.Hudson and Dr Flora Roumpani working with historical street network data and OS MasterMap building footprints);
-* Test feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
-* Begin to develop academic partnership interested in co-working on algorithms for typology capture using footprint only (add ref);
+* Review of current studies testing building attribute generation using inference;
+* Identification and integration of available open datasets used within these studies;
+* Testing of potential of historical street network data to infer land use and building age attribute data. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) ( P.Hudson and Dr Flora Roumpani working with historical street network data and OS MasterMap building footprints);
+* Testing of feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
+* Initial working on algorithms for non-domestic typology capture using footprint only with Turing colleagues;
+* Work with IOER (Colouring Germany) on rules for adaptation 
+Working 
 * Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historians of historical/dynamics data.  
 
 **Resources/data**
@@ -333,11 +336,13 @@ _Examples of accuracy features shown on Colouring London interface_
 
 ## Design Stage 4: Validation of reproducible prototype code by international academic partners (2019 to current)
 ### Overview and objectives
-Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code with international academic partners. The first stage of testing in Lebanon, Bahrain, Australia and Greece. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as additional required resources, protocols for collaborative working and more efficient methods of code development were all identified. 
+Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as additional required resources, protocols for collaborative working and more efficient methods of code development were all identified. 
+
+Testing was carried out direct  with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was both more efficient but necessary to prevent further fragmentation and to move towards national open databases for stocks as a Whole. 
 
 ### Method
-* Assessment of efficiency of UK rollout using centralised technical management of national platforms, against platform set-up for individual city set-up
-centralised technical management selected but with distributed responsibility for data upload and quality;
+* Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS has been supportive but this also requires collaboration with en existing OS licence holder working at national level);
+* Testing of code with the American University of Beirut, and set up of the Colouring Lebanon;
 * Development of branded programme to differentiate open code use;
 Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
 * Testing relevance for academic research relating to stock- see AUB paper 
