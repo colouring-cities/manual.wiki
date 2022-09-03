@@ -2,11 +2,11 @@ Currently being edited
 
 ## Colouring Australia
 
-**Articles/Papers**
+### Articles, academic papers, online interviews and presentations
 
 *  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
 
-**Citations**
+### Citations
 
 
 ***
@@ -14,9 +14,7 @@ Currently being edited
 
 ## Colouring London/Britain
 
-**Articles, academic papers, online interviews and presentations**
-
-* See Ng and Pettit, 2021 above;
+### Articles, academic papers, online interviews and presentations
 
 * [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html), Research pathways Buildings and Cities, August 2022;
 
@@ -37,7 +35,9 @@ Currently being edited
 * Hudson, Polly. ‘Using new technologies to analyse and forecast change in the building stock.’ Conservation Bulletin (Historic England) 75 (March 16, 2016): 8–12.
 
 
-**Citations**
+### Citations
+
+* See Colouring Australia above, Ng and Pettit, 2021;
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
 
@@ -56,27 +56,48 @@ Currently being edited
 
 
 ## Colouring Bahrain
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Colombia
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Greece
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Germany
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Indonesia
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Lebanon
+### Articles, academic papers, online interviews and presentations
+
+### Citations
 
 ***
 
 ## Colouring Sweden
+### Articles, academic papers, online interviews and presentations
+
+### Citations
