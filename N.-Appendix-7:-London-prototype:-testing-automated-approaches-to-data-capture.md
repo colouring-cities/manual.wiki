@@ -1,7 +1,17 @@
+## Introduction
+
+Five methods of automated capture/generation of new data were experimented with in as part of Colouring London's development. Details of preliminary investigations for the fist four methods are unpublished and recorded in this section. The fifth method, the use of building age to infer 3D attributes is published at this link: [The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142).
+ 
+* 1. Use of historical network data to infer geolocation of non-domestic land use;
+* 2. Use of historical network data to infer building age;
+* 3. Use of footprint configuration to infer high street building locations;
+* 4. Use of building age to infer 4D attributes.
+* 5. Use of building age to infer 3D attributes
+
 
 In this section semi-automated methods of generating age and land-use data for London are described;
 
-## Using vectorised historical network data to draft open non-domestic land use datasets
+## 1. Using vectorised historical network data to draft open non-domestic land use datasets
 
 The close association of retail buildings with high accessibility routes in London has been recorded in a number of studies (Hiller, 1996; Crook and Smith, 2010; Stanilov and Batty, 2011; Masucci et al.,2013). The geolocation of non-domestic and mixed-use buildings along high accessibility routes has been illustrated by the London Building Stock Model (add ref). Kiril Stanilov and Mike Batty have also identified links between high accessibility routes and preurban networks  describing these, in their work with Masucci, as forming the ‘backbone’ of London (Masucci, 2013, p.3). Brenda Case Scheer describes high accessibility routes as characterised by ‘elastic’ tissue, which is a heterogeneous dynamic tissue type along which retail clusters. Torma et al. have visualised, at building level, the ongoing cycle of incremental demolition and construction operating on London’s suburban high streets, and along this type of route. The association of retail with mixed use, and an illustration of the spatial distribution of retail/residential building along high accessibility/preurban routes in the London Borough of Camden is shown in Appendix 4, using manually captued data.
 
