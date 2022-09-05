@@ -19,10 +19,10 @@ Colouring Cities platforms primarily operate as open databases that use building
 
 Repositories contain open-source code which:
 
-*     store building footprint polygons and source metadata
-*     serve building footprints 
-*     allow site users to record building attribute data and make footprints colour
-*     allow site visitors to download the collected building attribute data
+* store building footprint polygons and source metadata
+* serve building footprints 
+* allow site users to record building attribute data and make footprints colour
+* allow site visitors to download the collected building attribute data
 
 In the case of the prototype platform, Colouring London, high quality, comprehensive, vectorised building footprints, accessed from the UK's national mapping agency are served as raster map tiles, as a condition of use.   
 
