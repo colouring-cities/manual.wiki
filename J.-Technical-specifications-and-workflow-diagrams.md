@@ -23,9 +23,10 @@ Repositories contain open-source code which:
 
 In the case of the prototype platform, Colouring London, high quality, comprehensive, vectorised building footprints, accessed from the UK's national mapping agency are served as raster map tiles, as a condition of use.   
 
-Building attribute data collected as part of the project is made available for download under a liberal open data license ([ODbL](https://opendatacommons.org/licenses/odbl/1.0/)).
+Building attribute data collected as part of the project is made available for download under a liberal open data license ([ODbL](https://opendatacommons.org/licenses/odbl/1.0/).
+
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG.
-Image produced by Tom Russell 2017.
+_Image produced by Tom Russell 2017_.
 
 
 ***
