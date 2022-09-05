@@ -107,6 +107,9 @@ e.g. approx number of days required, key challenges etc.
 * S/e to gain access to advice where needed from research engineering teams at the Alan Turing Institute, in participating CCRP countries 
 EDIT
 
+
+***
+
 ###  Current model for research software engineer engagement with GitHub Colouring London repository 
 
 ![image](https://user-images.githubusercontent.com/42236514/186218734-cf946c53-5c4d-490c-9b36-9fc863fb8f8c.png)
