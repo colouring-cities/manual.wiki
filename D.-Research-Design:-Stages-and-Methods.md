@@ -248,7 +248,6 @@ Use of computer vision (i.e. the automated extraction of data from images); buil
 The assessment concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
-
 * Review of current studies testing building attribute generation using inference;
 * Identification and integration of available open inferred datasets
 * Use of historical network data to infer geolocation of non-domestic land use, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture);
@@ -351,10 +350,10 @@ Testing was carried out direct with international partners prior to testing in U
 ### Method
 * Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this still requires coordination of a public OS licence holder working at national level);
 * Discussion with the American University of Beirut 2018/19), forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform;
-* Citation in academic paper referring to relevance of Colouring Cities objectives to increase data access to urban science (see outputs below);
+* Assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
+* 
 * Development of branded programme to differentiate open code use;
-* Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
-* Assessment by AUB of potential value of Colouring Beirut platform in energy context (see also outputs below);
+
 * Set up of an academic research programme 
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
 * Test an academic governance model; 
@@ -366,7 +365,7 @@ Testing was carried out direct with international partners prior to testing in U
 
 ### Outputs
 * 7 international case studies currently working on reproduction;
-* Academic paper referencing Colouring Beirut and assessment of potential See Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. [‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’] (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246096) PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
+* Citation in academic paper referring to relevance of Colouring Cities objectives to increase data access to urban science (see outputs below);Academic paper referencing Colouring Beirut and assessment of potential See Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. [‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’] (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246096) PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
 * Live site development and testing;
 * Governance model development and testing;
 * Protocol development (first iteration);
