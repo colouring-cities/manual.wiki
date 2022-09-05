@@ -343,7 +343,7 @@ _Examples of accuracy features shown on Colouring London interface_
 ### Overview and objectives
 Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as additional required resources, protocols for collaborative working and more efficient methods of code development were all identified. 
 
-Testing was carried out direct  with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was both more efficient but necessary to prevent further fragmentation and to move towards national open databases for stocks as a Whole. 
+Testing was carried out direct with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was both more efficient but necessary to prevent further fragmentation and to move towards national open databases for stocks as a Whole. 
 
 ### Method
 * Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS has been supportive but this also requires collaboration with en existing OS licence holder working at national level);
@@ -375,7 +375,7 @@ Testing forking of Colouring London prototpe code by The American University of 
 ***
 
 ## Design Stage 5: Development of a sustainable international academic programme for global building attribute data capture, collation, release and analysis;
-
+EDIT
 ### Overview and objectives 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. 
 
@@ -402,13 +402,17 @@ This that large-scale high quality datasets can be produced and compared across 
 ***
 
 ## Design Stage 6: Identification and joint recording of applications and impact.
+ADD
 
 ![impact diagram](https://user-images.githubusercontent.com/42236514/188192370-7f0a2668-9fef-48c2-ad96-b11fa7f674a6.JPG)
 
 See also Section M and individual country pages. 
 
 
+***
+
 ## Planned Design Stages 7-9 2023/4
+ADD
 
 ### Further information on planned design stages will be added here
 
