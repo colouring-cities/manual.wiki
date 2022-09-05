@@ -11,7 +11,7 @@ Five methods of automated capture/generation of new data were experimented with 
 
 ***
 
-## 1. Using vectorised historical network data to draft open non-domestic land use datasets
+## 1. Use of historical network data to infer geolocation of non-domestic land use
 
 In this section semi-automated methods of generating age and land-use data for London are described. 
 
