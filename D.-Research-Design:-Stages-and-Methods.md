@@ -241,17 +241,22 @@ _Building age data from UCL study combined with data crowdsourced using Colourin
 
 ### 3.3 Automated and semi-automated data capture (2018-19)
 **Overview and objectives**
-A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. These included data generated using computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
+A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. 
+
+
+Use of computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
 * Review of current studies testing building attribute generation using inference;
 * Identification and integration of available open datasets used within these studies;
-* Testing of potential of historical street network data to infer land use and building age attribute data. See [N7 Appendix](https://github.com/colouring-cities/manual/wiki/N7-Appendix:-Semi-automated-generation-of-land-use-and-age-data-for-London-using-vectorised-historical-street-networks) ( P.Hudson and Dr Flora Roumpani working with historical street network data and OS MasterMap building footprints);
-* Testing of feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
-* Initial working on algorithms for non-domestic typology capture using footprint only with Turing colleagues;
-* Work with IOER (Colouring Germany) on rules for adaptation 
-Working 
+* 1. Use of historical network data to infer geolocation of non-domestic land use;
+* 2. Use of historical network data to infer building age;
+* 3. Use of footprint configuration to infer high street building locations;
+* 4. Use of building age to infer 4D attributes with IOER/Colouring Germany.
+* 5. Use of building age to infer 3D attributes
 * Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historians of historical/dynamics data.  
+* Testing of feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
+
 
 **Resources/data**
 * Academic studies recording methods of inferring building attribute data [See N1. Appendix](https://github.com/colouring-cities/manual/wiki/N1.-Appendix-1.-References);
