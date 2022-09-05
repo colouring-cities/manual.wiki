@@ -63,16 +63,14 @@ CCRP design stages are as follows:
 *  Review of academic literature re types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models. [See here](https://github.com/colouring-cities/manual/wiki/N07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context); 
 *  Review of academic literature re on methods of capturing dynamics data. [See here](https://github.com/colouring-cities/manual/wiki/N08.-London-prototype:-Dynamics-data-capture-and-urban-morphology); 
 *  Identification and assessment of types of data typically sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public -using UK as example. [See consultees here](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors);
-*  Set up of specialist group session involving UCL experts in urban/London history, urban complexity and energy analysis to assess specific issues relating to capture of building age data- identified in literature reviews as key data type; 
-*  Assessment of Geographic Information Systems software and its potential for the collection, collation and visualisation of data on stocks at building level; 
-*  Review of literature on global status of London as suitability of the city as the UK prototype;
-*  Review of open availability of geospatial building attribute data types identified as of relevance for London/UK; 
-*  Review of spatial data maps/platforms visualising current and historical data on stocks at city/national level in the UK;
-*  Review of GIS interface and public exhibition design employed in the The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks;
-*  Review of examples of current and historical colour-coded maps of cities and towns, produced at building/block level London/international;
-*  Review of examples of successful open database initiatives and their governance models;
-*  Options for accessing/generating new building attribute data;
-*  Identification of suitable funding sources for application for technical costs of prototype set-up;
+*  Set up of specialist group session involving UCL experts in urban/London history, urban complexity and energy analysis to assess specific issues relating to capture of building age data. [See here](https://github.com/colouring-cities/manual/wiki/N10.-London-prototype:-Testing-manual-data-capture);  
+*  Review of literature on global status of London as suitability of the city as the UK prototype. [See here](https://github.com/colouring-cities/manual/wiki/N04.-London-prototype.-Reasons-for-choice-of-London);
+*  Review of open availability of geospatial building attribute data types identified as of relevance for London/UK. [See here](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021); 
+*  Review of spatial data maps/platforms visualising current and historical data on stocks at city/national level in the UK, and examples of building-level colour-coded building attribute maps ADD LINK;
+*  Review of the The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks. [See here] 9https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model0;
+*  Review of examples of successful open database initiatives and their governance models. [See here](https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding);
+*  Options for new building attribute data capture (see Design Stage 3 below);
+*  Identification of suitable funding sources for application for technical costs of prototype set-up. [See here](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN);
 *  Review of potential prototype names likely to stimulate interest from diverse stakeholders in actively engaging in knowledge exchange about buildings and cities.
 * Development of a conceptual model to explore the potential of platforms to produce microspatial lifespan simulations and forecasting models (ADD LINK).
 
