@@ -30,26 +30,33 @@ Image produced by Tom Russell 2017.
 
 ***
 
-## **Use of GitHub and Summary description of development flow of interconnected Colouring Cities platforms**
+## Use of GitHub and Summary description of development flow of interconnected Colouring Cities platforms
 Our aim is to encourage collaboration amongst the codebases represented in https://github.com/colouring-cities. Below are two diagrams showing current and proposed development flow, for open code development and platform testing. The CCRP strategy for 2023 involves  a transition from CCRP partners forking and adapting Colouring London prototype to suit national/regional requirements, to a model allowing CCRP PI and engineering teams to co-work on Colouring Cities core code to increase efficiency, lower engineering costs for countries, and maximise skills and knowledge sharing.
 
 (Current recommended best practice is to fork the [London repo](https://github.com/colouring-cities/colouring-london) instead, though this will require more development effort. Some teams have found it easier to copy parts of the code over to their new repo without creating a fork directly, but we'd like to encourage the use of forking in GitHub, as this will make it easier to merge newly added features from one city to another in future).
 
 
+## Use of GitHub and Summary description of development flow of interconnected Colouring Cities platforms
 ![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
 
 ![ed long term development flow](https://user-images.githubusercontent.com/42236514/184835398-5d81923a-abfb-49b1-81fd-23deb70b116a.JPG)
-Image produced by Ed Chalstrey 2022.
+_Image produced by Ed Chalstrey 2022_
 
-![image](https://user-images.githubusercontent.com/42236514/186218734-cf946c53-5c4d-490c-9b36-9fc863fb8f8c.png)
 
-## **CCRP Colouring platform estimated ongoing annual maintenance costs/requirements**
+
+## CCRP Colouring platform estimated ongoing annual maintenance costs/requirements
 ADD (note as above)
 
+
+***
 
 
 ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. The database uses PostgreSQL and repository also contains various SQL scripts used for setup.
+
+
+***
+
 
 ## **CCRP demonstration platform set up requirements**
 ADD Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
@@ -57,7 +64,7 @@ e.g. approx number of days required, key challenges etc.
 
 
 ## **Software engineering skills required for platform set up and management**
-For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
+For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. Academic/research software engineers based in collaborating CCRP partner institutions, or collaborating with them are strongly recommended (see also below) to maximise skills and knowledge sharing, and continuity within software engineering teams.
 
 **Essential** 
 
@@ -94,6 +101,28 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 
 ***
 
+Summary of set-up steps
+
+Pre-technical set-up
+* Commitment by CCRP participating academic institution to CCRP aims and protocols, and to funding/help-in kind sufficient for set-up of platform demo;
+* Inclusion of CCRP partner on the Alan Turing Colouring Cities website page, and open manual pages-including a dedicated country page;
+* Appointment of software engineer by CCRP partner;
+
+Demonstration model (national/city level) set-up steps
+* Secure access to open building footprint data as coordinated by CCRP partner (ADD link to CCRP footprints page);
+
+* Software engineer (s/e) to coordinate server access and credits;
+* S/e to access to Colouring Cities open-source code and documentation and set up environment;
+* S/e to free Colouring Cities domain name from the Alan Turing Institute;
+* S/e to gain access to advice where needed from research engineering teams at the Alan Turing Institute, in participating CCRP countries 
+
+###  Current model for research software engineer engagement with GitHub Colouring London repository 
+
+![image](https://user-images.githubusercontent.com/42236514/186218734-cf946c53-5c4d-490c-9b36-9fc863fb8f8c.png)
+_Image Ed Chalstrey. Alan Turing Institute. 2022_
+
+
+***
 
 ## **Use of Colouring Cities domain name**
 The Alan Turing Institute provides CCRP collaborators with access to domain name at no cost, with city/country.colouringcities.org is available to all partners. (colouringcities.org was purchased for the project in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
@@ -253,7 +282,7 @@ CCRP additional technical queries to May 2022 software engineering meeting relev
 * Response:
 
 * Q. Can you clarify how verification button works?: 
-* Response: Verfication relates to current edit only. Where an entry is verified 5 times but then is replaced by a new edit/entry the old enrty and associated verifications will be stored under 'edit history' and verifications for the new edit only displayed (PH). However we should in fact have a system where if the current edit is overwritten with a new edit that matches an historical one, then the old verifications should also be restored with one extra verification also added for the original editor's entry. 
+* Response: Verification relates to current edit only. Where an entry is verified 5 times but then is replaced by a new edit/entry the old enrty and associated verifications will be stored under 'edit history' and verifications for the new edit only displayed (PH). However we should in fact have a system where if the current edit is overwritten with a new edit that matches an historical one, then the old verifications should also be restored with one extra verification also added for the original editor's entry. 
 
 * Q. Why there are two Yes/No widgets in the platform. Is there a difference with regard to the values registered at the table (true/false/null)? 
 * Response: 
