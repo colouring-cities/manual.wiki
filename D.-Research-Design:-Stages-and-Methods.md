@@ -351,17 +351,8 @@ Testing was carried out direct with international partners prior to testing in U
 * Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this still requires coordination of a public OS licence holder working at national level);
 * Discussion with the American University of Beirut 2018/19), forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform;
 * Assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
-* 
-* Development of branded programme to differentiate open code use;
-
-* Set up of an academic research programme 
-* Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
-* Test an academic governance model; 
-* Create a tightly branded academic research programme to allow for quality control over reproduction - (open-code release on GitHub means other applications are not able/desired to be controlled);
-* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and ensure a mutually supportive, non-competitive, inclusive. diverse,  high quality, focused research environment;
-* Develop a range of benefits and support mechanisms for academic partners sufficient to encourage long-term engagement and collaboration;
-* Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
-* Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
+* Commencement of development of branded programme to differentiate open code use;
+Collaboration with Loughborough university (Dr Falli Palaiologou) on coordination of international rollout;
 
 ### Outputs
 * 7 international case studies currently working on reproduction;
@@ -386,6 +377,14 @@ To reflect on the process of creating Colouring London, its potential value and 
 
 ### Method
 * Development of a low cost operational model
+* Set up of an academic research programme 
+* Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
+* Test an academic governance model; 
+* Create a tightly branded academic research programme to allow for quality control over reproduction - (open-code release on GitHub means other applications are not able/desired to be controlled);
+* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and ensure a mutually supportive, non-competitive, inclusive. diverse,  high quality, focused research environment;
+* Develop a range of benefits and support mechanisms for academic partners sufficient to encourage long-term engagement and collaboration;
+* Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
+* Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
 * Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
 * Ongoing fundraising for secure team;
 * 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
