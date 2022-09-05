@@ -67,7 +67,7 @@ CCRP design stages are as follows:
 *  Review of literature on global status of London as suitability of the city as the UK prototype. [See here](https://github.com/colouring-cities/manual/wiki/N04.-London-prototype.-Reasons-for-choice-of-London).
 *  Review of open availability of geospatial building attribute data types identified as of relevance for London/UK. [See here](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021). 
 *  Review of spatial data maps/platforms visualising current and historical data on stocks at city/national level in the UK, and examples of building-level colour-coded building attribute maps ADD LINK;
-*  Review of the The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks. [See here] 9https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model);
+*  Review of The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks. [See here] (https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model);
 *  Review of examples of successful open database initiatives and their governance models. [See here](https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding);
 *  Options for new building attribute data capture (see Design Stage 3 below);
 *  Identification of and application for suitable funding sources for technical costs of Colouring London prototype development. [See here](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN);
