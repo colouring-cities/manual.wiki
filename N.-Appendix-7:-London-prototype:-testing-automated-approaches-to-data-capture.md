@@ -9,6 +9,8 @@ Five methods of automated capture/generation of new data were experimented with 
 * 5. Use of building age to infer 3D attributes
 * 6. Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historians of historical/dynamics data.  
 
+***
+
 ## 1. Using vectorised historical network data to draft open non-domestic land use datasets
 
 In this section semi-automated methods of generating age and land-use data for London are described. 
