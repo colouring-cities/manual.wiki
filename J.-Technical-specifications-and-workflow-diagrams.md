@@ -25,7 +25,7 @@ In the case of the prototype platform, Colouring London, high quality, comprehen
 
 Building attribute data collected as part of the project is made available for download under a liberal open data license ([ODbL](https://opendatacommons.org/licenses/odbl/1.0/).
 
-![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG.
+![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG).
 _Image produced by Tom Russell 2017_.
 
 
