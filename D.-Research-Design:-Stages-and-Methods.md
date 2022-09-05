@@ -83,7 +83,7 @@ CCRP design stages are as follows:
 *  Tabulation of over [50 draft subcategories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
 *  Graphic representation of [12 main data categories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
 *  Choice of London as the prototype city 
-*  Identification of [building footprints](https://github.com/colouring-cities/manual/wiki/M02.-CCRP-Building-Footprint-sources) as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
+*  Identification of as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
 *  Identification of the need to include short-term and long-term dynamics data; 
 *  Identification of key data capture methods;
 *  Identification of need for features and mechanisms that facilitate diverse audience engagement including the use of colour as a motivator for data contribution.
