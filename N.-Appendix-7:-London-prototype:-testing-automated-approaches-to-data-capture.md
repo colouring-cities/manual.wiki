@@ -1,6 +1,6 @@
 ## Introduction
 
-Five methods of automated capture/generation of new data were experimented with in as part of Colouring London's development. Details of preliminary investigations for the fist four methods are unpublished and recorded in this section. The fifth method, the use of building age to infer 3D attributes is published at this link: [The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142).
+Five methods of automated capture/generation of new data were experimented with in as part of Colouring London's development. Details of preliminary investigations for the first four methods (unpublished) are recorded in this section along with first steps in Computer Vision collaboration. The fifth method, relating to the use of building age to infer 3D attributes is published at this link: [The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142).
  
 * 1. Use of historical network data to infer geolocation of non-domestic land use;
 * 2. Use of historical network data to infer building age;
