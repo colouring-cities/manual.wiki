@@ -235,7 +235,7 @@ Regular meetings are run with CCRP international RSE teams coordinated by Turing
 
 ***
 
-## **Key challenges in findings and challenges in sustaining high quality core software engineering teams 
+## Key challenges in findings and challenges in sustaining high quality core software engineering teams 
 
 Key findings from Colouring London prototype development undertaken between 2016 and 2022 can be summarised as follows: 
 * High quality research software engineering (RSE) input is integral to the success of CCRP platforms
