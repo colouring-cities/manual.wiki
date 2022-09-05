@@ -93,7 +93,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 
 ***
 
-## **CCRP demonstration platform set up steps**
+## **CCRP demonstration platform set-up steps**
 ADD Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
 
@@ -108,7 +108,8 @@ e.g. approx number of days required, key challenges etc.
 * S/e to access to Colouring Cities open-source code and documentation and set up environment;
 * S/e to free Colouring Cities domain name from the Alan Turing Institute;
 * S/e to gain access to advice where needed from research engineering teams at the Alan Turing Institute, in participating CCRP countries 
-EDIT
+* Translate core text; PI to edit to specific country; CCRP partner institution legal team to check wording and inclusion of any appropriate legal disclaimers. .... 
+ADD
 
 
 ***
