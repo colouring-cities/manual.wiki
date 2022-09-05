@@ -1,53 +1,61 @@
 Semi active Editing in progress.
 
-This section describes technical set up and open licences and is written for both technical and non-technical users. 
+This section is written as an introduction for technical and non-technical CCRP academic collaborators wishing to set-up and run Colouring Cities platforms, as well and those wishing to understand step-up steps. 
 
 ## Key links
 * * [Documentation on setting up a development environment](https://github.com/colouring-cities/colouring-london/blob/master/docs/setup-dev-environment.md)
 * * [Colouring London code repository](https://github.com/colouring-london/colouring-london/)
 * * [Colouring Cities GitHub organisation](https://github.com/colouring-cities)
 
+
+***
+
+
 ## **Summary description of platform operation**
 
-Platforms primarily operate as open databases that use building footprint data ato collate, crowdsource, verify, visualise and release twelve categories building attribute data. Key questions databases are designed to answer include: How many buildings exist in the area? What are the physical characteristics of each? What types of building are located where? How well do they perform in environmental terms? Who built them? How adaptable are they? How long will they last? Which buildings are currently being demolished/changed and where? How many buildings have ever been built on each site since sites were first developed, and what was the lifespan of each? Does the community feel specific types of building are more useful for cities and should be kept over others?
+Colouring Cities platforms primarily operate as open databases that use building footprint data to collate, crowdsource, verify, visualise and release twelve categories data relating to composition, performance and dynamics of the building stock. Importantly, building attribute data are released at building level. Key questions that databases are designed to answer include: How many buildings exist ? What are the physical characteristics of each? What types of building are located where? How well do they perform in environmental terms? Who built them? How adaptable are they? How long will they last? Which buildings are currently being demolished/changed and where? How many buildings have ever been built on each site since sites were first developed, and what was the lifespan of each? How well do they perform for the community? Do users feel specific building typologies work better for cities than others?
 
 Repositories contain open-source code which:
 
-*     stores building footprint polygons and source metadata
-*     allows site users to record building attribute data
-*     serves map tiles rendered from collected data
-*     allows site visitors to download the collected building attribute data
+*     store building footprint polygons and source metadata
+*     serve building footprints 
+*     allow site users to record building attribute data and make footprints colour
+*     allow site visitors to download the collected building attribute data
 
-(In the case of the prototype Colouring London site, high quality, comprehensive, vectorised building footprints, from the UK's national mapping agency are required to be served as raster map tiles, as a condition of access, to protect Crown copyright).   
+In the case of the prototype platform, Colouring London, high quality, comprehensive, vectorised building footprints, accessed from the UK's national mapping agency are served as raster map tiles, as a condition of use.   
 
 Building attribute data collected as part of the project is made available for download under a liberal open data license ([ODbL](https://opendatacommons.org/licenses/odbl/1.0/)).
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG.
 Image produced by Tom Russell 2017.
 
 
-## **Summary description of development flow of interconnected  Colouring Cities platforms**
+***
 
-Ed to add description...............................
+## **Use of GitHub and Summary description of development flow of interconnected Colouring Cities platforms**
+Our aim is to encourage collaboration amongst the codebases represented in https://github.com/colouring-cities. Below are two diagrams showing current and proposed development flow, for open code development and platform testing. The CCRP strategy for 2023 involves  a transition from CCRP partners forking and adapting Colouring London prototype to suit national/regional requirements, to a model allowing CCRP PI and engineering teams to co-work on Colouring Cities core code to increase efficiency, lower engineering costs for countries, and maximise skills and knowledge sharing.
+
+(Current recommended best practice is to fork the [London repo](https://github.com/colouring-cities/colouring-london) instead, though this will require more development effort. Some teams have found it easier to copy parts of the code over to their new repo without creating a fork directly, but we'd like to encourage the use of forking in GitHub, as this will make it easier to merge newly added features from one city to another in future).
 
 
 ![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
-
 
 ![ed long term development flow](https://user-images.githubusercontent.com/42236514/184835398-5d81923a-abfb-49b1-81fd-23deb70b116a.JPG)
 Image produced by Ed Chalstrey 2022.
 
 ![image](https://user-images.githubusercontent.com/42236514/186218734-cf946c53-5c4d-490c-9b36-9fc863fb8f8c.png)
 
+## **CCRP Colouring platform estimated ongoing annual maintenance costs/requirements**
+ADD (note as above)
+
+
 
 ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. The database uses PostgreSQL and repository also contains various SQL scripts used for setup.
 
 ## **CCRP demonstration platform set up requirements**
-Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
+ADD Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
 
-## **CCRP Colouring platform estimated ongoing annual maintenance costs/requirements**
-ADD (note as above)
 
 ## **Software engineering skills required for platform set up and management**
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
@@ -85,8 +93,14 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 * Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
 
 
+***
+
+
 ## **Use of Colouring Cities domain name**
-Turing can provide city or country.colouringcities.org at no cost as we own colouringcities.org already (purchased in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
+The Alan Turing Institute provides CCRP collaborators with access to domain name at no cost, with city/country.colouringcities.org is available to all partners. (colouringcities.org was purchased for the project in 2019). We can also and point domain names using research institution info - i.e. colouringathens.ntua.gr - to the same site.
+
+***
+
 
 ## **Server and storage requirements**
 
@@ -142,11 +156,19 @@ A similar setup to the one described above on Azure would budget at around GBP 1
 
 Other cloud providers have very similar services for similar prices. 
 
+
+***
+
+
 ## **Translation tools**
 ADD
 
 ## **Backups and security**
 ADD
+
+
+***
+
 
 ## **Open Licences**
 The process of granting open licences is essential to give users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. Recommendations for open data and open code licences were made in 2016 by Tom Russell. 
@@ -157,12 +179,10 @@ Information on Colouring London’s ODbL licence is provided on the Contributor 
 Copyright on Colouring London open code, released via GitHub, is shared among all contributors and licenced under a GNU General Public Licence (GPL), version 3 or later.  This is a commonly used open software licence published by the Free Software Foundation. It was selected by Russell as it ensures that code can be reproduced at no cost and allows end users the freedom to run, share and modify the software, provided that the source is credited and that the code is released on the same or equivalent licence terms. 
 
 (Open data licences were first released in 2002 by Creative Commons, a non-profit organisation in the US (Creative Commons 2021). 
-Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.)). 
+Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.). 
 
-## **Use of GitHub**
-We'd like to encourage collaboration amongst the codebases represented in https://github.com/colouring-cities
+***
 
-A long term ambition will be to develop a `Colouring-CityX` repository, which new cities can easily use a starting point via creating a fork on GitHub. Current recommended best practice is to fork the [London repo](https://github.com/colouring-cities/colouring-london) instead, though this will require more development effort. Some teams have found it easier to copy parts of the code over to their new repo without creating a fork directly, but we'd like to encourage the use of forking in GitHub, as this will make it easier to merge newly added features from one city to another in future.
 
 ## **CCRP software engineering international group**
 
@@ -177,6 +197,8 @@ Regular meetings are run with CCRP international RSE teams coordinated by Turing
 * Colouring Greece: Yiorgos Panagiotopoulos (NTUA)
 * Colouring Indonesia: Currently being appointed 
 
+
+***
 
 ## **Key challenges in findings and challenges in sustaining high quality core software engineering teams 
 
@@ -208,12 +230,18 @@ Following requests from CCRP partners, Turing is currently trying to put in plac
 * 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
 
 
-## **Colouring London software engineering history notes 2016**
+***
+
+## **Colouring London prototype software engineering history notes 2016**
 Technical architecture for Colouring London was set up by Tom Russell at the Centre for Advanced Spatial Analysis, UCL in 2017 (funded initially by the first of two Historic England grants). Interface design and content was produced with Polly Hudson, with graphic design input from Louis Jobst. Russell also recommended use of GitHub and of specific open licences. The platform’s back-end was initially designed to perform four main technical functions, to meet the brief for a free platform able to use restricted OSMM polygons to capture and visualise building attribute data.  Functions were as follows: storing OSMM footprints and source metadata; rendering map tiles from collected data to allow data to be visualised on the platform (in a way that did not compromise Crown copyright restrictions on OSMM geometry or footprint coordinate release); permitting crowdsourcing and public editing of building-attribute data; and facilitating access to open data downloads. The platform was also made mobile friendly, with an API built in 2019. The prototype’s database was initially stored at UCL and moved to Turing in 2020. In 2019 an Innovate UK grant brought in funding for additional engineering input from Maciej Ziarkowski (later funded by Historic England) who worked on the project between 2019 and 2021, making a significant contribution to many areas. Since 2021 software engineering team has comprised Tom Russell (technical lead, based at the University of Oxford), Ed Chalstrey (Turing REG) and Mateusz Konieczny, working also with the PI Polly Hudson on interface and content briefs.  Since 2021 the team has also begun to increase work with CCRP international software engineering teams. 
 
-During the development of the Colouring London prototype design, very focuseed working was required between software engineers and the content designer/PI who came from a non-technical background. Patience and a very good working relationship between software engineers and  content designers was critical in the development of Colouring London owing to the need for ongoing, incremental adjustment of interface details, subcategories, question phrasing etc. needed to develop a prototype interface able to operate across multiple subcategories/data types, be relevant to multiple audiences and applications cross many sectors/disciplines and span spatiotemporal scales. The creative process of co-working on code for Colouring London, can be seen as analogous to clay modelling, where form is manipulated, with parts added and taken away, and then added and removed again and again until the whole makes sense. This process required and for an acknowledgement that design brief steps had to be as clearly defined up front as was possible but also that these may be altered over in response to stakeholder/audience and research goal needs. 
+During the development of the Colouring London prototype design, very focuseed working was required between software engineers and the content designer/PI who came from a non-technical background. Patience and a very good working relationship between software engineers and  content designers was critical in the development of Colouring London owing to the need for ongoing, incremental adjustment of interface details, subcategories, question phrasing etc. needed to develop a prototype interface able to operate across multiple subcategories/data types, be relevant to multiple audiences and applications cross many sectors/disciplines and span spatiotemporal scales. The creative process of co-working on code for Colouring London, can be seen as analogous to clay modelling, where form is manipulated, with parts added and taken away, and then added and removed again and again until the whole makes sense. This process required and for an acknowledgement that design brief steps had to be as clearly defined up front as was possible but also that these may be altered over in response to stakeholder/audience and research goal needs.
 
-## Technical meeting notes
+
+***
+ 
+
+## Technical meeting notes (omit?)
 To add notes of SE meeting May 2022......
 
 Post meeting action. Agreement between Colouring Athens team and Turing to begin to test co-working in September on interface to accelerate subcategory implementation.
