@@ -59,8 +59,8 @@ CCRP design stages are as follows:
 
 ### Method
 *  Assessment of relevance of open building attribute data release to the United Nation's Sustainable Development Goal no.11 and the New Urban Agenda which look to make cities and human settlements more inclusive, safe, resilient and sustainable;
-*  Review of academic literature identifying types of data commonly used/sought to analyse sustainability, resilience, adaptability, efficiency and quality in building stocks; 
-*  Review of academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models; 
+*  Review of academic literature identifying types of data commonly used/sought to analyse sustainabilityin building stocks For references [see here](https://github.com/colouring-cities/manual/wiki/N01.-London-prototype:-References)and [her](https://github.com/colouring-cities/manual/wiki/N06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science); 
+*  Review of academic literature on types of data required to analyse urban complexity, and stocks as dynamic systems, and to use computational approaches to test potential underlying rules of operation to improve stock forecasting models. See here 
 *  Review of academic literature on the role of diversity in developing resilience in urban systems an ; 
 *  Identification and assessment of types of data typically sought by built environment stakeholders involved in building design, construction, and management e.g. required by government, industry, third sector, public -using UK as example;
 *  Set up of specialist group session involving UCL experts in urban/London history, urban complexity and energy analysis to assess specific issues relating to capture of building age data- identified in literature reviews as key data type; 
