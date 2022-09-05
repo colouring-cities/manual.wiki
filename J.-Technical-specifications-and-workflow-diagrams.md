@@ -148,9 +148,6 @@ ADD
 ## **Backups and security**
 ADD
 
-## **Anticipated ongoing technical costs**
-ADD
-
 ## **Open Licences**
 The process of granting open licences is essential to give users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. Recommendations for open data and open code licences were made in 2016 by Tom Russell. 
 
