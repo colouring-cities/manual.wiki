@@ -408,6 +408,18 @@ This that large-scale high quality datasets can be produced and compared across 
 See also Section M and individual country pages. 
 
 
+## Planned Design Stages 7-9 2023/4
+
+### Further information on planned design stages will be added here
+
+    Design Stage 7: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
+
+    Design Stage 8: Integration of data animations and simulations and development and integration 3D rule-based open models (Planned 2023/4;
+
+    Design Stage 9: Open-source code development to support integration of open data for other areas of national infrastructure (Planned 2023/4).
+
+
+
 
 
 
