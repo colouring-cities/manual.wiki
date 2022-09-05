@@ -7,11 +7,11 @@ Five methods of automated capture/generation of new data were experimented with 
 * 3. Use of footprint configuration to infer high street building locations;
 * 4. Use of building age to infer 4D attributes.
 * 5. Use of building age to infer 3D attributes
-
-
-In this section semi-automated methods of generating age and land-use data for London are described;
+* 6. Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historians of historical/dynamics data.  
 
 ## 1. Using vectorised historical network data to draft open non-domestic land use datasets
+
+In this section semi-automated methods of generating age and land-use data for London are described. 
 
 The close association of retail buildings with high accessibility routes in London has been recorded in a number of studies (Hiller, 1996; Crook and Smith, 2010; Stanilov and Batty, 2011; Masucci et al.,2013). The geolocation of non-domestic and mixed-use buildings along high accessibility routes has been illustrated by the London Building Stock Model (add ref). Kiril Stanilov and Mike Batty have also identified links between high accessibility routes and preurban networks  describing these, in their work with Masucci, as forming the ‘backbone’ of London (Masucci, 2013, p.3). Brenda Case Scheer describes high accessibility routes as characterised by ‘elastic’ tissue, which is a heterogeneous dynamic tissue type along which retail clusters. Torma et al. have visualised, at building level, the ongoing cycle of incremental demolition and construction operating on London’s suburban high streets, and along this type of route. The association of retail with mixed use, and an illustration of the spatial distribution of retail/residential building along high accessibility/preurban routes in the London Borough of Camden is shown in Appendix 4, using manually captued data.
 
