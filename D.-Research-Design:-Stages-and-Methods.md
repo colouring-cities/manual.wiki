@@ -348,7 +348,7 @@ Design Stage 4 involved testing ease of reproducibility of Colouring London open
 Testing was carried out direct with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. 
 
 ### Method
-* Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this still requires coordination of a public OS licence holder working at national level);
+* Assessment of feasibility of testing Colouring London prototype code with Uk cities. (Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level, still requires coordination of a public OS licence holder working at national level);
 * Discussion with the American University of Beirut 2018/19), forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform;
 * Assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
 * Commencement of development of branded programme to differentiate open code use;
