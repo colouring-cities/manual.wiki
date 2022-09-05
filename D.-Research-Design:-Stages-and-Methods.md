@@ -241,12 +241,14 @@ _Building age data from UCL study combined with data crowdsourced using Colourin
 
 ### 3.3 Automated data capture  and extraction (2018-19)
 **Overview and objectives**
-A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. 
+A number of methods of potential value relating to the automated capture of new data were identified in Design Stage 1. The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. This is of particular relevance to countries where limited building attribute data area available. 
 
+Use of computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). 
 
-Use of computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roofshape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). The main objective was to identify ways of increasing the volume of data available across countries as quickly and efficiently as possible, to support analysis and simulation, whilst maintaining the highest levels of accuracy possible. It was concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
+The assessment concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
 
 **Method**
+
 * Review of current studies testing building attribute generation using inference;
 * Identification and integration of available open inferred datasets
 * Use of historical network data to infer geolocation of non-domestic land use, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture);
@@ -291,9 +293,8 @@ _Adjacency data, courtesy UCL Energy Institute, uploaded to Colouring London_.
 For certain datasets, where APIs already exist, live streaming of datasets will be possible. This maximises efficiency especially as it allows for the most updated version of data held by government, and other owners, to be accessed by users. This is particularly relevant where data are statutory or require frequent updatingi.e.  planning application data, demolition data, energy performance certificate data, and land use data. Though live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
 **Method**
-* Test live streaming of planning data for London, into Colouring London, in collaboration with Loughborough University. Use existing local government API to provide access live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
-* Assessment of alternative sources of planning data for London prototype owing to limitations of API;
-* Discussion with prototype UK partners regarding integration of APIs enabling live streaming/updating of relevant government data.
+* Test live streaming of planning data for London, into Colouring London, in collaboration with Loughborough University. Use existing local government API to provide access live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). [See also](https://github.com/colouring-cities/manual/wiki/N12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022));
+* Discussion with national public partners regarding integration of APIs enabling live streaming/updating of relevant government data.
 
 **Outputs**
 * Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
@@ -348,8 +349,8 @@ Design Stage 4 involved testing ease of reproducibility of Colouring London open
 Testing was carried out direct with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. 
 
 ### Method
-* Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this also requires coordination of a public  OS licence holder working at national level);
-* Forking of open code by the American University of Beirut, and set-up of the Colouring Lebanon demo platform;
+* Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this still requires coordination of a public  OS licence holder working at national level);
+* Forking of open code by the American University of Beirut 2018/19), and set-up of the Colouring Lebanon demo platform to support data capture relevant to the analysis of urban complexity, energy and dynamic systems (see outputs below);
 * Development of branded programme to differentiate open code use;
 * Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
 * Assessment by AUB of potential value of Colouring Beirut platform in energy context (see also outputs below);
