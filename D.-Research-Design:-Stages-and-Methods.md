@@ -297,8 +297,6 @@ For certain datasets, where APIs already exist, live streaming of datasets will 
 **Outputs**
 * Open code for live streaming of planning application data https://github.com/colouring-cities/colouring-london/issues/884;
 * Visualisation of colour-coded traffic light system using Greater London Authority data feature testing for Colouring Britain prototype. Currently on staging (non-public site); 
-* Open code for crowdsourcing for sites of demolition data from planning applications and transfer of demolished building data within system;
-* First stage development of algorithm designed to test capture commercial/high street building footprints within the London prptotype. 
 
 **Planned outputs/improvements 2022/3**
 * Test live streaming of demolished buildings data into the Dynamics category (planned 2023)
