@@ -132,7 +132,8 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Securing of first & second stage funding at UCL: First stage Historic England. Second stage, MacArthur Foundation & Geospatial Commission/Innovate UK).
 
 ### Planned outputs/improvements 2022/3
-* Scaling up of Colouring London prototype testing to Colouring Britain
+* Activation of all remaining planned subcategories;
+* Scaling up of Colouring London prototype testing to Colouring Britain;
 * Transition from development of Colouring London prototype code by The Alan Turing Institute to new model, managed by Turing, in which features and core open code are worked on collaboratively by CCRP partners. [See also Design Stage 5).
 
 ![image test](https://user-images.githubusercontent.com/42236514/187677176-bc926638-3811-4eb3-895d-3ec995a0ba90.JPG)
@@ -247,12 +248,12 @@ Use of computer vision (i.e. the automated extraction of data from images); buil
 
 **Method**
 * Review of current studies testing building attribute generation using inference;
-* Identification and integration of available open datasets used within these studies;
-* 1. Use of historical network data to infer geolocation of non-domestic land use;
-* 2. Use of historical network data to infer building age;
-* 3. Use of footprint configuration to infer high street building locations;
-* 4. Use of building age to infer 4D attributes with IOER/Colouring Germany.
-* 5. Use of building age to infer 3D attributes
+* Identification and integration of available open inferred datasets
+* Use of historical network data to infer geolocation of non-domestic land use, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture);
+* Use of historical network data to infer building age, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture);
+* Use of footprint configuration to infer high street building locations, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture);
+* Use of building age to infer 4D attributes with IOER/Colouring Germany, see [here](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture).
+* Use of building age to infer 3D attributes, see [here](https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142) 
 * Working with the Alan Turing Institute's [Computer Vision for Digital Heritage Special Interest Group](https://www.turing.ac.uk/research/interest-groups/computer-vision-digital-heritage) to identify national and international partnerships interested in supporting the extraction of historical of data, and particularly building footprints using computer vision, to support integration of large-scale datasets able to facilitate crowdsourcing  from historians of historical/dynamics data.  
 * Testing of feedback loops between automated approaches and manual crowdsourcing to improve data quality using age data;
 
@@ -271,6 +272,7 @@ Use of computer vision (i.e. the automated extraction of data from images); buil
 * Integration into Colouring London of 750,000 building age data entries into Colouring London's [_'Age'_category](https://colouringlondon.org/view/age);
 * Sample of inferred age data (datasets generated using historic network data) and verified using manual methods ADD APPENDIX REF;
 * New Colouring London subcategory _Unclassified presumed residential_ within [land use category](https://colouringlondon.org/view/use) - allows for data presumed to represent non-domestic stock, generated through automated processes, to be uploaded ready to feedback confirmation or need for method correction;  
+* Academic paper on use of age data in 3D procedural modelling.
 
 **Planned outputs/Improvements 2022/3**
 * Upload and checking of inferred data for multiple attributes across countries;
