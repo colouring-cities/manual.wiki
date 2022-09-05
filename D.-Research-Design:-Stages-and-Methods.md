@@ -341,15 +341,15 @@ _Colouring London planning section showing live streamed data_
 _Examples of accuracy features shown on Colouring London interface_ 
 ***
 
-## Design Stage 4: Validation of reproducible prototype code by international academic partners (2019 to current)
+## Design Stage 4: Validation of reproducible prototype code, and assessment of potential impact by international academic partners (2019 to current)
 ### Overview and objectives
-Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code. The open code was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as the need for additional features, protocols for collaborative working, and more efficient methods of code development were all identified. 
+Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code and assessing the value and potential impact of Colouring cities platforms for international academic institutions involved in research into the building stock. Open-source code for the London prototype was validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. Potential impact and applications, common barriers to set-up, as well as the need for additional features, protocols for collaborative working, differences in ethical issues across countries, and more efficient methods of code development were also all explored. 
 
 Testing was carried out direct with international partners prior to testing in UK cities. This was due to: a) difficulties in setting up a formal agreement with Ordnance Survey to access building footprints beyond London/for the country as a whole; b) interest from international colleagues in testing open code; c) awareness of the need to maintain research momentum- which waiting for UK permissions could undermine; d) awareness that centralisation and technical management of platform, at national level, for use by individual cities was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. 
 
 ### Method
 * Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level (NB OS is supportive but this also requires coordination of a public  OS licence holder working at national level);
-* Forking of open code with the American University of Beirut, and set-up of the Colouring Lebanon demo platform;
+* Forking of open code by the American University of Beirut, and set-up of the Colouring Lebanon demo platform;
 * Development of branded programme to differentiate open code use;
 * Testing forking of Colouring London prototpe code by The American University of Beirut to create the Colouring Lebanon demonstration model;
 * Assessment by AUB of potential value of Colouring Beirut platform in energy context (see also outputs below);
@@ -364,6 +364,7 @@ Testing was carried out direct with international partners prior to testing in U
 
 ### Outputs
 * 7 international case studies currently working on reproduction;
+* Academic paper referencing Colouring Beirut and assessment of potential See Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. [‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’] (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246096) PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
 * Live site development and testing;
 * Governance model development and testing;
 * Protocol development (first iteration);
