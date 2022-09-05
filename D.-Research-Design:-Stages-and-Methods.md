@@ -290,9 +290,7 @@ _Adjacency data, courtesy UCL Energy Institute, uploaded to Colouring London_.
 For certain datasets, where APIs already exist, live streaming of datasets will be possible. This maximises efficiency especially as it allows for the most updated version of data held by government, and other owners, to be accessed by users. This is particularly relevant where data are statutory or require frequent updatingi.e.  planning application data, demolition data, energy performance certificate data, and land use data. Though live streaming of demolition data and updated building footprint data additional work is also necessary to explore automatic (but also moderated) transfer, of attribute data for demolished buildings into the 'Dynamics'/site history section.
   
 **Method**
-* Test live streaming of planning data into Colouring London, using an existing local government API, to create as live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
-* Test live streaming of demolition data and attribute transfer for demolished buildings (planned 2023)
-* Link to other relevant APIs (planned 2023);
+* Test live streaming of planning data for London, into Colouring London, in collaboration with Loughborough University. Use existing local government API to provide access live visualised up-to-date planning data showing the status of planning applications. For information on feature design, progress and open code see [GitHub Issue 884](https://github.com/colouring-cities/colouring-london/issues/884) (Current/2022). 
 * Assessment of alternative sources of planning data for London prototype owing to limitations of API;
 * Discussion with prototype UK partners regarding integration of APIs enabling live streaming/updating of relevant government data.
 
@@ -303,6 +301,8 @@ For certain datasets, where APIs already exist, live streaming of datasets will 
 * First stage development of algorithm designed to test capture commercial/high street building footprints within the London prptotype. 
 
 **Planned outputs/improvements 2022/3**
+* Test live streaming of demolished buildings data into the Dynamics category (planned 2023)
+* Live stream to other relevant APIs (planned 2023);
 * Test live updating of OSMM building footprints for UK prototype (planned 2023);
 * Co-working on features to live streaming/updating of public data with international CCRP partners.
 
