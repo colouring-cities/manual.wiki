@@ -182,16 +182,6 @@ Other cloud providers have very similar services for similar prices.
 ***
 
 
-## **Translation tools**
-ADD
-
-## **Backups and security**
-ADD
-
-
-***
-
-
 ## **Open Licences**
 The process of granting open licences is essential to give users of the platform, and GitHub, the right to share, use and build on open data and open code respectively. Recommendations for open data and open code licences were made in 2016 by Tom Russell. 
 
@@ -202,6 +192,29 @@ Copyright on Colouring London open code, released via GitHub, is shared among al
 
 (Open data licences were first released in 2002 by Creative Commons, a non-profit organisation in the US (Creative Commons 2021). 
 Creative Commons (CC) licences provide flexibility for authors (and can include options for non-commercial or commercial use). These also help protect users from copyright infringement. The most permissive is the CC BY licence. In 2014 CC licences were approved by the Open Knowledge Foundation (OKF) (Open Knowledge Foundation 2021b and 2021c), founded in the UK in 2004 to promote open knowledge. These conform to the OKF’s open requirement which states that data must be available at no more than reproduction cost, accessible in easily modifiable form, be able to be reused, redistributed and mixed with other data, and must not discriminate against fields of endeavour, people or groups (ibid.). 
+
+***
+
+
+## **Translation tools**
+ADD
+
+
+***
+
+
+## **Backups and security**
+ADD
+
+
+***
+
+* Q. Can Turing provide email addresses to support communication with stakeholders e.g. team@colouring.athens or athens@colouring.cities and/or dataprotection@colouring.athens?
+* Response:
+
+* Q. Are there any alternatives to Mailgun that are recommended and free?
+* Response:
+
 
 ***
 
@@ -232,7 +245,8 @@ Key findings from Colouring London prototype development undertaken between 2016
 * High quality software engineering is expensive. The scale of funds required to be raised to pay for even small amounts of engineering time also means that large amounts of highly experimental work on platforms are quite hard to carry out;
 * Significant costs may be occurred by platform hosts in repeated change overs appointment, with each new engineer requiring time to get up to speed.
 * For CCRP PIs, SE expertise management is likely to be the most time consuming and difficult aspect of project direction unless platform are co-developed with reliable academic research teams committed to long-term involvement. PI's are heavily reliant on the quality of SE teams. These operate in the commercial and academic contexts in a highly competitive environment. Sorting shortages of reliable SE expertise is not straightforward and not easily solvable. Colouring platform hosts should be aware in advance of the importance of prioritising SE quality and continuity.
-  
+
+***
 
 ### **Approaches to support sustainable RSE teams currently being tested** 
 * Prioritisation of apppointment and retention of research software engineers.
@@ -261,19 +275,7 @@ During the development of the Colouring London prototype design, very focuseed w
 
 
 ***
- 
-
-## Technical meeting notes (omit?)
-To add notes of SE meeting May 2022......
-
-Post meeting action. Agreement between Colouring Athens team and Turing to begin to test co-working in September on interface to accelerate subcategory implementation.
-
-CCRP additional technical queries to May 2022 software engineering meeting relevant to CCRP partners - answers to be transferred to technical page:
-* Q. Can Turing provide email addresses to support communication with stakeholders e.g. team@colouring.athens or athens@colouring.cities and/or dataprotection@colouring.athens?
-* Response:
-
-* Q. Are there any alternatives to Mailgun that are recommended and free?
-* Response:
+Additional notes from s/e to be incorporated 
 
 * Q. Can you clarify how verification button works?: 
 * Response: Verification relates to current edit only. Where an entry is verified 5 times but then is replaced by a new edit/entry the old enrty and associated verifications will be stored under 'edit history' and verifications for the new edit only displayed (PH). However we should in fact have a system where if the current edit is overwritten with a new edit that matches an historical one, then the old verifications should also be restored with one extra verification also added for the original editor's entry. 
