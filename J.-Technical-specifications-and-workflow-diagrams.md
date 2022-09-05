@@ -92,7 +92,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 
 ***
 
-## **CCRP demonstration platform set up requirements**
+## **CCRP demonstration platform set up steps**
 ADD Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
 
