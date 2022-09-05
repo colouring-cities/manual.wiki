@@ -66,12 +66,12 @@ CCRP design stages are as follows:
 *  Set up of specialist group session involving UCL experts in urban/London history, urban complexity and energy analysis to assess specific issues relating to capture of building age data, see [here](https://github.com/colouring-cities/manual/wiki/N10.-London-prototype:-Testing-manual-data-capture).  
 *  Review of literature on global status of London as suitability of the city as the UK prototype, see [here](https://github.com/colouring-cities/manual/wiki/N04.-London-prototype.-Reasons-for-choice-of-London).
 *  Review of literature exploring public engagement in data science, see [here](https://github.com/colouring-cities/manual/wiki/H.-Interface-design-and-user-engagement).
-*  Review of The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks(See [here])(https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model).
+*  Review of The Building Exploratory action research model for collaboratively built knowledge exchange centres about building stocks, see [here](https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model).
 *  Review of open availability of geospatial building attribute data types identified as of relevance for London/UK, see [here](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021). 
 *  Review of spatial data maps/platforms visualising current and historical data on stocks at city/national level in the UK, and examples of building-level colour-coded building attribute maps ADD LINK.
 *  Review of examples of successful open database initiatives and their governance models, see [here](https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding);
 *  Options for new building attribute data capture (see Design Stage 3 below).
-*  Identification of and application for suitable funding sources for technical costs of Colouring London prototype development, see [here].(https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN).
+*  Identification of and application for suitable funding sources for technical costs of Colouring London prototype development, see [here](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN).
 *  Assessment of prototype names likely to stimulate interest from diverse stakeholders in actively engaging in knowledge exchange about buildings and cities, see [here](https://github.com/colouring-cities/manual/wiki/H.-Interface-design-and-user-engagement).
 * Development of a conceptual model to explore the potential of platforms to produce microspatial lifespan simulations and forecasting models, see [here](https://github.com/colouring-cities/manual/wiki/N14.-London-prototype.-Conceptual-age-simulation-model).
 
