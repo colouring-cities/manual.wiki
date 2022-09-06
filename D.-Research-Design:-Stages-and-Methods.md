@@ -360,8 +360,14 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Colouring Australia team set-up, securing of demo funding, and forking of prototype open code;
 * Discussions with the Technical University of Athens (via Loughborough University) - with an interest in providing open data relevant to diverse stakeholders involved in planning, heritage, sustainability and energy, housing and vacancy, construction, public space design, and disaster scenarios; 
 * Colouring Athens team set-up, securing of demo funding, and forking of prototype code;
-* Discussions with King's College London (UK) (via CASA/UCL) and the Institut Teknologi Bandung (Indonesia) with a particular focus on testing open code value in democratising building attribute data, capturing data relevant for urban simulations and modelling, and testing a model for the Global South;
+* Discussions with King's College London (UK) (via CASA/UCL) and the Institut Teknologi Bandung (Indonesia) re testing open code value in democratising building attribute data, capturing data relevant for urban simulations and modelling, and testing a model for the Global South;
 * Colouring Bandung team set-up, securing of demo funding, forking of prototype code;
+* Discussions with Empa, Switzerland (via University of Oxford) re testing value of prototype code in context of energy analysis in Zurich;
+* Discussions with the Colour Research Institute, China Academy of Art re involvement in colour research;
+* Discussions with The Leibniz Institute for Ecological Urban and Regional Development (Colouring London colaborators since 2018) re testing value of  prototype code in co-creation of platforms involving citizens and specialists to answer scientifically and socially relevant questions, to also use training or validation data for AI-based mapping approaches and analyses of the building stock in relation to issues of energy efficiency, heat load, materials or retrofitting. 
+* Discussions with The District University of Bogotá (Universidad Distrital - Francisco Jose de Caldas (via the Alan Turing Institute) re testing value of prototype code value in increase public engagement with existing large-scale databases providing open building attribute data;  
+* Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
+* Discussions with UNSW and IOER regarding support for additional countries coming on board.  
 
  
 
