@@ -351,13 +351,13 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ### Method
 * Assessment of feasibility of testing Colouring London prototype code with Uk cities. (Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level ongoing);
-* Discussion with the American University of Beirut's urban Lab (AUB) in 2018/19 re platform reproduction (introduction through an IOER); 
-* Forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform;
-* Assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
-* Introduction and discussions with the University of Bahrain's Urban and housing lab and cultural ministry in context of value for heritage research and practice and bahrain team set-up; 
-* Discussions with University of New South wales (via CASA/UCL) in context of Australian Housing Data Analytics platform, and Colouring Australia set-up tested across multiple cities;
-Discussion with 's digital housing platform traCommencement of development of branded programme to differentiate open code use;
-Collaboration with Loughborough university (Dr Falli Palaiologou) on coordination of international rollout;
+* Discussion with the American University of Beirut's urban Lab (AUB) in 2018/19 re platform reproduction (via IOER) with particular focus on its value in the analysis of urban complexity, urban science and the study of urban dynamics; 
+* Forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform and assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
+* Discussions with the University of Bahrain's Urban and housing lab and cultural ministry (via Loughborough University) with particular focus on the value for heritage research, housing and planning
+* Colouring Bahrain team set-up and forking of prototype open code; 
+* Discussions with the University of New South Wales (via CASA/UCL) in context of Australian Housing Data Analytics platform;
+* Colouring Australia set-up tested across multiple cities;
+Discussions with the Technical University of Athens (via Loughborough University) - with an increasing general access to data relevant to diverse stakeholders involved in planning, heritage, sustainability and energy, housing and vacancy, construction, public space design, and disaster scenarios. 
 
 ### Outputs
 * 7 international case studies currently working on reproduction;
