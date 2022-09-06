@@ -37,9 +37,9 @@ CCRP design stages are as follows:
 
 * **Design Stage 4**: Validation of prototype code by international academic partners (2019 to current);
 
-* **Design Stage 5**: Development of a sustainable academic model for global building attribute data capture, collation, release and analysis;
+* **Design Stage 5**: Development of a sustainable academic model for global building attribute data capture, collation, release and analysis (2020-current);
 
-* **Design Stage 6**: Identification and joint recording of applications and impact.
+* **Design Stage 6**: Identification and joint recording of applications and impact (2021 to current).
 
 ### Planned
 
