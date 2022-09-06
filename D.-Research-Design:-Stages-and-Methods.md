@@ -351,13 +351,19 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ### Method
 * Assessment of feasibility of testing Colouring London prototype code with Uk cities. (Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level ongoing);
-* Discussion with the American University of Beirut's urban Lab (AUB) in 2018/19 re platform reproduction (via IOER) with particular focus on its value in the analysis of urban complexity, urban science and the study of urban dynamics; 
-* Forking of Colouring London code by AUB and set-up of the Colouring Beirut demo platform and assessment by AUB of potential value of Colouring Beirut platform in energy context and to urban science (see also outputs below);
-* Discussions with the University of Bahrain's Urban and housing lab and cultural ministry (via Loughborough University) with particular focus on the value for heritage research, housing and planning
-* Colouring Bahrain team set-up and forking of prototype open code; 
-* Discussions with the University of New South Wales (via CASA/UCL) in context of Australian Housing Data Analytics platform;
-* Colouring Australia set-up tested across multiple cities;
-Discussions with the Technical University of Athens (via Loughborough University) - with an increasing general access to data relevant to diverse stakeholders involved in planning, heritage, sustainability and energy, housing and vacancy, construction, public space design, and disaster scenarios. 
+* Discussion with the American University of Beirut's urban Lab (AUB) in 2018/19 (via IOER) with particular focus on testing open code value in the analysis of urban complexity, urban science and the study of urban dynamics; 
+* Colouring Beirut team set-up, securing of demo funding, and forking of Colouring London code; 
+* Citation of Colouring Colouring Beirut platform in energy context and to urban science (see also outputs below);
+* Discussions with the University of Bahrain's Urban and housing lab and cultural ministry (via Loughborough University) with particular focus on testing open code value for heritage research, housing and planning;
+* Colouring Bahrain team set-up, securing of demo funding, and forking of prototype open code; 
+* Discussions with the University of New South Wales (via CASA/UCL) with a particular focus on testing open code value in context of the Australian Housing Data Analytics platform;
+* Colouring Australia team set-up, securing of demo funding, and forking of prototype open code;
+* Discussions with the Technical University of Athens (via Loughborough University) - with an interest in providing open data relevant to diverse stakeholders involved in planning, heritage, sustainability and energy, housing and vacancy, construction, public space design, and disaster scenarios; 
+* Colouring Athens team set-up, securing of demo funding, and forking of prototype code;
+* Discussions with King's College London (UK) (via CASA/UCL) and the Institut Teknologi Bandung (Indonesia) with a particular focus on testing open code value in democratising building attribute data, capturing data relevant for urban simulations and modelling, and testing a model for the Global South;
+* Colouring Bandung team set-up, securing of demo funding, forking of prototype code;
+
+ 
 
 ### Outputs
 * 7 international case studies currently working on reproduction;
