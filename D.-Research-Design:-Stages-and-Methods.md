@@ -367,10 +367,12 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Discussions with The Leibniz Institute for Ecological Urban and Regional Development (Colouring London colaborators since 2018) re testing value of  prototype code in co-creation of platforms involving citizens and specialists to answer scientifically and socially relevant questions, to also use training or validation data for AI-based mapping approaches and analyses of the building stock in relation to issues of energy efficiency, heat load, materials or retrofitting. 
 * Discussions with The District University of Bogotá (Universidad Distrital - Francisco Jose de Caldas (via the Alan Turing Institute) re testing value of prototype code value in increase public engagement with existing large-scale databases providing open building attribute data;  
 * Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
-* Discussions with UNSW and IOER regarding support for additional countries coming on board.  
+* Discussions with UNSW and IOER regarding support for additional countries coming on board;
+* Alan Turing Institute provision of support through co-ordinating of PI and software engineering meetings for international collaborators, provision of free access to Colouring Cities domain name, free one-to-one sessions with PIs and engineers and when required, inclusion on Turing website and dedicated pages within the Open Manual, and facilitation of joint publications and funding bids;
+* First stage development of collaboration protocols.   
 
  
-
+IN PROCESS OF EDITING 
 ### Outputs
 * 7 international case studies currently working on reproduction;
 * Citation in academic paper referring to relevance of Colouring Cities objectives to increase data access to urban science (see outputs below);Academic paper referencing Colouring Beirut and assessment of potential See Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. [‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’] (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246096) PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
@@ -388,7 +390,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 ***
 
 ## Design Stage 5: Development of a sustainable international academic programme for global building attribute data capture, collation, release and analysis;
-EDIT
+
 ### Overview and objectives 
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. 
 
