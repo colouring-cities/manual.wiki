@@ -25,9 +25,9 @@ Currently being edited
 
 ### Citations
 
-* See Colouring Australia above, Ng and Pettit, 2021;
+* See Colouring Australia: Ng and Pettit, 2021;
 
-* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
+* See Colouring Lebanon: Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem, 2021; 
 
 * Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
 
