@@ -388,10 +388,13 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ***
 
-## Design Stage 5: Development of a sustainable international academic programme for global building attribute data capture, collation, release and analysis;
+## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
 
 ### Overview and objectives 
-To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
+To develop a
+Sustainable framework to allow learning from Colouring London, testing with academic 
+departments across countries to develop an open multidisciplinary research programme that facilitates open data capture and
+and knowledge sharing, across countries to improve the sustainability, resilience, quality and efficiency of global stock. Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
 
 
 ### Method 
