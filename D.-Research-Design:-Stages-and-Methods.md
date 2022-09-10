@@ -381,10 +381,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
 * Draft protocol development (first iteration);
 * Draft governance model development (first iteration);
-* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
-* International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
-* testing of low cost operational model
-* Open manual with individually edited country pages
+* Initiation of open manual 
 
 
 ![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
@@ -397,8 +394,11 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 To reflect on the process of creating Colouring London, its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
 
 
-### Method
-* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+### Method 
+
+containing individually country pages able to be edited by Colouring Cities partners recording set-up and impact.* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+* International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
+* testing of low cost operational model* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
 * testing of low cost operational model
 * Open manual with individually edited country pages
