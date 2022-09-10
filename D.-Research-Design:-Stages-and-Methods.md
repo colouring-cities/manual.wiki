@@ -378,7 +378,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See [here](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates);
 * Additional academic collaborations being discussed with interested partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
 * Academic publications, articles and citations arising from testing. See here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated);
-* Governance model development and testing;
+* DrfaIdentification of need for protocols;
 * Protocol development (first iteration);
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
