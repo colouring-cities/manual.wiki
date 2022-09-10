@@ -375,7 +375,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ### Outputs
 * Academic collaborations in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia relating to building stock research;
-* Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See here;
+* Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See [here](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates);
 * Additional academic collaborations being discussed with interested partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
 * Academic publications, articles and citations arising from testing. See here 
 * Governance model development and testing;
