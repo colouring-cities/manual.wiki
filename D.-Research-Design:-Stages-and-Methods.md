@@ -370,16 +370,17 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
 * Discussions with UNSW and IOER regarding support for additional countries coming on board;
 * Alan Turing Institute provision of support through co-ordinating of PI and software engineering meetings for international collaborators, provision of free access to Colouring Cities domain name, free one-to-one sessions with PIs and engineers and when required, inclusion on Turing website and dedicated pages within the Open Manual, and facilitation of joint publications and funding bids;
-* First stage development of academic collaboration protocols
-   
+* Development of academic collaboration protocols and options for governance model;
+* Development of academic research programme branding;
+* Identification of impacts.
 
 ### Outputs
 * Academic collaborations in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia relating to building stock research;
 * Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See [here](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates);
-* Additional academic collaborations being discussed with interested partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
-* Academic publications, articles and citations arising from testing. See here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated);
-* DrfaIdentification of need for protocols;
-* Protocol development (first iteration);
+* Additional academic collaborations including those being discussed with potential partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
+* Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
+* Draft protocol development (first iteration);
+* Draft governance model development (first iteration);
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
 * testing of low cost operational model
@@ -397,6 +398,10 @@ To reflect on the process of creating Colouring London, its potential value and 
 
 
 ### Method
+* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+* International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
+* testing of low cost operational model
+* Open manual with individually edited country pages
 * Development of a low cost operational model
 * Set up of an academic research programme 
 * Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
