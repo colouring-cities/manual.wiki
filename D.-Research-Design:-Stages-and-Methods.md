@@ -348,7 +348,7 @@ Design Stage 4 involved testing ease of reproducibility of Colouring London open
 
 Testing was originally planned to be carried in collaboration with academic partners in other UK cities. However international testing, prior to UK testing, was pursued owing to difficulties in extending the formal agreement with Ordnance Survey for access to UK building footprints for the country as a whole;  to awareness of the need to maintain research and funding momentum- which waiting for UK permissions could have thrown off course; and to immediate interest from academic colleagues in Beirut in 2018/19 testing prototype code, offering immediate opportunities for testing knowledge and data exchange across countries. It was also identified that countries with greater ease of access to footprints and property tax data bases (often the richest source of building level data on stock composition) could assist in opening up these areas in the UK, by demonstrating the impact on scientific research of open data release.
 
-Though progress on Beirut's platform has been affected by issues impacting at national level since this time, and its development paused, in 2020 a longstanding collaboration with Loughborough University led to the University of Bahrain coming on board. This was followed by interest from individual academics, representing academic departments/institutions involved in very different aspects of building stock research, in Australia (2020), Greece 202), Indonesia (2021), Germany (2021 though IOER had been involved with aspects prototype development since 2018), and Colombia (2022). Discussions with academic departments resulting in an initial commitment to set up and test demonstration platforms takes time and discussions with Switzerland (2021), China (2021) and Sweden (2021) are ongoing, with existing academic partners also looking to bring other countries on board. Though academic partner has joined with a view to advancing specific research areas, though partners there is an understanding that departments will work collaboratively to ensure that all types of data captured in the London prototype, and others where relevant, will be collected across countries to allow these to be co-analysed and shared. The speed of development varies considerably and has largely depended on the speed with which national institutions. 
+Though progress on Beirut's platform has been affected by issues impacting at national level since this time, and its development paused, in 2020 a longstanding collaboration with Loughborough University led to the University of Bahrain coming on board. This was followed by interest from individual academics, representing academic departments/institutions involved in very different aspects of building stock research, in Australia (2020), Greece 202), Indonesia (2021), Germany (2021 though IOER had been involved with aspects prototype development since 2018), and Colombia (2022). Discussions with academic departments resulting in an initial commitment to set up and test demonstration platforms takes time and discussions with Switzerland (2021), China (2021) and Sweden (2021) are ongoing, with existing academic partners also looking to bring other countries on board. Though academic partner has joined with a view to advancing specific research areas, though partners there is an understanding that departments will work collaboratively to ensure that all types of data captured in the London prototype, and others where relevant, will be collected across countries to allow these to be co-analysed and shared. The speed of development varies considerably and has largely depended on the speed with which national institutions. From 2020 testing was also combined with the set-up of the Colouring Cities Research Programme described in Design Stage 5.
 
 ### Method
 * Assessment of feasibility of testing Colouring London prototype code with Uk cities. (Negotiation with Ordnance Survey re use of OSMasterMap polygons at national level ongoing);
@@ -371,38 +371,51 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
 * Discussions with UNSW and IOER regarding support for additional countries coming on board;
 * Alan Turing Institute provision of support through co-ordinating of PI and software engineering meetings for international collaborators, provision of free access to Colouring Cities domain name, free one-to-one sessions with PIs and engineers and when required, inclusion on Turing website and dedicated pages within the Open Manual, and facilitation of joint publications and funding bids;
-* Development of academic collaboration protocols and options for governance model;
-* Development of academic research programme branding;
-* Identification of impacts.
+* Development of methods of working.
+
 
 ### Outputs
 * Academic collaborations in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia relating to building stock research;
 * Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See [here](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates);
 * Additional academic collaborations including those being discussed with potential partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
 * Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
+
+![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
+![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
+
+***
+
+## Design Stage 5: set-up;
+### Overview and objectives 
+Design Stage 5 has involved the development of the Colouring Cities Research Programme (CCRP)  During the set-up and international testing of Colouring London code work began at the Alan Turing Institute on strategies for the development of a sustainable, global, interconnected network of open databases/data platforms managed by academia, and co-developed with communities, government and industry, designed to facilitate collaborative research, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
+
+This section describes the first steps taken to build this interconnected network.
+
+### Method 
+* Development of a branded CCRP academic programme to differentiate testing of Colouring London open code as part of academic research into the buildings stock, from other applications resulting for open access to code via GitHub. 
+* Production of branded CCRP logo for exclusive use by CCRP partners;
+* Set-up of CCRP webpage on the Alan Turing Institute website to publicise academic programme and to identify CCRP partners and provide evidence of endorsement/membership for their fundraising/consultation programmes;
+* Development of the CCRP open manual on GitHub edited by The Alan Turing Institute to provide background information for international academic collaborators and all stakeholders, and information on impact, publications, national collaborations etc; 
+* Development of open manual pages on GitHub specific to participating countries, edited by academic collaborators to record methods, impact, funding publications etc, to minimise centralised admin, update progress and provide evidence of involvement/impact to aid and incentivise set-up by other countries;
+* Publication of CCRP protocols on CCRP open manual and sign up to these by all institutions setting up demonstration platforms;
+* Development of engagement package for new members involving initial 1:1 meetings with academic institutions and Turing to discuss interest/ feasibility of engagement, securing of initial funding for demonstration platform set-up by prospective partner and departmental letter confirming collaboration and sign-up to protocols.
+  Participation and request for sign up to protocols by all CCRP partners;
+Formalisation of engagement with CCRP through requirement of letter of engagement 
+* Governance model (first iteration);
+* Colouring Cities logo;
+* Informal CCRP partner meetings;
+* Development of academic collaboration protocols and options for governance model;
+* Development of academic research programme branding;
+* Identification of impacts;
+* Set-up of the CCRP at Turing including website page;
 * First stage set-up of The Colouring Cities Research Programme 
 * CCRP protocol development (first iteration);
 * Governance model development (first iteration);
 * Colouring Cities logo development;
-* Set-up of informal meetings;
-
-
-![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
-![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
-***
-
-## Design Stage 5: set-up;
-
-### Overview and objectives 
-Design Stage 5 involves the development and management of the Colouring Cities Research Programme (CCRP). This phase began in 2020 on relocation of the Colouring London research team from UCL to the Alan Turing Institute.  Here learning from the set-up and international testing of Colouring London code is being used to inform and test strategies for the development of a sustainable, global, interconnected network of open databases and data platforms and research programmes, managed by academia, and co-developed with communities, government and industry, all designed to facilitate collaborative work, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
-
-### Method 
-* Set-up of the CCRP at Turing including website page;
-* Fine tuning and signing up by collaborators of protocols;
+* Set-up of informal meetings.* Fine tuning and signing up by collaborators of protocols;
 Setting out of resources provided by the Alan Turing Institute;
 Set-up of regular international meetings of principal investigators and engineering teams, co-ordinated by Turing, Loughborough University and the University of Oxford;
-* Development of the CCRP open manual on GitHub edited by The Alan Turing Institute to provide background information for international academic collaborators and all stakeholders, and information on impact, publications, national collaborations etc; 
-* Development of open manual pages on GitHub specific to participating countries, edited by academic collaborators to record methods, impact, funding publications etc, to minimise centralised admin, update progress and provide evidence of involvement/impact to aid and incentivise set-up by other countries;
+
 
 * Draft governance model development (first iteration);
 * Development of Colouring Cities logo;
