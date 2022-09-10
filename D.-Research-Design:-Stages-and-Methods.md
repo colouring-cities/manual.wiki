@@ -107,7 +107,8 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Training of non-technical researchers on GitHib - re raising issue and design briefs, and co-working on interface feature development; 
 * Technical transformation of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
 * Fine tuning of main category selection by research lead and representation, working with graphic designer, as simple, striking, colour graphic able to operate as the interface keypad visual, and as the platform logo; 
-* Develop of mock up main interface pages with graphic designer;
+* Mock-up main interface pages working with graphic designer;
+* Design logo working with graphic designer;
 * Co-working with technical architect on feasibility of proposed interface design and adjustment where necessary;
 * Additional consultation with stakeholders;
 * Securing of logos from public institutions to increase trust in platform; 
@@ -381,10 +382,8 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
 * Draft protocol development (first iteration);
 * Draft governance model development (first iteration);
-* Initiation of open manual on GitHub.
-
-
-
+* Development of Colouring Cities logo;
+* Se-up of informal meetings.
 
 ![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
 ![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
@@ -393,18 +392,19 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 ## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
 
 ### Overview and objectives 
-Design Stage 5, the principal current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). Here learning from the set-up and international testing of Colouring London code is used to inform strategies for the sustainable development of a global, interconnected network of open databases and data platforms, managed by academia, and co-created with communities, government and industry.
-
-he development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
-
-internatiobal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
-
-Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
-
+Design Stage 5, the principal current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). This phase began in 2020 on transfer of the Colouring London research team to the Alan Turing Institute.  Here learning from the set-up and international testing of Colouring London code is being used to inform and test strategies for the development of a sustainable, global, interconnected network of open databases and data platforms and research programmes, managed by academia, and co-developed with communities, government and industry, all designed to facilitate collaborative work, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
 
 ### Method 
+* Set-up of the CCRP at Turing including website page;
+* Fine tuning and signing up by collaborators of protocols;
+Setting out of resources provided by the Alan Turing Institute;
+Set-up of regular international meetings of principal investigators and engineering teams, co-ordinated by Turing, Loughborough University and the University of Oxford;
+* Development of the CCRP open manual on GitHub edited by The Alan Turing Institute to provide background information for international academic collaborators and all stakeholders, and information on impact, publications, national collaborations etc; 
+* Development of open manual pages on GitHub specific to participating countries, edited by academic collaborators to record methods, impact, funding publications etc, to minimise centralised admin, update progress and provide evidence of involvement/impact to aid and incentivise set-up by other countries;
 
-containing individually country pages able to be edited by Colouring Cities partners recording set-up and impact.* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+* Draft governance model development (first iteration);
+* Development of Colouring Cities logo;
+* Se-up of informal meetings.* Development of international software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
 * testing of low cost operational model* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
@@ -429,7 +429,11 @@ This that large-scale high quality datasets can be produced and compared across 
 11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
 12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
 
-### Outputs
+he development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
+
+internatiobal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
+
+Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. ### Outputs
 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/188192491-f0c90e24-e8c3-420a-bcb0-7c8eb8bc4858.JPG)
 
