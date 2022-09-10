@@ -1,4 +1,4 @@
-In process of being edited. Editor Polly Hudson
+In process of being edited. Editor Alan Turing Institute (P.Hudson)
 
 ## Summary of Research Goals
 
@@ -370,14 +370,14 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
 * Discussions with UNSW and IOER regarding support for additional countries coming on board;
 * Alan Turing Institute provision of support through co-ordinating of PI and software engineering meetings for international collaborators, provision of free access to Colouring Cities domain name, free one-to-one sessions with PIs and engineers and when required, inclusion on Turing website and dedicated pages within the Open Manual, and facilitation of joint publications and funding bids;
-* First stage development of collaboration protocols.   
+* First stage development of academic collaboration protocols
+   
 
- 
-IN PROCESS OF EDITING 
 ### Outputs
-* 7 international case studies currently working on reproduction;
-* Citation in academic paper referring to relevance of Colouring Cities objectives to increase data access to urban science (see outputs below);Academic paper referencing Colouring Beirut and assessment of potential See Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. [‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’] (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246096) PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
-* Live site development and testing;
+* Academic collaborations in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia relating to building stock research;
+* Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See here;
+* Additional academic collaborations being discussed with interested partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
+* Academic publications, articles and citations arising from testing. See here 
 * Governance model development and testing;
 * Protocol development (first iteration);
 * International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
