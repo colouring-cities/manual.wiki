@@ -99,6 +99,8 @@ Currently being edited
 ## Colouring Lebanon
 ### Articles, academic papers, online interviews and presentations
 
+* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
+
 ### Citations
 
 ***
