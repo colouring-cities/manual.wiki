@@ -97,15 +97,15 @@ CCRP design stages are as follows:
 ## Design Stage 2: Prototype/demonstration model design, construction and testing.
 
 ### Overview and objectives
-The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage has, for clarity, been divided into two parts: Design Stage 2a which described principal steps in prototype set-up, and Design Stage 2b which summarises methods for testing of four data capture methods. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step 5. 
+The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage describes principal steps in prototype set-up.  The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018 with all open code released on GitHub from 2017. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. (NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step 5). 
 
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
 * Negotiation with the Greater London Authority regarding access to OSMasterMap via its public sector mapping agreement Licence (2016);
 * Applications for first stage funding for appointment of a technical architect to build platform, plus design support to work on interface graphic design (2017);
-* Set-up of GitHub open code respository and working environment by technical architect;
+* Technical set-up of GitHub open code repository and working environment (Tom Russell at UCL);
 * Training of non-technical researchers on GitHib - re raising issue and design briefs, and co-working on interface feature development; 
-* Transformation by technical architect of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
+* Technical transformation of OS MasterMap vectorised footprint data into raster tiles, to protect OSMasterMap copyright and allow for data capture, collation and visualisation to begin;
 * Fine tuning of main category selection by research lead and representation, working with graphic designer, as simple, striking, colour graphic able to operate as the interface keypad visual, and as the platform logo; 
 * Develop of mock up main interface pages with graphic designer;
 * Co-working with technical architect on feasibility of proposed interface design and adjustment where necessary;
@@ -343,7 +343,7 @@ _Examples of accuracy features shown on Colouring London interface_
 
 ## Design Stage 4: Validation of reproducible prototype code, and assessment of potential impact by international academic partners (2019 to current)
 ### Overview and objectives
-Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code and assessing the potential impact, for research into the building stock looking to improve its sustainability, resilience, efficiency and quality. Open-source code for the London prototype also need to be validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. During this design phase which was carried out initially at UCl and then at the Alan Turing Institute, potential impact and applications, common barriers to set-up, governance models, as well as the need for additional features, protocols for collaborative working. It was concluded at this point that an academic reproduction model would be rolled out. 
+Design Stage 4 involved testing ease of reproducibility of Colouring London open-source code and assessing the potential impact, for research into the building stock looking to improve its sustainability, resilience, efficiency and quality. Open-source code for the London prototype also need to be validated to ensure the system architecture could meet the operational needs of platform managers and users for other cities. During this design phase which was carried out, in 2018/19 at UCL, and from 2020 at the Alan Turing Institute, potential impact and applications, common barriers to set-up, governance models, as well as the need for additional features, protocols for collaborative working. It was concluded at this point that an academic reproduction model would be rolled out. 
 
 Testing was originally planned to be carried in collaboration with academic partners in other UK cities. However international testing, prior to UK testing, was pursued owing to difficulties in extending the formal agreement with Ordnance Survey for access to UK building footprints for the country as a whole;  to awareness of the need to maintain research and funding momentum- which waiting for UK permissions could have thrown off course; and to immediate interest from academic colleagues in Beirut in 2018/19 testing prototype code, offering immediate opportunities for testing knowledge and data exchange across countries. It was also identified that countries with greater ease of access to footprints and property tax data bases (often the richest source of building level data on stock composition) could assist in opening up these areas in the UK, by demonstrating the impact on scientific research of open data release.
 
@@ -381,7 +381,9 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
 * Draft protocol development (first iteration);
 * Draft governance model development (first iteration);
-* Initiation of open manual 
+* Initiation of open manual on GitHub.
+
+
 
 
 ![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
@@ -391,10 +393,11 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 ## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
 
 ### Overview and objectives 
-To develop a
-Sustainable framework to allow learning from Colouring London, testing with academic 
-departments across countries to develop an open multidisciplinary research programme that facilitates open data capture and
-and knowledge sharing, across countries to improve the sustainability, resilience, quality and efficiency of global stock. Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
+Design Stage 5, the main current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). Here learning from the set-up and testing of Colouring London open code across countries is being drawn from to inform the development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
+
+internatioal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
+
+Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
 
 
 ### Method 
