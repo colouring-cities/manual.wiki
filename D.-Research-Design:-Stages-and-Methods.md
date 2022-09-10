@@ -387,7 +387,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 
 ![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
-
+![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
 ***
 
 ## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
@@ -395,7 +395,7 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 ### Overview and objectives 
 Design Stage 5, the main current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). Here learning from the set-up and testing of Colouring London open code across countries is being drawn from to inform the development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
 
-internatioal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
+internatiobal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
 
 Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. 
 
