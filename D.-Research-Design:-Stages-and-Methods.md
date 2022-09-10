@@ -380,19 +380,21 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Funded demonstration platforms testing Colouring London code under development in Lebanon, Bahrain, Australia, Germany, Greece, Colombia, Indonesia. See [here](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates);
 * Additional academic collaborations including those being discussed with potential partners in Switzerland, Sweden, China, and potential collaboration identified in Finland, Vietnam and Bangladesh;
 * Academic publications, articles and citations arising from testing. See [here](https://github.com/colouring-cities/manual/wiki/M03:-CCRP-partner-publications-(collated));
-* Draft protocol development (first iteration);
-* Draft governance model development (first iteration);
-* Development of Colouring Cities logo;
-* Se-up of informal meetings.
+* First stage set-up of The Colouring Cities Research Programme 
+* CCRP protocol development (first iteration);
+* Governance model development (first iteration);
+* Colouring Cities logo development;
+* Set-up of informal meetings;
+
 
 ![platforms](https://user-images.githubusercontent.com/42236514/188191903-e85da064-0ee3-415a-881c-294253fdda60.JPG)
 ![Ed current development flow](https://user-images.githubusercontent.com/42236514/184835367-d65695c7-bf55-42bb-9d7f-e9ebe55d3af8.JPG)
 ***
 
-## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
+## Design Stage 5: set-up;
 
 ### Overview and objectives 
-Design Stage 5, the principal current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). This phase began in 2020 on transfer of the Colouring London research team to the Alan Turing Institute.  Here learning from the set-up and international testing of Colouring London code is being used to inform and test strategies for the development of a sustainable, global, interconnected network of open databases and data platforms and research programmes, managed by academia, and co-developed with communities, government and industry, all designed to facilitate collaborative work, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
+Design Stage 5 involves the development and management of the Colouring Cities Research Programme (CCRP). This phase began in 2020 on relocation of the Colouring London research team from UCL to the Alan Turing Institute.  Here learning from the set-up and international testing of Colouring London code is being used to inform and test strategies for the development of a sustainable, global, interconnected network of open databases and data platforms and research programmes, managed by academia, and co-developed with communities, government and industry, all designed to facilitate collaborative work, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
 
 ### Method 
 * Set-up of the CCRP at Turing including website page;
@@ -452,7 +454,6 @@ See also Section M and individual country pages.
 ***
 
 ## Planned Design Stages 7-9 2023/4
-ADD
 
 ### Further information on planned design stages will be added here
 
