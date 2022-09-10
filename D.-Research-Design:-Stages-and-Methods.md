@@ -393,7 +393,9 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 ## Design Stage 5: Development of a international academic programme for global building attribute data capture, collation, release and analysis;
 
 ### Overview and objectives 
-Design Stage 5, the main current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). Here learning from the set-up and testing of Colouring London open code across countries is being drawn from to inform the development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
+Design Stage 5, the principal current design stage, involves the development and management of the Colouring Cities Research Programme (CCRP). Here learning from the set-up and international testing of Colouring London code is used to inform strategies for the sustainable development of a global, interconnected network of open databases and data platforms, managed by academia, and co-created with communities, government and industry.
+
+he development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
 
 internatiobal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
 
@@ -430,8 +432,6 @@ This that large-scale high quality datasets can be produced and compared across 
 ### Outputs
 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/188192491-f0c90e24-e8c3-420a-bcb0-7c8eb8bc4858.JPG)
-
-![CCRP technical development](https://user-images.githubusercontent.com/42236514/188192270-7feb7001-28fc-4be7-9e43-6ec8aea33ec7.JPG)
 
 ![ed long term development flow](https://user-images.githubusercontent.com/42236514/184835398-5d81923a-abfb-49b1-81fd-23deb70b116a.JPG)
 _Image produced by Ed Chalstrey 2022_
