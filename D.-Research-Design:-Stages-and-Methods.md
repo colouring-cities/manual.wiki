@@ -385,9 +385,9 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ***
 
-## Design Stage 5: set-up;
+## Design Stage 5: Colouring Cities Research Programme set-up;
 ### Overview and objectives 
-Design Stage 5 has involved the development of the Colouring Cities Research Programme (CCRP)  During the set-up and international testing of Colouring London code work began at the Alan Turing Institute on strategies for the development of a sustainable, global, interconnected network of open databases/data platforms managed by academia, and co-developed with communities, government and industry, designed to facilitate collaborative research, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
+Design Stage 5 has involved the development of the Colouring Cities Research Programme (CCRP)  During the set-up and international testing of Colouring London code, more focused testing also began at the Alan Turing Institute of methods of producing sustainable, global, interconnected network of Colouring Cities open databases/data platforms managed by academia, able to be managed at low cost, and co-developed with communities, government and industry and other stakeholders, designed to facilitate collaborative research, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
 
 This section describes the first steps taken to build this interconnected network.
 
