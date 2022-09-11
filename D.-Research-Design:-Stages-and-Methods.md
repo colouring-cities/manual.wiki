@@ -391,66 +391,34 @@ Design Stage 5, which began in 2020, relates to the development of the Colouring
 * a)  testing ways of producing sustainable, global, interconnected network of Colouring Cities open databases/data platforms, able to be overseen by academia, at low cost, that are co-developed and collaboratively maintained with communities, government and industry and other stakeholders to produce big data on building stocks, at global level, of the highest quality possible;
 * b) developing an international academic research programme that looks to undertake multidisciplinary analysis of data, across countries and disciplines, and to gain, through experimentation with AI and machine learning, and the use of data simulations and visualisations, insights into building attribute relationships, patterns, cycles and underlying rules of operation, necessary to improve the sustainability, resilience, efficiency and quality of the global building stock (Design Stage 6).
 
-This section describes the first steps taken to build the interconnected network.  
+This section describes the first steps taken to build the interconnected network which includes formalisation of the working practices within the CCRP academic group, and more collaborative working on prototype platform code, and data applications. 
 
 ### Method 
-* Development of a branded CCRP academic programme to differentiate testing of Colouring London code from other applications resulting from open release of code on GitHub; 
-* Production of branded CCRP logo for exclusive use by CCRP partners;
-* Set-up of CCRP webpage on the Alan Turing Institute website to publicise academic programme and to identify CCRP partners and provide evidence of endorsement/membership for their fundraising/consultation programmes;
-* Development of the CCRP open manual on GitHub edited by The Alan Turing Institute to provide background information for international academic collaborators and all stakeholders, and information on impact, publications, national collaborations etc; 
-* Development of open manual pages on GitHub specific to participating countries, edited by academic collaborators to record methods, impact, funding publications etc, to minimise centralised admin, update progress and provide evidence of involvement/impact to aid and incentivise set-up by other countries;
-* Publication of CCRP protocols on CCRP open manual and sign up to these by all institutions setting up demonstration platforms;
-* Development of engagement package for new members involving initial 1:1 meetings with academic institutions and Turing to discuss interest/ feasibility of engagement, securing of initial funding for demonstration platform set-up by prospective partner and departmental letter confirming collaboration and sign-up to protocols.
-  Participation and request for sign up to protocols by all CCRP partners;
-Formalisation of engagement with CCRP through requirement of letter of engagement 
+* Clear branding of the CCRP academic programme to differentiate testing of Colouring London code from other applications resulting from open release of code on GitHub; 
+* Production of CCRP logo for exclusive use by CCRP partners;
+* Set-up of CCRP webpage on the Alan Turing Institute website to publicise the CCRP academic programme and to identify CCRP partners and provide evidence of membership for national-level fundraising/consultation programmes;
+* Development of the CCRP Open Manual on GitHub, drafted and initially edited by The Alan Turing Institute, to provide background information for international academic collaborators/stakeholders, and updated information on publications showing impact and applications; 
+* Set-up of dedicated CCRP Open Manual pages on GitHub for participating countries, edited by academic collaborators, recording teams, methods, funding etc, to distribute maintenance/updating on progress and to incentivise collaboration across countries and to support new country sign up and provide examples of academic engagement relevant to new countries considering CCRP engagement;
+* Publication of CCRP protocols on CCRP open manual- addressing eligibility, common objectives, responsibilities, issues relating to data ethics, openness and inclusivity, project values etc.
+* Set-up procedure for sign-up to these protocols by all institutions joining the CCRP and setting up Colouring Cities platforms and provision of free support package for new members offering 1:1 meetings with Turing to discuss interest/ feasibility of engagement, issues relating to setting up of demonstration platform set-up and requirement of letters from academic collaborators confirming eligibility, and protocol agreement;
 * Governance model (first iteration);
-* Colouring Cities logo;
-* Informal CCRP partner meetings;
-* Development of academic collaboration protocols and options for governance model;
-* Development of academic research programme branding;
 * Identification of impacts;
-* Set-up of the CCRP at Turing including website page;
-* First stage set-up of The Colouring Cities Research Programme 
-* CCRP protocol development (first iteration);
-* Governance model development (first iteration);
-* Colouring Cities logo development;
-* Set-up of informal meetings.* Fine tuning and signing up by collaborators of protocols;
 Setting out of resources provided by the Alan Turing Institute;
 Set-up of regular international meetings of principal investigators and engineering teams, co-ordinated by Turing, Loughborough University and the University of Oxford;
-
-
-* Draft governance model development (first iteration);
-* Development of Colouring Cities logo;
-* Se-up of informal meetings.* Development of international software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
+Development of international software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
 * International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
-* testing of low cost operational model* International software engineering collaboration- contributions to GitHub open code repository and regular sharing of software engineering expertise; 
-* International research collaboration - collation of multidisciplinary knowledge, support for funding bids, joint academic publications;
-* testing of low cost operational model
-* Open manual with individually edited country pages
-* Development of a low cost operational model
-* Set up of an academic research programme 
-* Raise awareness of open-code availability on GitHub and invite potentially interested international academic colleagues to test;
-* Test an academic governance model; 
-* Create a tightly branded academic research programme to allow for quality control over reproduction - (open-code release on GitHub means other applications are not able/desired to be controlled);
-* Develop protocols for academic partner engagement that facilitate enrichment of the core open code offering and encourage and ensure a mutually supportive, non-competitive, inclusive. diverse,  high quality, focused research environment;
-* Develop a range of benefits and support mechanisms for academic partners sufficient to encourage long-term engagement and collaboration;
-* Develop low maintenance mechanisms that allow for co-working on core code, and reduction of partner software engineering costs;  
-* Develop simple mechanisms for recording platform set-up for countrie and sharing information on impact, applications, funding etc. 
-* Publication of the CCRP Open Manual of results of knowledge sharing between CCRP partners with regard to increasing crowdsourced entries, to support new feature development. 
+* testing of low cost operational model*f multidisciplinary knowledge, support for funding bids, joint academic publications;
+* Co-working on manual
 * Ongoing fundraising for secure team;
-* 2020 transfer to Alan Turing Institute (Uk National Institute for Data Science and AI) with 2 year funding and input from Turing Research Engineering Team; 
+
 *  https://github.com/colouring-cities/manual/wiki/C.-Governance,-sustainable-development,-risks-&-funding
 This that large-scale high quality datasets can be produced and compared across countries; and that research progamme design facilitates and supports international, multidisciplinary knowledge exchange on building stocks. 
 12. Existing ethical frameworks and protocols for open data collection;
-13. Governance models for Wikipedia and OpenStreetMap and Citizen Science open data platforms'
 11. Open data crowdsourcing platforms (including Wikipedia; Survey of London's Whitechapel map site, OpenStreetMap, New York Public Library, Historic England and Know Your Place); 
 12. Open data ethical frameworks (including Open Data Institute, Centre for Digital Building Britain, GitHub, Open Knowledge Foundation, OpenStreetMap);
+The development of a single GitHub repository for co-working on core open-source code as well as sharing of country specific code.  
 
-he development of a single GitHub repository fallowing for co-working on core open-source code as well as sharing of country specific code.  
-
-internatiobal research teams   data management system, and international research programme, that allow knowledge and data to be shared across countries to improve the sustainability, resilience, quality and efficiency of global stock. 
-
-Sri is  a range of countriesof ease of reproduction and impact open code and it its potential value and impact (for research and practice), the challenges and to identify ways forward. This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole. Coordinated at the Alan Turing Institute, working in collaboration with CCRP partners since 2020. ### Outputs
+ This will accelerate completion of core prototype components, allow for improvements and additions to be implemented more quickly, and enable international research engineering time and expertise to be more efficiently shared. differences in ethical issues across countries, and more efficient methods of code development were  all explored. d) awareness that centralisation and technical management of platform, at individual country level level, was more efficient and also necessary to prevent further data fragmentation and to move towards national open databases for stocks as a Whole.
 
 ![CCRP governance   collaborative maintenance model  Image courtesy of the Alan Turing Institute](https://user-images.githubusercontent.com/42236514/188192491-f0c90e24-e8c3-420a-bcb0-7c8eb8bc4858.JPG)
 
@@ -488,4 +456,3 @@ See also Section M and individual country pages.
 
 
  
-
