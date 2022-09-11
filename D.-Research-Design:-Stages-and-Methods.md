@@ -387,12 +387,14 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 
 ## Design Stage 5: Colouring Cities Research Programme set-up;
 ### Overview and objectives 
-Design Stage 5 has involved the development of the Colouring Cities Research Programme (CCRP)  During the set-up and international testing of Colouring London code, more focused testing also began at the Alan Turing Institute of methods of producing sustainable, global, interconnected network of Colouring Cities open databases/data platforms managed by academia, able to be managed at low cost, and co-developed with communities, government and industry and other stakeholders, designed to facilitate collaborative research, across countries, to improve the sustainability, resilience and efficiency and quality of the global building stock.
+Design Stage 5, which began in 2020, relates to the development of the Colouring Cities Research Programme (CCRP) as as a result of testing of Colouring London code by international academic partners. This process has led to the Alan Turing Institute to focusing on 
+* a)  testing ways of producing sustainable, global, interconnected network of Colouring Cities open databases/data platforms, able to be overseen by academia, at low cost, that are co-developed and collaboratively maintained with communities, government and industry and other stakeholders to produce big data on building stocks, at global level, of the highest quality possible;
+* b) developing an international academic research programme that looks to undertake multidisciplinary analysis of data, across countries and disciplines, and to gain, through experimentation with AI and machine learning, and the use of data simulations and visualisations, insights into building attribute relationships, patterns, cycles and underlying rules of operation, necessary to improve the sustainability, resilience, efficiency and quality of the global building stock (Design Stage 6).
 
-This section describes the first steps taken to build this interconnected network.
+This section describes the first steps taken to build the interconnected network.  
 
 ### Method 
-* Development of a branded CCRP academic programme to differentiate testing of Colouring London open code as part of academic research into the buildings stock, from other applications resulting for open access to code via GitHub. 
+* Development of a branded CCRP academic programme to differentiate testing of Colouring London code from other applications resulting from open release of code on GitHub; 
 * Production of branded CCRP logo for exclusive use by CCRP partners;
 * Set-up of CCRP webpage on the Alan Turing Institute website to publicise academic programme and to identify CCRP partners and provide evidence of endorsement/membership for their fundraising/consultation programmes;
 * Development of the CCRP open manual on GitHub edited by The Alan Turing Institute to provide background information for international academic collaborators and all stakeholders, and information on impact, publications, national collaborations etc; 
@@ -486,5 +488,4 @@ See also Section M and individual country pages.
 
 
  
-
 
