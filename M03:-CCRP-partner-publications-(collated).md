@@ -1,8 +1,8 @@
 Currently being edited
 
-## Colouring Cities Research Programme & Colouring London prototype & 
+## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Articles, academic papers, online interviews and presentations
+### Articles, academic papers, online interviews, presentations and other publicity links
 
 * [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
@@ -86,6 +86,8 @@ Currently being edited
 ### Articles, academic papers, online interviews and presentations
 
 https://mobile.twitter.com/colouringdd
+
+https://www.ioer.de/en/press/news/citizen-science-competition-vote-now-for-ioers-project-proposal
 
 ### Citations
 
