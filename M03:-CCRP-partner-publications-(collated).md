@@ -68,7 +68,7 @@ Currently being edited
 
 ***
 
-## Colouring Colombia/Colouring Bogota demo
+## Colouring Colombia/Colouring Bogotá demo
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
