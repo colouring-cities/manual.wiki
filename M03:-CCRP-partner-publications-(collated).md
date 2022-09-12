@@ -60,7 +60,7 @@ Currently being edited
 
 ***
 
-## Colouring Britain 
+## Colouring Britain
 ### Articles, academic papers, online interviews and presentations
 (See also Colouring London above)
 
@@ -68,35 +68,37 @@ Currently being edited
 
 ***
 
-## Colouring Colombia
+## Colouring Colombia/Colouring Bogota demo
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Greece
+## Colouring Greece/Colouring Athens demo
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Germany
+## Colouring Germany/Dresden demos
+### Articles, academic papers, online interviews and presentations
+
+https://mobile.twitter.com/colouringdd
+
+### Citations
+
+***
+
+## Colouring Indonesia/Bandung and Jakarta demos
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Indonesia
-### Articles, academic papers, online interviews and presentations
-
-### Citations
-
-***
-
-## Colouring Lebanon
+## Colouring Lebanon/Colouring Beirut demo
 ### Articles, academic papers, online interviews and presentations
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
