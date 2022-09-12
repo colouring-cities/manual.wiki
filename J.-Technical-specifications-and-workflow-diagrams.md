@@ -7,6 +7,7 @@ This section is written as an introduction for technical and non-technical CCRP 
 * * [Documentation on setting up a development environment](https://github.com/colouring-cities/colouring-london/blob/master/docs/setup-dev-environment.md)
 * * [Colouring London code repository](https://github.com/colouring-london/colouring-london/)
 * * [Colouring Cities GitHub organisation](https://github.com/colouring-cities)
+* * [CCRP Technical meeting discussion notes](https://github.com/colouring-cities/colouring-london/discussions/799)
 * * [The Turing Way handbook to reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome).
 
 
