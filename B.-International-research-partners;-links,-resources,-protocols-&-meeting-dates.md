@@ -2,9 +2,9 @@
 
 ## **1. CCRP research partners/platform hosts**
 
-The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute. The programme supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code. It also facilitate knowledge sharing across countries, to increase the availability of high quality data necessary to improve the quality, sustainability, efficiency and resilience of national building stocks, and advance United Nations' global sustainability goals.
+The Colouring Cities Research Programme (CCRP) is a branded academic research programme managed by the Alan Turing Institute. The programme supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code, to facilitate knowledge sharing about building stocks across countries. It also works to increase the availability of high quality building attribute data, to help improve the quality, sustainability, efficiency and resilience of national building stocks, and to advance United Nations' global sustainability goals.
 
-Current CCRP partners are as follows. (All platforms are at different stages of development): 
+Current CCRP partners are as follows. (All CCRP platforms are at different stages of development): 
 
 [COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA): The Cities Future Research Centre at the University of New South Wales.
 
@@ -37,26 +37,27 @@ Current CCRP partners are as follows. (All platforms are at different stages of 
 The CCRP is also currently discussing Colouring Cities platform testing with academic colleagues in Sweden, Switzerland, China, Bangladesh and Vietnam. 
 
 ## **2. CCRP Quality control and platform interoperability**
-CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, quality and experimental nature of Colouring Cities platforms to be nderstood by the public, and by specialist stakeholders, regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, for which open-source code is also available within the CCRP GitHub repository.
+CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository.
 
-CCRP research partners can be identified by their use of the Colouring Cities logo, and their inclusion in the Manual and on the Alan Turing Institute CCRP website (https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme). A dedicated webpage providing a portal to all CCRP platforms is planned for 2023. CCRP partners are provided with free resources by Turing and asked to sign up to CCRP protocols. No other applications of Colouring Cities code, interface design or logo are endorsed by the Alan Turing Institute.
+CCRP research partners can be identified by their exclusive use of the Colouring Cities logo, and their inclusion in the CCRP Open Manual and on the [Alan Turing Institute CCRP webpage](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme). An additional dedicated webpage providing a portal to all CCRP platforms is planned for 2023. CCRP partners are provided with free resources by Turing and asked to sign up to CCRP protocols. No other applications of Colouring Cities code, interface design or logo are endorsed by the Alan Turing Institute.
 
 ## **3. CCRP Resources**
 Resources provided by the Alan Turing Institute for CCRP partners, in addition to open-source code, are as follows:
 
-* Use of the Colouring Cities Research Programme logo
-* Inclusion on the Alan Turing Institute [website](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
-* Free use of the Colouring Cities domain name
-* Dedicated partner page on the Colouring Cities [Open Manual](https://github.com/colouring-cities/manual/wiki/) with editing rights 
-* Access to online CCRP partner meetings managed by The Alan Turing Institute (see meeting programme below)
-* Software engineering guidance for research software engineering teams for the first stage of platform development
-* Help-in-kind support for funding applications which relate platform setup 
-* Opportunities to co-work on platform code and share engineering expertise 
-* Opportunities to co-work on content and interface design and share research and stakeholder expertise
-* Opportunities to co-work on additional platform tools as well as animations and simulations of data and 3D/4D open models.
-* Opportunities to co-work work on data analysis across countries and to experiment with AI and machine learning approaches
-* Opportunities to co-work on research papers
-* Opportunities to co-work on international funding bids
+* Use of the Colouring Cities Research Programme logo;
+* Inclusion on the Alan Turing Institute [website](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme); 
+* Free use of the Colouring Cities domain name;
+* Dedicated partner page on the Colouring Cities [Open Manual](https://github.com/colouring-cities/manual/wiki/) with editing rights; 
+* Access to online CCRP PI and engineering meetings managed by The Alan Turing Institute (see meeting programme below);
+* Software engineering guidance for research software engineering teams for demo platform development;
+* Help-in-kind support for funding applications which relate to CCRP platform setup; 
+* Opportunities to co-work on platform code and share engineering expertise; 
+* Opportunities to co-work on content and interface design and share research and stakeholder expertise;
+* Opportunities to co-work on additional platform tools as well as animations and simulations of data and 3D/4D open models;
+* Opportunities to co-work work on data analysis across countries and to experiment with AI and machine learning approaches;
+* Opportunities to co-work on research papers;
+* Opportunities for joint publicity;
+* Opportunities to co-work on international funding bids.
 
 
 ## **4. CCRP Protocols**
