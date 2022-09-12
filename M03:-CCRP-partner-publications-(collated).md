@@ -6,9 +6,11 @@ Currently being edited
 
 * [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
-* [Made at UCL Interview](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
+* [Made at University College London Interview](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). UCL spotify interview, August 2022;
 
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Case Study for the Centre for Digital Built Britain, University of Cambridge, January 2021;
+
+* [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
 
 * [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
