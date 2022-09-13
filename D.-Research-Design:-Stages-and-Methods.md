@@ -9,7 +9,7 @@ _Can open-source platforms providing open data on the composition, performance a
 In this section research stages relating to the design, construction, reproduction and evaluation of Colouring Cities platforms are summarised. . These stages relate, firstly, to r&d carried out on the Colouring London prototype between 2015 and 2019 at University College London; secondly to the validation of open platform code by international academic institutions; and thirdly to the setting up of, in collaboration with international partners, the Colouring Cities Research programme. Information on planned development steps for 2023/4 is also recorded in this section.
 
 The CCRP's main research goals can be summarised as follows: 
-* To produce platforms that: 
+* To produce permanent platforms that: 
 * Release open geospatial data on building stock, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
 * Release open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
 * Release data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
@@ -17,15 +17,14 @@ The CCRP's main research goals can be summarised as follows:
 * Increase opportunities for open knowledge sharing about stocks, and collaborative research between diverse stakeholders at national and international level;
 * Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
 * Promote openness, inclusivity, trustworthiness in data science, and drive up ethical standards relating to building attribute data and its application;
-* Create open-source code able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge to support global sustainability goals.
-
+* Create open-source code able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge to support global sustainability goals;
+* Are sufficiently adaptable to provide open databases on national stocks able to be built-on in perpetuity.
 
 ***
 
-
 ## Overview of Design Stages
 
-CCRP design stages are as follows:
+CCRP design stages are as follows. Please note that these are not linear:
 
 ### Completed/In progress
 
@@ -33,15 +32,15 @@ CCRP design stages are as follows:
 
 * **Design Stage 2**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
 
-* **Design Stage 3**: Testing data capture and verification methods and live prototype testing (2015 to current);
+* **Design Stage 3**: Experimentation with data capture and verification methods/live prototype testing (2015 to current);
 
 * **Design Stage 4**: Validation of prototype code by international academic partners (2019 to current);
 
-* **Design Stage 5**: Development of a sustainable academic model for global building attribute data capture, collation, release and analysis (2020-current);
+* **Design Stage 5**: Testing of a sustainable academic model for global building attribute data capture, collation, release and analysis (2020-current);
 
-* **Design Stage 6**: Identification and joint recording of applications and impact (2021 to current).
+* **Design Stage 6**: Identification and joint recording of applications and impact with international academic partners (2021 to current).
 
-### Planned
+### Planned 2023/4
 
 * **Design Stage 7**: Co-analysis of data captured with CCRP partners, and open publication of research. Joint papers to include use of AI and machine learning approaches to understanding the stock as a dynamic systems, including locked-in patterns and rules of operation (Planned 2023/4);
 
