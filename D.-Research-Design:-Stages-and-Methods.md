@@ -2,22 +2,22 @@ In process of being edited. Editor Alan Turing Institute (P.Hudson)
 
 ## Summary of Research Goals
 
-The Colouring Cities Research Programme (CCRP) is an academic research programme run by the Alan Turing Institute, designed to support the development of open data platforms about the building stock and to promote and advance [reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome.htmlsupport). The specific research question posed by the Programme is:
+The Colouring Cities Research Programme (CCRP) is an academic research programme run at the Alan Turing Institute (UK), designed to support the development of open data platforms about the building stock, and to promote and advance [reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/welcome.htmlsupport). The key research question posed by the programme is as follows:
 
-_Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be successfully set up and managed by research institutions, at low cost, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis across countries, necessary to support their sustainable and resilient development?_ 
+_Can open-source platforms providing open data on the composition, performance and dynamics of building stocks, able to test diverse methods of geospatial data capture and visualisation and actively engage built environment stakeholders in their development and maintenance, be cost-effectively set up and managed by research institutions, to effect a step-change in the amount and quality of data on stocks available for integration, synthesis, dissemination, and analysis, necessary to support their sustainable and resilient development at global level?_ 
 
-In this section methods tested relating to the design, construction, reproduction and evaluation of integrated open databases and platforms on building stocks are summarised along with future planed development steps. Research and development on the CCRP prototype, Colouring London, was undertaken  between 2015 and 2019 at University College London and since 2020, has been managed by The Alan Turing Institute and continued to be developed as part of the international Colouring Cities research programme in collaboration with CCRP academic partners. 
+In this section research stages relating to the design, construction, reproduction and evaluation of Colouring Cities platforms are summarised. . These stages relate, firstly, to r&d carried out on the Colouring London prototype between 2015 and 2019 at University College London; secondly to the validation of open platform code by international academic institutions; and thirdly to the setting up of, in collaboration with international partners, the Colouring Cities Research programme. Information on planned development steps for 2023/4 is also recorded in this section.
 
-The CCRP's main research goals in terms of Colouring Cities platform design can be summarised as follows. To produce platforms that: 
-
+The CCRP's main research goals can be summarised as follows: 
+* To produce platforms that: 
 * Release open geospatial data on building stock, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
 * Release open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
 * Release data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
 * Maximise accessibility for all stakeholders;
-* Increase opportunities for open knowledge sharing about stocks, and collaborative research at national and international level;
+* Increase opportunities for open knowledge sharing about stocks, and collaborative research between diverse stakeholders at national and international level;
 * Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
-* Are open, inclusive, trustworthy, and drive up ethical standards relating to building attribute data and its application;
-* Are built using open-source able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge across countries to support global sustainability goals.
+* Promote openness, inclusivity, trustworthiness in data science, and drive up ethical standards relating to building attribute data and its application;
+* Create open-source code able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge to support global sustainability goals.
 
 
 ***
