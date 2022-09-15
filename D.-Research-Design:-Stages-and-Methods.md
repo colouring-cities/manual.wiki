@@ -48,7 +48,8 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 * **Design Stage 9**: Open-source code development to support integration of open data for other areas of national infrastructure.
 
-![design steps diagram](https://user-images.githubusercontent.com/42236514/190500749-0fa87963-774e-4835-ae2d-c423196910f7.JPG)
+![Design steps 4](https://user-images.githubusercontent.com/42236514/190500913-b2ae65dc-560d-42ca-b5b3-c43eb19fe4f1.JPG)
+
 
 ***
 
