@@ -50,6 +50,7 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 
 ***
+![design steps diagram](https://user-images.githubusercontent.com/42236514/190498601-b4e222aa-04e7-4873-88ad-c39c10f1def4.JPG)
 
 
 ## **Design Stage 1. Prototype conceptualisation, assessment of need and identification of required data types**
