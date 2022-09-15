@@ -50,6 +50,8 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 ![design step 5](https://user-images.githubusercontent.com/42236514/190501587-99da08ff-660d-40d5-b74e-191dc2a3409a.JPG)
 
+_CCRP Design Stage diagram, 2022. Black borders indicate current focus._
+
 
 ***
 
