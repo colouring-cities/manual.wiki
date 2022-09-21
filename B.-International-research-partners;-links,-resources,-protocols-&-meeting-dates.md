@@ -26,15 +26,19 @@ Current CCRP partners are as follows. (All CCRP platforms are at different stage
 
 ![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
 
+> [COLOURING INDONESIA](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA): King's College London & the Institut Teknologi Bandung
+
 
 > [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
 * (Work on live site currently paused)
 
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
 
-> [COLOURING INDONESIA](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA): King's College London & the Institut Teknologi Bandung
 
-The CCRP is also currently discussing Colouring Cities platform testing with academic colleagues in Sweden, Switzerland, China, Bangladesh and Vietnam. 
+> [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
+
+
+The CCRP is also currently discussing Colouring Cities platform testing with academic colleagues in Switzerland, China, Bangladesh and Vietnam. 
 
 ## **2. CCRP Quality control and platform interoperability**
 CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository.The collective aim is to stimulate a rapid increase in the volume, variety, accuracy, precision and quality of open spatial data available on stocks, at building level.
