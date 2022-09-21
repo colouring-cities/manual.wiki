@@ -61,7 +61,7 @@ Currently being edited
 
 ***
 
-## Colouring Australia
+## [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ### Articles, academic papers, online interviews and presentations
 
@@ -72,14 +72,14 @@ Currently being edited
 
 ***
 
-## Colouring Bahrain
+## [Colouring Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Britain
+## [Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
 ### Articles, academic papers, online interviews and presentations
 (See also Colouring London above)
 
@@ -87,21 +87,21 @@ Currently being edited
 
 ***
 
-## Colouring Colombia/Colouring Bogotá demo
+## [Colouring Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Greece/Colouring Athens demo
+## [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Germany/Dresden demos
+## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
 ### Articles, academic papers, online interviews and presentations
 
 https://mobile.twitter.com/colouringdd
@@ -112,14 +112,14 @@ https://www.ioer.de/en/press/news/citizen-science-competition-vote-now-for-ioers
 
 ***
 
-## Colouring Indonesia/Bandung and Jakarta demos
+## [Colouring INDONESIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-Indonesia)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-## Colouring Lebanon/Colouring Beirut demo
+[Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON)
 ### Articles, academic papers, online interviews and presentations
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
@@ -128,7 +128,7 @@ https://www.ioer.de/en/press/news/citizen-science-competition-vote-now-for-ioers
 
 ***
 
-## Colouring Sweden
+## [Colouring Sweden](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-SWEDEN)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
