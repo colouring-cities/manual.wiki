@@ -51,7 +51,7 @@ Currently being edited
 
 * [Land Use Symposium ILUS, Paris](http://ilus2019.ioer.info/2019). Talk 2019; 
 
-* [Royal Town Planning Institute Annual Summit](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
+* [Royal Town Planning Institute Annual Summit, London](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
 
 * [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
