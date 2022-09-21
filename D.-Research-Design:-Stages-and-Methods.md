@@ -153,13 +153,14 @@ Since 2015, four methods of capture and integration of data on stocks have begun
 * Crowdsourcing/manual upload of new data building-by-building (current composition, performance and dynamics data); 
 * Automated generation of large-scale new data using inference or other computational methods (current composition and dynamics data);
 * Live streaming of public datasets using existing APIs (current composition, performance and short-term dynamics data);
-* In addition work has been undertaken on verification methods;
-Work has not been linear and methods continue to be experimented, with a key area of future work identified as necessary to improve data accuracy and coverage being feedback loops between methods. Methods used to-date as well as those planned for testing in 2022/23 are summarised below.
+* In addition significant research has been undertaken on data verification methods. 
+
+Work has not been linear and methods continue to be experimented with. A key area of future work identified as necessary to improve data accuracy and coverage has been the development of feedback loops between methods. Methods tested to-date, as well as plans for 2022/23  testing are summarised below.
 
 
 ### 3.1 Bulk upload of existing datasets
 **Overview and Objectives**
-Identification and upload of existing open datasets were the obvious starting point regarding integration of building attribute data. Once the basic technical structure of the prototype was developed, open datasets began to be manually uploaded and visualised as time permitted. In the UK few relevant open datasets were found to be available [See N3 Appendix](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021) and have often required cleaning, from relatively straightforward adjustments to formatting (ADD GitHib for EPCs) to more complex processes of disaggregation as for protected/[listed buildings](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Specific datasets with set issue, such as disaggregation of protected buildings, were also experimented with. Though open code were produced to facilitate uploaded it was concluded that a queuing system was required to allow anyone to recommend datasets for integration but for these to be moderated by trusted organisations as well. This is now planned with the aim being to accelerate upload, help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious upload. Distribution of moderation across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
+Identification and upload of existing open datasets was the obvious starting point for efficient integration of building attribute data into the prototype platform. Open datasets, where available, continue to be manually uploaded and visualised, as code for new subcategories as these have been developed. However in the UK few relevant open datasets have been identified [See section N03 (https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021). Where they do exist cleaning is often cleaning. This may range from relatively straightforward reformatting (ADD GitHib for EPCs) to more complex processes such as [disaggregation of protected/[listed buildings entries](https://github.com/colouring-cities/manual/wiki/N10.-Appendix-10.-Listed-building-data-disaggregation). Though open code have been produced to facilitate uploaded it has been concluded that a queuing system for open datasets is required to allow anyone to add link for datasets for integration to the queue but for these to be moderated/quality controlled, and uploaded by CCRP partners and/or their academic collaborators. The aim is to maximise quality and coverage as quickly as possible, to help prevent high quality data within the platform to be overwritten with poorer quality data, and reduce the possibility of malicious activity. Moderation responsibilities spread across academic and other public institutions is considered the most efficient method of maximising data quality and volume and minimising platform costs. 
 
 **Method**
 * Rapid assessment of open data availability for UK/London for prototype development;
@@ -172,21 +173,20 @@ Identification and upload of existing open datasets were the obvious starting po
 * Evaluation and design of relevant new platform features.
 
 **Resources/data accessed**
-* Websites and other sources providing information on open data availability for London see [Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021);
-* Open datasets for London including conservation area data, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap IDs.
+* Websites and other sources providing [information on open data availability for London](Appendix 3](https://github.com/colouring-cities/manual/wiki/N3.-Appendix-3.-Colouring-London:-Open-building-attribute-data-availability-UK-London-2021);
+* Available open datasets for London including conservation area data, Ordnance Survey open postcode data and land use data for public sites, and OpenStreetMap IDs.
 
 **Outputs**
-* Assessment of open building attribute data availability for London and UK; 
-* Open code on GitHub supporting open daaset integration;
-* Integration of open datasets into the prototype platform;
-* Informal network of academic/public institutions interested in regional/national engagement (including Universities of Loughborough, Birmingham, Portsmouth and Bradford).
+* [Assessment of open building attribute data availability for London and UK](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021); 
+* Open code on GitHub supporting open dataset integration- ADD ref;
+* Integration of open datasets into the Colouring London platform;
+* UK informal network of academic/public institutions interested in regional/national engagement (including Universities of Loughborough, Birmingham, Portsmouth and Bradford).
 
 **Planned outputs/improvements 2022/3**
 * Open code for automatic queuing system for data moderation (due 2023);
-* Operational moderator system for UK prototype;
+* Operational moderator system for Colouring Britain;
 * Construction of CCRP template for moderator networks and testing with CCRP partners;
 * Use of examples of international CCRP platforms integrating open government datasets to drive open release of similar datasets in countries where access restrictions still apply. 
-
 
 ![bulk upload](https://user-images.githubusercontent.com/42236514/187676819-637df603-8f2f-4bf4-b8d0-2b2fd6985a12.JPG)
 _Open bulk upload of UK DEC data (non-domestic energy performance ratings) _
