@@ -18,7 +18,7 @@ The CCRP's main research goals can be summarised as follows:
 * Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
 * Promote openness, inclusivity, trustworthiness in data science, and drive up ethical standards relating to building attribute data and its application;
 * Create open-source code able to be easily reproduced across countries to support the efficient sharing of data, skills and knowledge to support global sustainability goals;
-* Are sufficiently adaptable to provide open databases on national stocks able to be built-on in perpetuity.
+* Are sufficiently adaptable to provide open national databases, which combined provide data on the global stock, able to be built-on in perpetuity.
 
 ***
 
