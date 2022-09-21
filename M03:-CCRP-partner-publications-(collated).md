@@ -6,15 +6,11 @@ Currently being edited
 
 * [Harnessing the power of spatial data](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
-* [Made at University College London Interview](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). UCL spotify interview, August 2022;
-
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Case Study for the Centre for Digital Built Britain, University of Cambridge, January 2021;
 
 * [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
 
 * [Mapping History](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
-
-* [Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Open Data Institute lunchtime lecture. Youtube, 2019;
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
@@ -37,9 +33,30 @@ Currently being edited
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
-### Other known references of relevance
+### Relevant Colouring London talks and interviews
 
-* https://twitter.com/VUCITY_/status/1290941995079348224
+* Workshop and talk/ 7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney]  (https://www.sdsc3dgeoinfo.unsw.edu.au/), due October 2022: 
+
+* Recorded interview [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). UCL spotify interview, August 2022;
+
+* Talk: The Medical Society of London, 2022 lecture series, London.   
+
+* Talk: [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166), 2020. 
+
+* Keynote: (3D Geo Conference September 2020, London)[https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes], 2020
+
+* Talk and panel (Networked Complexity – COVID 19. American University of Beirut, Beirut) [https://www.aub.edu.lb/cams/Pages/Covid19.aspx]
+* 2019. 
+
+* Recorded Spotify talk:  [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube, 2019
+
+* Talk: Land Use Symposium (ILUS), Paris](http://ilus2019.ioer.info/2019) 
+
+* Talk and panel: [Royal Town Planning Institute Annual Summit](https://10times.com/rtpi-london-annual-summit-london), 2017 
+
+* Talk and panel: [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/)
+
+* Talk and panel: [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/) 2017
 
 
 ***
