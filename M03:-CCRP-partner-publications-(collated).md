@@ -112,14 +112,14 @@ https://www.ioer.de/en/press/news/citizen-science-competition-vote-now-for-ioers
 
 ***
 
-## [Colouring INDONESIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-Indonesia)
+## [Colouring Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA)
 ### Articles, academic papers, online interviews and presentations
 
 ### Citations
 
 ***
 
-[Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON)
+## [Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON)
 ### Articles, academic papers, online interviews and presentations
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
