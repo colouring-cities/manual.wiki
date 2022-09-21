@@ -87,8 +87,8 @@ _CCRP Design Stage diagram, 2022. Black borders indicate current focus._
 * United Nations Sustainable Development Goals * Academic publication and other documents including those relation to building attribute requirements for studies into building sustainability, diversity and urban resilience, lifespan extension, urban complexity, urban morphology, and rule-based spatial modelling, and automated methods of attribute data geneneration *  UK government information on climate change targets and goals, and UK response to New Urban Agenda draft  *  UK public authority websites and resources holding open and restricted current building attribute data (including central government departments involved in property taxation, mapping, housing, planning, heritage, energy and environmental data provision  * Other UK organisations holding open and restricted building attribute data (third sector and private sector) *  UK and international public mapping websites providing information on urban areas at building level (including UK local authority GIS sites providing planning information, plus some international local authority sites e.g. Geoportal BCN (Barcelona) *  [International property tax building age visualisations]  * Information on London as global hub  *  Manually coloured urban morphology maps (including those by Hugo Hassinger, M.R.G Conzen and the Hackney Society) *  Historical maps of London 1786-1990 and Colour-coded building maps of London 1800-1950 (including Goad Insurance, Booth Poverty, and London County Council bomb damage maps) *  Design records for the Building Exploratory's model for local physical/digital knowledge exchange centres on stocks  *  Expert interviews with UK/London stakeholders 2016-2022.
 
 ### Outputs
-*  Tabulation of over [50 draft subcategories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
-*  Graphic representation of [12 main data categories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
+*  Selection and tabulation of over [50 draft subcategories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
+*  Selection and graphic representation of [12 main data categories](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection);
 *  Choice of London as the prototype city 
 *  Identification of as the basic building block of platforms -highest quality, updated, comprehensive footprint required to produce as comprehensive, detailed, up-to-date and accurate data on buildings as possible;
 *  Identification of the need to include short-term and long-term dynamics data; 
@@ -104,7 +104,7 @@ _CCRP Design Stage diagram, 2022. Black borders indicate current focus._
 ## Design Stage 2: Prototype/demonstration model design, construction and testing.
 
 ### Overview and objectives
-The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model and to experiment with different methods of data capture. This stage describes principal steps in prototype set-up.  The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018 with all open code released on GitHub from 2017. It continues to be being developed as action research with features created incrementally and tested live. From 2020 r & d work on the prototype has been undertaken to the Alan Turing Institute. (NB: Some interface and design features and subcategories designed in 2017 remain not yet fully implemented owing to lack of initial research software engineering. This has led to a backlog of GitHub issues which include design briefs for first iteration design testing,  issues arising from implementation, and new issues arising over time.  A model for co-working on generic prototype code across countries to address this issues is discussed below in Design Step 5). 
+The objective of Design Stage 2 was to set-up and test a live prototype/demonstration model. The prototype, [Colouring London] (https://colouringlondon.org/) was built and tested at University College, from 2017, and its first iteration released live in 2018 with all open code released on GitHub from 2017. This stage also involved the successful submission of funding applications to fund software engineering time, and negotiation with the UK's national mapping agency, Ordnance Survey, regarding access to the most comprehensive and highest quality building footprint data available.  The prototype was, and continues to be be developed, as an action research initiative with features created incrementally, consulted on and tested live and a network of interested parties gradually developed. Since 2020 r & d work on the prototype has undertaken to the Alan Turing Institute and from 2023 core Colouring Cities code will be contributed by all Colouring Cities partners (NB: Some interface and design features and subcategories designed in 2017 are still to be implemented owing to the scale of coding time required. This has led to a backlog of GitHub issues (including new feature design briefs, issues arising from feature implementation, and other issues arising over time).  Co-working on Colouring Cities code across international teams will help accelerate this process (Design Stage 6). 
 
 ### Method:
 * Negotiation with UK's national mapping agency, Ordnance Survey, regarding special agreement with regard to use of restricted, comprehensive, updated building footprint data (OS MasterMap) for Greater London, for open building attribute data capture purposes;
@@ -120,11 +120,9 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Additional consultation with stakeholders;
 * Securing of logos from public institutions to increase trust in platform; 
 * Technical implementation of mock-up designs;
-* Application for, and securing of second stage funding to support ongoing work on prototype by core team-;  
-* Live release of platform (2018), public release;
-* Testing of feature design and implementation including application and securing of specific feature design related grants;
-* Testing of design capture methods and verification methods;
-* Application of specific captured data types in specific research contexts (see Design Stage 3 ADD)
+* Application for, and securing of second stage funding to support ongoing work on prototype by core team;  
+* Live release of platform (2018), public release and testing of new feature design; and implementation;
+* Application and securing of specific feature design related grants;
 * Draft design for the ['Showcase' section](https://github.com/colouring-cities/colouring-london/issues/644) enabling information and visuals showing the application of Colouring London data, and similar types of data to be easily uploaded and accessed. 
 
 ### Resources/data 
