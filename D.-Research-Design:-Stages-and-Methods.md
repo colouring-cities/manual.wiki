@@ -34,11 +34,11 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 * **Design Stage 3**: Live prototype testing and experimentation with data capture and verification methods(2015 to current);
 
-* **Design Stage 4**: Assessment of platform value/forking and validation of prototype open code by international academic partners (Lebanon, Greece, Australia and Germany) (2019 to current);
+* **Design Stage 4**: Assessment of platform value/forking and validation of prototype open code by international academic partners (2019 to current);
 
-* **Design Stage 5**: Set up of the Colouring Cities Research Programme and design/testing of a sustainable academic model for collaborative work on building attribute data capture, collation, release and analysis; extension of CCRP academic partnerships (Colombia, Indonesia, Sweden)  (2020-current);
+* **Design Stage 5**: Collaboration with existing and new international partners, and set up of the Colouring Cities Research Programme to allow co-working on building attribute data capture, collation, release and analysis; development of academic model and protocols and manual (2020-current);
 
-* **Design Stage 6**: Identification and joint recording of applications and impact with international academic partners (2021 to current).
+* **Design Stage 6**: Shift from forking of prototype code by academic partners to co-working on core code, reassessment of core data (versus national categories). and joint identification of potential applications and impact (2021 to current).
 
 ### Planned 2023-5
 
