@@ -126,7 +126,7 @@ The objective of Design Stage 2 was to set-up and test a live prototype/demonstr
 * Draft design for the ['Showcase' section](https://github.com/colouring-cities/colouring-london/issues/644) enabling information and visuals showing the application of Colouring London data, and similar types of data to be easily uploaded and accessed. 
 
 ### Resources/data 
-* 100,000+ manually captured data entries relating to building location, land use, type, age, size for 1 (of 33) London Borough * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs * comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) * OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
+* OS MasterMap footprints for London * Open OS map layers for Britain * ESRI Arc GIS licenced software * InDesign licenced software * GitHub open repository * For testing of data applications by research collaborators - UCL Energy Institute 3D Building Stock model for London;  VU.CITY 3D model of London; 3D Procedural London (Dr Flora Roumpani).
 
 ### Outputs 
 * Colouring London operational prototype platform https://colouringlondon.org/; 
@@ -225,6 +225,8 @@ Crowdsourcing of building attribute data was identified in Design Stage 1 as an 
 
 **Outputs**
 *  Open datasets produced at UCL for c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
+* 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs 
+* comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) 
 *  Open contributions from contributors ADD stats - including over 40,000 age data entries from a single contributor account; 
 *  Colour-coded visualisations of captured open building attribute data for use in consultation;
 *  Academic paper references re value of age data by UCL Energy Institute in context of energy modelling [energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
