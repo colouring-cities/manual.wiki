@@ -42,13 +42,13 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 ### Planned 2023-5
 
-* **Design Stage 7**: Expansion of academic programme and incremental improvements to platform code
+* **Design Stage 7**: Expansion of academic programme and ongoing incremental improvements to platform code
 
 * **Design Stage 8**: In parallel with Stage 8, co-analysis of data captured by CCRP partners, and open publication of research. Joint work to include testing of AI and machine learning approaches to improve understanding of the stock as a dynamic system, and identify underlying rules of operation, patterns and locked-in cycles of behaviour;
 
 * **Design Stage 9**: Integration of data animations and 3D rule-based open models into CCRP platforms, experimentation with platforms as digital twins able to simulate long-term change, and integration of open data for other areas of national infrastructure;
 
-* **Design Stage 10**: Dissemination and use of open data at global level to support UN Sustainabile Development Goals.
+* **Design Stage 10**: Dissemination and use of open data at global level to support UN Sustainabile Development Goals in perpetuity.
 
 ![design step 6](https://user-images.githubusercontent.com/42236514/191507367-7342eddb-7e10-4de7-ac27-e7d65fc2b817.JPG)
 
