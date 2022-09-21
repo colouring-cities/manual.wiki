@@ -43,9 +43,9 @@ Currently being edited
 
 * Talk: [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166), 2020 
 
-* Keynote: (3D Geo Conference September 2020, London)[https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes], 2020
+* Keynote: [3D Geo Conference September 2020, London)[https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes], 2020
 
-* Talk and panel (Networked Complexity – COVID 19. American University of Beirut, Beirut) [https://www.aub.edu.lb/cams/Pages/Covid19.aspx], 2019. 
+* Talk and panel [Networked Complexity – COVID 19. American University of Beirut, Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx), 2019. 
 
 * Recorded Spotify talk:  [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube, 2019
 
