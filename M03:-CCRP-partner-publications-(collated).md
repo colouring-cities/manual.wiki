@@ -43,7 +43,7 @@ Currently being edited
 
 * [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
 
-* [3D Geo Conference September 2020, London)[https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes]. Keynote, 2020;
+* [3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
 
 * [Networked Complexity – COVID 19. American University of Beirut, Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
 
