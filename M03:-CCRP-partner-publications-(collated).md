@@ -33,9 +33,9 @@ Currently being edited
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
-### Relevant Colouring London talks and interviews
+### Relevant talks and interviews
 
-* Workshop and talk/ 7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney]  (https://www.sdsc3dgeoinfo.unsw.edu.au/), due October 2022: 
+* Workshop and talk: (7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney]  (https://www.sdsc3dgeoinfo.unsw.edu.au/), due October 2022: 
 
 * Recorded interview [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). UCL spotify interview, August 2022;
 
@@ -56,7 +56,7 @@ Currently being edited
 
 * Talk and panel: [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/)
 
-* Talk and panel: [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/) 2017
+* Talk and panel: [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/) 2017.
 
 
 ***
