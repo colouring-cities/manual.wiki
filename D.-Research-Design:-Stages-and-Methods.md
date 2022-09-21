@@ -30,13 +30,13 @@ CCRP design stages are as follows. Please note that these are not linear:
 
 * **Design Stage 1**: Colouring London prototype: conceptualisation, assessment of need, and identification of required data types (2015-18);
 
-* **Design Stage 2**: Colouring London prototype design & construction, footprint integration, start-up fundraising and activation (2015-18);
+* **Design Stage 2**: Colouring London prototype design, funding applications, platform construction & building footprint access and integration, launch and open code release  (2015-18);
 
-* **Design Stage 3**: Experimentation with data capture and verification methods/live prototype testing (2015 to current);
+* **Design Stage 3**: Live prototype testing and experimentation with data capture and verification methods(2015 to current);
 
-* **Design Stage 4**: Validation of prototype code by international academic partners (2019 to current);
+* **Design Stage 4**: Assessment of platform value/forking and validation of prototype open code by international academic partners (Lebanon, Greece, Australia and Germany) (2019 to current);
 
-* **Design Stage 5**: Testing of a sustainable academic model for global building attribute data capture, collation, release and analysis (2020-current);
+* **Design Stage 5**: Set up of the Colouring Cities Research Programme and design/testing of a sustainable academic model for collaborative work on building attribute data capture, collation, release and analysis; extension of CCRP academic partnerships (Colombia, Indonesia, Sweden)  (2020-current);
 
 * **Design Stage 6**: Identification and joint recording of applications and impact with international academic partners (2021 to current).
 
@@ -369,9 +369,10 @@ Though progress on Beirut's platform has been affected by issues impacting at na
 * Discussions with Empa, Switzerland (via University of Oxford) re testing value of prototype code in context of energy analysis in Zurich;
 * Discussions with the Colour Research Institute, China Academy of Art re involvement in colour research;
 * Discussions with The Leibniz Institute for Ecological Urban and Regional Development (Colouring London colaborators since 2018) re testing value of  prototype code in co-creation of platforms involving citizens and specialists to answer scientifically and socially relevant questions, to also use training or validation data for AI-based mapping approaches and analyses of the building stock in relation to issues of energy efficiency, heat load, materials or retrofitting. 
-* Discussion with... -add Sweden (via AUB)
+* Discussions with Mälardalen University (Department of Energy, Building and Environment) (via AUB)
 * Discussions with The District University of Bogotá (Universidad Distrital - Francisco Jose de Caldas (via the Alan Turing Institute) re testing value of prototype code value in increase public engagement with existing large-scale databases providing open building attribute data;  
 * Colouring Bogotá team set-up, securing of demo funding and forking of prototype code;
+* Colouring Sweden team set-up;
 * Discussions with UNSW and IOER regarding support for additional countries coming on board;
 * Alan Turing Institute provision of support through co-ordinating of PI and software engineering meetings for international collaborators, provision of free access to Colouring Cities domain name, free one-to-one sessions with PIs and engineers and when required, inclusion on Turing website and dedicated pages within the Open Manual, and facilitation of joint publications and funding bids;
 * Development of methods of working.
