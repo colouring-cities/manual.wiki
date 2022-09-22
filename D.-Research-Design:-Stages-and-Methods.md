@@ -206,13 +206,13 @@ Crowdsourcing of building attribute data, at building level, was identified in D
 *  Assessment of usefulness of building age data captured by selected academic and commercial partners;
 *  Assessment of opportunities and ethical issues relating to citizen input on building quality/performance;  
 *  Review of academic studies on crowdsourcing to gain insight into contributor motivation and needs;
-*  Evaluation and design of relevant new platform features to support crowdsourcing and verification of attribute data particularly by local civic groups and the historic environment sector. 
+*  Evaluation and design of relevant new platform features to support crowdsourcing, and verification of attribute data particularly by local civic and conservation groups monitoring physical composition and impact of physical change at community level. 
 
 **Post prototype set-up testing**
-*  Integration of features including instant colouring of footprints, copy tool, and dynamic data capture tools to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
+*  Integration of features/mechanisms including instant colouring of footprints, copy tool, and dynamic data capture tools to support manual upload [See also](https://github.com/colouring-cities/manual/wiki/N4.-Appendix-4.-Colouring-London:-Development-and-testing-of-interface-requirements-for-manual-data-capture-(2015-17);
 * Integration and testing of data verification tools (see also below);
-* Capture of data for multiple categories by Colouring London contributors from 2018;
-* Set-up of working group of [CLHEAG]((https://github.com/colouring-cities/colouring-london/issues/703) representing national/regional historic environment bodies, assembled as a test case for moderation of data and to publicise to voluntary groups to encourage data input and checking;
+* Crowdsourcing of data for multiple categories by (unknown) Colouring London contributors from 2018;
+* Set-up of working group of [CLHEAG]((https://github.com/colouring-cities/colouring-london/issues/703) representing national/regional historic environment bodies in UK, assembled as a test case for moderation of data on older stock, and to publicise platform to voluntary groups to encourage data input and verification;
  
 **Resources/data accessed**: 
 *  Ordnance Survey Master Map building footprints for the London Borough of Camden, and the City of Westminster;
@@ -223,19 +223,19 @@ Crowdsourcing of building attribute data, at building level, was identified in D
 *  Ordnance Survey Open Maps (road names).
 
 **Outputs**
-*  Open datasets produced at UCL for c100,000 open data entries relating building age, location, number of storeys, current land use and original/historical land use/building typology fr c21,000 buildings for use within the Colouring London Prototype;
+*  Open datasets containing c100,000 open data entries relating to building age, location, number of storeys, current land use and original/historical land use/building typology for c21,000 buildings,  uploaded to the platform;
 * 3000+ longitudinal data entries tracking lifespans and demolition rates (1875, 1890, 1960, 2016) for 2 London boroughs 
 * Comparative footprint data for 2009 and 2019 for 1km areas showing plotsprawl within 4 London Boroughs * Historical OS maps for London (1875, 1890, 1960) 
-*  Open contributions from contributors ADD stats - including over 40,000 age data entries from a single contributor account; 
+*  Crowdsourced contributions ADD stats - including over 40,000 age data entries from a single contributor account; 
 *  Colour-coded visualisations of captured open building attribute data for use in consultation;
-*  Academic paper references re value of age data by UCL Energy Institute in context of energy modelling [energy analysis](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
-* Academic paper reference re value of age and land use data in context of 3D Procedural models by Dr Flora Roumpani [3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142);
-* Integration of data into VU.CITY commercial 3D planning models.
+*  Academic paper showing application of captured age data in energy modelling](https://www.creds.ac.uk/publications/building-stock-energy-modelling-in-the-uk-the-3dstock-method-and-the-london-building-stock-model/)
+* Academic paper reference showing application of age and land use data in [3D Procedural models/3D rule based modelling](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142);
+* Integration of data into VU.CITY commercial 3D planning models and mobile app.
 
 **Planned outputs/improvements 2022/3**
-* Development of model for academic/institutional moderator networks to facilitate harnessing of stakeholder knowledge and increase crowdsourced input;
-* Improvement of interface features to make the process of contributing data more interesting, particularly in relation to verification;
-* Co-working with CCRP partners to improving global crowdsourcing networks and core platform crowdsourcing features;
+* Development of model for academic/institutional moderator networks to facilitate harnessing of stakeholder knowledge and increase crowdsourced input (see also bulk upload above);
+* Improvement of interface features to make the contribution of data more interesting, particularly in relation to verification;
+* Co-working with CCRP partners to improve global crowdsourcing networks and core platform crowdsourcing features;
 * Testing of integration of historical building footprints on Colouring London, to facilitate crowdsourcing of dynamics data from historians;
 * Testing of visual prompts with CCRP partners.    
 
@@ -246,11 +246,11 @@ _Building age data from UCL study combined with data crowdsourced using Colourin
 
 ### 3.3 Automated data capture and extraction (2018-19)
 **Overview and objectives**
-A number of relevant methods of automated data capture were identified through the literature review in Design Stage The key attraction of automated extraction is the speed and efficiency with which volume attribute data can be made available. This is also of particular relevance to countries where limited building attribute data area available. Automated processes are also important in gaining insights to relationships between building attributes and thus constraints and opportunities withing the development process. 
+A number of relevant methods of automated data capture were identified through the literature review in Design Stage 1. The key attraction of data generated though automated extraction and inference is the speed, and scale at which attribute data can be made available, and the efficiency and cost effectiveness of the approach. This is particularly relevance to countries where limited open building attribute data area available and where costs of data are high. Automated processes are also important in gaining insights to relationships between building attributes required to inform underlying rules of operation necessary to improve accuracy in simulations and long-term forecasting models.  
 
-Use of computer vision (i.e. the automated extraction of data from images); building attribute inference from current attributes (e.g. simply inferring a specific roof shape for all buildings with a certain building footprint and of a certain age); building attribute inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of an algorithm that automatically extracts all building footprints of a certain length and width and classifies them as a specific building type, such as a garage). 
+Use of computer vision (i.e. the automated extraction of data from images); inference of unknown attributes from known attributes (e.g. inferring the roof shape for all buildings of an identical building footprint and certain age); inference from historical data (e.g. use of historical street network data to infer land use and building age), and rule-based approaches (e.g. the development of algorithms that automatically classify and group all building footprints of a certain length and width from which land use and typology can be inferred. 
 
-The assessment concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods should be verified wherever possible, at building level. by experts within the crowd. This feedback loop was also identified as critical in improving the precision of algorithms used to capture specific types of building attribute data.
+The assessment concluded that automated methods were essential for rapid coverage and important in developing draft datasets, but that automated methods needed to be verified wherever possible, at building level by experts within the crowd. This feedback loop was also identified as critical in terms improving the effectiveness of algorithms to capture targeted types of attribute data.
 
 **Method**
 * Review of current studies testing building attribute generation using inference;
