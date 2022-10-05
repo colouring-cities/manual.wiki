@@ -103,13 +103,16 @@ Currently being edited
 ## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
 ### Articles, academic papers, online interviews and presentations
 
-https://mobile.twitter.com/colouringdd
-
-https://www.ioer.de/en/press/news/citizen-science-competition-vote-now-for-ioers-project-proposal
+* [Colouring Dresden Project website (in german), IÖR, Dresden](http://ioer.de/projekte/colouring-dresden ). Website, 2022.
+* [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project] (https://zenodo.org/record/7101800#.YzvYiUzP3cs)
+* [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)] (https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden)
+* Twitter account [@colouringdd] (https://twitter.com/colouringdd)
+* Press release [Citizen science competition - IOER with project proposal in the final] https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition
 
 ### Citations
 
-***
+* [Blog article: Baukultur und klimagerechte Architektur in Dresden] (https://saxorum.hypotheses.org/7933)
+
 
 ## [Colouring Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA)
 ### Articles, academic papers, online interviews and presentations
