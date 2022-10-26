@@ -66,6 +66,12 @@ Currently being edited
 
 *  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
 
+*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M "1COLOURING AUSTRALIA: A PARTICIPATORY OPEN DATA PLATFORM"
+
+[https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net%2FX-4-W3-2022%2F229%2F2022%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7Cf4190ca1233b4c504d1d08dab31caaad%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638019232961180646%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=4Vor%2Bnt8fQdV3l2VcHU7NmSt1CeQlsv777eBWiFoGCg%3D&reserved=0)
+
+[https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM&data=05%7C01%7Cphudson%40turing.ac.uk%7Cf4190ca1233b4c504d1d08dab31caaad%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638019232961180646%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=RBLnUSKkAio442bQNINSQVYmPUepgpbT2QjCx%2BguRlA%3D&reserved=0)
+
 ### Citations
 
 
