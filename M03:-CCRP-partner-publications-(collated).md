@@ -39,7 +39,7 @@
 
 ### Relevant talks and interviews
 
-* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). Workshop and talk: due October 2022; 
+* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation: October 2022; 
 
 * [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
 
