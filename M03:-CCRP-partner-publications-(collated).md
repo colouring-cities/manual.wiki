@@ -25,6 +25,7 @@
 
 ### Citations
 
+
 * See 'Colouring Australia: Roper, Hudson, Peterson, Pettit, Russell, Ng, 2022;
 
 * See Colouring Australia: Ng and Pettit, 2021;
@@ -34,6 +35,8 @@
 * Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
 
 * Hecht, Robert, Hendrik Herold, Martin Behnisch, Mathias Jehling. ‘Mapping Long-Term Dynamics of Population and Dwellings Based on a Multi-Temporal Analysis of Urban Morphologies.’ ISPRS Int. J. Geo-Inf. 8, no. 1 (2019): 2;
+
+* Pettit, Liu, Rennie, Goldenfein and Glakin: Understanding the disruptive technology ecosystem in Australian urban and housing contexts: a roadmap, 2018  https://www.researchgate.net/publication,/328492947_Understanding_the_disruptive_technology_ecosystem_in_Australian_urban_and_housing_contexts_A_roadmap
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
