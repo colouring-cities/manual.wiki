@@ -4,7 +4,7 @@
 
 ### Articles, academic papers, online interviews, presentations and other publicity links
 
-* _[Open minds how open source tools are broadening-horizons-data-science]_(https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
+* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
 * _[Open data platforms enable access to high quality national building footprint data]_(https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
