@@ -4,11 +4,11 @@
 
 ### Articles, academic papers, online interviews, presentations and other publicity links
 
-* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
+* _[Open minds how open source tools are broadening-horizons-data-science]_(https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
 * _[Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
-* [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
+* _[Harnessing the power of spatial data]_(https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Centre for Digital Built Britain, University of Cambridge, January 2021, case study;
 
