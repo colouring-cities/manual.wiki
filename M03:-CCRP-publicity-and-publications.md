@@ -6,15 +6,15 @@
 
 * [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
-* _[Open data platforms enable access to high quality national building footprint data]_(https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
+* [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
-* _[Harnessing the power of spatial data]_(https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
+* [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Centre for Digital Built Britain, University of Cambridge, January 2021, case study;
 
 * [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
 
-* _[Mapping History]_(https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
+* [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
