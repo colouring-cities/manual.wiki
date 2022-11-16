@@ -11,7 +11,7 @@ Types of data captured by CCRP platforms within these twelve categories, and exa
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
 
-The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. Colouring Cities Research Programme platforms are currently being built by academic institutions in eight countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON), and [Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA). Each Colouring Cities platform is at a different stage of development. We anticipate demonstration platforms to go live for all the above countries this year.   We are delighted to welcome to the research programme our newest academic partner, Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment). We very much hope that Colouring Beirut, (the first CCRP platform to reproduce Colouring London's prototype open code, in 2019) will soon be reactivated, following a pause in development caused by countrywide events affecting the American University of Beirut.  Discussions are also being held with academic colleagues in Switzerland and Finland, with potential collaboration also being explored in Bangladesh and Vietnam.
+The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. Colouring Cities Research Programme platforms are currently being built by academic institutions in eight countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON), and [Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA). 
 
 ![Capture](https://user-images.githubusercontent.com/42236514/165984811-f505d635-483c-4a10-8690-862b76ec1388.JPG)
 
@@ -25,18 +25,18 @@ The CCRP is made up of a rapidly expanding group of international public academi
 * **Colouring Lebanon**: The American University of Beirut (Urban Lab) 
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
+Each Colouring Cities platform is at a different stage of development. We anticipate demonstration platforms to go live for all the above countries this year.   We are delighted to welcome to the research programme our newest academic partner, Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment). We very much hope that Colouring Beirut, (the first CCRP platform to reproduce Colouring London's prototype open code, in 2019) will soon be reactivated, following a pause in development caused by countrywide events affecting the American University of Beirut.  Discussions are also being held with academic colleagues in Switzerland and Finland, with potential collaboration also being explored in Bangladesh and Vietnam.
+
 We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh. See here for further information on [CCRP international partners and CCRP platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
-
-**Live** edited by @polly64
 
 
 ## **Update of CCRP members (November 2022)**
 
 
 ## **Funding update (April 2022)**
-By the end of April 2022 £930,000 had been raised in grants to support the Colouring Cities Research Programme and the Colouring London prototype. This _excludes_ significant amounts of help-in-kind and donated resources. Individual grants secured by countries are recorded on individual Manual pages. 
+By the end of April 2022 £980,000 had been raised in grants to support the Colouring Cities Research Programme and the Colouring London prototype. This _excludes_ significant amounts of help-in-kind and donated resources. Individual grants secured by countries are recorded on individual Manual pages. (Please see country pages for information on individual CCRP partner grants). Congratulation go to IOER Dresden for winning a 50,000 prize to 
 
 ![CCRP funding excel sheet](https://user-images.githubusercontent.com/42236514/167422978-f0bd7c0c-8c30-4819-b7fb-b04e95133e74.JPG)
 
