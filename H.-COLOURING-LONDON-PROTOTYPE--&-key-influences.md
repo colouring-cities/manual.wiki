@@ -17,7 +17,7 @@ For further information on specific aspects of Colouring London's development hi
 * Section X07: (https://github.com/colouring-cities/manual/wiki/X07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context).
 * Section X08: (https://github.com/colouring-cities/manual/wiki/X08.-London-prototype:-Dynamics-data-capture-and-urban-morphology)
 * Section X09: https://github.com/colouring-cities/manual/wiki/X09.-London-prototype:-Testing-open-bulk-upload-cleaning
-* Section X10:
+* Section X10: https://github.com/colouring-cities/manual/wiki/X10.-London-prototype:-Testing-manual-data-capture
 * Section X11: 
 * Section X12:
 * Section X13:
