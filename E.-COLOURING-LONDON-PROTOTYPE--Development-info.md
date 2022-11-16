@@ -13,6 +13,7 @@ In this section key influences on the Colouring London prototype are provided. F
 * Section N09: [Testing-open-bulk-upload-cleaning](https://github.com/colouring-cities/manual/wiki/N09.-London-prototype:-Testing-open-bulk-upload-cleaning)
 * Section N10: [Testing-manual-data-capture](https://github.com/colouring-cities/manual/wiki/N10.-London-prototype%3A-Testing-manual-data-capture/_edit)
 * Section N11: [Testing-automated-data-capture-and-extraction](https://github.com/colouring-cities/manual/wiki/N11:-London-prototype:-Testing-automated-data-capture-and-extraction)
+[](https://github.com/colouring-cities/manual/wiki/N12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022))
 
 In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London built to respond to this question. As well as the United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock, as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
 
