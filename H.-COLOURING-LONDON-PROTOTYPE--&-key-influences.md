@@ -2,26 +2,26 @@ Under construction edited by @polly64
 
 Research into the Colouring London concept and prototype was undertaken between 2014 and 2019 at The Centre for Advanced Spatial Analysis (CASA) University College London (UCL), and from 2020 at the Alan Turing Institute. It builds on a model for free, multidisciplinary knowledge exchange centres about building stocks- able to integrate approaches developed within technology arts and humanities- designed and directed by Polly Hudson at the Building Exploratory charitable Trust London in the 1990s. 
 
-For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. Information contained in these sections was produced as part of unpublished doctoral research, funded between 2014 and 2018 by the Engineering and Physical Sciences Research Council (EPSRC) via CASA, and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award. Colouring London's technical development has been overseen by Tom Russell (University of Oxford). Notable contributions have also made by Dr Falli Palaiologou (Loughborough University), Ed Chalstrey (Alan Turing Institute), Maciej Ziarkowski and Mateusz Konieczny. For further information on the Colouring London team history please see [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
+For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. Information contained in these sections was produced as part of unpublished doctoral research, funded between 2014 and 2018 by the Engineering and Physical Sciences Research Council (EPSRC) via CASA, and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award. This links includes four literature reviews - focusing on relevance of specific data categories to research within urban science, urban morphology, resilience and stock sustainability and energy consumption- and initial testing for four data capture methods.  Colouring London's technical development has been overseen since 2016 by Tom Russell (University of Oxford), with core coordination support also provided, since 2017, by Dr Falli Palaiologou (UCL/Loughborough University). For further information on the Colouring London team history, and its many contributors, please see [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors).
 
-* Section I: (https://github.com/colouring-cities/manual/wiki/I.-DATA-CATEGORY-choice-and-discussion)
-* Section J: (https://github.com/colouring-cities/manual/wiki/J.-DATA-CAPTURE-METHODS--choice-and-discussion)
-* Section K: (https://github.com/colouring-cities/manual/wiki/K.-INTERFACE-DESIGN-choice-&-discussion)
-* Section L: (https://github.com/colouring-cities/manual/wiki/L.-ETHICS,-transparency-and-open-data)
-* Section X01: (https://github.com/colouring-cities/manual/wiki/X01.-London-prototype:-References)
-* Section X02: (https://github.com/colouring-cities/manual/wiki/X02.-London-prototype:-Consultees-&-contributors)
-* Section X03: (https://github.com/colouring-cities/manual/wiki/X03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
-* Section X04: (https://github.com/colouring-cities/manual/wiki/X04.-London-prototype.-Reasons-for-choice-of-London) 
-* Section X05: (https://github.com/colouring-cities/manual/wiki/X05.-London-prototype:-The-Building-Exploratory-model)
-* Section X06: (https://github.com/colouring-cities/manual/wiki/X06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
-* Section X07: (https://github.com/colouring-cities/manual/wiki/X07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context).
-* Section X08: (https://github.com/colouring-cities/manual/wiki/X08.-London-prototype:-Dynamics-data-capture-and-urban-morphology)
-* Section X09: https://github.com/colouring-cities/manual/wiki/X09.-London-prototype:-Testing-open-bulk-upload-cleaning
-* Section X10: https://github.com/colouring-cities/manual/wiki/X10.-London-prototype:-Testing-manual-data-capture
-* Section X11: https://github.com/colouring-cities/manual/wiki/X11:-London-prototype:-Testing-automated-data-capture-and-extraction
-* Section X12: https://github.com/colouring-cities/manual/wiki/X12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022)
-* Section X13: https://github.com/colouring-cities/manual/wiki/X13.-London-prototype:-Links-to-relevant-property-tax-visualisations-&-GIS-platforms
-* Section X14: https://github.com/colouring-cities/manual/wiki/X14.-London-prototype.-Conceptual-age-simulation-model
+* Section I: DATA-CATEGORY-choice-and-discussion (https://github.com/colouring-cities/manual/wiki/I.-DATA-CATEGORY-choice-and-discussion)
+* Section J: DATA-CAPTURE-METHODS--choice-and-discussion(https://github.com/colouring-cities/manual/wiki/J.-DATA-CAPTURE-METHODS--choice-and-discussion)
+* Section K: INTERFACE-DESIGN-choice-&-discussion(https://github.com/colouring-cities/manual/wiki/K.-INTERFACE-DESIGN-choice-&-discussion)
+* Section L: ETHICS,-transparency-and-open-data(https://github.com/colouring-cities/manual/wiki/L.-ETHICS,-transparency-and-open-data)
+* Section X01: References(https://github.com/colouring-cities/manual/wiki/X01.-London-prototype:-References)
+* Section X02: Consultees-&-contributors(https://github.com/colouring-cities/manual/wiki/X02.-London-prototype:-Consultees-&-contributors)
+* Section X03: Open-data-assessment-for-London-UK-2021(https://github.com/colouring-cities/manual/wiki/X03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
+* Section X04: Reasons-for-choice-of-London(https://github.com/colouring-cities/manual/wiki/X04.-London-prototype.-Reasons-for-choice-of-London) 
+* Section X05: The-Building-Exploratory-model(https://github.com/colouring-cities/manual/wiki/X05.-London-prototype:-The-Building-Exploratory-model)
+* Section X06: Literature-review:-Data-needs-in-context-of-sustainability-science(https://github.com/colouring-cities/manual/wiki/X06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
+* Section X07: Data-needs-in-urban-resilience-and-complexity-science-context(https://github.com/colouring-cities/manual/wiki/X07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context).
+* Section X08: Dynamics-data-capture-and-urban-morphology(https://github.com/colouring-cities/manual/wiki/X08.-London-prototype:-Dynamics-data-capture-and-urban-morphology)
+* Section X09: Testing-open-bulk-upload-cleaninghttps://github.com/colouring-cities/manual/wiki/X09.-London-prototype:-Testing-open-bulk-upload-cleaning
+* Section X10: Testing-manual-data-capturehttps://github.com/colouring-cities/manual/wiki/X10.-London-prototype:-Testing-manual-data-capture
+* Section X11: Testing-automated-data-capture-and-extractionhttps://github.com/colouring-cities/manual/wiki/X11:-London-prototype:-Testing-automated-data-capture-and-extraction
+* Section X12: Testing-live-streaming-of-planning-data-(2022)https://github.com/colouring-cities/manual/wiki/X12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022)
+* Section X13: Links-to-relevant-property-tax-visualisations-&-GIS-platformshttps://github.com/colouring-cities/manual/wiki/X13.-London-prototype:-Links-to-relevant-property-tax-visualisations-&-GIS-platforms
+* Section X14: Conceptual-age-simulation-modelhttps://github.com/colouring-cities/manual/wiki/X14.-London-prototype.-Conceptual-age-simulation-model
 
 
 In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London built to respond to this question. As well as the United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock, as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
