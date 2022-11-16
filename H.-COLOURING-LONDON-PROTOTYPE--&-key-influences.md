@@ -5,7 +5,7 @@ Research into the Colouring London concept and prototype was undertaken between 
 For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. Information contained in these sections was produced as part of unpublished doctoral research, funded between 2014 and 2018 by the Engineering and Physical Sciences Research Council (EPSRC) via CASA, and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award. Colouring London's technical development has been overseen by Tom Russell (University of Oxford). Notable contributions have also made by Dr Falli Palaiologou (Loughborough University), Ed Chalstrey (Alan Turing Institute), Maciej Ziarkowski and Mateusz Konieczny. For further information on the Colouring London team history please see [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
 
 * Section I: (https://github.com/colouring-cities/manual/wiki/I.-DATA-CATEGORY-choice-and-discussion)
-* Section J: 
+* Section J: (https://github.com/colouring-cities/manual/wiki/J.-DATA-CAPTURE-METHODS--choice-and-discussion)
 * Section K:
 * Section L: 
 * Section X01: 
