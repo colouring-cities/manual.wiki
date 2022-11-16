@@ -4,9 +4,8 @@ In this section key influences on the Colouring London prototype are provided. F
 
 * Section N01: [References](https://github.com/colouring-cities/manual/wiki/N01.-London-prototype%3A-References/_edit)
 * Section N02: [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
-* Section N03: [
+* Section N03: [[Open-data-assessment-for-London-UK-2021](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
 * Section N04: [Reasons-for-choice-of-London](https://github.com/colouring-cities/manual/wiki/N04.-London-prototype.-Reasons-for-choice-of-London)
-* Section N05: [Open-data-assessment-for-London-UK-2021](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
 * Section N05: [The-Building-Exploratory-model](https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model)
 * Section N06: [Data-needs-in-context-of-sustainability-science](https://github.com/colouring-cities/manual/wiki/N06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
 
