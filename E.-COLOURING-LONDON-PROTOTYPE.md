@@ -9,7 +9,7 @@ In this section key influences on the Colouring London prototype are provided. F
 * Section N05: [The-Building-Exploratory-model](https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model)
 * Section N06: [Data-needs-in-context-of-sustainability-science](https://github.com/colouring-cities/manual/wiki/N06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
 * Section N07: [Data-needs-in-urban-resilience-and-complexity-science-context](https://github.com/colouring-cities/manual/wiki/N07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context)
-* Section N08:
+* Section N08: [Dynamics-data-capture-and-urban-morphology](https://github.com/colouring-cities/manual/wiki/N08.-London-prototype:-Dynamics-data-capture-and-urban-morphology)
 * Section N09:
 * Section N010:
 * Section N06:
