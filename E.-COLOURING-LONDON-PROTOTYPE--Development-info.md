@@ -1,6 +1,6 @@
 Under construction edited by @polly64
 
-Work on the Colouring London concept was undertaken by Polly Hudson undertaken between 2014 and 2022, first at The Centre for Advanced Spatial Analysis University College London and then at the Alan Turing Institute. It builds on a model for free, multidisciplinary knowledge exchange centres on stocks, combining technology artas and humanities,  developed by Polly Hudson at the Building Exploratory charitable Trust in the 1990s. For further information on specific aspects of Colouring London's the development history please see the following sections of the manual: 
+Work on the Colouring London concept was undertaken by Polly Hudson undertaken between 2014 and 2022, first at The Centre for Advanced Spatial Analysis University College London and then at the Alan Turing Institute. It builds on a model for free, multidisciplinary knowledge exchange centres on stocks, combining technology artas and humanities,  developed by Polly Hudson at the Building Exploratory charitable Trust in the 1990s. For further information on specific aspects of Colouring London's the development history please see the following sections of the manual produced as part of unpublished doctoral research funded by the UK's Engineering and Physical Sciences Research Council. 
 
 * Section N01: [References](https://github.com/colouring-cities/manual/wiki/N01.-London-prototype%3A-References/_edit)
 * Section N02: [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
