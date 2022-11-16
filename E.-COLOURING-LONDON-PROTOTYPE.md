@@ -1,6 +1,6 @@
 Under construction edited by @polly64
 
-In this section key influences on the Colouring London prototype are provided. For further information on the prototype's development history please refer to the following sections of the manual: 
+In this section key influences on the Colouring London prototype are provided. For further information on specific aspects of Colouring London's the development history please refer to the following sections of the manual: 
 
 * Section N04: [Open-data-assessment-for-London-UK-2021](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
 * Section N05: [The-Building-Exploratory-model](https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model)
