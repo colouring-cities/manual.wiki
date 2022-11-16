@@ -9,7 +9,7 @@ For further information on specific aspects of Colouring London's development hi
 * Section K: (https://github.com/colouring-cities/manual/wiki/K.-INTERFACE-DESIGN-choice-&-discussion)
 * Section L: (https://github.com/colouring-cities/manual/wiki/L.-ETHICS,-transparency-and-open-data)
 * Section X01: (https://github.com/colouring-cities/manual/wiki/X01.-London-prototype:-References)
-* Section X02: 
+* Section X02: (https://github.com/colouring-cities/manual/wiki/X02.-London-prototype:-Consultees-&-contributors)
 * Section X03: 
 * Section X04:
 * Section X05: 
