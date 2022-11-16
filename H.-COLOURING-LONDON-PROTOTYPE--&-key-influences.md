@@ -6,7 +6,7 @@ For further information on specific aspects of Colouring London's development hi
 
 * Section I: (https://github.com/colouring-cities/manual/wiki/I.-DATA-CATEGORY-choice-and-discussion)
 * Section J: (https://github.com/colouring-cities/manual/wiki/J.-DATA-CAPTURE-METHODS--choice-and-discussion)
-* Section K:
+* Section K: (https://github.com/colouring-cities/manual/wiki/K.-INTERFACE-DESIGN-choice-&-discussion)
 * Section L: 
 * Section X01: 
 * Section X02: 
