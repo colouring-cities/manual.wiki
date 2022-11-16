@@ -4,6 +4,9 @@ Research into the Colouring London concept and prototype was undertaken between 
 
 For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. This information was produced as part of (unpublished) doctoral research, and funded between 2014 and 2018 by a UCL/Engineering and Physical Sciences Research Council (EPSRC) Doctoral Training Grant, and a follow-on 2019 EPSRC/UCL Innovation and Enterprise Impact Acceleration award.
 
+* Section D: [DATA-CATEGORY-choice-and-discussion](https://github.com/colouring-cities/manual/wiki/F.-DATA-CATEGORY-choice-and-discussion)
+* Section E: [DATA-CAPTURE-METHODS--choice-and-discussion](https://github.com/colouring-cities/manual/wiki/G.-DATA-CAPTURE-METHODS--choice-and-discussion)
+* Section F: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
 * Section N01: [References](https://github.com/colouring-cities/manual/wiki/N01.-London-prototype%3A-References/_edit)
 * Section N02: [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
 * Section N03: [Open-data-assessment-for-London-UK-2021](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
@@ -19,9 +22,6 @@ For further information on specific aspects of Colouring London's development hi
 * Section N12: [Links-to-relevant-property-tax-visualisations-&-GIS-platforms](https://github.com/colouring-cities/manual/wiki/N13.-London-prototype:-Links-to-relevant-property-tax-visualisations-&-GIS-platforms)
 * Section N12: [Conceptual-age-simulation-model](https://github.com/colouring-cities/manual/wiki/N14.-London-prototype.-Conceptual-age-simulation-model/_edit)
 Also:
-* Section D: [DATA-CATEGORY-choice-and-discussion](https://github.com/colouring-cities/manual/wiki/F.-DATA-CATEGORY-choice-and-discussion)
-* Section E: [DATA-CAPTURE-METHODS--choice-and-discussion](https://github.com/colouring-cities/manual/wiki/G.-DATA-CAPTURE-METHODS--choice-and-discussion)
-* Section F: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
 
 In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London built to respond to this question. As well as the United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock, as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
 
