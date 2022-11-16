@@ -8,10 +8,10 @@ In this section key influences on the Colouring London prototype are provided. F
 * Section N04: [Reasons-for-choice-of-London](https://github.com/colouring-cities/manual/wiki/N04.-London-prototype.-Reasons-for-choice-of-London)
 * Section N05: [The-Building-Exploratory-model](https://github.com/colouring-cities/manual/wiki/N05.-London-prototype:-The-Building-Exploratory-model)
 * Section N06: [Data-needs-in-context-of-sustainability-science](https://github.com/colouring-cities/manual/wiki/N06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
-* Section N06:[Data-needs-in-urban-resilience-and-complexity-science-context](https://github.com/colouring-cities/manual/wiki/N07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context)
-* Section N06:
-* Section N06:
-* Section N06:
+* Section N07: [Data-needs-in-urban-resilience-and-complexity-science-context](https://github.com/colouring-cities/manual/wiki/N07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context)
+* Section N08:
+* Section N09:
+* Section N010:
 * Section N06:
 
 In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London built to respond to this question. As well as the United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock, as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
