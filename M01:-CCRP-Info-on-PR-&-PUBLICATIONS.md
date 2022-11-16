@@ -2,7 +2,7 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Articles, academic papers, online interviews, presentations and other publicity links
+### Selected articles, academic papers, online interviews, presentations and other publicity links
 
 * [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
