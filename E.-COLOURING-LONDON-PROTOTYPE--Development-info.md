@@ -4,11 +4,11 @@ Research into the Colouring London concept and prototype was undertaken between 
 
 For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. This information was produced as part of unpublished doctoral research, funded between 2014 and 2018 by Engineering and Physical Sciences Research Council (EPSRC), via UCL, and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award.
 
-* Section D: [DATA-CATEGORY-choice-and-discussion](https://github.com/colouring-cities/manual/wiki/F.-DATA-CATEGORY-choice-and-discussion)
-* Section E: [DATA-CAPTURE-METHODS--choice-and-discussion](https://github.com/colouring-cities/manual/wiki/G.-DATA-CAPTURE-METHODS--choice-and-discussion)
-* Section F: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
-* Section G: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
-* Section G: [ETHICS,-transparency-and-open-data](https://github.com/colouring-cities/manual/wiki/I.-ETHICS,-transparency-and-open-data)
+* Section F: [DATA-CATEGORY-choice-and-discussion](https://github.com/colouring-cities/manual/wiki/F.-DATA-CATEGORY-choice-and-discussion)
+* Section G: [DATA-CAPTURE-METHODS--choice-and-discussion](https://github.com/colouring-cities/manual/wiki/G.-DATA-CAPTURE-METHODS--choice-and-discussion)
+* Section H: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
+* Section I: [INTERFACE-DESIGN-choice-&-discussion](https://github.com/colouring-cities/manual/wiki/H.-INTERFACE-DESIGN-choice-&-discussion)
+* Section J: [ETHICS,-transparency-and-open-data](https://github.com/colouring-cities/manual/wiki/I.-ETHICS,-transparency-and-open-data)
 * Section N01: [References](https://github.com/colouring-cities/manual/wiki/N01.-London-prototype%3A-References/_edit)
 * Section N02: [Consultees-&-contributors](https://github.com/colouring-cities/manual/wiki/N02.-London-prototype:-Consultees-&-contributors)
 * Section N03: [Open-data-assessment-for-London-UK-2021](https://github.com/colouring-cities/manual/wiki/N03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
