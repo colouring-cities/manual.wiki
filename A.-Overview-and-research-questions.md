@@ -11,7 +11,9 @@ Types of data captured by CCRP platforms within these twelve categories, and exa
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
 
-The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. 
+The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. Colouring Cities Research Programme platforms are currently being built by academic institutions in eight countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON), and [Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA). Each Colouring Cities platform is at a different stage of development. We anticipate demonstration platforms to go live for all the above countries this year.   We are delighted to welcome to the research programme our newest academic partner, Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment). We very much hope that Colouring Beirut, (the first CCRP platform to reproduce Colouring London's prototype open code, in 2019) will soon be reactivated, following a pause in development caused by countrywide events affecting the American University of Beirut.  Discussions are also being held with academic colleagues in Switzerland and Finland, with potential collaboration also being explored in Bangladesh and Vietnam.
+
+![Capture](https://user-images.githubusercontent.com/42236514/165984811-f505d635-483c-4a10-8690-862b76ec1388.JPG)
 
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
 * **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute (Urban Analytics Programme) 
@@ -26,6 +28,35 @@ The CCRP is made up of a rapidly expanding group of international public academi
 We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh. See here for further information on [CCRP international partners and CCRP platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
+
+**Live** edited by @polly64
+
+
+## **Update of CCRP members (November 2022)**
+
+
+## **Funding update (April 2022)**
+By the end of April 2022 £930,000 had been raised in grants to support the Colouring Cities Research Programme and the Colouring London prototype. This _excludes_ significant amounts of help-in-kind and donated resources. Individual grants secured by countries are recorded on individual Manual pages. 
+
+![CCRP funding excel sheet](https://user-images.githubusercontent.com/42236514/167422978-f0bd7c0c-8c30-4819-b7fb-b04e95133e74.JPG)
+
+## CCRP Activities 
+The CCRP runs bimonthly meetings for both CCRP Principal Investigators and Research Software Engineering teams. PI meetings are coordinated by the Urban Analytics department at the Alan Turing Institute, with support from the School of Architecture, Building and Civil Engineering at Loughborough University. RSE meetings are coordinated by the University of Oxford (see also below).
+
+## Significant other work since January 2022 has involved:
+
+* CCRP Wiki/Manual progress. First draft completion due for completion by the end of June. Dedicated pages for CCRP partners now live 
+
+* Development of CCRP protocols and agreement to these by partner organisations (see Section B); 
+
+* Software Sustainability Institute fellowship  awarded to Tom Russell, Colouring London's technical architect (Alan Turing Institute/University of Oxford). Funds co-ordination of CCRP international research software engineering teams this year - https://fellows.software.ac.uk/fellow/tom-russell/. Involves exploring how best to, through co-working,increase efficiency and reduce overall software engineering costs of all CCRP partners, and maximise support for CCRP research software engineering teams.  
+
+## **Examples of applications for CCRP data currently being explored by The Alan Turing Institute and CCRP partners
+Examples of applications for CCRP data currently being explored include: Building quality assessment; building lifespan calculation; building adaptability and resilience assessment; energy performance visualisation; the relationship between urban form and health; transparency and public engagement in planning; demolition tracking; developer performance tracking; material waste flow simulation; building typology classification; typology geolocation for retrofit; typology rules for procedural simulation models; heritage promotion; engagement of communities in assessing building quality; disaster management/reconstruction crowdsourcing; risk assessment; public auditing of stock; incentivising behavioural change using visualisation; age diversity and its role in resilience development; dynamic tissue classification; location data ethics; data management frameworks and standards; use of CCRP data in digital twins.  
+
+## Specific research collaborations under development
+Please see individual country pages.
+
 
 ## **2. Operation summary**
 
