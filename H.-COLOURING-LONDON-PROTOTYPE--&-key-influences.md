@@ -10,7 +10,7 @@ For further information on specific aspects of Colouring London's development hi
 * Section L: (https://github.com/colouring-cities/manual/wiki/L.-ETHICS,-transparency-and-open-data)
 * Section X01: (https://github.com/colouring-cities/manual/wiki/X01.-London-prototype:-References)
 * Section X02: (https://github.com/colouring-cities/manual/wiki/X02.-London-prototype:-Consultees-&-contributors)
-* Section X03: 
+* Section X03: (https://github.com/colouring-cities/manual/wiki/X03.-London-prototype:-Open-data-assessment-for-London-UK-2021)
 * Section X04:
 * Section X05: 
 * Section X06: 
