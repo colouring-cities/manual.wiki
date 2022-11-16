@@ -14,7 +14,7 @@ For further information on specific aspects of Colouring London's development hi
 * Section X04: (https://github.com/colouring-cities/manual/wiki/X04.-London-prototype.-Reasons-for-choice-of-London) 
 * Section X05: (https://github.com/colouring-cities/manual/wiki/X05.-London-prototype:-The-Building-Exploratory-model)
 * Section X06: (https://github.com/colouring-cities/manual/wiki/X06.-London-prototype:-Literature-review:-Data-needs-in-context-of-sustainability-science)
-* Section X07:
+* Section X07: (https://github.com/colouring-cities/manual/wiki/X07.-London-prototype:-Data-needs-in-urban-resilience-and-complexity-science-context).
 * Section X08:
 * Section X09: 
 * Section X10:
