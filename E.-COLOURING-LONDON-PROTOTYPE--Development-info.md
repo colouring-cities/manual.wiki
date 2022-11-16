@@ -2,7 +2,7 @@ Under construction edited by @polly64
 
 Research into the Colouring London concept and prototype was undertaken between 2014 and 2019 at The Centre for Advanced Spatial Analysis University College London and from 2020 at the Alan Turing Institute. It builds a model for free, multidisciplinary knowledge exchange centres on stocks, combining technology arts and humanities, developed and tested by Polly Hudson at the Building Exploratory charitable Trust, London, in the 1990s. 
 
-For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. This information was produced as part of unpublished doctoral research, funded between 2014 and 2018 via UCL by the Engineering and Physical Sciences Research Council (EPSRC), and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award.
+For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. This information was produced as part of unpublished doctoral research, funded between 2014 and 2018 by Engineering and Physical Sciences Research Council (EPSRC), via UCL, and between 2019 and 2020 through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award.
 
 * Section D: [DATA-CATEGORY-choice-and-discussion](https://github.com/colouring-cities/manual/wiki/F.-DATA-CATEGORY-choice-and-discussion)
 * Section E: [DATA-CAPTURE-METHODS--choice-and-discussion](https://github.com/colouring-cities/manual/wiki/G.-DATA-CAPTURE-METHODS--choice-and-discussion)
