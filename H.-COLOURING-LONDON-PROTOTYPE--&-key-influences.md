@@ -20,7 +20,7 @@ For further information on specific aspects of Colouring London's development hi
 * Section X10: https://github.com/colouring-cities/manual/wiki/X10.-London-prototype:-Testing-manual-data-capture
 * Section X11: https://github.com/colouring-cities/manual/wiki/X11:-London-prototype:-Testing-automated-data-capture-and-extraction
 * Section X12: https://github.com/colouring-cities/manual/wiki/X12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022)
-* Section X13:
+* Section X13: https://github.com/colouring-cities/manual/wiki/X13.-London-prototype:-Links-to-relevant-property-tax-visualisations-&-GIS-platforms
 * Section X14:
 
 
