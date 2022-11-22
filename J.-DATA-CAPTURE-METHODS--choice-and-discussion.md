@@ -2,7 +2,7 @@ UNDER CONSTRUCTION Page not yet active
 
 editor @pollyhudson
 
-## Live Streaming and Visualisation: Planning Application Data
+## Combining official Streaming and Visualisation of planning application status, with crowdsourced data to improve planning effiency and transparency. 
 
 Case study project/proof of concept: 'Colouring London Planning Visualisation (CLPV) Tool: Live Streaming and Visualisation of Planning
 Application Data' 
@@ -10,7 +10,7 @@ Application Data'
 * The CLPV Tool project has been awarded by Loughborough University’s Enterprise Projects Group (EPG) with funding by the Engineering and Physical Sciences Research Council (EPSRC) Impact Acceleration Account (IAA).
 
 ### Purpose of Colouring London Planning Visualisation (CLPV) Tool
-* To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the GLA
+* To provide open code for a Colouring Cities feature that increases accessibility to open planning data- demoed for London using data released by the Greater London Authority
 * To enable communities, developers, local authorities, and others to gain instant accessto visual info onthe location and status of planning applications, as well as weblinks to application details
 * To collect information, on the location/rate and type of new build and demolitions occurring o provide live data on urban metabolism and on energy and waste flows
 * To provide greater transparency on what is being approved/rejected and why? to understand how this links to sustainable planning policies, and what types of finite resource are being lost
@@ -43,6 +43,8 @@ Issues arising: - No open address data, to UPRN? centroid building footprint? co
 * Test whether data can be streamed using code from another regional authority
 
 See ![image](https://user-images.githubusercontent.com/42236514/168865617-cab27862-dfbb-49fb-b7fe-6448da21f679.png) Link no longer works was for  London Borough of Hackney. Find My Nearest (Map). Web. Accessed March 21, 2021. https://hackney.gov.uk/find-my-nearest-map. 
+
+
 
 
 ### Launching planning application data streaming service in another location
@@ -99,6 +101,10 @@ Provider of data was asked about missing data.
 
 Maximising data accuracy and quality**
 CCRP platforms experiment with the capture of spatial building attribute data at building level and city or national scale and work to, _over time_, provide datasets of the highest quality possible. To improve data quality and particularly accuracy and interoperability of systems, specific features are required to engage  specific types of expert groups with knowledge of specific aspects of buildings e.g. energy specialists, residents, historians etc..  This also requires different types of data capture methods. For example computational approaches using inference and bulk uploads can accelerate data capture and increase the scale of data available, but manual additions and enrichment, verification and updating  at local level are also vital to maximise reliability. Platforms also require features to be designed to help stakeholders expend minimal resources and time to enrich, maintain and access data, and to make this process as enjoyable as possible. Detailed consultation with stakeholders and diverse research collaborations, and involvement of specialists working in art and design and in communication is, as such, a critical part of the development process. 
+
+
+
+
 
 Currently being edited by poly@64
 
