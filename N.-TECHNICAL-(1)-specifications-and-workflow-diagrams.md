@@ -253,7 +253,7 @@ Key findings from Colouring London prototype development undertaken between 2016
 
 ***
 
-### **Approaches to support sustainable RSE teams for CCRP currently being tested** 
+### **Approaches designed to create sustainable RSE CCRP teams that are currently being tested** 
 * Prioritisation of appointment and retention of research software engineers.  Appointment of Research software engineers, i.e. those working within research teams is strongly recommended over commercial support to maximise continuity and retain knowledge and advance research goals, and minimise costs of admin time appointing new engineers ad getting them up to speed. This approach also allows as much project funding as possible to be fed directly into research;
 
 * Collaboration with academics in computer science departments within CCRP host institutions, or with specialist SE research institutions within countries,to allow for as much research software engineering (RSE) continuity as possible. This also allows as much project funding as possible to be fed directly into research; 
@@ -267,6 +267,8 @@ Key findings from Colouring London prototype development undertaken between 2016
 * A job spec is provided for CCRP partners clearly explaining range of technical and non technical skills required (Non-technical skill include reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims, interest in multidisciplinary work, open data and the interest in the sustainability agenda (see also above);
 
 * CCRP partners are advised to encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas, within platforms, alongside other tasks. The hope is that software engineers that have formed an integral part of set-up teams will, even if they move to other posts,  continue to be interested in being part of the team as informal advisors to the projects, as and when suits them, and to potentially work on short or longer term collaborations in the future.
+
+* Development of long-term collaborations with freelance engineers with a background in developing open source platform and open databases for the public good.
 
 
 
