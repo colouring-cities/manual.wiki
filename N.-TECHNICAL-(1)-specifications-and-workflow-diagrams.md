@@ -253,22 +253,21 @@ Key findings from Colouring London prototype development undertaken between 2016
 
 ***
 
-### **Approaches to support sustainable RSE teams currently being tested** 
-* Prioritisation of apppointment and retention of research software engineers.
+### **Approaches to support sustainable RSE teams for CCRP currently being tested** 
+* Prioritisation of appointment and retention of research software engineers.  Appointment of Research software engineers, i.e. those working within research teams is strongly recommended over commercial support to maximise continuity and retain knowledge and advance research goals, and minimise costs of admin time appointing new engineers ad getting them up to speed. This approach also allows as much project funding as possible to be fed directly into research;
+
 * Collaboration with academics in computer science departments within CCRP host institutions, or with specialist SE research institutions within countries,to allow for as much research software engineering (RSE) continuity as possible. This also allows as much project funding as possible to be fed directly into research; 
-* Appointment of RSEs as staff within academic teams, rather than freelance software engineers or commercial support is recommended to support continuity, facilitate SE management, support knowledge retention and reuse, open knowledge sharing, and advance research goals; 
 
-**Recommendations**
- Appointment of Research sofware engineers, i.e. those working within research teams is strongly recommended over commercial support to maximise continuity and retain knowledge and advance research goals, and minimise costs of admin time appointing new engineers ad getting them up to speed. This approach also allows as much project funding as possible to be fed directly into research;
+* Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be used to create national level/city/scale demos. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
 
-Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income). Demos can then be used by CCRp partners to lever stakeholder and funding support;
-2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
+* 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
 
 * Regular meetings are run with CCRP international RSE teams by Turing/University of Oxford. These are designed to support platform set up and to enable skills and ideas to be shared, and technical problems, which may also often be similar for many partners, to be solved collaboratively. The meetings also help increase SE team efficiency and reduce overall SE costs; 
+
 * A job spec is provided for CCRP partners clearly explaining range of technical and non technical skills required (Non-technical skill include reliability, good communication skills, willingness to change and adapt code wherever necessary to support project aims, interest in multidisciplinary work, open data and the interest in the sustainability agenda (see also above);
-* CCRP partners are advised to encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas, within platforms, alongside other tasks;
-* Following requests from CCRP partners, Turing is currently trying to put in place a system allowing CCRP partners to have to find only a small amount of internal funds (e.g. for 4 days SE time) to allow Colouring Cities open-source code to be forked and for a demo for a specific country to be activated. Where internal SE assistance cannot be found it is intended that Turing will either recommend a UK based RSE team or SE time could be bought in from participating countries (boosting CCRP partner research income).  Demos can then be used by CCRp partners to lever stakeholder and funding support;
-* 2 years f/t SE engineering support should ideally be sought initially, and then topped up by other grants (see governance model). However half time support for 18 months would also likely be sufficient for the many platform applications to be demoed to relevant stakeholders and for second stage grants to be secured.
+
+* CCRP partners are advised to encourage engineers to identify areas of particular interest to them and encourage/make time for experimentation in these areas, within platforms, alongside other tasks. The hope is that software engineers that have formed an integral part of set-up teams will, even if they move to other posts,  continue to be interested in being part of the team as informal advisors to the projects, as and when suits them, and to potentially work on short or longer term collaborations in the future.
+
 
 
 ***
