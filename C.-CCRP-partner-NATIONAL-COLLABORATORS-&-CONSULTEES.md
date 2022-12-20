@@ -103,7 +103,10 @@ For further information please see [here](https://github.com/colouring-cities/ma
 * To be completed
 
 [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
-* To be completed
+* Leibniz Institute of Ecological Urban and Regional Development (IOER)
+* Association of German Architects (BDA)
+* Centre for Building Culture Saxony (ZFBK) 
+* Saxon State and University Library Dresden (SLUB)
 
 [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 
