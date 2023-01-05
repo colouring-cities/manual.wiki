@@ -53,47 +53,6 @@ _Image produced by Ed Chalstrey 2022_
 ## **Languages**
 The main language used is TypeScript, with Python scripts for some data preparation. The database uses PostgreSQL and repository also contains various SQL scripts used for setup.
 
-
-***
-
-## **Software engineering skills required for platform set up and management**
-For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. Academic/research software engineers based in collaborating CCRP partner institutions, or collaborating with them are strongly recommended (see also below) to maximise skills and knowledge sharing, and continuity within software engineering teams.
-
-**Essential** 
-
-* Programming knowledge of JavaScript and/or TypeScript. 
-
-* Web development experience, including knowledge of NodeJS, using Express and React or similar libraries for frontend and backend development. 
-
-* Experience using Git and GitHub for version control. 
-
-* Knowledge of setting up and maintaining cloud-based web applications (for example with AWS EC2 or Azure VMs and related services). 
-
-* Commitment to working openly and collaboratively on the project. 
-
-* Positive approach to and interest in a range of types of problem solving. 
-
-**Desirable** 
-
-* Experience developing backend web applications using PostgreSQL, Nginx, NodeJS. 
-
-* Interest in user experience (UX), frontend web and user interface (UI) design. 
-
-* Interest or experience in working with geospatial data and interactive visualisation, particularly web-maps (tools like Mapnik, tileservers, Leaflet.js, MapboxGL.js). 
-
-* Interest in open geospatial data generally (OpenStreetMap, government and public open data initiatives). 
-
-* Ability to break down features into focussed tasks/stories and deliver incrementally. 
-
-* Excellent interpersonal skills, easy to work with, patient. 
-
-* Ability to work in an efficient and focussed way. 
-
-* Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
-
-
-***
-
 ## **CCRP demonstration platform set-up steps**
 ADD Note to CCRP partner RSE teams: Please add any information here that could help others with demo set up
 e.g. approx number of days required, key challenges etc.
@@ -278,9 +237,40 @@ Key findings from Colouring London prototype development undertaken between 2016
 
 * Development of long-term collaborations with freelance engineers with a background in developing open source platform and open databases for the public good.
 
+## **Software engineering skills required for platform set up and management**
+For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. Academic/research software engineers based in collaborating CCRP partner institutions, or collaborating with them are strongly recommended (see also below) to maximise skills and knowledge sharing, and continuity within software engineering teams.
 
+**Essential** 
 
-***
+* Programming knowledge of JavaScript and/or TypeScript. 
+
+* Web development experience, including knowledge of NodeJS, using Express and React or similar libraries for frontend and backend development. 
+
+* Experience using Git and GitHub for version control. 
+
+* Knowledge of setting up and maintaining cloud-based web applications (for example with AWS EC2 or Azure VMs and related services). 
+
+* Commitment to working openly and collaboratively on the project. 
+
+* Positive approach to and interest in a range of types of problem solving. 
+
+**Desirable** 
+
+* Experience developing backend web applications using PostgreSQL, Nginx, NodeJS. 
+
+* Interest in user experience (UX), frontend web and user interface (UI) design. 
+
+* Interest or experience in working with geospatial data and interactive visualisation, particularly web-maps (tools like Mapnik, tileservers, Leaflet.js, MapboxGL.js). 
+
+* Interest in open geospatial data generally (OpenStreetMap, government and public open data initiatives). 
+
+* Ability to break down features into focussed tasks/stories and deliver incrementally. 
+
+* Excellent interpersonal skills, easy to work with, patient. 
+
+* Ability to work in an efficient and focussed way. 
+
+* Interest in identifying ways to facilitate engagement with diverse audiences (including public and private sector organisations, schools, community groups and academics). 
 
 ## **Colouring London prototype software engineering history notes 2016**
 Technical architecture for Colouring London was set up by Tom Russell at the Centre for Advanced Spatial Analysis, UCL in 2017 (funded initially by the first of two Historic England grants). Interface design and content was produced with Polly Hudson, with graphic design input from Louis Jobst. Russell also recommended use of GitHub and of specific open licences. The platform’s back-end was initially designed to perform four main technical functions, to meet the brief for a free platform able to use restricted OSMM polygons to capture and visualise building attribute data.  Functions were as follows: storing OSMM footprints and source metadata; rendering map tiles from collected data to allow data to be visualised on the platform (in a way that did not compromise Crown copyright restrictions on OSMM geometry or footprint coordinate release); permitting crowdsourcing and public editing of building-attribute data; and facilitating access to open data downloads. The platform was also made mobile friendly, with an API built in 2019. The prototype’s database was initially stored at UCL and moved to Turing in 2020. In 2019 an Innovate UK grant brought in funding for additional engineering input from Maciej Ziarkowski (later funded by Historic England) who worked on the project between 2019 and 2021, making a significant contribution to many areas including disaggregation of protected asset data. Since 2021 software engineering team has comprised Tom Russell (technical lead, based at the University of Oxford), Ed Chalstrey (Turing REG) and Mateusz Konieczny, working also with the PI Polly Hudson on interface and content briefs.  Mateusz was also responsible for open code relating to the upgraded planning section including streaming of planning data. Since 2021 the team has also begun to increase work with CCRP international software engineering teams. In 2022 Tom Russell was awarded a Software Sustainability Institute fellowship which included an allocation of funded time to coordinate CCRP international engineering meetings. Dr Mike Simpson, from Newcastle University's research engineering team, also took over from Ed Chalstrey and in 2023 will be working towards the Colouring Britain launch and the release of the new core-colouring cities code repository facilitating co-working across international CCRP teams.
