@@ -214,8 +214,7 @@ Once tagged edits should ideally be split on the Leaderboard into i) Open bulk u
 
 ## **Personal data and data security for Colouring London**
 
-Users are not required to add personal information to use the site. The site is free to view. For edits a username and password are required. 
-The email address is optional. If provided this allows us to send them an email to reset their password if they forget it, and in exceptional circumstances we can contact a user directly if it looks like they are misusing the site, for example to let them know if we disable or remove their account.
+Users are actively discouraged from providing the CCRP with personal data. Users are not required to add personal information to use the site. The site is free to view. For those wishing to edit only a username and password are required. The email address is optional. If provided this allows us to send the user an email to reset their password if they forget it, and in exceptional circumstances  contact a user directly if it looks like they are misusing the site, for example to let them know if we plan to disable or remove their account.
 
 The email address is stored in a database which can only be accessed from within the local network of the Colouring London application server, which is only accessible to select developers working on the project. Users of the Colouring London site can only access their own information (there is no "admin panel" or other kind of user with special access) and connect to the site using standard HTTPS encrypted communications.
 
