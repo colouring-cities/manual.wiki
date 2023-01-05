@@ -208,7 +208,9 @@ ADD
 ## **Info on number of edits**
 The easiest way to get an approximate answer for edits is to look at the leaderboard (top 100, all time): https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcolouring.london%2Fleaderboard.html&data=05%7C01%7Cphudson%40TURING.ac.uk%7C40523e8883874885524308daef198821%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638085190187922163%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=1sq1ctZtHfI4m5YgSKQLcWltPLIvMmzmQV4LcmGwiLU%3D&reserved=0 and pop the numbers in a spreadsheet.
 
-See https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fcolouring-cities%2Fcolouring-london%2Fissues%2F1020&data=05%7C01%7Cphudson%40TURING.ac.uk%7C40523e8883874885524308daef198821%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638085190187922163%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=VpR2JJfP73imf9jpuRhyTtS4vb5wjkMLCBTTsof0TY4%3D&reserved=0
+See also https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fcolouring-cities%2Fcolouring-london%2Fissues%2F1020&data=05%7C01%7Cphudson%40TURING.ac.uk%7C40523e8883874885524308daef198821%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638085190187922163%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=VpR2JJfP73imf9jpuRhyTtS4vb5wjkMLCBTTsof0TY4%3D&reserved=0
+
+Once tagged edits should ideally be split on the Leaderboard into i) Open bulk uploads from official sources, 2) streamed form official sources, 3) manually entered/crowdsourced, 4) automated using inference. 
 
 ## **Personal data and data security for Colouring London**
 
