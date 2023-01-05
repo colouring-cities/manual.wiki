@@ -1,7 +1,7 @@
 In processing of editing.
 
 ## Introduction 
-This section is written as an introduction for technical and non-technical CCRP academic collaborators wishing to set-up and run Colouring Cities platforms, as well and those wishing to understand step-up steps. 
+This section is written as an introduction for technical and non-technical CCRP academic collaborators wishing to set-up and run Colouring Cities platforms, as well and those wishing to understand set-up steps. 
 
 ### Key links
 * * [Documentation on setting up a development environment](https://github.com/colouring-cities/colouring-london/blob/master/docs/setup-dev-environment.md)
