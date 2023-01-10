@@ -1,6 +1,6 @@
 # How to use Colouring London's new Planning Visualisation Tool 
 
-This page shows you how to use the first iteration of the CCRP's Planning Visualisation Tool and its Planning section. Work on the tool has been undertaken by The Alan Turing Institute in collaboration with the University of Loughborough and funded by the Uk's Engineering and Physical Research Council via the University's 
+This page shows you how to use the first iteration of the CCRP's Planning Visualisation Tool and its Planning section. Work on the tool has been undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via the University's 
 
 
 ## How to view data without signing in
