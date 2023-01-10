@@ -24,3 +24,5 @@ Use the tools highlighted on the map to search for a postcode, zoom in an out, o
 
 ***
 
+Select any building to bring up data options
+
