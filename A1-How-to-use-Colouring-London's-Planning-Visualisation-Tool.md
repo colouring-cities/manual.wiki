@@ -1,4 +1,6 @@
-# How to use Colouring London's Planning Visualisation Tool
+# How to use Colouring London's new Planning Visualisation Tool 
+
+This page shows you how to use the first iteration of the CCRP's Planning Visualisation Tool and its Planning section. Work on the tool has been undertaken by The Alan Turing Institute in collaboration with the University of Loughborough and funded by the Uk's Engineering and Physical Research Council via the University's 
 
 
 ## How to view data without signing in
@@ -7,6 +9,14 @@ Search for the Colouring London webpage.
 
 
 <img width="1445" alt="Screenshot 2023-01-10 at 09 21 20" src="https://user-images.githubusercontent.com/42236514/211511735-751a0f3c-95e4-4992-a0d1-624576759a03.png">
+
+
+***
+
+Use land page text links and the Menu button to find out more about our work and site
+
+![Image 10-01-2023 at 10 13](https://user-images.githubusercontent.com/42236514/211527449-b4928da3-97a0-44d0-856e-d0bdec1c8648.jpg)
+![Image 10-01-2023 at 10 14](https://user-images.githubusercontent.com/42236514/211527471-e42ea7be-4a50-4e7e-bec9-72c8410f4c54.jpg)
 
 ***
 
@@ -25,4 +35,6 @@ Use the tools highlighted on the map to search for a postcode, zoom in an out, o
 ***
 
 Select any building to bring up data options
+
+
 
