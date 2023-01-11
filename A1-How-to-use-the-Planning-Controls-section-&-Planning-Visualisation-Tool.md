@@ -43,7 +43,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
-### If available, information on the Application Status, Application I~D, Date of submission and date of decision will be shown here
+### If available, information on the Application Status, Application ID, Date of submission and date of decision will be shown here
 ![Image 11-01-2023 at 21 15](https://user-images.githubusercontent.com/42236514/211921906-7d1a54d4-690f-4cf4-84d5-dcfb58ce9ba5.jpg)
 
 ### If available, the link to the actual planning application will be shown here
