@@ -51,12 +51,15 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 
-![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211788690-7170eab2-da52-4c19-947b-823b40ccda5e.jpg)
+***
 
+**Step 8: If data are available from the Greater London Authority's Planning data hub  for planning applications submitted in the last 12 months then they will be shown here. This section will also tell you whether any data for applications submitted before this is available in the 'Past Applications' section**
 
-![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211788697-1a399859-b7fe-4395-a77d-6aa9ebf54852.jpeg)
+![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211918696-030b4dcb-9a1f-419d-82bf-ad96aa9f02a0.jpg)
 
-![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211916267-13f2fee0-2ddd-416a-9ba2-263dc6be70c8.jpeg)
+**If a link to the actual planning application is available it will be shown here**
 
+![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211920746-16dcffed-fa3c-43d3-9bf7-c44e6d054245.jpg)
 
-
+**and will take you to the relevant local authority planning webpage**
+<img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
