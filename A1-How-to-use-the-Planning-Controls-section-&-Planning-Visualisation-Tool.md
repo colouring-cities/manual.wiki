@@ -5,7 +5,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ## How to view data without signing in
 
-**Step 1:Search for the Colouring London webpage**
+**Step 1: Search for the Colouring London webpage**
 
 
 <img width="1445" alt="Screenshot 2023-01-10 at 09 21 20" src="https://user-images.githubusercontent.com/42236514/211511735-751a0f3c-95e4-4992-a0d1-624576759a03.png">
