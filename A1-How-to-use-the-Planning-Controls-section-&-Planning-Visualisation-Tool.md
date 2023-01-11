@@ -42,3 +42,8 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 ![Image 10-01-2023 at 10 58](https://user-images.githubusercontent.com/42236514/211768334-66395d91-8c06-4955-a130-e34d32ff2e42.jpg)
 <img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
 
+***
+
+**Step 7: Open the 'Planning Application Information' option**
+
+
