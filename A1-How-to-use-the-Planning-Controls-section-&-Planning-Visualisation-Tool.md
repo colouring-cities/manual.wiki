@@ -20,13 +20,13 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 4: Use the tools highlighted on the map to use a postcode to search for a building, zoom in an out, or change the background from dark to light (light is better if you are editing).**
+### Step 3: Choose tools highlighted in red to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
 
 ![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
 
 ***
 
-**Step 5: Click on any building footprint to bring up all available data**
+### Step 4: Click on any building footprint to bring up all available data
 
 
 ![Image 10-01-2023 at 10 58](https://user-images.githubusercontent.com/42236514/211768334-66395d91-8c06-4955-a130-e34d32ff2e42.jpg)
@@ -34,25 +34,26 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 6: Open the 'Planning Application Information' option and choose the 'current planning application' section to see available data on planning application status for the last 12 months. This section will also tell you whether any data for applications submitted before this is available in the 'Past Applications' section**
-
+**Step 5: To view planning data click on the 'Planning Application Information' option and select 'current planning application' for new planning applications or appeals that are awaiting approval. For applications where a decision has not been made within 12 months, and for approved decisions, see'Past Applications'**
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
-**If available, information on the Application Status, Application I~D, Date of submission and date of decision will be shown here**
+### If available, information on the Application Status, Application I~D, Date of submission and date of decision will be shown here
 ![Image 11-01-2023 at 21 15](https://user-images.githubusercontent.com/42236514/211921906-7d1a54d4-690f-4cf4-84d5-dcfb58ce9ba5.jpg)
 
-**If available, the link to the actual planning application will be shown here**
+### If available, the link to the actual planning application will be shown here
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211920746-16dcffed-fa3c-43d3-9bf7-c44e6d054245.jpg)
 
-**and if clicked the link will open the relevant planning webpage in a new window **
+### and if clicked the link will open the relevant planning webpage in a new window
 <img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
 
-**If available, a summary description of the works will be shown here**
+### If available, a summary description of the works will be shown here, with the address of the property and the date of most recent update from the local authority/data provider
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211924584-328c1d3a-0749-4b8d-9357-ba65e1d9969a.jpeg)
 
-To change the 
+### Click in 'Past Applications for applications older than 12 months
 
-**Step 8: Click in 'Past Applications for *
+***
+
+### Click on   
 
