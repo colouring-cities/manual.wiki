@@ -3,24 +3,27 @@
 This page shows you how to use the first iteration of the CCRP's Planning Visualisation Tool and its Planning section. Work on the tool has been undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via Loughborough University’s Enterprise Projects Group (EPG).  
 
 
-## How to view data without signing in
-
 ### Step 1: Search for the Colouring London webpage and use the landing page text links and the Menu button to find out more about our work
 
 ![Screenshot 2023-01-10 at 08 56 03](https://user-images.githubusercontent.com/42236514/211924003-d0a89ed4-67fd-4445-9765-e2636ada4272.jpeg)
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/211923880-44fe1050-2a8d-468d-8f95-7937bbb01e36.jpeg)
 
+### Step 2: You can view our maps without signing up but if you'd like to help us by adding and checking data you can sign up here. We don't collect any personal data and you only need to give us your email if you want to be able to reset your password but you will need to agree to editing protocols regarding respecting the site and other contributors' work. 
+
+![Image 11-01-2023 at 23 03](https://user-images.githubusercontent.com/42236514/211937240-41acd11f-a10b-42e6-82c0-c3337ba70d45.jpg)
+<img width="1388" alt="Screenshot 2023-01-11 at 23 05 11" src="https://user-images.githubusercontent.com/42236514/211937254-d10c746e-1bc6-4dcd-8f1c-be5981e64070.png">
+
 ***
 
-### Step 2: To view the planning section click on the green 'Planning Controls' category
+### Step 2: To view the planning section click on the green 'Planning Controls' button
 
 
 ![Screenshot 2023-01-10 at 09 00 23](https://user-images.githubusercontent.com/42236514/211511245-5203f4be-b4cc-49d1-a256-a00f34f88229.jpeg)
 
 ***
 
-### Step 3: Choose tools highlighted in red to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
+### Step 3: Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
 
 ![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
 
@@ -34,7 +37,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 5: To view planning data click on the 'Planning Application Information' option and select 'current planning application' for new planning applications or appeals that are awaiting approval. For applications where a decision has not been made within 12 months, and for approved decisions, see'Past Applications'**
+**Step 5: To view available planning data from the GLA Planninghub click on the 'Planning Application Information' option and select 'current planning application' for new planning applications or appeals that are awaiting approval. For applications where a decision has not been made within 12 months, and for approved decisions, see'Past Applications'**
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
