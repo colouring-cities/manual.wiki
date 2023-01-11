@@ -39,7 +39,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 6: To view planning data from the GLA Planninghub awaiting approval, and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
+### Step 6: To view planning data from the GLA Planninghub awaiting approval, and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
