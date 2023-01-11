@@ -32,7 +32,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-### Step 4: Click on any building footprint to bring up all available data
+### Step 4: Click on any building footprint to bring up all planning data options
 
 <img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
 
