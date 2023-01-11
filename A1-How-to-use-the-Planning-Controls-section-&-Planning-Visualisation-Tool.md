@@ -39,14 +39,12 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 6: Open the 'Planning Application Information' option and choose the 'current planning application' section **
+**Step 6: Open the 'Planning Application Information' option and choose the 'current planning application' section to see available data on planning application status for the last 12 months. This section will also tell you whether any data for applications submitted before this is available in the 'Past Applications' section**
 
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
-***
 
-**Step 7: If data are available from the Greater London Authority's Planning data hub they will be shown here if submitted in the last 12 months. This section will also tell you whether any data for applications submitted before this is available in the 'Past Applications' section**
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211918696-030b4dcb-9a1f-419d-82bf-ad96aa9f02a0.jpg)
 
