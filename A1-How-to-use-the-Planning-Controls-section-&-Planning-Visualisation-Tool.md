@@ -36,7 +36,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 6: Select any building to bring up available data options**
+**Step 6: Select any building and this will bring up all available data options for the section**
 
 
 ![Image 10-01-2023 at 10 58](https://user-images.githubusercontent.com/42236514/211768334-66395d91-8c06-4955-a130-e34d32ff2e42.jpg)
@@ -45,5 +45,17 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 ***
 
 **Step 7: Open the 'Planning Application Information' option**
+
+
+<img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211788601-cac4f092-33d1-4869-8ef5-c8d0b2475c9f.png">
+![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
+![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211788690-7170eab2-da52-4c19-947b-823b40ccda5e.jpg)
+![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211788697-1a399859-b7fe-4395-a77d-6aa9ebf54852.jpeg)
+<img width="1380" alt="Screenshot 2023-01-11 at 09 58 06" src="https://user-images.githubusercontent.com/42236514/211788702-2b127290-0bdb-4d4f-ae14-18bce7e58040.png">
+![Image 11-01-2023 at 10 31](https://user-images.githubusercontent.com/42236514/211788712-0d1bbb34-ab57-415b-af68-0696648e3ba3.jpg)
+![Image 11-01-2023 at 10 33](https://user-images.githubusercontent.com/42236514/211788720-b271b210-ea08-4c37-9f1f-3825f66480aa.jpg)
+![Image 11-01-2023 at 10 34](https://user-images.githubusercontent.com/42236514/211788723-1f1d11e7-a1b2-485e-a5c8-e1f9efc9be8d.jpg)
+![Image 11-01-2023 at 10 34 (1)](https://user-images.githubusercontent.com/42236514/211788727-516ab417-6c93-496c-a108-0b99f9e70a4b.jpg)
+![Image 11-01-2023 at 10 38](https://user-images.githubusercontent.com/42236514/211788730-c4788fdc-8d6d-41b4-81e0-8cff5e19adac.jpg)
 
 
