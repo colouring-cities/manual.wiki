@@ -44,7 +44,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 7: Open the 'Planning Application Information' option**
+**Step 7: Open the 'Planning Application Information' option and choose the 'current planning application' option **
 
 
 
@@ -57,9 +57,17 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211918696-030b4dcb-9a1f-419d-82bf-ad96aa9f02a0.jpg)
 
-**If a link to the actual planning application is available it will be shown here**
+**If available, information on the Application Status, Application I~D, Date of submission and date of decision will be shown here**
+![Image 11-01-2023 at 21 15](https://user-images.githubusercontent.com/42236514/211921906-7d1a54d4-690f-4cf4-84d5-dcfb58ce9ba5.jpg)
 
+**If available, the link to the actual planning application will be shown here**
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211920746-16dcffed-fa3c-43d3-9bf7-c44e6d054245.jpg)
 
-**and will take you to the relevant local authority planning webpage**
+**and if clicked will take you to the relevant local authority planning webpage**
 <img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
+
+**If available, a summary description of the works is included**
+
+
+**Step 8: If data are available from the Greater London Authority's Planning data hub  for planning applications submitted in the last 12 months then they will be shown here. This section will also tell you whether any data for applications submitted before this is available in the 'Past Applications' section**
+
