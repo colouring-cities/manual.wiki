@@ -49,10 +49,14 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
+
+
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211788690-7170eab2-da52-4c19-947b-823b40ccda5e.jpg)
+
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211788697-1a399859-b7fe-4395-a77d-6aa9ebf54852.jpeg)
 
+![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211916267-13f2fee0-2ddd-416a-9ba2-263dc6be70c8.jpeg)
 
 
 
