@@ -20,26 +20,26 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-### Step 2: To view the planning section click on the green 'Planning Controls' button
+### Step 3: To view the planning section click on the green 'Planning Controls' button
 
 
 ![Screenshot 2023-01-10 at 09 00 23](https://user-images.githubusercontent.com/42236514/211511245-5203f4be-b4cc-49d1-a256-a00f34f88229.jpeg)
 
 ***
 
-### Step 3: Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
+### Step 4: Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
 
 ![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
 
 ***
 
-### Step 4: Click on any building footprint to bring up all planning data options
+### Step 5: Click on any building footprint to bring up all planning data options
 
 <img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
 
 ***
 
-**Step 5: To view planning data from the GLA Planninghub awaiting approval, and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
+**Step 6: To view planning data from the GLA Planninghub awaiting approval, and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
@@ -60,5 +60,5 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-### Click on   
+### Step 7.   
 
