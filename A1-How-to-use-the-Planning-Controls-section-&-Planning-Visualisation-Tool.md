@@ -9,7 +9,8 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/211923880-44fe1050-2a8d-468d-8f95-7937bbb01e36.jpeg)
 
-### Step 2: You can view our maps without signing up but if you'd like to help us by adding and checking data you can sign up here. We don't collect any personal data and you only need to give us your email if you want to be able to reset your password but you will need to agree to editing protocols regarding respecting the site and other contributors' work. 
+### Step 2: You can view our maps without signing up but if you'd like to help us by adding and checking data you can sign up here. 
+**We don't collect any personal data and you only need to give us your email if you want to be able to reset your password but you will need to agree to editing protocols regarding respecting the site and other contributors' work. **
 
 <img width="388" alt="Screenshot 2023-01-11 at 23 04 52" src="https://user-images.githubusercontent.com/42236514/211937691-2f0877ae-a7f1-43c3-9c04-5d61c35663fa.png">
 
