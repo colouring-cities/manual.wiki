@@ -5,7 +5,7 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ## How to view data without signing in
 
-**Step 1:** Search for the Colouring London webpage. 
+**Step 1:Search for the Colouring London webpage. **
 
 
 <img width="1445" alt="Screenshot 2023-01-10 at 09 21 20" src="https://user-images.githubusercontent.com/42236514/211511735-751a0f3c-95e4-4992-a0d1-624576759a03.png">
@@ -22,21 +22,23 @@ This page shows you how to use the first iteration of the CCRP's Planning Visual
 
 ***
 
-**Step 3:** **Click the green 'Planning Controls' option highlighted on our landing page.**
+**Step 3: Click the green 'Planning Controls' option highlighted on our landing page.**
 
 
 ![Screenshot 2023-01-10 at 09 00 23](https://user-images.githubusercontent.com/42236514/211511245-5203f4be-b4cc-49d1-a256-a00f34f88229.jpeg)
 
 ***
 
-**Step 5:** Use the tools highlighted on the map to search for a postcode, zoom in an out, or change the background from dark to light.
+**Step 5: Use the tools highlighted on the map to search for a postcode, zoom in an out, or change the background from dark to light.**
 
   
 ![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
 
 ***
 
-**Step 6:** **Select any building to bring up available data options**
+**Step 6: Select any building to bring up available data options**
 
 
+![Image 10-01-2023 at 10 58](https://user-images.githubusercontent.com/42236514/211768334-66395d91-8c06-4955-a130-e34d32ff2e42.jpg)
+<img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
 
