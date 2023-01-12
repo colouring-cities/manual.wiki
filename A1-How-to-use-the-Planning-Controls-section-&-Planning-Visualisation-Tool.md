@@ -14,7 +14,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ![Image 12-01-2023 at 12 36](https://user-images.githubusercontent.com/42236514/212068435-3e89c960-a262-4de0-812d-b81bde9109fb.jpg)
 
-![Screenshot 2023-01-12 at 11 53 32](https://user-images.githubusercontent.com/42236514/212067784-fc86a632-1d8a-4aa2-9054-5490799faf92.jpeg)
+![Screenshot 2023-01-12 at 11 53 32](https://user-images.githubusercontent.com/42236514/212070320-d54bab6f-ccea-460e-b130-5493e30307f4.jpeg)
 
 ***
 
