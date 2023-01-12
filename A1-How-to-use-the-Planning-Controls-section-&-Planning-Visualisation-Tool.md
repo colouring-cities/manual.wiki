@@ -105,7 +105,7 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 * Use the mouse or + and - buttons on the map to zoom to see zones across London as a whole or for a specific area. 
 * You will need to click the pink button again to remove the layer/s
-* You can also do turn layers on and off using the 'Show layer options' button on the map and you can just click any coloured category title to see layers overlaid in each. 
+* You can also turn layers on and off using the 'Show layer options' button on the map and you can also just click any of the 12 coloured category boxes to see layers overlaid for each. 
 
 ![Screenshot 2023-01-12 at 17-09-20 Colouring London](https://user-images.githubusercontent.com/42236514/212135282-d61e040d-51ee-4fa7-b656-63195b11f768.jpeg)
 
