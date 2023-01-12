@@ -27,7 +27,8 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ***
 
-### Step 4. Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
+### Step 4. Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light 
+**(light is better if you are editing)**
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
@@ -39,7 +40,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ***
 
-### Step 6. lick on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planninghub with both a decision date _and_ a registration data less than year ago.
+### Step 6. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planninghub with both a decision date _and_ a registration data less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
@@ -55,9 +56,9 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211924584-328c1d3a-0749-4b8d-9357-ba65e1d9969a.jpeg)
 
-### Click in 'Past Applications for applications with a registration date older than 12 months.
+### Click in 'Past Applications for applications with a decision or registration date older than 12 months. 
 
 ***
 
-### Step 7.   
+### Step 5: In 'Possible future applications' colour in buildings if you think an application is likely to be submitted over the next 6 months. 
 
