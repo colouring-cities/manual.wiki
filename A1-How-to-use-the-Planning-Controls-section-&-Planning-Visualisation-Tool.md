@@ -40,7 +40,7 @@ NB We don't collect any personal data and you only need to give us your email an
 
 ***
 
-### Step 6. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planninghub with both a decision date _and_ a registration data less than year ago.
+### Step 6. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
