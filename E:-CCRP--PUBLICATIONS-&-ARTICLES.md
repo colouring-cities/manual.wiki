@@ -4,6 +4,8 @@
 
 ### Selected articles, academic papers, online interviews, presentations and other publicity links
 
+* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten) Tagesspiegel newspaper. Berlin.
+
 * [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
 * [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
