@@ -63,6 +63,7 @@ See here for direct links to planning applications, if available.
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/212138136-90cd51a2-8b41-4d51-bacc-fa18a415e2bf.jpg)
 
 ..If clicked the direct link will open the relevant planning webpage in a new window
+
 <img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
 
 See here for a summary description of the works proposed, address of the property and the date of most recent data updates from the local authority.
