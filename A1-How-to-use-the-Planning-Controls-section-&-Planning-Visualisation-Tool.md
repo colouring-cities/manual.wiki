@@ -2,15 +2,15 @@
 
 This page shows you how to use the Colouring London prototype's Planning Visualisation Tool and its Planning section (first iteration). Design and production of the open source tool was undertaken by The Alan Turing Institute in collaboration with Loughborough University and funded by the UK's Engineering and Physical Research Council via a Loughborough University Enterprise Projects Group grant.  
 
-## Navigating the site
+## 1.0. Navigating the site
 
-### 1. Use our Welcome Page introductory links and Menu button if you would like general information on Colouring London and the Colouring Cities Research Programme.
+### 1.1. Use our Welcome Page introductory links and Menu button if you would like general information on Colouring London and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212072381-266a7915-7e1a-4c96-ae2a-aec2e8ed823c.jpeg)
 
 ***
 
-### 2. Sign-up to help add and check data, or just view our open data direct.
+### 1.2. Sign-up to help add and check data, or just view our open data direct.
 
 You can click on the Menu sign-up button and create an account at any point but you don't need to sign-in to view our maps and open data.
 If you would like to edit, we avoid collection of personal data wherever possible, and you only need to give us your email and agree to editing protocols if you want to be able to reset your password.
@@ -19,7 +19,7 @@ If you would like to edit, we avoid collection of personal data wherever possibl
 
 ***
 
-### 3. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
+### 1.3. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
 
 The light background is better for editing and the dark better for viewing data at city level. 
 
@@ -32,15 +32,15 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 ***
 ***
 
-## Using the Planning Controls data category
+## 2.0. Using the Planning Controls data category
 
-### 1. To view the planning section click on the green 'Planning Controls' button.
+### 2.1. To view the planning section click on the green 'Planning Controls' button.
 
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212153040-cd270a82-6eea-49ee-a989-788ab384ea75.jpeg)
 
 ***
 
-### 2. Click on any building footprint to bring up all planning data options
+### 2.2. Click on any building footprint to bring up all planning data options
 
 The screen will show data for 'Planning application information' as the default. This is the first of the four planning data options.
 
@@ -48,7 +48,7 @@ The screen will show data for 'Planning application information' as the default.
 
 ***
 
-### 3. To view data on current applications and select 'Current planning applications' 
+### 2.3. To view data on current applications and select 'Current planning applications' 
 
 This provides data on planning data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year old.
 
@@ -72,14 +72,14 @@ See here for a summary description of the works proposed, address of the propert
 
 ***
 
-### 4. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
+### 2.4. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
 
 ![Image 12-01-2023 at 17 37](https://user-images.githubusercontent.com/42236514/212139823-71670798-4385-4029-a223-23607810c8b1.jpg)
 
 
 ***
 
-### 5. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
+### 2.5. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
 
 * Option 1: All applications current and past
 
@@ -95,7 +95,7 @@ See here for a summary description of the works proposed, address of the propert
 
 ***
 
-### 5: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+### 2.6. Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
@@ -103,13 +103,13 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 ***
 
-## Viewing Planning Zone data
+## 3.0 Viewing Planning Zone data
 
-### Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
+### 3.1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
 
 * Use the mouse or + and - buttons on the map to zoom to see zones across London as a whole or for a specific area. 
-* You will need to click the pink button again to remove the layer/s
-* You can also turn layers on and off using the 'Show layer options' button on the map and you can also just click any of the 12 coloured category boxes to see layers overlaid for each. 
+* Click the pink button again to remove the layer/s
+* Turn layers on and off using the 'Show layer options' button on the map and you can also just click any of the 12 coloured category boxes to see layers overlaid for each. 
 
 ![Screenshot 2023-01-12 at 17-09-20 Colouring London](https://user-images.githubusercontent.com/42236514/212135282-d61e040d-51ee-4fa7-b656-63195b11f768.jpeg)
 
@@ -117,9 +117,9 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 ***
 
-## Viewing Heritage Assets and Building Protection data
+## 4.0. Viewing Heritage Assets and Building Protection data
 
-### 1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
+### 4.1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
 
 
 
