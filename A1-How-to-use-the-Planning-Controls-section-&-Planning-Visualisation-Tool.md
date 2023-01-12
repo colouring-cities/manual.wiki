@@ -50,7 +50,7 @@ The maps interface will show 'Planning application information' data as the defa
 
 ### 2.3. Use the key to identify the status of the planning application in the decision-making process
 
-
+ADD  IMAGE
 
 ### 2.4. Select 'Current planning applications' for applications submitted and decided on within the last year 
 
