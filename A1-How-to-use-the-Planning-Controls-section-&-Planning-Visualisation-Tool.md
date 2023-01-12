@@ -36,13 +36,13 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 
 ### 1. To view the planning section click on the green 'Planning Controls' button.
 
-The screen will show data for 'Planning application status' as the default. This is the first of the four data options.
-
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212153040-cd270a82-6eea-49ee-a989-788ab384ea75.jpeg)
 
 ***
 
 ### 2. Click on any building footprint to bring up all planning data options
+
+The screen will show data for 'Planning application status' as the default. This is the first of the four planning data options.
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
