@@ -1,22 +1,21 @@
 # How to use Colouring London's new Planning Visualisation Tool 
 
-This page shows you how to use the first iteration of the CCRP's Planning Visualisation Tool and its Planning section. Design and production of the open source tool has been undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via Loughborough University’s Enterprise Projects Group (EPG).  
+This page shows you how to use the Colouring London prototype's Planning Visualisation Tool and its Planning section (first iteration). Design and production of the open source tool was undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via a LOUGHBOROUGH UNIVERSITY Enterprise Projects Group grant.  
 
 
-### Step 1: Search for the Colouring London webpage and use the landing page text links and the Menu button to find out more about our work
+### Step 1: Search for the Colouring London webpage and use the Welcome Page introductory links and the Menu button to find out more about the Colouring London platform and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 08 56 03](https://user-images.githubusercontent.com/42236514/211924003-d0a89ed4-67fd-4445-9765-e2636ada4272.jpeg)
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/211923880-44fe1050-2a8d-468d-8f95-7937bbb01e36.jpeg)
 
-### Step 2: You can view our maps without signing up but if you'd like to help us by adding and checking data you can click on the sign up button in the Menu and create an account. 
-**We don't collect any personal data and you only need to give us your email if you want to be able to reset your password but you will need to agree to editing protocols regarding respecting the site and other contributors' work**
+### Step 2: Colouring London maps and data can be viewed without signing up. But if you might like to help us by adding and checking data you can click on the sign-up button in the Menu and create an account. 
+** NB We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password**
 
-<img width="388" alt="Screenshot 2023-01-11 at 23 04 52" src="https://user-images.githubusercontent.com/42236514/211937691-2f0877ae-a7f1-43c3-9c04-5d61c35663fa.png">
+<img width="655" alt="Screenshot 2023-01-12 at 11 53 06" src="https://user-images.githubusercontent.com/42236514/212060111-8c5f603d-4fdd-4d81-b5e9-7e181ce65412.png">
 
+<img width="849" alt="Screenshot 2023-01-12 at 11 53 32" src="https://user-images.githubusercontent.com/42236514/212060127-a09127e5-3750-4518-a3ee-4617c379c90f.png">
 
-
-<img width="1388" alt="Screenshot 2023-01-11 at 23 05 11" src="https://user-images.githubusercontent.com/42236514/211937254-d10c746e-1bc6-4dcd-8f1c-be5981e64070.png">
 
 ***
 
