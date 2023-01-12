@@ -27,7 +27,7 @@ NB We don't collect any personal data and you only need to give us your email an
 
 ***
 
-### Step 4. Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light 
+### Step 4. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light 
 **(light is better if you are editing)**
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
