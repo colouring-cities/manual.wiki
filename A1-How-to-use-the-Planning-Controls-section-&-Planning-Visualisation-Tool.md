@@ -73,6 +73,8 @@ This provides data on planning data from the GLA Planning London Datahub with bo
 ![Image 12-01-2023 at 17 37](https://user-images.githubusercontent.com/42236514/212139823-71670798-4385-4029-a223-23607810c8b1.jpg)
 
 
+***
+
 ### 5. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
 
 * Option 1: All applications current and past
@@ -86,7 +88,6 @@ This provides data on planning data from the GLA Planning London Datahub with bo
 * Option 3: Only applications where the submission or decision data falls within last 30 days.
 
 ![Image 12-01-2023 at 17 49](https://user-images.githubusercontent.com/42236514/212143073-f8c4bd3d-94b5-4894-9863-78b00c29361a.jpg)
-
 
 ***
 
