@@ -5,7 +5,9 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ### Step 1. Search Colouring London and use our Welcome Page introductory links and Menu button for general info on Colouring London and the Colouring Cities Research Programme.
 
-![Screenshot 2023-01-10 at 08 56 03](https://user-images.githubusercontent.com/42236514/211924003-d0a89ed4-67fd-4445-9765-e2636ada4272.jpeg)
+
+![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212071335-08b1e2b5-ddcf-4fce-b180-604a4dbf894e.jpeg)
+
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/211923880-44fe1050-2a8d-468d-8f95-7937bbb01e36.jpeg)
 
@@ -20,7 +22,8 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ### Step 3. To view the planning section click on the green 'Planning Controls' button.
 
-![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212064590-b9322707-b1c1-4a7c-a5d0-dd56435e1331.jpeg)
+![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
+
 
 ***
 
