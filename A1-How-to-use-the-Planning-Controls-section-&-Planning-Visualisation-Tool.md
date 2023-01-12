@@ -36,7 +36,7 @@ NB We don't collect any personal data and you only need to give us your email an
 
 ### Step 5. Click on any building footprint to bring up all planning data options
 
-<img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
+![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
 ***
 
