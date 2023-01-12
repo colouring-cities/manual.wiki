@@ -3,7 +3,7 @@
 This page shows you how to use the Colouring London prototype's Planning Visualisation Tool and its Planning section (first iteration). Design and production of the open source tool was undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via a LOUGHBOROUGH UNIVERSITY Enterprise Projects Group grant.  
 
 
-### Step 1. Use our Welcome Page introductory links and Menu button for general info on Colouring London and the Colouring Cities Research Programme.
+### Step 1: Use our Welcome Page introductory links and Menu button for general info on Colouring London and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212072381-266a7915-7e1a-4c96-ae2a-aec2e8ed823c.jpeg)
 
