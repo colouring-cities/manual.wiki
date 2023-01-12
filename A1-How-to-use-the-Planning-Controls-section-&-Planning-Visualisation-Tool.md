@@ -66,7 +66,27 @@ This provides data on planning data from the GLA Planning London Datahub with bo
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/212138335-94e2d8a1-fbbc-4808-86aa-67cd733e5966.jpeg)
 
+***
+
 ### 4. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
+
+![Image 12-01-2023 at 17 37](https://user-images.githubusercontent.com/42236514/212139823-71670798-4385-4029-a223-23607810c8b1.jpg)
+
+
+### 5. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
+
+* Option 1: All applications current and past
+
+![Image 12-01-2023 at 17 47](https://user-images.githubusercontent.com/42236514/212143108-5345c223-865a-4052-924f-73d55b90079e.jpg)
+
+* Option 2: Only applications where the submission or decision data falls within last 30 days.
+
+![Image 12-01-2023 at 17 48](https://user-images.githubusercontent.com/42236514/212143092-7232c1b1-5832-414f-a512-9e4e9a29a34d.jpg)
+
+* Option 3: Only applications where the submission or decision data falls within last 30 days.
+
+![Image 12-01-2023 at 17 49](https://user-images.githubusercontent.com/42236514/212143073-f8c4bd3d-94b5-4894-9863-78b00c29361a.jpg)
+
 
 ***
 
