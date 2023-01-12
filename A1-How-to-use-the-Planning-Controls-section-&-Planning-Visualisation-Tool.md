@@ -37,7 +37,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ***
 
-### Step 6. lick on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planninghub awaiting approval _and_ under 12 months from its registration date. 
+### Step 6. lick on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planninghub with both a decision date _and_ a registration data less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
