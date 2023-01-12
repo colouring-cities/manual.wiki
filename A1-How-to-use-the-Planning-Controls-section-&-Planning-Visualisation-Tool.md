@@ -36,7 +36,7 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 
 ### 1. To view the planning section click on the green 'Planning Controls' button.
 
-![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
+![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212153040-cd270a82-6eea-49ee-a989-788ab384ea75.jpeg)
 
 ***
 
