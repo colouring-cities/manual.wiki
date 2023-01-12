@@ -62,7 +62,7 @@ See here for information on the Application Status, Application ID, Date of subm
 
 ![Image 11-01-2023 at 21 15](https://user-images.githubusercontent.com/42236514/212138547-655be93d-c9a4-43a8-b58d-f119f9db77b7.jpg)
 
-See here for direct links to planning applications, if available.
+See here for direct links to planning applications. Please note these are not always provided by local authorities.
 
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/212138136-90cd51a2-8b41-4d51-bacc-fa18a415e2bf.jpg)
 
