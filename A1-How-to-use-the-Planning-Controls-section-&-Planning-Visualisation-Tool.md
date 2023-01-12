@@ -68,6 +68,7 @@ You can also click the'Show Layer Options' button to bring up layer options (als
 
 ***
 
-### Step 3: In 'Possible future applications' colour in buildings if you think an application is likely to be submitted over the next 6 months. 
-We are planning a future feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
+### Step 3: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+
+We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
