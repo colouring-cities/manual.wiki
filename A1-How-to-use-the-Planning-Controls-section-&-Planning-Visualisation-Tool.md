@@ -25,7 +25,7 @@ Light is better if you are editing.
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
-You can also click the 'Show Layer Options' button to bring up layer options (also accessible via specific categories), and the dropdown button on the map keys themselves, if shown.
+You can also click the 'Show Layer Options' button to bring up more data visualisation options (also accessible via specific categories), and the dropdown button on the map keys themselves, if shown.
 
 ![Image 12-01-2023 at 16 25](https://user-images.githubusercontent.com/42236514/212124910-5087800e-6344-42da-9d67-34f050246df1.jpg)
 
