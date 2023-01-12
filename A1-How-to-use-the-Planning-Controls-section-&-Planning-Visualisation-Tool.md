@@ -29,7 +29,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ### Step 4. Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
 
-![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
+![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
 ***
 
