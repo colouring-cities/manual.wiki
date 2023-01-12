@@ -25,7 +25,7 @@ The light background is better for editing and the dark better for viewing data 
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
-You can also click the 'Show Layer Options' button to bring up data layer options. (These are also accessible via the 'Planning Zones' and ' Heritage assets and Protected Buildings' sections). Th dropdown button on the map keys if shown, also provides additional data visualisation layers.
+You can also click the 'Show Layer Options' button to bring up data layer options. (These are also accessible via the 'Planning Zones' and ' Heritage assets and Protected Buildings' sections). The dropdown button on the map keys when shown, provides additional data visualisation layers.
 
 ![Image 12-01-2023 at 16 25](https://user-images.githubusercontent.com/42236514/212124910-5087800e-6344-42da-9d67-34f050246df1.jpg)
 
