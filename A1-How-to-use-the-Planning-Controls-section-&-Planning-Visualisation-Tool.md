@@ -49,16 +49,16 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 ### 3. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
-### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
+### 3a. See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
 ![Image 11-01-2023 at 21 15](https://user-images.githubusercontent.com/42236514/211921906-7d1a54d4-690f-4cf4-84d5-dcfb58ce9ba5.jpg)
 
-### See here for direct links to planning applications, if available.
+### 3b. See here for direct links to planning applications, if available.
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/211920746-16dcffed-fa3c-43d3-9bf7-c44e6d054245.jpg)
 
 ### ..if clicked the link will open the relevant planning webpage in a new window
 <img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
 
-### See here for a summary description of the works proposed, address of the property and the date of most recent data updates from the local authority.
+### 3c. See here for a summary description of the works proposed, address of the property and the date of most recent data updates from the local authority.
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211924584-328c1d3a-0749-4b8d-9357-ba65e1d9969a.jpeg)
 
