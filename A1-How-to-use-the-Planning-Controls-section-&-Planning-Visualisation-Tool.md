@@ -10,7 +10,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 ### Step 2: Colouring London maps and data can be viewed without signing up. But if you'd like to help by adding and checking data you can click on the sign-up button in the Menu and create an account. 
 ** NB We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password**
 
-![Image 12-01-2023 at 12 36](https://user-images.githubusercontent.com/42236514/212068435-3e89c960-a262-4de0-812d-b81bde9109fb.jpg)
+![Image 11-01-2023 at 23 03](https://user-images.githubusercontent.com/42236514/212074327-2d0961c8-a09c-4a3c-bfc4-407db0d6e4e6.jpg)
 
 ![Screenshot 2023-01-12 at 11 53 32](https://user-images.githubusercontent.com/42236514/212070320-d54bab6f-ccea-460e-b130-5493e30307f4.jpeg)
 
