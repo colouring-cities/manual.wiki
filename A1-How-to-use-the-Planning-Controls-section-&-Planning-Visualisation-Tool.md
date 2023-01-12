@@ -85,15 +85,15 @@ See here for a summary description of the works proposed, address of the propert
 
 ### 2.6. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
 
-* Option 1: All applications current and past
+* Option 1: View all applications current and past
 
 ![Image 12-01-2023 at 17 47](https://user-images.githubusercontent.com/42236514/212143108-5345c223-865a-4052-924f-73d55b90079e.jpg)
 
-* Option 2: Only applications where the submission or decision data falls within last 30 days.
+* Option 2: View only applications where the submission or decision data falls within last 30 days.
 
 ![Image 12-01-2023 at 17 48](https://user-images.githubusercontent.com/42236514/212143092-7232c1b1-5832-414f-a512-9e4e9a29a34d.jpg)
 
-* Option 3: Only applications where the submission or decision data falls within last 30 days.
+* Option 3: View only applications where the submission or decision data falls within last 30 days.
 
 ![Image 12-01-2023 at 17 49](https://user-images.githubusercontent.com/42236514/212143073-f8c4bd3d-94b5-4894-9863-78b00c29361a.jpg)
 
