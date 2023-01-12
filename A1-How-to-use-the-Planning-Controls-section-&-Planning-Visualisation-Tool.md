@@ -15,7 +15,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 ### 2. Sign-up to help add and check data, or just view our open data direct.
 
 You can click on the Menu sign-up button and create an account at any point but you don't need to sign-in to view our maps and open data.
-If you would like to edit, so you know, we avoid collection of personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password.
+If you would like to edit, we avoid collection of personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password.
 
 ![Screenshot 2023-01-12 at 16 40 24](https://user-images.githubusercontent.com/42236514/212127681-bfe5cab6-0899-45dc-b1cc-fac24825fbe5.jpeg)
 
