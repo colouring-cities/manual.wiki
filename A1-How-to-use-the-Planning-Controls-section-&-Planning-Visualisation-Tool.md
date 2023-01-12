@@ -2,6 +2,7 @@
 
 This page shows you how to use the Colouring London prototype's Planning Visualisation Tool and its Planning section (first iteration). Design and production of the open source tool was undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via a LOUGHBOROUGH UNIVERSITY Enterprise Projects Group grant.  
 
+## Navigating the site
 
 ### Step 1: Use Welcome Page introductory links and Menu button for general info on Colouring London and the Colouring Cities Research Programme.
 
@@ -35,17 +36,19 @@ Light is better if you are editing.
 
 You can also click the'Show Layer Options' button to bring up layer options (also accessible via specific categories), and the dropdown button on the map keys themselves, if shown.
 
-<img width="1426" alt="Screenshot 2023-01-12 at 16 22 31" src="https://user-images.githubusercontent.com/42236514/212124002-972525cd-ea39-4536-be54-dd24c7473f06.png">
+![Image 12-01-2023 at 16 25](https://user-images.githubusercontent.com/42236514/212124910-5087800e-6344-42da-9d67-34f050246df1.jpg)
 
 ***
 
-### Step 5. Click on any building footprint to bring up all planning data options
+## Using the Planning Controls data category
+
+### Step 1. Click on any building footprint to bring up all planning data options
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
 ***
 
-### Step 6. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
+### Step 2. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
@@ -65,5 +68,6 @@ You can also click the'Show Layer Options' button to bring up layer options (als
 
 ***
 
-### Step 5: In 'Possible future applications' colour in buildings if you think an application is likely to be submitted over the next 6 months. 
+### Step 3: In 'Possible future applications' colour in buildings if you think an application is likely to be submitted over the next 6 months. 
+We are planning a future feature that allows these to fade in colour over time, as some applications can take many years to pre negotiation to become visible.
 
