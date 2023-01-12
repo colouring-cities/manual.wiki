@@ -4,7 +4,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ## Navigating the site
 
-### Step 1: Use our Welcome Page introductory links and Menu button if you would like general information on Colouring London and the Colouring Cities Research Programme.
+### 1. Use our Welcome Page introductory links and Menu button if you would like general information on Colouring London and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212072381-266a7915-7e1a-4c96-ae2a-aec2e8ed823c.jpeg)
 
@@ -12,7 +12,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 ***
 
 
-### Sign-up to help add and check data, or just view our open data direct.
+### 2. Sign-up to help add and check data, or just view our open data direct.
 
 You can click on the Menu sign-up button and create an account at any point but you don't need to sign-in to view our maps and open data.
 We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password
@@ -21,7 +21,7 @@ We don't collect any personal data and you only need to give us your email and a
 
 ***
 
-### Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
+### 3. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
 
 Light is better if you are editing. 
 
@@ -39,13 +39,13 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
 
-### Step 1. Click on any building footprint to bring up all planning data options
+### Step 2. Click on any building footprint to bring up all planning data options
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
 ***
 
-### Step 2. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
+### Step 3. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
@@ -65,7 +65,31 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ***
 
-### Step 3: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+### Step 4: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
+
+
+***
+
+
+## Viewing Planning Zone data
+
+### Step 1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
+
+### Step 2. Use the mouse or + and - buttons on the map to zoom to see zones across London as a whole or for a specific area
+
+### Step 3. You will need to click the pink button again to remove the layer/s
+
+You can also do turn layers on and off using the 'Show layer options' button on the map and you can just click any coloured category title to see layers overlaid in each. 
+
+***
+
+
+
+
+ 
+
+
+
 
