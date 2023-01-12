@@ -12,24 +12,16 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 ***
 
 
-### Step 2: Sign in if you would like to help by adding and checking data.
+### Sign-up to help add and check data, or just view our open data direct.
 
 You can click on the Menu sign-up button and create an account at any point but you don't need to sign-in to view our maps and open data.
 We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password
 
 ![Screenshot 2023-01-12 at 16 40 24](https://user-images.githubusercontent.com/42236514/212127681-bfe5cab6-0899-45dc-b1cc-fac24825fbe5.jpeg)
 
-
 ***
 
-### Step 3. To view the planning section click on the green 'Planning Controls' button.
-
-![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
-
-
-***
-
-### Step 4. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
+### Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
 
 Light is better if you are editing. 
 
@@ -42,6 +34,10 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 ***
 
 ## Using the Planning Controls data category
+
+### Step 1. To view the planning section click on the green 'Planning Controls' button.
+
+![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
 
 ### Step 1. Click on any building footprint to bring up all planning data options
 
