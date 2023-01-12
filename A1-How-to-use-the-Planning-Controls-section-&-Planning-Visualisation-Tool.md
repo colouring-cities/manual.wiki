@@ -62,11 +62,11 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ![Screenshot 2023-01-11 at 09 58 06](https://user-images.githubusercontent.com/42236514/211924584-328c1d3a-0749-4b8d-9357-ba65e1d9969a.jpeg)
 
-### Click 'Past Applications for applications with a decision or registration date older than 12 months. 
+### 4. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
 
 ***
 
-### 4: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+### 5: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
@@ -90,7 +90,7 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 ## Viewing Heritage Assets and Building Protection data
 
-### Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
+### 1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
 
 
 
