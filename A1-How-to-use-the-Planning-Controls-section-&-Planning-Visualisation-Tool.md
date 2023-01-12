@@ -48,9 +48,13 @@ The maps interface will show 'Planning application information' data as the defa
 
 ***
 
-### 2.3. To view data on current applications and select 'Current planning applications' 
+### 2.3. Use the key to identify the status of the planning application in the decision-making process
 
-The 'Current application' section (and the 'Past application' section) visualis planning data streamed from the GLA Planning London Datahub. 'Current applications' are classified within Colouring London as where the local authority's  decision date, _and_ its application registration date, are less than one year old.
+
+
+### 2.4. Select 'Current planning applications' for applications submitted and decided on within the last year 
+
+The 'Current application' section (and the 'Past application' section) visualise planning data streamed from the Greater London Authority's Planning London Datahub. 'Current applications' are classified within Colouring London as where the local authority decision date, _and_ its application registration date, are less than one year old.
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
@@ -72,14 +76,14 @@ See here for a summary description of the works proposed, address of the propert
 
 ***
 
-### 2.4. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
+### 2.5. Click 'Past Applications for applications with a decision or registration date older than 12 months. 
 
 ![Image 12-01-2023 at 17 37](https://user-images.githubusercontent.com/42236514/212139823-71670798-4385-4029-a223-23607810c8b1.jpg)
 
 
 ***
 
-### 2.5. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
+### 2.6. To view applications for different time periods on the map click the down-arrow on the map key to bring up options
 
 * Option 1: All applications current and past
 
@@ -95,7 +99,7 @@ See here for a summary description of the works proposed, address of the propert
 
 ***
 
-### 2.6. Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+### 2.7. Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
