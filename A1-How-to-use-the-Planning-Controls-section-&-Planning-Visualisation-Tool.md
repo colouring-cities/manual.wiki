@@ -66,7 +66,7 @@ See here for direct links to planning applications. Please note these are not al
 
 ![Image 11-01-2023 at 09 56](https://user-images.githubusercontent.com/42236514/212138136-90cd51a2-8b41-4d51-bacc-fa18a415e2bf.jpg)
 
-When the link is clicked the relevant planning webpage opens in a new window
+When the link is clicked the relevant local authority planning webpage will open in a new window.
 
 <img width="1402" alt="Screenshot 2023-01-11 at 21 24 44" src="https://user-images.githubusercontent.com/42236514/211920947-c91cb47f-967d-47b3-a8a4-bf9f74c03c7a.png">
 
