@@ -21,7 +21,7 @@ If you would like to edit, we avoid collection of personal data wherever possibl
 
 ### 3. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
 
-The light background is better if you are editing and the dark better for viewing data at city level. 
+The light background is better for editing and the dark better for viewing data at city level. 
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
