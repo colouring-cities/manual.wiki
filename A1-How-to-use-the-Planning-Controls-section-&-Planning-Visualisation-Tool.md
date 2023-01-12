@@ -32,7 +32,7 @@ You can also click the 'Show Layer Options' button to bring up data layer option
 ***
 ***
 
-## 2.0. Using the Planning Controls data category
+## 2.0. How to use the Planning Controls section
 
 ### 2.1. To view the planning section click on the green 'Planning Controls' button.
 
