@@ -36,7 +36,7 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 
 ### 1. To view the planning section click on the green 'Planning Controls' button.
 
-The screen will show the Planning application status' option as the default
+The screen will show data for 'Planning application status' as the default. This is the first of the four data options.
 
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212153040-cd270a82-6eea-49ee-a989-788ab384ea75.jpeg)
 
