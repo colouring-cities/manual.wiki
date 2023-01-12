@@ -4,7 +4,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ## Navigating the site
 
-### Step 1: Use Welcome Page introductory links and Menu button for general info on Colouring London and the Colouring Cities Research Programme.
+### Step 1: Use our Welcome Page introductory links and Menu button if you would like general information on Colouring London and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212072381-266a7915-7e1a-4c96-ae2a-aec2e8ed823c.jpeg)
 
@@ -12,8 +12,10 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 ***
 
 
-### Step 2: Colouring London maps and data can be viewed without signing up. But if you'd like to help by adding and checking data you can click on the sign-up button in the Menu and create an account at any point. 
-NB We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password
+### Step 2: Sign in if you would like to help by adding and checking data.
+
+You can click on the Menu sign-up button and create an account at any point. You don't need to sign in to view our maps and data.
+We don't collect any personal data and you only need to give us your email and agree to editing protocols if you want to be able to reset your password
 
 ![Image 11-01-2023 at 23 03](https://user-images.githubusercontent.com/42236514/212074327-2d0961c8-a09c-4a3c-bfc4-407db0d6e4e6.jpg)
 
