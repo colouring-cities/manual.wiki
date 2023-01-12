@@ -3,7 +3,7 @@
 This page shows you how to use the Colouring London prototype's Planning Visualisation Tool and its Planning section (first iteration). Design and production of the open source tool was undertaken by The Alan Turing Institute in collaboration with the Loughborough University and funded by the UK's Engineering and Physical Research Council via a LOUGHBOROUGH UNIVERSITY Enterprise Projects Group grant.  
 
 
-### Step 1: Search for the Colouring London webpage and use the Welcome Page introductory links and the Menu button to find out more about the Colouring London platform and the Colouring Cities Research Programme.
+### Search for the Colouring London webpage and use the Welcome Page introductory links and the Menu button to find out more about the Colouring London platform and the Colouring Cities Research Programme.
 
 ![Screenshot 2023-01-10 at 08 56 03](https://user-images.githubusercontent.com/42236514/211924003-d0a89ed4-67fd-4445-9765-e2636ada4272.jpeg)
 
@@ -19,26 +19,25 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ***
 
-### Step 3: To view the planning section click on the green 'Planning Controls' button
+### To view the planning section click on the green 'Planning Controls' button
 
-
-![Screenshot 2023-01-10 at 09 00 23](https://user-images.githubusercontent.com/42236514/211511245-5203f4be-b4cc-49d1-a256-a00f34f88229.jpeg)
+![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212064590-b9322707-b1c1-4a7c-a5d0-dd56435e1331.jpeg)
 
 ***
 
-### Step 4: Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
+### Use tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light (light is better if you are editing)
 
 ![Screenshot 2023-01-10 at 09 25 58](https://user-images.githubusercontent.com/42236514/211513586-9d39cf7c-db3c-4d63-a29b-c92100764243.jpeg)
 
 ***
 
-### Step 5: Click on any building footprint to bring up all planning data options
+### Click on any building footprint to bring up all planning data options
 
 <img width="1169" alt="Screenshot 2023-01-11 at 09 41 28" src="https://user-images.githubusercontent.com/42236514/211772192-f379c755-917f-4f07-b5fd-ab30f8d9dc87.png">
 
 ***
 
-### Step 6: To view planning data from the GLA Planninghub awaiting approval, and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
+### To view planning data from the GLA Planninghub awaiting approval and under 12 months old, click on the 'Planning Application Information' option and select 'Current planning applications'
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
