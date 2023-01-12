@@ -25,7 +25,7 @@ The light background is better for editing and the dark better for viewing data 
 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
-You can also click the 'Show Layer Options' button to bring up more data visualisation options (also accessible via specific categories), and the dropdown button on the map keys themselves, if shown.
+You can also click the 'Show Layer Options' button to bring up data layer options. (These are also accessible via the 'Planning Zones' and ' Heritage assets and Protected Buildings' sections). Th dropdown button on the map keys if shown, also provides additional data visualisation layers.
 
 ![Image 12-01-2023 at 16 25](https://user-images.githubusercontent.com/42236514/212124910-5087800e-6344-42da-9d67-34f050246df1.jpg)
 
@@ -42,7 +42,7 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 
 ### 2.2. Click on any building footprint to bring up all planning data options
 
-The screen will show data for 'Planning application information' as the default. This is the first of the four planning data options.
+The maps interface will show 'Planning application information' data as the default. This is the one of four planning data options.
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
@@ -50,7 +50,7 @@ The screen will show data for 'Planning application information' as the default.
 
 ### 2.3. To view data on current applications and select 'Current planning applications' 
 
-This provides data on planning data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year old.
+The 'Current application' section (and the 'Past application' section) visualis planning data streamed from the GLA Planning London Datahub. 'Current applications' are classified within Colouring London as where the local authority's  decision date, _and_ its application registration date, are less than one year old.
 
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
