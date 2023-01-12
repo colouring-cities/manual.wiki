@@ -8,9 +8,7 @@ This page shows you how to use the Colouring London prototype's Planning Visuali
 
 ![Screenshot 2023-01-10 at 10 49 17](https://user-images.githubusercontent.com/42236514/212072381-266a7915-7e1a-4c96-ae2a-aec2e8ed823c.jpeg)
 
-
 ***
-
 
 ### 2. Sign-up to help add and check data, or just view our open data direct.
 
@@ -32,6 +30,7 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 ![Image 12-01-2023 at 16 25](https://user-images.githubusercontent.com/42236514/212124910-5087800e-6344-42da-9d67-34f050246df1.jpg)
 
 ***
+***
 
 ## Using the Planning Controls data category
 
@@ -39,9 +38,7 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
 
-
 ***
-
 
 ### 2. Click on any building footprint to bring up all planning data options
 
@@ -73,9 +70,9 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
-
 ***
 
+***
 
 ## Viewing Planning Zone data
 
@@ -89,10 +86,11 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 ***
 
+***
 
+## Viewing Heritage Assets and Building Protection data
 
-
- 
+### Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
 
 
 
