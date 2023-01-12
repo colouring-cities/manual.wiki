@@ -19,7 +19,7 @@ If you would like to edit, we avoid collection of personal data wherever possibl
 
 ***
 
-### 1.3. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
+### 1.3. Use interface features to search for a building, to zoom out to see the whole of London, or change the map background from dark to light.
 
 The light background is better for editing and the dark better for viewing data at city level. 
 
