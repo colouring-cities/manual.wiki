@@ -35,17 +35,21 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ## Using the Planning Controls data category
 
-### Step 1. To view the planning section click on the green 'Planning Controls' button.
+### 1. To view the planning section click on the green 'Planning Controls' button.
 
 ![Screenshot 2023-01-12 at 12 15 21](https://user-images.githubusercontent.com/42236514/212070780-aa2f7a6a-fb82-4964-bc2b-2892fccacb34.jpeg)
 
-### Step 2. Click on any building footprint to bring up all planning data options
+
+***
+
+
+### 2. Click on any building footprint to bring up all planning data options
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
 ***
 
-### Step 3. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
+### 3. Click on the 'Planning Application Information' option and select 'Current planning applications' to view planning applications data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year ago.
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
@@ -65,7 +69,7 @@ You can also click the 'Show Layer Options' button to bring up layer options (al
 
 ***
 
-### Step 4: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
+### 4: Click on 'Possible future applications' to colour in buildings where you think an application is likely to be submitted in future. 
 
 We are planning feature that allows these to fade in colour over time, as some applications may take many months/years to pre discussion with planning authorities before they become publicly visible.
 
