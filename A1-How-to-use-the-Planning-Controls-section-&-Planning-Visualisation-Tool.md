@@ -30,7 +30,7 @@ NB We don't collect any personal data and you only need to give us your email an
 ### Step 4. Use the tools highlighted to search for a building, to zoom out to see the whole of London, or change the map background from dark to light 
 ![Image 12-01-2023 at 13 11](https://user-images.githubusercontent.com/42236514/212075653-19ef9318-fc2f-49c3-a548-fcfe96c7d12c.jpg)
 
-Light is better if you are editing. You can also use dropdown arrow to 'Show Layers' button (these are also accessible under specific categories) and the dropdown arrow for options on the Map key
+Light is better if you are editing. You can also use dropdown arrow to 'Show Layers' button to bring up layer options (also accessible via specific categories), and on the Map key itself, where shown.
 
 
 
