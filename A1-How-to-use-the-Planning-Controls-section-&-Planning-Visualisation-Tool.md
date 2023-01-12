@@ -51,6 +51,7 @@ The screen will show data for 'Planning application information' as the default.
 ### 3. To view data on current applications and select 'Current planning applications' 
 
 This provides data on planning data from the GLA Planning London Datahub with both a decision date, _and_ a local authority registration date, less than year old.
+
 ![Image 11-01-2023 at 09 54](https://user-images.githubusercontent.com/42236514/211788672-ee28a87a-d5bc-4696-b7b2-42061385f604.jpg)
 
 ### 3a. See here for information on the Application Status, Application ID, Date of submission and date of decision, if available.
