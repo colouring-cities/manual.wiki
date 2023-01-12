@@ -75,13 +75,13 @@ We are planning feature that allows these to fade in colour over time, as some a
 
 ## Viewing Planning Zone data
 
-### Step 1. Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
+### Select the 'Planning Zone data' section and click on pink buttons to add your chosen layer/s to the map. 
 
-### Step 2. Use the mouse or + and - buttons on the map to zoom to see zones across London as a whole or for a specific area
+* Use the mouse or + and - buttons on the map to zoom to see zones across London as a whole or for a specific area. 
+* You will need to click the pink button again to remove the layer/s
+* You can also do turn layers on and off using the 'Show layer options' button on the map and you can just click any coloured category title to see layers overlaid in each. 
 
-### Step 3. You will need to click the pink button again to remove the layer/s
-
-You can also do turn layers on and off using the 'Show layer options' button on the map and you can just click any coloured category title to see layers overlaid in each. 
+![Screenshot 2023-01-12 at 17-09-20 Colouring London](https://user-images.githubusercontent.com/42236514/212135282-d61e040d-51ee-4fa7-b656-63195b11f768.jpeg)
 
 ***
 
