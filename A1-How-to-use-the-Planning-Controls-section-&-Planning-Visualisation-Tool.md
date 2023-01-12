@@ -42,7 +42,7 @@ You can also click the 'Show Layer Options' button to bring up more data visuali
 
 ### 2. Click on any building footprint to bring up all planning data options
 
-The screen will show data for 'Planning application status' as the default. This is the first of the four planning data options.
+The screen will show data for 'Planning application information' as the default. This is the first of the four planning data options.
 
 ![Screenshot 2023-01-11 at 09 41 28](https://user-images.githubusercontent.com/42236514/212094791-f34747db-dfb0-4e92-8d8c-cbc74bfc5d72.jpeg)
 
