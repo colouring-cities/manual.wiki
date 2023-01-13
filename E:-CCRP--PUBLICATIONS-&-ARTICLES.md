@@ -4,7 +4,7 @@
 
 ### Selected articles, academic papers, online interviews, presentations and other publicity links
 
-* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten) Tagesspiegel newspaper. Berlin, January 2023
+* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten) Tagesspiegel newspaper. Berlin, January 2023. Author: Madeleine Londene.
 
 * [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
