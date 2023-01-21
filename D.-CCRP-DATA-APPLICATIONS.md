@@ -18,7 +18,10 @@ Specific data applications/areas currently being explored by the CCRP, as part o
 * open footprint accuracy
 * use of feedback loops between automated and crowdsourcing to improve data accuracy
 * development of algorithms to automatically geolocate typologies and land uses
-governance models for data sharing architectures relating to physyical infrastructure
+* governance models for data sharing architectures relating to physical infrastructure
+* use and value of colour and design in collaborative maintenance physical infrastructure platforms 
+* provision of visual canvases for the collection of spatial statistics on city /site evolution by historians and local commuities
+* mechanisms for collecting and sharing statistical data on city/site evolution between the the humanities and science 
 * building attribute data standards
 * data ethics in relation to building attribute data platforms
 
