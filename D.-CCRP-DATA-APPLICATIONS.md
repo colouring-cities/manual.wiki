@@ -1,4 +1,4 @@
-This section is currently being edited. Open code for our Showcase section will in future allow users of Colouring Cities data, or of other similar attribute data (included restricted data), to both upload and access data visualisations and papers/report/website links to applications. 
+This section is currently being edited. Open code for our Showcase section will in future allow users of Colouring Cities data, or of other similar attribute data (including restricted data), to both upload and access data visualisations and papers/report/website links to applications. 
 
 ![showcasepage2017](https://user-images.githubusercontent.com/42236514/213858503-c4d0e8cd-9e47-4dae-a4a0-9e6e0d0d6dea.JPG)
 
