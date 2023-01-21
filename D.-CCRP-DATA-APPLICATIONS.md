@@ -2,7 +2,7 @@ This section is currently being edited. Open code for our Showcase section will 
 
 ![showcasepage2017](https://user-images.githubusercontent.com/42236514/213858503-c4d0e8cd-9e47-4dae-a4a0-9e6e0d0d6dea.JPG)
 
-* Specific data applications/areas currently being explored by the CCRP, as part of academic research collaborations, include:
+Specific data applications/areas currently being explored by the CCRP, as part of academic research collaborations, include:
 * energy and waste flows
 * participatory planning
 * 3D rule based modelling
