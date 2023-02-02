@@ -4,7 +4,7 @@
 
 ### Selected articles, academic papers, online interviews, presentations and other publicity links
 
-* [Global Infrastructure Hub. Annual Report 2022. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)G20 publication, January 2023
+* [Global Infrastructure Hub. Annual Report 2021-22. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
 
 * [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten) Tagesspiegel newspaper. Berlin, January 2023. Author: Madeleine Londene.
 
