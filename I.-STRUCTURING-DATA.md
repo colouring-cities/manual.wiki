@@ -12,11 +12,7 @@ The purpose of data capture can be summarised as follows:
 
 The process of data capture and classification within CCRP platforms collation is designed to support improved open standards by providing a consistent description of data applied across all CCRP platforms. This is necessary to  maximise usefulness, accessibility and interoperability across countries, systems and sectors as well as to minimise inconsistency and duplication, and create trusted, accurate data of value in diverse applications. 
 
-The CCRP works towards open standards for open data. Open standards should not be confused with open source code and data, which is free for anyone to use, update, and share as long as proper accreditation is given. 
-
-Claravine.com's site provides the following succinct introduction to  open standards:  'Both open standards and open source technology enable interoperability, innovation, and choice.. and ensure interoperability exists between hardware and software products. In addition, open standards can be freely adopted, implemented, and updated (i.e., SQL, PDF, and HTML).
-There are several definitions of “open standards,” each emphasizing a particular aspect of openness, such as the availability of the standard, the transparency of the creation process, and ownership of the standard’s rights. But generally speaking, open standards 
-According to the World Wide Web Consortium ([W3C](https://www.w3.org/)), a standard must meet the [following requirements](https://www.w3.org/2005/09/dd-osd.html) to earn the distinction of being an “open standard.”
+Open standards may be mandatory or voluntary and developed through a colaborative process involving multiple bodies or be produced by a singleorganisation.The CCRP works to the [World Wide Web Consortium's](https://www.w3.org/), open standard requirements of
 
 Transparency: The process, technical discussions, and meeting minutes are public and accessible.
 Relevance: Updates are initiated according to market needs; standards are available in multiple languages.
@@ -25,8 +21,8 @@ Fairness and consensus: Processes are impartial and guaranteed to be fair.
 Availability: Access to the standard is free from development through release.
 Maintenance: Testing and maintenance of standards is ongoing and collaborative.
 
-In practice, an open standard has different interpretations. Small commercial consortia design some. Others are developed through open and inclusive processes. Regulators impose specific standards, while others are voluntary.
-A single organization’s free and widely used specification could also be called an open standard'.
+The 
+
 
 This section contains information on:
 * **The three Divisions of CCRP data**
