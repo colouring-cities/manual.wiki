@@ -12,7 +12,7 @@ The purpose of data capture can be summarised as follows:
 
 The process of data capture and classification within CCRP platforms collation is designed to support improved open standards by providing a consistent description of data applied across all CCRP platforms. This is necessary to  maximise usefulness, accessibility and interoperability across countries, systems and sectors as well as to minimise inconsistency and duplication, and create trusted, accurate data of value in diverse applications. 
 
-Though the CCRP works on open standards for open data, open standards should not be confused with open source, which refers to software that is free for anyone to use, update, and share as long as proper accreditation is given. 
+The CCRP works towards open standards for open data. Open standards should not be confused with open source code and data, which is free for anyone to use, update, and share as long as proper accreditation is given. 
 
 Claravine.com's site provides the following succinct introduction to  open standards:  'Both open standards and open source technology enable interoperability, innovation, and choice.. and ensure interoperability exists between hardware and software products. In addition, open standards can be freely adopted, implemented, and updated (i.e., SQL, PDF, and HTML).
 There are several definitions of “open standards,” each emphasizing a particular aspect of openness, such as the availability of the standard, the transparency of the creation process, and ownership of the standard’s rights. But generally speaking, open standards 
