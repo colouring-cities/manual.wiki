@@ -13,7 +13,7 @@ The purpose of data capture can be summarised as follows:
 The process of data capture and classification within CCRP platforms collation is designed to support improved open standards by providing a consistent description of data applied across all CCRP platforms. 
 
 Open standards for data are defined by the ODI as 'reusable agreements that make it easier for people and organisations to publish, access, share and use better quality data'.https://standards.theodi.org/
-Open standards may be mandatory or voluntary and developed through a collaborative process involving multiple bodies or be produced by a singleorganisation.The CCRP works to the [World Wide Web Consortium's](https://www.w3.org/), open standard requirements of
+Open standards may be mandatory or voluntary and developed through a collaborative process involving multiple bodies or be produced by a single organisation.They may result in open data, shared or closed data  CCRP works to develop Open Standards for open data relating to the building stock through CCRP platforms. [World Wide Web Consortium's](https://www.w3.org/), open standard requirements of
 
 Transparency: The process, technical discussions, and meeting minutes are public and accessible.
 Relevance: Updates are initiated according to market needs; standards are available in multiple languages.
@@ -22,11 +22,16 @@ Fairness and consensus: Processes are impartial and guaranteed to be fair.
 Availability: Access to the standard is free from development through release.
 Maintenance: Testing and maintenance of standards is ongoing and collaborative.
 
-The United Nations defines Open Standards as standards made available to the general public and developed (or approved) and maintained via a collaborative and consensus-driven process https://www.itu.int/en/ITU-T/ipr/Pages/open.aspx
+The United Nations defines Open Standards as standards made available to the general public and developed (or approved) and maintained via a collaborative and consensus-driven process https://www.itu.int/en/ITU-T/ipr/Pages/open.aspx The ODI recommends that standards are openly licensed and are collaboratively designed using open, public processes.
 
-The 
-![image](https://user-images.githubusercontent.com/42236514/217382534-f81ea01d-e3cd-4873-8cd0-dc686c273fb2.png)
-The Open Data Institute a handbook for open standards https://standards.theodi.org/
+The CCRP develops Open Standards
+*     agree on common models or a common language
+*     share information consistently
+*     make combining information simpler and more streamlined
+*     support positive social change
+*     implement policy or legislation
+*     promote common understanding and shared vision
+
 
 
 This section contains information on:
