@@ -10,16 +10,23 @@ The purpose of data capture can be summarised as follows:
 * **to monitor the performance and change to the physical state of buildings to improve their quality and energy efficiency, and to support disaster management**
 * **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in collaborative maintenance of open data platforms and in complex problem solving, pattern interpretation, and spatial analysis relating to building stocks**.
 
-The process of data capture and classification within CCRP platforms collation is designed to support improved data standards by providing a consistent description of data applied across all CCRP platforms. This is necessary to  maximise usefulness, accessibility and interoperability across countries, systems and sectors as well as to minimise inconsistency and duplication, and create trusted, accurate data of value in diverse applications. The key questions asked during this process is
+The process of data capture and classification within CCRP platforms collation is designed to support improved open standards by providing a consistent description of data applied across all CCRP platforms. This is necessary to  maximise usefulness, accessibility and interoperability across countries, systems and sectors as well as to minimise inconsistency and duplication, and create trusted, accurate data of value in diverse applications. 
 
-What are the smallest number of data categories required, for which consistent data can be captured across countries to support the CCRP's aims?
-What are the types of data fields you want to collect
-How these relate to each other
-What metrics and formats required?
-Are there validation rules?  If the data type in a field needs to be a key, date, text, integer, part of a list, etc.
-How are data verified? 
-What are limitations in using data?
-How easy is it use the data across systems?
+Though the CCRP works on open standards for open data, open standards should not be confused with open source, which refers to software that is free for anyone to use, update, and share as long as proper accreditation is given. 
+
+Claravine.com's site provides the following succinct introduction to  open standards:  'Both open standards and open source technology enable interoperability, innovation, and choice.. and ensure interoperability exists between hardware and software products. In addition, open standards can be freely adopted, implemented, and updated (i.e., SQL, PDF, and HTML).
+There are several definitions of “open standards,” each emphasizing a particular aspect of openness, such as the availability of the standard, the transparency of the creation process, and ownership of the standard’s rights. But generally speaking, open standards 
+According to the World Wide Web Consortium ([W3C](https://www.w3.org/)), a standard must meet the [following requirements](https://www.w3.org/2005/09/dd-osd.html) to earn the distinction of being an “open standard.”
+
+Transparency: The process, technical discussions, and meeting minutes are public and accessible.
+Relevance: Updates are initiated according to market needs; standards are available in multiple languages.
+Openness: Participation is open to everyone on a worldwide scale.
+Fairness and consensus: Processes are impartial and guaranteed to be fair.
+Availability: Access to the standard is free from development through release.
+Maintenance: Testing and maintenance of standards is ongoing and collaborative.
+
+In practice, an open standard has different interpretations. Small commercial consortia design some. Others are developed through open and inclusive processes. Regulators impose specific standards, while others are voluntary.
+A single organization’s free and widely used specification could also be called an open standard'.
 
 This section contains information on:
 * **The three Divisions of CCRP data**
@@ -29,6 +36,15 @@ This section contains information on:
 * **Standards, Formatting, and validation rules
 * **Verification
 * **Discussion, limitations, and next steps**
+
+What are the smallest number of data categories required, for which consistent data can be captured across countries to support the CCRP's aims?
+What are the types of data fields you want to collect
+How these relate to each other
+What metrics and formats required?
+Are there validation rules?  If the data type in a field needs to be a key, date, text, integer, part of a list, etc.
+How are data verified? 
+What are limitations in using data?
+How easy is it use the data across systems?
 
 ## **Data divisions**
 Building data captured by the CCRP falls within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the programme will remain on the building stock. Three divisions of building data are collected. These relate to the current composition of the stock, its quality and performance, and its short-term and long-term dynamic behaviour. Each/all of the three divisions has been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
