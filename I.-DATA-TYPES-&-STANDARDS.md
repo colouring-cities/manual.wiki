@@ -10,11 +10,24 @@ The purpose of data capture can be summarised as follows:
 * **to monitor the performance and change to the physical state of buildings to improve their quality and energy efficiency, and to support disaster management**
 * **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in collaborative maintenance of open data platforms and in complex problem solving, pattern interpretation, and spatial analysis relating to building stocks**.
 
-This section contains information on the following:
-* **Divisions of building attribute data captured**
-* **Choice of main categories and subcategories of building attribute captured and category links**
+The process of data capture and classification within CCRP platforms collation is designed to support improved data standards by providing a consistent description of data applied across all CCRP platforms. This is necessary to  maximise usefulness, accessibility and interoperability across countries, systems and sectors as well as to minimise inconsistency and duplication, and create trusted, accurate data of value in diverse applications. The key questions asked during this process is
+
+What are the smallest number of data categories required, for which consistent data can be captured across countries to support the CCRP's aims?
+What are the types of data fields you want to collect
+How these relate to each other
+What metrics and formats required?
+Are there validation rules?  If the data type in a field needs to be a key, date, text, integer, part of a list, etc.
+How are data verified? 
+What are limitations in using data?
+How easy is it use the data across systems?
+
+This section contains information on:
+* **The three Divisions of CCRP data**
+* **Main categories and subcategories of building attribute captured and category links**
 * **Structuring of categories within the 12-category-grid**
-* **Methods used for category selection**
+* **Methods used for category and subcategory selection**
+* **Standards, Formatting, and validation rules
+* **Verification
 * **Discussion, limitations, and next steps**
 
 ## **Data divisions**
@@ -29,13 +42,13 @@ Division 2 comprises data on how well these buildings work in socio-cultural, ec
 * **Division 3**: Data on the **Dynamic behaviour of typologies and sites**.
 Division 3 comprises data on historical change in stocks to enable current change to be more easily tracked (What? Where? How much? How fast?),  and cycles, patterns and constraints/opportunities for the the future to be better understood. Of critical importance is to understand the operation of the stock as a system and underlying rules of change in relation to its component parts to improve long-term strategies, and to provide both data and rules for stock forecasting models that are as accurate as possible.  Data collected includes short-term dynamics data, under planning, on new builds and demolitions, designation data (indicating locations with development constraints/where churn in the stock is consciously slowed), and long-term dynamics data on lifespans of all demolished buildings on sites (involving the capture from historians of construction and demolition dates, and location information, for all demolished buildings ever built), from which typology/building survival rates and reasons for resilience/vulnerability can be assessed. Information on dynamic characteristics (and anticipated future dynamic behaviour) of the urban tissue (i.e. the type of building-plot-street network configuration is also captured.
 .
-* **Division and main subject areas/data categories**
-Data relating to these three division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Use', 'Type', 'Age', 'Size', 'Construction', 'Streetscape', 'Team','Planning','Sustainability', 'Dynamics' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Each main category is discussed individually in Sections UI-U12. 
+* **Main data categories within Divisions**
+Data relating to these three Division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Use', 'Type', 'Age', 'Size', 'Construction', 'Streetscape', 'Team','Planning','Sustainability', 'Dynamics' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Each main category is discussed individually in Sections UI-U12. 
 
 ## **Choice of main subject categories**
 The selecting and structuring of the main data categories has been the most complex aspect of content design. 12 main subject categories have been selected into which all data subcategories, relating to each of the three divisions, can be easily stored. 
 
-The distribution of data relating to each of the three divisions across 12 subject categories is as follows:
+The distribution of data relating to each of the three Divisions across 12 main categories is as follows:
 * Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
 * Building performance, state & quality: 'Team', 'Sustainability' & 'Community'
 * Dynamic behaviour: 'Planning' and 'Dynamics.
