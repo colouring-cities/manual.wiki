@@ -7,7 +7,7 @@ The Colouring Cities Research Programme (CCRP) has been set up at the [Alan Turi
 
 The CCRP involves the development of an international network of academic institutions, each working to harness and collate the knowledge and data held by stakeholders at country level. CCRP academic partners co-work on reproducible open-source code for open data platforms designed to collect, create, collate, improve, visualise and release spatial data on the composition, dynamics and performance of buildings stocks at building level. Platforms also look to tackle common problems with building stock data including data fragmentation, incompleteness, inaccessibility, inconsistency of quality and formatting, lack of comprehensive geographic coverage and granularity and of spatiotemporal data, as well as data issues relating to the security and privacy of platform users and building occupiers. The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/welcome.htmlsupport) which looks to advance reproducible, ethical and collaborative data science.  
 
-CCRP platforms each experiment with over [50 types](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection)of spatial data. These are grouped into 12 main categories: Building Location/ID, Use, Type, Age, Size, Contruction/materials, Street context, Team, Planning, Sustainability, Dynamics (including building lifespan and site history data) and Community. Choice of subcategories is based on scientific research needs, live platform testing and stakeholder consultation. Decisions to capture and visualise datasets are also assessed on a case by case basis against potential ethical/safety concerns. Four methods of data capture are tested: bulk upload of open public datasets, live streaming from public sources, and computational generation using inference- all moderated by academic platform hosts, and crowdsourcing at building level,contributed and verified by diverse stakeholders. Examples of applications for which data are being collected are provided [here](https://github.com/colouring-cities/manual/wiki/D.-CCRP-DATA-APPLICATIONS).
+CCRP platforms each experiment with over [50 types](https://github.com/colouring-cities/manual/wiki/F.-Data-category-selection)of spatial data. These are grouped into 12 main categories: Building Location/ID, Use, Type, Age, Size, Contruction/materials, Street context, Team, Planning, Sustainability, Dynamics (including building lifespan and site history data) and Community. Choice of subcategories is based on scientific research needs, live platform testing and stakeholder consultation. Decisions to capture and visualise datasets are also assessed on a case by case basis against potential ethical/safety concerns. Four methods of data capture are tested: bulk upload of open public datasets, live streaming from public sources, and computational generation using inference- all moderated by academic platform hosts, and crowdsourcing at building level, contributed and verified by diverse stakeholders. 
 
 ![screenshot](https://user-images.githubusercontent.com/42236514/184353478-b79775c7-431d-4cf8-b77f-087c4c594712.JPG)
 
@@ -25,13 +25,13 @@ The CCRP
 
 •	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, using open data methods and principles. 
 
-•	supports the development of a network of platforms that together help build a global open database on the building stock which allows for rapid insights into patterns occurring across countries, using AI and machine learning, to accelerate urban problems solving exploitation. 
+•	supports the development of a network of platforms that together help build a global open database on the building stock which allows for rapid insights into patterns occurring across countries, using AI and machine learning, and the development of digital twins facilitating exploration of the dynamic behaviour of building stocks. 
 
 •	demonstrates the value, efficiency and trustworthiness of using an academic governance models to oversee development and management of open building attribute data platforms able to support diverse research programmes. 
 
 •	brings together knowledge and data about buildings and city form, from across countries and sectors to facilitate global cooperation on solving knotty urban problem. The research programme is open to international public academic institution partner and focuses on the free flow of expertise and skills on stocks, maintaining platform values and protocols, and seeing consistency of data across countries for use in collaborative research.
 
-•	innovates and adds value through developing open tools to support cross sector collaborative research in data science 
+•	innovates and adds value through developing open tools that support cross sector collaborations in complex urban problem solving,    and illustrates the importance in urban problem solving of collaboration between science, humanities and the arts.
 
 *       promotes a model for informal non-competitive, inclusive, international research collaborations run by academic researchers interested in the use of open data to improve the quality, resilience and sustainability of building stocks, to the free flow of research expertise and learning across countries.
 
@@ -39,7 +39,7 @@ The CCRP
 
 •	prioritises the well-being of platform users and building occupier well-being, and works to advance debate on data ethics relating to the release of building attribute data. 
 
-•	illustrates the importance in urban problem solving of collaboration between science, humanities and the arts.
+
 
 
 ## **International participants**
