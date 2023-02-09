@@ -25,7 +25,7 @@ The CCRP
 
 •	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, using open data methods and principles. 
 
-•	supports the development of a network of platforms that together help build a global open database on the building stock which allows for rapid insights into patterns occurring across countries, using AI and machine learning, and the development of digital twins facilitating exploration of the dynamic behaviour of building stocks. 
+•	supports the development of a network of platforms that together help build a global open database on the building stock which allows for rapid insights into patterns occurring across countries, using AI and machine learning, and develops digital twins that facilitate exploration of the dynamic behaviour of building stocks. 
 
 •	demonstrates the value, efficiency and trustworthiness of using an academic governance models to oversee development and management of open building attribute data platforms able to support diverse research programmes. 
 
@@ -33,7 +33,7 @@ The CCRP
 
 •	innovates and adds value through developing open tools that support cross sector collaborations in complex urban problem solving,    and illustrates the importance in urban problem solving of collaboration between science, humanities and the arts.
 
-*       promotes a model for informal non-competitive, inclusive, international research collaborations run by academic researchers interested in the use of open data to improve the quality, resilience and sustainability of building stocks, to the free flow of research expertise and learning across countries.
+•.      promotes a model for informal non-competitive, inclusive, international research collaborations run by academic researchers interested in the use of open data to improve the quality, resilience and sustainability of building stocks, to the free flow of research expertise and learning across countries.
 
 •	tests diverse methods of data capture (e.g. crowdsourcing, bulk upload, live streaming and computational methods), and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage as diverse a group pf stakeholders as possible in sharing knowledge and data.
 
