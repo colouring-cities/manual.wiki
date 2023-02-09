@@ -17,6 +17,30 @@ Types of data captured by CCRP platforms within these twelve categories, and exa
 
 ## **Mission Statement**
 
+The CCRP
+
+•	advocates for open data access to building level data on building stocks to help produce more equitable, resilient and sustainable cities in line with UN New Urban Agenda goals
+
+•	puts improvements to citizen well-being, through improvements to the quality and sustainability of the building stock, at the heart of its work.
+
+•	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, using open data methods and principles. 
+
+•	supports the development of a network of platforms that together help build a global open database on the building stock which allows for rapid insights into patterns occurring across countries, using AI and machine learning, to accelerate urban problems solving exploitation. 
+
+•	demonstrates the value, efficiency and trustworthiness of using an academic governance models to oversee development and management of open building attribute data platforms able to support diverse research programmes. 
+
+•	brings together knowledge and data about buildings and city form, from across countries and sectors to facilitate global cooperation on solving knotty urban problem. The research programme is open to international public academic institution partner and focuses on the free flow of expertise and skills on stocks, maintaining platform values and protocols, and seeing consistency of data across countries for use in collaborative research.
+
+•	innovates and adds value through developing open tools to support cross sector collaborative research in data science 
+
+*       promotes a model for informal non-competitive, inclusive, international research collaborations run by academic researchers interested in the use of open data to improve the quality, resilience and sustainability of building stocks, to the free flow of research expertise and learning across countries.
+
+•	tests diverse methods of data capture (e.g. crowdsourcing, bulk upload, live streaming and computational methods), and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage as diverse a group pf stakeholders as possible in sharing knowledge and data.
+
+•	prioritises the well-being of platform users and building occupier well-being, and works to advance debate on data ethics relating to the release of building attribute data. 
+
+•	illustrates the importance in urban problem solving of collaboration between science, humanities and the arts.
+
 
 ## **International participants**
 The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. Colouring Cities Research Programme platforms are currently being built by academic institutions in eight countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON), and [Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
