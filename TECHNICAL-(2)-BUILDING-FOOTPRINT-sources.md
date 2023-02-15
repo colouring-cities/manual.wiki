@@ -18,7 +18,7 @@ The Colouring London prototype has since 2016 used [Ordnance Survey MasterMap po
 
 OS historical building footprints can also be matched at c 20 year increments for well over a hundred years. This means we can explore the stock as a slow moving system, and  study locked-in patterns and cycles occurring in London over very long periods of time, as well as use findings to support predictive modelling re future spatial dynamics of the domestic and non-domestic stock. This wealth of historical datasets at building level will not be available to many international partners. Their use also demonstrates the value of create accessible archives of longitudinal digital footprint data going forward. 
 
-OSMM footprints are however only permitted for use by Colouring Britain in a limited number of cities. Colouring Britain will therefore use Microsoft/Bing open footprints for the majority of buildings with an option to use OSMM as well in OS permitted locations 
+OSMM footprints are however only permitted for use by Colouring Britain in a limited number of cities. Colouring Britain will therefore use [Microsoft Bing footprints](https://www.microsoft.com/en-us/maps/building-footprints) for the majority of buildings with an option to use OSMM as well in OS permitted locations 
 
 ![Chapter 6 street networks](https://user-images.githubusercontent.com/42236514/186205571-30da7113-b8c8-45d2-bf26-b3f6e50123ec.JPG)
 
