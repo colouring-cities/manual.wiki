@@ -43,7 +43,8 @@ The CCRP
 ## **International participants**
 The CCRP is made up of a rapidly expanding group of international public academic institutions interested in testing Colouring Cities' code and in developing and managing platforms to support common research goals. Within each country multiple collaborations with diverse stakeholders are also being developed. Colouring Cities Research Programme platforms are currently being built by academic institutions in eight countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
 
-![Capture](https://user-images.githubusercontent.com/42236514/165984811-f505d635-483c-4a10-8690-862b76ec1388.JPG)
+<img width="377" alt="Screenshot 2023-02-16 at 13 09 44" src="https://user-images.githubusercontent.com/42236514/219373993-028f09aa-aba7-4ba7-92a7-07cf323e5896.png">
+
 
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
 * **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute (Urban Analytics Programme) 
@@ -59,16 +60,12 @@ Each Colouring Cities platform is at a different stage of development. We antici
 
 We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh. See here for further information on [CCRP international partners and CCRP platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
-<img width="377" alt="Screenshot 2023-02-16 at 13 09 44" src="https://user-images.githubusercontent.com/42236514/219373993-028f09aa-aba7-4ba7-92a7-07cf323e5896.png">
-
-
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
 
 
 ## **Funding update**
-Between 2016 and 2022 over £1,000,000 has secured in research grants to support the Colouring Cities Research Programme and the Colouring London prototype. This _excludes_ significant amounts of help-in-kind and donated resources. Individual grants secured by countries are recorded on dedicated partner pages within the Open Manual 
+Since 2016  over £1,000,000 of research funding has been secured across countries for Colouring Cities research. Research grant are also approximately equal to help-in-kind provided by academic institutions and stakeholder partners at country level. In the Uk for example Ordnance Survey has provided access to resources of a value of c£50,000 a year since 2016 for Colouring London/Britain research.Individual grants secured by countries are recorded on dedicated CCRP partner pages within the Open Manual 
 
-![CCRP funding excel sheet](https://user-images.githubusercontent.com/42236514/167422978-f0bd7c0c-8c30-4819-b7fb-b04e95133e74.JPG)
 
 ## Highlights October 2022-Jan 2023 include:
 
