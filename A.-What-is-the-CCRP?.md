@@ -65,6 +65,9 @@ Colouring Cities Research Programme platforms are currently being built by acade
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
 
+![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
+
+
 The CCRP uses a low maintenance [academic governance model](https://github.com/colouring-cities/manual/wiki/D.-Governance,-funding-and-maintenance-model) ito maximise platform efficiency, quality and longevity and to oversee a clear ethical framework for the collection and use of data about the building stock. The illustration below shows the current relationship between the Alan Turing Institute, CCRP international partners, and stakeholders/data contributors currently. The CCRP is also currently testing whether Programme oversight could involve an 1-2 year rotation of chairing between CCRP academic partners. The collaborative maintenance model allows knowledge and information to inputted by individuals and organisations, at national, regional and local level  at a time and scale that suits them. Data accuracy is maximised through feedback loops between data capture methods and a range of verification features.  
 
 ![governance model](https://user-images.githubusercontent.com/42236514/170485520-93be5055-b2c5-44c7-b6a9-ee9f9f2eeb72.JPG)
@@ -97,14 +100,6 @@ CCRP data are being collected across countries ready for use in a wide range of 
 Examples of applications in which Colouring London data have been tested include: [Procedural London](https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142), visualisation of Greater London Authority Planning data, commercial 3D city model development(VuCity mobile app). In Australia, Colouring Australia development is being funded as part of the [Australian Housing Data Analytics Platform](https://www.ahdap.org/)and in Germany,[Colouring Dresden](https://www-ioer-de.translate.goog/projekte/colouring-dresden?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc), it is being experimented with as an open citizen science platform supporting climate-friendly architecture. 
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
-
-![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
-
- 
-
-![image](https://user-images.githubusercontent.com/42236514/184330124-26de8fff-f7e5-4e59-a1ec-334c4c9f4085.png)
-
-![image](https://user-images.githubusercontent.com/42236514/184330238-45b35bbf-6a94-4005-965a-fc6373845270.png)
 
 
  ## ** Context**
