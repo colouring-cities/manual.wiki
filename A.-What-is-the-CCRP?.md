@@ -59,6 +59,9 @@ Each Colouring Cities platform is at a different stage of development. We antici
 
 We are also currently discussing potential collaboration  with The Colour Research Institute, China Academy of Art and academic institutions in Switzerland, Vietnam and Bangladesh. See here for further information on [CCRP international partners and CCRP platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
+<img width="377" alt="Screenshot 2023-02-16 at 13 09 44" src="https://user-images.githubusercontent.com/42236514/219373993-028f09aa-aba7-4ba7-92a7-07cf323e5896.png">
+
+
 ![col](https://user-images.githubusercontent.com/42236514/161934798-6440c503-891a-428a-ab08-d4ab476929da.JPG)
 
 
