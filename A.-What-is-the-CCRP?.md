@@ -76,7 +76,7 @@ Each Colouring Cities platform is currently at a different stage of development.
 
 
 ## **Funding**
-Since 2016 over £1,000,000 of research funding has been secured across countries for Colouring Cities research. Research grant are also approximately equal to help-in-kind provided by academic institutions and stakeholder partners at country level. In the UK Ordnance Survey has provided access to resources of a value of c£50,000 a year since 2016 towards prototype research. Individual grants secured by individual countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. 
+Since 2016 over £1,000,000 of research funding has been secured, across countries, for Colouring Cities research. Help-in-kind of a similar value has also been provided during the same period by academic partners and stakeholders. (In the UK for example Ordnance Survey has given access to resources valued c£50,000 a year since 2016 for Colouring London prototype research). Individual grants secured by countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. 
 
 
 ## Highlights October 2022-Jan 2023 include:
