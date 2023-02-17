@@ -79,15 +79,15 @@ Each Colouring Cities platform is currently at a different stage of development.
 Since 2016 over £1,000,000 of research funding has been secured, across countries, for Colouring Cities research. Help-in-kind of a similar value has also been provided during the same period by academic partners and stakeholders. (In the UK for example Ordnance Survey has given access to resources valued c£50,000 a year since 2016 for Colouring London prototype research). Individual grants secured by countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. 
 
 
-## Highlights October 2022-Jan 2023 include:
+## Highlights October 2022-Jan 2023:
 
-*   The launch of Colouring Australia in Sydney at the 7th Smart Data Smart Cities & 17th 3D GeoInfo Conference (Oct 2022)
+*   Launch of Colouring Australia in Sydney at the 7th Smart Data Smart Cities & 17th 3D GeoInfo Conference (Oct 2022)
 
 *   Colouring Dresden awarded 50K euro prize funded by The Federal Ministry of Education and Research (Dec 2022)
 
 *   Colouring Sweden receives seed funding to begin construction of demonstration platform (Jan 2023)
 
-*   Release of open source code by The Alan Turing Institute to enable streaming of planning application data into footprints and colour-coding by progress status (Jan 2023)
+*   Release of open source code by The Alan Turing Institute to test the first streaming of UK planning application data into footprints and colour-coding by progress status (Jan 2023)
 
 *   Reference to the CCRP in the Global Infrastructure Hub's (G20) Annual report (Jan 2023)
 
