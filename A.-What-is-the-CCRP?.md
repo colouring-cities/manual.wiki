@@ -39,7 +39,7 @@ The Colouring Cities Research Programme
 
 •	tests diverse methods of data capture (e.g. crowdsourcing, bulk upload, live streaming and computational methods), and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage as diverse a group pf stakeholders as possible
 
-•	innovates and adds value through developing open tools that support cross sector collaborations in complex urban problem solving,    and illustrates the importance in urban problem solving of collaboration between science, humanities and the arts.
+•	innovates and adds value through developing open tools that support cross sector collaborations in complex urban problem solving,    and illustrates the importance of collaboration between science, humanities and the arts.
 
 •.      promotes a model for informal non-competitive, inclusive, international research collaborations run by academic researchers interested in the use of open data to improve the quality, resilience and sustainability of building stocks, and in promoting the free flow of research expertise and learning across countries.
 
