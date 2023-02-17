@@ -8,11 +8,15 @@ The Turing's [mission](https://www.turing.ac.uk/about-us) is to make great leaps
 
 The CCRP is a branded research programme that brings together academic institutions involved in building stock research from across countries, to co-work on Colouring Cities open-source code, and to set-up and run Colouring Cities platforms. Each platform is managed and funded independently by CCRP partners at country level, and follow an agreed set of [protocols](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates). The CCRP releases its core code, and additional country specific code, via GitHub, and open data are made accessible via its network of platforms. The CCRP also works to promote ethical, reproducible, and collaborative data science, as set out in [The Turing Way](https://the-turing-way.netlify.app/welcome.htmlsupport).
 
+
 <img width="1343" alt="Screenshot 2023-02-14 at 09 01 39" src="https://user-images.githubusercontent.com/42236514/219424230-6f010850-8324-47e5-b3d7-53c625e0c5fb.png">
+
 
 Colouring Cities platforms collect, collate, visualise, verify, and release over 125 categories of spatial building attribute data. These are grouped into the 12 subject areas shown below. Selection of subcategories is based on extensive analysis of academic papers relating to sustainability science, urban science and urban complexity, and on UK stakeholder consultation, CCRP partner consultation and live platform testing. New subcategories are added in consultation with CCRP academic partners. Four data capture methods are tested: bulk upload of open public datasets, live streaming from public sources, computational generation using inference (with upload moderated by academic partners), and crowdsourcing at building level, contributed and verified by diverse stakeholders. Through this process issues including data fragmentation, incompleteness, inaccessibility, aggregation and inconsistency, security and privacy are explored and addressed. Data accuracy is maximised through feedback loops between data capture methods and through verification features.  
 
+
 <img width="465" alt="Screenshot 2023-02-16 at 12 46 24" src="https://user-images.githubusercontent.com/42236514/219368623-5129b306-f6f3-4d39-be9b-b86170ce6f14.png">
+
 
 Colouring Cities platforms use building footprints, of the highest quality, openness and geographic coverage available, as their basic building block. As well as providing information on the shape and size of buildings, footprints act as mini filing cabinets, allowing information on buildings to be easily captured, collated, verified and visualised. The co-creation of maps through the colouring in of footprints using knowledge is a key feature of platform design. 
 
