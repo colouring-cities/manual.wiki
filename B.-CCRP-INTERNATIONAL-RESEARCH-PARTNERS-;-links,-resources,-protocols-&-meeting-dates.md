@@ -2,9 +2,9 @@
 
 ## **1. CCRP research partners/platform hosts**
 
-The Colouring Cities Research Programme (CCRP) is a branded academic research programme, managed by the Alan Turing Institute, that supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code. The Programme works  to facilitate knowledge sharing about building stocks across countries - to help improve their quality, sustainability, efficiency and resilience, and to advance United Nations' global sustainability goals - by increasing the availability of building attribute data. The collective aim of CCRP academic partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, precision and standardisation of open spatial data available on stocks, at building level.
+The Colouring Cities Research Programme (CCRP) is a branded academic research programme, overseen by the Alan Turing Institute, that supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code. The Programme works  to facilitate knowledge sharing about building stocks across countries - to help improve their quality, sustainability, efficiency and resilience, and to advance United Nations' global sustainability goals - by increasing the availability of building attribute data. The collective aim of CCRP partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, precision and of open spatial data available on stocks, at building level able to be shared and compared across countries.
 
-Current CCRP partners are as follows. (All CCRP platforms are at different stages of development): 
+Current CCRP partners are as follows. All CCRP platforms are at different stages of development. Click on links for dedicated country pages: 
 
 [COLOURING AUSTRALIA](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA): The Cities Future Research Centre at the University of New South Wales.
 
