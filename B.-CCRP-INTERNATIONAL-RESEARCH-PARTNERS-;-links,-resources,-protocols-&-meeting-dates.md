@@ -120,6 +120,16 @@ CCRP partners sign up to the following protocols. Protocols enable academic team
 ## **5. CCRP Meeting dates 2022**
 Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. Longer meetings will be held twice a year for CCRP members, from 2023, to which guest speakers will also invited.
 
+
+Scheduled meeting dates 2023:
+
+| Date          | Time      | Audience
+|---------------|-----------|----------------------
+| 30 March      | 7-8am GMT | PIs
+
+
+2022
+
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
 | 20 April      | 7-8am GMT | Principal and Co-investigators
@@ -129,14 +139,7 @@ Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Col
 | 7 September   | 7-8am GMT | Software Engineers
 | 5 October     | 7-8am GMT | Principal and Co-investigators
 | 6 December    | 7-8am GMT | Principal and Co-investigators
-| tbc December  | tbc       | Software Engineers
 
-Scheduled meeting dates 2023:
-
-| Date          | Time      | Audience
-|---------------|-----------|----------------------
-| 6 February    | 7-8am GMT | PIs
-| 30 March      | 7-8am GMT | PIs
 
 
 
