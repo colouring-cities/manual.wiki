@@ -30,7 +30,6 @@
 
 * Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
 
-
 ### Citations
 
 
