@@ -26,7 +26,7 @@
 
 * The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
 
-* [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Centre for Digital Built Britain, University of Cambridge, January 2021, case study;
+* [Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). January 2021;
 
 * [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
 
