@@ -20,7 +20,7 @@
 
 * [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
-* [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
+* [_Made at University College London_](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
 
 * The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
 
