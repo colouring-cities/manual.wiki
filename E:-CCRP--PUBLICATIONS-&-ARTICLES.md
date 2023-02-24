@@ -2,7 +2,9 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Selected articles, academic papers, online interviews, presentations/events and other publicity links
+### Selected articles, academic papers, online interviews, presentations/events and other publicity links\
+
+
 
 * _[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science)_ Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023
 
@@ -48,6 +50,8 @@
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
 ### Selected talks and interviews
+
+* Due 27th/28th April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Speaker. 
 
 * [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
 
