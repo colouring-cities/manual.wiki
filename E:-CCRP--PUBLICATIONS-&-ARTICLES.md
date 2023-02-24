@@ -2,10 +2,9 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Selected articles, academic papers and events - in date order
+### Selected articles and events 
 
 * Due April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
-
 
 * Due March 2023_[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science)_ Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023
 
@@ -17,7 +16,6 @@
 
 * [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
 
-
 * [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
 * [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
@@ -28,9 +26,27 @@
 
 * _[Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
+* [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
+
+* [3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
+
 * [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
 
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
+
+* [Networked Complexity – COVID 19. American University of Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
+
+* [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
+
+* [Land Use Symposium ILUS, Paris](http://ilus2019.ioer.info/2019). Talk 2019; 
+
+* [Royal Town Planning Institute Annual Summit, London](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
+
+* [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
+
+* [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/). Talk and panel, 2017.
+
+### Academic papers 
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
@@ -41,7 +57,6 @@
 * Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
 
 ### Citations
-
 
 * See 'Colouring Australia: Roper, Hudson, Peterson, Pettit, Russell, Ng, 2022;
 
@@ -56,24 +71,6 @@
 * Pettit, Liu, Rennie, Goldenfein and Glakin: Understanding the disruptive technology ecosystem in Australian urban and housing contexts: a roadmap, 2018  https://www.researchgate.net/publication,/328492947_Understanding_the_disruptive_technology_ecosystem_in_Australian_urban_and_housing_contexts_A_roadmap
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
-
-### Other selected Colouring London talks 2017-20
-
-* [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
-
-* [3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
-
-* [Networked Complexity – COVID 19. American University of Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
-
-* [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
-
-* [Land Use Symposium ILUS, Paris](http://ilus2019.ioer.info/2019). Talk 2019; 
-
-* [Royal Town Planning Institute Annual Summit, London](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
-
-* [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
-
-* [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/). Talk and panel, 2017.
 
 
 ***
