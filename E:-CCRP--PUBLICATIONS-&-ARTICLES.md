@@ -2,11 +2,12 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Selected articles, academic papers, online interviews, presentations/events and other publicity links\
+### Selected articles, academic papers and events - in date order
+
+* Due April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
 
 
-
-* _[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science)_ Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023
+* Due March 2023_[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science)_ Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023
 
 * [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
 
@@ -14,9 +15,16 @@
 
 * [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
 
+* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
+
+
 * [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
 * [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
+
+* [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
+
+* The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
 
 * [Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london). Centre for Digital Built Britain, University of Cambridge, January 2021, case study;
 
@@ -49,15 +57,7 @@
 
 * Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
-### Selected talks and interviews
-
-* Due 27th/28th April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
-
-* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
-
-* [Made at University College London](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
-
-* The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
+### Other selected Colouring London talks 2017-20
 
 * [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
 
