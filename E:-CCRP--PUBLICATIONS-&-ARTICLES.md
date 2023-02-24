@@ -28,23 +28,23 @@
 
 * [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
 
-* [3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
+* _[3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes)_. Keynote, 2020;
 
-* [Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/), October 2019;
+* _[Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/)_, October 2019;
 
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
-* [Networked Complexity – COVID 19. American University of Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
+* _[Networked Complexity – COVID 19. American University of Beirut]_(https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
 
-* [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
+* _[Open Data Institute lunchtime lecture, Colouring London]_(https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
 
-* [Land Use Symposium ILUS, Paris](http://ilus2019.ioer.info/2019). Talk 2019; 
+* _[Land Use Symposium ILUS, Paris]_(http://ilus2019.ioer.info/2019). Talk 2019; 
 
-* [Royal Town Planning Institute Annual Summit, London](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
+* _[Royal Town Planning Institute Annual Summit, London]_(https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
 
-* [International Land Use Symposium (ILUS), Dresden](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
+* _[International Land Use Symposium (ILUS), Dresden]_(http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
-* [Historic Urban Landscape Forum Conference, UCL, London](http://hulforum.org/participants/). Talk and panel, 2017.
+* _[Historic Urban Landscape Forum Conference, UCL, London]_(http://hulforum.org/participants/). Talk and panel, 2017.
 
 ### Academic papers 
 
