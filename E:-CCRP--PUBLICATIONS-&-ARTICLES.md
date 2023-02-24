@@ -24,27 +24,25 @@
 
 * The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
 
-* _[Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
+* [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
-* [The Association for Geographic Information, Annual Conference 2021, Scotland](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
+* [_The Association for Geographic Information, Annual Conference 2021, Scotland_](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
 
-* _[3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes)_. Keynote, 2020;
-
-* _[Survey of London blog](https://blogs.ucl.ac.uk/survey-of-london/2019/10/04/colouring-london/)_, October 2019;
+* [_3D Geo Conference September 2020, London_](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
 
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
-* _[Networked Complexity – COVID 19. American University of Beirut]_(https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
+* [_Networked Complexity – COVID 19. American University of Beirut_](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
 
-* _[Open Data Institute lunchtime lecture, Colouring London]_(https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
+* [_Open Data Institute lunchtime lecture, Colouring London_](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
 
-* _[Land Use Symposium ILUS, Paris]_(http://ilus2019.ioer.info/2019). Talk 2019; 
+* [_Land Use Symposium ILUS, Paris_](http://ilus2019.ioer.info/2019). Talk 2019; 
 
-* _[Royal Town Planning Institute Annual Summit, London]_(https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
+* [_Royal Town Planning Institute Annual Summit, London_](https://10times.com/rtpi-london-annual-summit-london). Talk and panel, 2017; 
 
-* _[International Land Use Symposium (ILUS), Dresden]_(http://www.ilus2017.ioer.info/). Talk and panel, 2017;
+* [_International Land Use Symposium (ILUS), Dresden_](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
-* _[Historic Urban Landscape Forum Conference, UCL, London]_(http://hulforum.org/participants/). Talk and panel, 2017.
+* [H_istoric Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
 
 ### Academic papers 
 
