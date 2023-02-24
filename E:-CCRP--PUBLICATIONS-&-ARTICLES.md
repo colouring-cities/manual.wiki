@@ -51,7 +51,7 @@
 
 ### Selected talks and interviews
 
-* Due 27th/28th April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Speaker. 
+* Due 27th/28th April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
 
 * [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
 
