@@ -63,7 +63,7 @@
 
 * [3D Geo Conference September 2020, London](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
 
-* [Networked Complexity – COVID 19. American University of Beirut, Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
+* [Networked Complexity – COVID 19. American University of Beirut](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
 
 * [Open Data Institute lunchtime lecture, Colouring London](https://www.youtube.com/watch?v=AiJFvYjxSn0). Youtube talk, 2019;
 
