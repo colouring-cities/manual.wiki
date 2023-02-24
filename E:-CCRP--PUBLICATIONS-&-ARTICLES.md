@@ -42,7 +42,7 @@
 
 * [_International Land Use Symposium (ILUS), Dresden_](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
-* [H_istoric Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
+* [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
 
 ### Academic papers 
 
