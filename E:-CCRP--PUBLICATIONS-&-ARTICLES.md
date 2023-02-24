@@ -4,7 +4,7 @@
 
 ### Selected articles and events 
 
-* Due April 2023 [Women in Data Science Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
+* Due April 2023 [Women in Data Science (WiDS) Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/default.aspx). Talk. 
 
 * Due March 2023_[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science)_ Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023
 
