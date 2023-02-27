@@ -1,17 +1,19 @@
 **Live** Editor polly64. 
 
 
-## **Introduction. Data standardisation**
+## **Introduction. Data consistency**
 
 The Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solving. 
 
 The process of data capture and classification within CCRP platforms collation is designed to produce a network of international platforms containing databases where data categories and formats are standardised to allow for comparative analysis of data across countries. One of the key aims of the CCRP is to produce volume data to support the use of AI in gaining insights into cthe stock as a complex dynamic system and into cycles, patterns and rules of behaviour. 
 
-CCRP platfoms:
+CCRP platforms:
 *     use a common language
 *     share information consistently
 *     make combining information simpler and more streamlined
 *     promote common understanding and shared vision
+
+## Data divisions and categories
 
 This section contains information on:
 * **The three Divisions of CCRP data**
