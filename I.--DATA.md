@@ -11,18 +11,10 @@ CCRP platforms:
 * use a common language
 * share information consistently
 * make combining information simple and more streamlined 
+* promote a shared vision
 
 
 ## Data divisions and categories
-
-This section contains information on:
-* **The three Divisions of CCRP data**
-* **Main categories and subcategories of building attribute captured and category links**
-* **Structuring of categories within the 12-category-grid**
-* **Methods used for category and subcategory selection**
-* **Standards, Formatting, and validation rules
-* **Verification
-* **Discussion, limitations, and next steps**
 
 What are the smallest number of data categories required, for which consistent data can be captured across countries to support the CCRP's aims?
 What are the types of data fields you want to collect
