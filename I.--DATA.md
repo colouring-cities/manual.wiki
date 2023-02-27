@@ -1,38 +1,17 @@
 **Live** Editor polly64. 
 
 
-## **Introduction. Data category selection: Choosing and structuring data types**
+## **Introduction. Data standardisation**
 
-The Colouring London/Colouring Britain prototype, tested within the Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solvings. 
+The Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solving. 
 
-The purpose of data capture can be summarised as follows:
-* **to advance scientific research into the urban environment to support stock sustainability and resilience**
-* **to monitor the performance and change to the physical state of buildings to improve their quality and energy efficiency, and to support disaster management**
-* **to involve stakeholders in this process, facilitate knowledge sharing and skills development, and advance stakeholder engagement in collaborative maintenance of open data platforms and in complex problem solving, pattern interpretation, and spatial analysis relating to building stocks**.
+The process of data capture and classification within CCRP platforms collation is designed to produce a network of international platforms containing databases where data categories and formats are standardised to allow for comparative analysis of data across countries. One of the key aims of the CCRP is to produce volume data to support the use of AI in gaining insights into cthe stock as a complex dynamic system and into cycles, patterns and rules of behaviour. 
 
-The process of data capture and classification within CCRP platforms collation is designed to support improved open standards by providing a consistent description of data applied across all CCRP platforms. 
-
-Open standards for data are defined by the ODI as 'reusable agreements that make it easier for people and organisations to publish, access, share and use better quality data'.https://standards.theodi.org/
-Open standards may be mandatory or voluntary and developed through a collaborative process involving multiple bodies or be produced by a single organisation.They may result in open data, shared or closed data  CCRP works to develop Open Standards for open data relating to the building stock through CCRP platforms. [World Wide Web Consortium's](https://www.w3.org/), open standard requirements of
-
-Transparency: The process, technical discussions, and meeting minutes are public and accessible.
-Relevance: Updates are initiated according to market needs; standards are available in multiple languages.
-Openness: Participation is open to everyone on a worldwide scale.
-Fairness and consensus: Processes are impartial and guaranteed to be fair.
-Availability: Access to the standard is free from development through release.
-Maintenance: Testing and maintenance of standards is ongoing and collaborative.
-
-The United Nations defines Open Standards as standards made available to the general public and developed (or approved) and maintained via a collaborative and consensus-driven process https://www.itu.int/en/ITU-T/ipr/Pages/open.aspx The ODI recommends that standards are openly licensed and are collaboratively designed using open, public processes.
-
-The CCRP develops Open Standards
-*     agree on common models or a common language
+CCRP platfoms:
+*     use a common language
 *     share information consistently
 *     make combining information simpler and more streamlined
-*     support positive social change
-*     implement policy or legislation
 *     promote common understanding and shared vision
-
-
 
 This section contains information on:
 * **The three Divisions of CCRP data**
