@@ -55,6 +55,7 @@ To be completed
 * Museum of London Archaeology 
 * National Library of Scotland 
 * New London Architecture 
+* Newcastle University, Research Software Enginnering
 * Open Data Institute	
 * Ordnance Survey 
 * Pevsner Guides 
@@ -83,6 +84,7 @@ To be completed
 * UCL Urban Laboratory 
 * University of Cambridge, Centre for Digital Built Britain
 * University of Cambridge, Department of Art History 
+* University of Oxford, ECI
 * University of Glasgow 
 * Victorian Society
 * VU.CITY
@@ -95,7 +97,7 @@ To be completed
 * University of Birmingham, School of Chemical Engineering
 * University of S.California, Information Sciences Institute
 * Ian Hall (Centre for Science and Policy, University of Cambridge)
-* CCRP partners
+* CCRP international academic partners (see individual country pages
 
 For further information please see [here](https://github.com/colouring-cities/manual/wiki/N2.-Appendix-2.-Colouring-London:-Consultees-&-contributors-2016-2022)
 
