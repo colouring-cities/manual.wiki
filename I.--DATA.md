@@ -8,10 +8,10 @@ The Colouring Cities Research Programme (CCRP), explores the value of public dat
 The process of data capture and classification within CCRP platforms collation is designed to produce a network of international platforms containing databases where data categories and formats are standardised to allow for comparative analysis of data across countries. One of the key aims of the CCRP is to produce volume data to support the use of AI in gaining insights into cthe stock as a complex dynamic system and into cycles, patterns and rules of behaviour. 
 
 CCRP platforms:
-*     use a common language
-*     share information consistently
-*     make combining information simpler and more streamlined
-*     promote common understanding and shared vision
+* use a common language
+* share information consistently
+* make combining information simple and more streamlined 
+
 
 ## Data divisions and categories
 
