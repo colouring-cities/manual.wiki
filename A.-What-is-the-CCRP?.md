@@ -12,7 +12,7 @@ The CCRP is a branded research programme that brings together experts within aca
 <img width="1343" alt="Screenshot 2023-02-14 at 09 01 39" src="https://user-images.githubusercontent.com/42236514/219424230-6f010850-8324-47e5-b3d7-53c625e0c5fb.png">
 
 
-Colouring Cities platforms collect, collate, visualise, verify, and release over 120 categories of spatial building attribute data. These are grouped into 12 subject areas, as shown below. Selection of subcategories is based on extensive initial analysis of academic papers relating to sustainability science, urban science and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation and live platform testing. New subcategories are added in consultation with CCRP academic partners. Four data capture methods are experimented with: bulk upload of open public datasets, live streaming from public sources, computational generation using inference (with upload moderated by academic partners), and crowdsourcing at building level, contributed and verified by diverse stakeholders. Through this process issues such as data fragmentation, incompleteness, inaccessibility, aggregation,inconsistency, security and privacy are explored and addressed. Data accuracy is maximised through feedback loops between data capture methods, and verification features.  
+Colouring Cities platforms collect, collate, visualise, verify, and release over 120 categories of spatial building attribute data. These are grouped into 12 subject areas, as shown below. Selection of subcategories is based on extensive initial analysis of academic papers relating to sustainability science, urban science and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation and live platform testing. New subcategories are added in consultation with CCRP academic partners. Four data capture methods are experimented with: bulk upload of open public datasets, live streaming from public sources, computational generation using inference (with upload moderated by academic partners), and crowdsourcing at building level, contributed and verified by diverse stakeholders. Through this process issues such as data fragmentation, incompleteness, inaccessibility, aggregation,inconsistency, security and privacy are explored and addressed. Data accuracy is maximised through feedback loops between data capture methods, and verification tools.  
 
 
 <img width="465" alt="Screenshot 2023-02-16 at 12 46 24" src="https://user-images.githubusercontent.com/42236514/219368623-5129b306-f6f3-4d39-be9b-b86170ce6f14.png">
@@ -27,21 +27,19 @@ Colouring Cities platforms use building footprints, of the highest quality, open
 
 The Colouring Cities Research Programme
 
-•	advocates for open access to building level data on building stocks to help produce more equitable, resilient and sustainable cities in line with UN New Urban Agenda goals
+•	advocates for open access to building level data on building stocks to help produce more equitable, resilient and sustainable cities in line with UN New Urban Agenda (NUA) goals
 
-•	puts improvements to citizen well-being, through improvements to the quality and sustainability of the building stock, at the heart of its work
-
-•	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, by building on open data principles 
+•	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, by combining open knowledge methods with computational approaches to large-scale data capture and verification 
 
 •	supports the development of a network of platforms that help identify common problems occurring within stocks and drive collaborative problem solving whilst being inclusive, beautiful and fun
 
-•	demonstrates the value, efficiency and trustworthiness of academic governance models for data platforms
+•	demonstrates the value, efficiency and trustworthiness of academic governance models for open building attribute data platforms
 
-•	tests diverse methods of data capture and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage as diverse a group pf stakeholders as possible
+•	tests diverse methods of data capture and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage all stakeholders including citizens
 
-•	innovates and adds value through developing open tools that illustrate the importance of collaboration between science, humanities and the arts
+•	innovates and adds value through developing open tools that illustrate the importance of collaborative research across science, humanities and the arts
 
-•.      promotes a model for informal, non-competitive, inclusive, international research collaborations that connects building experts  and allows knowledge to be pooled from different disciplines, cities and countries 
+•.      promotes a model for informal, non-competitive, inclusive, international research collaborations that connects up building stock expertise and allows knowledge to be pooled, at low cost, from different disciplines, sectors, cities and countries 
 
 •	prioritises the well-being of platform users and building occupiers, and works to advance debate on data ethics relating to the release of spatial building attribute data. 
 
