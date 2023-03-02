@@ -77,7 +77,7 @@ Each Colouring Cities platform is currently at a different stage of development.
 
 
 ## **Funding**
-Since 2016 over £1,000,000 of research funding has been secured, across countries, for Colouring Cities research. Help-in-kind of a similar value has also been provided during the same period by academic partners and stakeholders. (In the UK for example Ordnance Survey has given access to resources valued c£50,000 a year since 2016 for Colouring London prototype research). Individual grants secured by countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. 
+Since 2016 over £1,000,000 of research funding has been secured by participating countries for Colouring Cities research. Help-in-kind of a similar value has also been provided during the same period by academic partners and stakeholders. (In the UK for example Ordnance Survey has given access to resources valued c£50,000 a year since 2016 for Colouring London prototype research). Individual grants secured by countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. At the start of 2023 over 45 academics and software engineers over nine countries were contributing directly to the project.
 
 
 ## Highlights October 2022-Jan 2023:
@@ -166,7 +166,7 @@ Examples of questions the CCRP aims to answer as data are captured include:
 
 The CCRP is managed by the Alan Turing Institute, which was set up in 2015 by the UK government as the National Institute of Data Science. In 2017 Artificial Intelligence was added to its remit. The Turing collaborates with 13 UK universities an there are over 500 Turing research fellows working in diverse areas of research.
 
-Turing's mission is to make great leaps in data science and artificial intelligence research in order to solve knotty problems to help change the world for the better. Research excellence is the foundation of the Institute. Turing researchers collaborate across disciplines to generate impact, both through theoretical development and application to real-world problems. The Institute is fuelled by the desire to innovate and add value. Its [goals](https://www.turing.ac.uk/about-us) are to:
+ Research excellence is the foundation of the Institute. Turing researchers collaborate across disciplines to generate impact, both through theoretical development and application to real-world problems. The Institute is fuelled by the desire to innovate and add value. Its [goals](https://www.turing.ac.uk/about-us) are to:
 
 * Advance world-class research and apply it to real-world problems: innovate and develop world-class research in data science and artificial intelligence that supports next generation theoretical developments and is applied to real-world problems, generating the creation of new businesses, services, and jobs.
 * Train the leaders of the future: train new generations of data science and AI leaders with the necessary breadth and depth of technical and ethical skills to match the UK’s growing industrial and societal needs.
@@ -176,7 +176,7 @@ Turing's mission is to make great leaps in data science and artificial intellige
 
 ![turing way](https://user-images.githubusercontent.com/42236514/184396856-d71a488d-a51e-40dd-9769-0cd3432bae71.JPG)
 
-The CCRP also provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open database design. Our programme is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, contributor groups and Colouring Cities' audiences. The graphic below shows Turing core values advanced through the CCRP. 
+The CCRP provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open database design. Our programme is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, contributor groups and Colouring Cities' audiences. The graphic below shows Turing core values advanced through the CCRP. 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
