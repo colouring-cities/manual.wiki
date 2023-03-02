@@ -31,15 +31,15 @@ The Colouring Cities Research Programme
 
 •	addresses fragmentation, omission, inaccuracy and incompleteness of data on building stocks, necessary to meet NUA goals, by combining open knowledge methods with computational approaches to large-scale data capture and verification 
 
-•	supports the development of a network of platforms that help identify common problems occurring within stocks and drive collaborative problem solving whilst being inclusive, beautiful and fun
+•	supports the development of a network of open data platforms that help identify common problems occurring within stocks and drive collaborative problem solving whilst being inclusive, beautiful and fun
 
-•	demonstrates the value, efficiency and trustworthiness of academic governance models for open building attribute data platforms
+•	demonstrates the value and efficiency of an academic governance model and trusted data management framework and shows how CCRP platforms can be set-up and run sustainably, at low cost
 
-•	tests diverse methods of data capture and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage all stakeholders including citizens
+•	tests diverse methods of data capture and feedback loops between these, to maximise data accuracy, geographic coverage, richness and quality, and to engage all stakeholders including citizens in the process of developing sustainable urban areas 
 
-•	innovates and adds value through developing open tools that illustrate the importance of collaborative research across science, humanities and the arts
+•	develops open tools that advance collaborative research on building stocks across science, humanities and the arts
 
-•.      promotes a model for informal, non-competitive, inclusive, international research collaborations that connects up building stock expertise and allows knowledge to be pooled, at low cost, from different disciplines, sectors, cities and countries 
+•.      promotes a model for informal, non-competitive, inclusive, international research collaborations that allows knowledge on stocks to be easily pooled from different disciplines and sectors, and shared across cities and countries 
 
 •	prioritises the well-being of platform users and building occupiers, and works to advance debate on data ethics relating to the release of spatial building attribute data. 
 
