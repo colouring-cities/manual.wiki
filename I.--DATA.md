@@ -9,21 +9,17 @@ The process of data capture and classification within CCRP platforms collation i
 
 CCRP platforms:
 * use a common language
-* share information consistently
+* share information consistently across systems
 * make combining information simple and more streamlined 
 * promote a shared vision
+* test feedback methods between data capture methods to improve data accuracy
+* Use consistent validation rules (i.e. the data type needs to be a date, text, integer, part of a list, etc.) and consistent metrics and formats 
+* Looks for the smallest number of data categories required to be captured across countries, to support the CCRP's aims?
+* Explores the relationships between attributes and how known attributes can to be used to infer others
 
-* What are the smallest number of data categories required, for which consistent data can be captured across countries, to support research and CCRP's aims?
-* What are the types of data fields you want to collect
-* How these relate to each other
-* What metrics and formats required?
-* Are there validation rules?  If the data type in a field needs to be a key, date, text, integer, part of a list, etc.
-* How are data verified? 
-* What are limitations in using data?
-* How easy is it use the data across systems?
 
 ## **Data divisions**
-Building data captured by the CCRP sit within the wider domain of physical infrastructure data. Methods of integrating other types of infrastructure data are being considered, though the focus of the CCRP is on the building stock. Three divisions of building data are collected. These relate to i) the current composition of the stock, ii) its quality and performance, and iii) its short-term and long-term dynamic behaviour. All divisions have been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
+Building data captured by the CCRP sits within the wider domain of physical infrastructure data. Three divisions of building data are collected. These relate to i) the current composition of the stock, ii) its quality and performance, and iii) its short-term and long-term dynamic behaviour. All divisions have been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
 
 * **Division 1**: Data on the **Current composition of the stock** 
 Division 1 comprises data on the characteristics and spatial location of all buildings within the current stock to build a complete picture of current stock composition. Research questions include: What types of buildings exist in the city/country and how are these being used today? How many of each type are there and where are they located? What can the 3D form of each building best be described and its relationship to adjacent buildings? What is the size of buildings? What are they made of? how are they built? and what is the type of ownership, which will affect all decision making? e.g. state, charitable, private (company), private (individual/other).
