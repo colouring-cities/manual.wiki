@@ -30,15 +30,23 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 
 
 > [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
-* (Work on live site currently paused)
 
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
 
 
 > [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
+Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås
+
+CCRP Global Hubs are also currently being developed within three world regions in order to bring together and support discussion between academic institutions testing Colouring Cities platforms and observing data use in applications and real world impact. Three hubs have been set up countries within similar time zones:
+* Asia & Australasia
+* Europe & the Middle East
+* North, Central & South America
 
 
-The CCRP is also currently looking at Colouring Cities platform testing in Switzerland, China, Bangladesh and Vietnam. 
+
+[Map source](https://upload.wikimedia.org/wikipedia/commons/8/88/World_Time_Zones_Map.png]
+<img width="1335" alt="Screenshot 2023-03-04 at 09 53 33" src="https://user-images.githubusercontent.com/42236514/222893483-84f9206d-ae08-4116-ba25-5034eec667d3.png">
+
 
 ## **2. CCRP Quality control and platform interoperability**
 CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository. 
