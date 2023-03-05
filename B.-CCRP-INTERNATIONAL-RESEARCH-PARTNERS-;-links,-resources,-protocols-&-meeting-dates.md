@@ -50,7 +50,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * [Urban Analytics Programme. The Alan Turing Institute](https://www.turing.ac.uk/)
 
 **Demonstration platform and CCRP prototype links**
-* [Colouring London](CCRP prototype platform](https://colouringlondon.org/)
+* [Colouring London, CCRP prototype platform](https://colouringlondon.org/)
 * Colouring Britain - to be activated Spring 2023
 
 **National academic partners & additional live platform links**
