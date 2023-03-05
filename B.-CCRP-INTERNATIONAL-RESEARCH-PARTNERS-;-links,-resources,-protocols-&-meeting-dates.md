@@ -19,7 +19,8 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 
 > [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA): The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas
 
-> [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): The Leibniz Institute of Ecological Urban and Regional Development
+> [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): The Leibniz Institute of Ecological Urban and Regional Development.
+* Demonstration site](https://colouring.dresden.ioer.de)
 
 > [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE): Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
 * Colouring Athens live demo: [https://athens.colouringcities.org/](https://athens.colouringcities.org/)
