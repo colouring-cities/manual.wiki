@@ -7,7 +7,7 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links, where available, are provided below:  
 
 ### COLOURING AUSTRALIA: 
-[![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
+<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
 **Academic lead**: [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
@@ -67,10 +67,9 @@ Colouring Bogotá link coming shortly
 **CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA) )
 
 ***
-<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
 ### COLOURING GERMANY
-<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
+
 
 **Academic lead**: [Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
 
