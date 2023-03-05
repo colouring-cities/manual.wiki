@@ -131,6 +131,7 @@
 
 * [Blog article: Baukultur und klimagerechte Architektur in Dresden](https://saxorum.hypotheses.org/7933);
 
+***
 
 ## [Colouring Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA)
 ### Articles, academic papers, online interviews and presentations
