@@ -9,12 +9,12 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 ### COLOURING AUSTRALIA: 
 [![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
 
-**Academic lead**: [The Cities Future Research Centre at the University of New South Wales](https://cityfutures.ada.unsw.edu.au)
+**Academic lead**: [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
-**Demonstration platform**
+**Demonstration platform link**
 [Colouring Sydney](https://sydney.colouringaustralia.org/)
 
-National academic partners & additional live platform links**:
+**National academic partners & additional live platform links**
 * [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
 * [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
 * [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
@@ -31,32 +31,44 @@ National academic partners & additional live platform links**:
 > ### COLOURING BAHRAIN
 **Academic lead**: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
 
-**Demonstration platform**
+**Demonstration platform link**
 * Colouring Bahrain national platform currently under development. Live link due 2023 
 
-* Colouring Bahrain [CCRP information page](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 ***
 
 ### COLOURING BRITAIN 
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
-**Academic lead**: [The Alan Turing Institute](https://www.turing.ac.uk/)
+**Academic lead**: [Urban Analytics Programme. The Alan Turing Institute](https://www.turing.ac.uk/)
 
-**Demonstration platform and prototype**
+**Demonstration platform and CCRP prototype links**
 * [Colouring London - (CCRP prototype platform)[https://colouringlondon.org/]
+* Colouring Britain - to be activated Spring 2023
 
-**National academic partners & live platform links**:
+**National academic partners & additional live platform links**
 * Colouring Loughborough (regional CCRP hub demonstration model) - University of Loughborough - activation due Spring 2023
-* University of Oxford (Research software engineering oversight)
+* University of Oxford (Research software engineering - strategic support)
 * Newcastle University (Research software Engineering)
-* University College London, Centre for Advanced Spatial Analysis- Colouring London prototype development 2016-20
+* University College London, Centre for Advanced Spatial Analysis (Colouring London prototype development host 2016-20)
 
-Colouring Britain [CCRP information page](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN):
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN):
 
 ***
 
-> [COLOURING COLOMBIA](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA): The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas
+### COLOURING COLOMBIA
+
+**Academic lead**: [The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://uhl.center/)
+
+**Demonstration platform link**
+* Colouring Bahrain national platform currently under development. Live link due 2023 
+
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+
+***
+
+(https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA): 
 
 ***
 
