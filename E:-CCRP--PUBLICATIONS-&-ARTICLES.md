@@ -79,10 +79,8 @@
 
 *  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
 
-*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M ["1COLOURING AUSTRALIA: A PARTICIPATORY OPEN DATA PLATFORM"]
-(https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/]
-
-[Researchgate link](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
+*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M ["1COLOURING AUSTRALIA: A PARTICIPATORY OPEN DATA PLATFORM"](https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/]
+[Researchgate link here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
 
 ### Citations
 
