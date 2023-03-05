@@ -96,9 +96,7 @@
 
 ## [Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
 ### Articles, academic papers, online interviews and presentations
-(See also Colouring London above)
-
-### Citations
+(See CCRP and Colouring London above)
 
 ***
 
