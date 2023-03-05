@@ -7,19 +7,19 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 Current CCRP partners are as follows. All CCRP platforms are at different stages of development. Click on links for dedicated country pages: 
 
 ### COLOURING AUSTRALIA: 
-* Academic lead: The Cities Future Research Centre at the University of New South Wales (UNSW)
 [![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)](https://perth.colouringaustralia.org/)
+* Academic lead: [The Cities Future Research Centre at the University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
 * National academic partners & live platform links
 [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
-Swinburne University 
 [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
-University of Canberra - Colouring Canberra
-[Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
 [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
-University of South Australia - Colouring Hobart
+Colouring Canberra - University of Canberra
+Colouring Hobart - University of South Australia 
+[Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
+Swinburne University 
 [Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
-* [Information page](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+* Colouring Australia [CCRP Information page](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 > [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN): The University of Bahrain's Urban and Housing Lab
 
