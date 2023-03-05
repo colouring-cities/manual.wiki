@@ -26,7 +26,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Swinburne University 
 * [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
 
-**Colouring Australia academic team information page**[link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ***
 
@@ -37,7 +38,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * Colouring Bahrain national platform currently under development. Live link due 2023 
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+**CCRP information page** 
+* [Link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 ***
 
@@ -57,7 +59,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Newcastle University (Research software Engineering)
 * University College London, Centre for Advanced Spatial Analysis (Colouring London prototype development host 2016-20)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN):
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 
 ***
 
@@ -69,7 +72,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * Colouring Bogotá link coming shortly 
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA) )
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
 ***
 
@@ -82,7 +86,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * [Colouring Dresden](https://colouring.dresden.ioer.de)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
 
 ***
 
@@ -93,17 +98,16 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Academic lead**
 *     Urban Planning Research Lab - School of Architecture & Geochoros Geospatial Analysis and GIS Research Group (School of Rural, Surveying and Geoinformatics Engineering).  [National Technical University of Athens](http://www.arch.ntua.gr/ https://www.survey.ntua.gr/en/)
 
-
 **Demonstration platform link**
 * [Colouring Athens](https://athens.colouringcities.org/)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE): 
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE) 
 
 ***
 
 ### COLOURING INDONESIA
 <img width="1384" alt="Screenshot 2023-03-05 at 13 10 43" src="https://user-images.githubusercontent.com/42236514/222962494-2bb07b6b-7b3e-480a-8d2e-9634a1c722f4.png">
-
 
 **Academic leads**
 *     [Department of Geography, King's College London UK](https://www.kcl.ac.uk/geography/contact-us)
@@ -112,7 +116,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * [Colouring Indonesia](https://indonesia.colouringcities.org/)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
 ***
 
@@ -125,7 +130,8 @@ COLOURING LEBANON
 **Demonstration platform link**
 * Colouring Beirut relaunch April 2023
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
 
 ***
 
@@ -137,7 +143,8 @@ COLOURING LEBANON
 **Demonstration platform link**
 * Colouring Sweden planned launch April 2023
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
+**CCRP information page**
+* [Link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 
 ***
 
@@ -151,14 +158,14 @@ As the number of countries involved in the CCRP expands, Global Region Hubs. Hub
 
 ***
 
-## **2. CCRP Quality control and platform interoperability**
+## **CCRP Quality control and platform interoperability**
 CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository. 
 
 CCRP research partners can be identified by their exclusive use of the Colouring Cities logo, and their inclusion on this page, on the [Alan Turing Institute CCRP webpage](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme).  No other applications of Colouring Cities code, interface design or logo are endorsed by the Alan Turing Institute. CCRP resources by Turing and protocols are discussed below.
 
 ***
 
-## **3. CCRP Resources**
+## **CCRP Resources**
 Resources provided by the Alan Turing Institute for CCRP partners - in addition to the Colouring London working prototype, core open-source code and the open manual which are accessible to all - are as follows:
 
 * Use of the Colouring Cities Research Programme logo;
