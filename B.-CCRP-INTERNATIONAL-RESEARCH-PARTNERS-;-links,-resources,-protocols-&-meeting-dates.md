@@ -6,6 +6,7 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 
 All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links, where available, are provided below:  
 
+
 ### COLOURING AUSTRALIA 
 <img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
@@ -101,6 +102,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 ***
 
 ### COLOURING INDONESIA
+<img width="1384" alt="Screenshot 2023-03-05 at 13 10 43" src="https://user-images.githubusercontent.com/42236514/222962494-2bb07b6b-7b3e-480a-8d2e-9634a1c722f4.png">
 
 
 **Academic leads**
@@ -108,26 +110,38 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 *     Departments of Geodesy and Geomatic Engineering & of Urban and Regional Planning, [Institut Teknologi Bandung, Indonesia](https://www.itb.ac.id/)
 
 **Demonstration platform link**
-* [Colouring Indonesia](https://indonesia.colouringcities.org/))
+* [Colouring Indonesia](https://indonesia.colouringcities.org/)
 
-**CCRP information page**[link]( 
-https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
 ***
 
-> [COLOURING LEBANON](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
-
+COLOURING LEBANON
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
 
+**Academic leads**
+* [The American University of Beirut. Urban Lab](https://www.aub.edu.lb/)
+
+**Demonstration platform link**
+* Colouring Beirut relaunch April 2023
+
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON): The American University of Beirut's Urban Lab
+
 ***
 
+> COLOURING SWEDEN
 
-> [COLOURING SWEDEN](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
-Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås
+**Academic leads**
+* [Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås](https://www.mdu.se/)
+
+**Demonstration platform link**
+* Colouring Sweden planned launch April 2023
+
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 
 ***
 
-CCRP Global Hubs are also currently being developed within three world regions in order to bring together and support discussion between academic institutions testing Colouring Cities platforms and observing data use in applications and real world impact. Three hubs have been set up countries within similar time zones:
+As the number of countries involved in the CCRP expands, Global Region Hubs. Hubs are being designed to bring together and support discussion between academic institutions testing Colouring Cities platforms, and to help to encourage use of CCRP data ib socio-economic and environmental research. Three hubs, operating within similar time zones, are proposed:
 * Asia & Australasia
 * Europe & the Middle East
 * North, Central & South America
