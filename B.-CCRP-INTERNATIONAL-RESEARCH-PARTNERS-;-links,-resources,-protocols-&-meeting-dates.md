@@ -24,10 +24,10 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Colouring Hobart - University of South Australia 
 * [Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
 * Swinburne University 
-* [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
+* [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.ahdap.org/)
 
-**CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+**CCRP information**
+* [Colouring Australia page link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ***
 
@@ -38,8 +38,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * Colouring Bahrain national platform currently under development. Live link due 2023 
 
-**CCRP information page** 
-* [Link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+**CCRP information** 
+* [Colouring Bahrain page link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 ***
 
@@ -59,8 +59,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Newcastle University (Research software Engineering)
 * University College London, Centre for Advanced Spatial Analysis (Colouring London prototype development host 2016-20)
 
-**CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
+**CCRP information**
+* [Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 
 ***
 
@@ -72,8 +72,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * Colouring Bogotá link coming shortly 
 
-**CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
+**CCRP information**
+* [Colouring Colombia page link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
 ***
 
@@ -87,7 +87,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * [Colouring Dresden](https://colouring.dresden.ioer.de)
 
 **CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
+* [Colouring Germany page link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
 
 ***
 
@@ -102,7 +102,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * [Colouring Athens](https://athens.colouringcities.org/)
 
 **CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE) 
+* [Colouring Greece page link](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE) 
 
 ***
 
@@ -117,7 +117,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * [Colouring Indonesia](https://indonesia.colouringcities.org/)
 
 **CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
+* [Colouring Indonesia page link](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
 ***
 
@@ -131,7 +131,7 @@ COLOURING LEBANON
 * Colouring Beirut relaunch April 2023
 
 **CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
+* [Colouring Lebanon page link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
 
 ***
 
@@ -144,7 +144,7 @@ COLOURING LEBANON
 * Colouring Sweden planned launch April 2023
 
 **CCRP information page**
-* [Link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
+* [Colouring Sweden page link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 
 ***
 
