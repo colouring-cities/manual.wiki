@@ -8,9 +8,9 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 
 ### COLOURING AUSTRALIA: 
 [![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)](https://perth.colouringaustralia.org/)
-* **Academic lead**: [The Cities Future Research Centre at the University of New South Wales](https://cityfutures.ada.unsw.edu.au)
+**Academic lead**: [The Cities Future Research Centre at the University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
-* **National academic partners & live platform links**:
+**National academic partners & live platform links**:
 * [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
 * [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
 * [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
