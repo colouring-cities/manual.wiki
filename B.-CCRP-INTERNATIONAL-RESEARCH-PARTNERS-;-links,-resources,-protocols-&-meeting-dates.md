@@ -6,13 +6,14 @@ The Colouring Cities Research Programme (CCRP) is a branded academic research pr
 
 All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links, where available, are provided below:  
 
-### COLOURING AUSTRALIA: 
+### COLOURING AUSTRALIA 
 <img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
-**Academic lead**: [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
+**Academic lead** 
+* [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
 **Demonstration platform link**
-[Colouring Sydney](https://sydney.colouringaustralia.org/)
+* [Colouring Sydney](https://sydney.colouringaustralia.org/)
 
 **National academic partners & additional live platform links**
 * [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
@@ -24,12 +25,13 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Swinburne University 
 * [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
 
-**CCRP information page** [link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ***
 
 > ### COLOURING BAHRAIN
-**Academic lead**: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
+**Academic lead** 
+* [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
 
 **Demonstration platform link**
 * Colouring Bahrain national platform currently under development. Live link due 2023 
@@ -41,7 +43,8 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 ### COLOURING BRITAIN 
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
-**Academic lead**: [Urban Analytics Programme. The Alan Turing Institute](https://www.turing.ac.uk/)
+**Academic lead** 
+* [Urban Analytics Programme. The Alan Turing Institute](https://www.turing.ac.uk/)
 
 **Demonstration platform and CCRP prototype links**
 * [Colouring London - (CCRP prototype platform)[https://colouringlondon.org/]
@@ -59,35 +62,46 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 
 ### COLOURING COLOMBIA
 
-**Academic lead**: [The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://uhl.center/)
+**Academic lead** 
+* [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://uhl.center/)
 
 **Demonstration platform link**
-Colouring Bogotá link coming shortly 
+* Colouring Bogotá link coming shortly 
 
 **CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA) )
 
 ***
 
 ### COLOURING GERMANY
+<img width="1391" alt="Screenshot 2023-03-05 at 12 22 09" src="https://user-images.githubusercontent.com/42236514/222960329-0183a3be-005c-4903-b000-38babc227a26.png">
 
-
-**Academic lead**: [Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
+**Academic lead**: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
 
 **Demonstration platform link**
-[Colouring Dresedn](https://colouring.dresden.ioer.de)
+[Colouring Dresden](https://colouring.dresden.ioer.de)
 
 **CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
 
 ***
 
-> [COLOURING GREECE](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE): Urban Planning Research Lab, School of Architecture, working with Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens 
-* Colouring Athens live demo: [https://athens.colouringcities.org/](https://athens.colouringcities.org/)
+### COLOURING GREECE
 
-![image](https://user-images.githubusercontent.com/42236514/169532621-e58dcb3f-e555-44ea-89da-c8917c4a9b92.png)
+<img width="1391" alt="Screenshot 2023-03-05 at 12 22 09" src="https://user-images.githubusercontent.com/42236514/222960329-0183a3be-005c-4903-b000-38babc227a26.png">
+
+**Academic lead**
+*     Urban Planning Research Lab - School of Architecture & Geochoros Geospatial Analysis and GIS Research Group (School of Rural, Surveying and Geoinformatics Engineering).  [National Technical University of Athens](http://www.arch.ntua.gr/ https://www.survey.ntua.gr/en/)
+
+
+**Demonstration platform link**
+* [Colouring Athens](https://athens.colouringcities.org/)
+
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
 
 ***
 
-> [COLOURING INDONESIA](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA): King's College London & the Institut Teknologi Bandung
+### COLOURING INDONESIA
+
+(https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA): King's College London & the Institut Teknologi Bandung
 
 ***
 
