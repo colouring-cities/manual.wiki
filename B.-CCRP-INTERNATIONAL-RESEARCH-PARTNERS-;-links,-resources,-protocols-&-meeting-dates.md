@@ -67,7 +67,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 ### COLOURING COLOMBIA
 
 **Academic lead** 
-* [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://uhl.center/)
+* [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://www.udistrital.edu.co/inicio)
 
 **Demonstration platform link**
 * Colouring Bogotá link coming shortly 
