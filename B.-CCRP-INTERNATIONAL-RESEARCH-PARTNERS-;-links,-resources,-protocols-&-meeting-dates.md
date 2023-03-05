@@ -11,17 +11,23 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 * Academic lead: [The Cities Future Research Centre at the University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
 * National academic partners & live platform links
-[Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
-[Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
-[Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
-Colouring Canberra - University of Canberra
-Colouring Hobart - University of South Australia 
-[Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
-Swinburne University 
-[Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
+* [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
+* [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
+* [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
+* Colouring Canberra - University of Canberra
+* Colouring Hobart - University of South Australia 
+* [Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
+* Swinburne University 
+
+* [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
 * Colouring Australia [CCRP Information page](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
-> [COLOURING BAHRAIN](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN): The University of Bahrain's Urban and Housing Lab
+> ### COLOURING BAHRAIN
+* Academic lead: []()
+
+* National academic partners & live platform links
+
+https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN): The University of Bahrain's Urban and Housing Lab
 
 > [COLOURING BRITAIN](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN): The Alan Turing Institute 
 * Colouring London live demo: [https://colouringlondon.org/](https://colouringlondon.org/)
