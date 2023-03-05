@@ -75,10 +75,11 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 ### COLOURING GERMANY
 <img width="1391" alt="Screenshot 2023-03-05 at 12 22 09" src="https://user-images.githubusercontent.com/42236514/222960329-0183a3be-005c-4903-b000-38babc227a26.png">
 
-**Academic lead**: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
+**Academic lead**
+* [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
 
 **Demonstration platform link**
-[Colouring Dresden](https://colouring.dresden.ioer.de)
+* [Colouring Dresden](https://colouring.dresden.ioer.de)
 
 **CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
 
@@ -95,13 +96,22 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 * [Colouring Athens](https://athens.colouringcities.org/)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE): 
 
 ***
 
 ### COLOURING INDONESIA
 
-(https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA): King's College London & the Institut Teknologi Bandung
+
+**Academic leads**
+*     [Department of Geography, King's College London UK](https://www.kcl.ac.uk/geography/contact-us)
+*     Departments of Geodesy and Geomatic Engineering & of Urban and Regional Planning, [Institut Teknologi Bandung, Indonesia](https://www.itb.ac.id/)
+
+**Demonstration platform link**
+* [Colouring Indonesia](https://indonesia.colouringcities.org/))
+
+**CCRP information page**[link]( 
+https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 
 ***
 
