@@ -4,7 +4,7 @@
 
 The Colouring Cities Research Programme (CCRP) is a branded academic research programme, overseen by the Alan Turing Institute, that supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code. The Programme works  to facilitate knowledge sharing about building stocks across countries - to help improve their quality, sustainability, efficiency and resilience, and to advance United Nations' global sustainability goals (socio-economic and environmental) - by increasing the availability of building attribute data. The collective aim of CCRP partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, precision and of open spatial data available on stocks, at building level able to be shared and compared across countries.
 
-Current CCRP partners are as follows. All CCRP platforms are at different stages of development. Click on links for dedicated country pages: 
+All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links, where available, are provided below:  
 
 ### COLOURING AUSTRALIA: 
 [![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
@@ -62,7 +62,7 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 **Academic lead**: [The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://uhl.center/)
 
 **Demonstration platform link**
-* Colouring Bahrain national platform currently under development. Live link due 2023 
+Colouring Bogotá link coming shortly 
 
 **CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
@@ -71,9 +71,17 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 (https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA): 
 
 ***
+<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
-> [COLOURING GERMANY](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): The Leibniz Institute of Ecological Urban and Regional Development.
-* Demonstration site](https://colouring.dresden.ioer.de)
+### COLOURING GERMANY
+<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
+
+**Academic lead**: [Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
+
+**Demonstration platform link**
+[Colouring Dresedn](https://colouring.dresden.ioer.de)
+
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY): 
 
 ***
 
