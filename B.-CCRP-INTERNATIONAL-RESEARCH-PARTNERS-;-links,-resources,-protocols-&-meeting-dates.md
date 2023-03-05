@@ -18,25 +18,28 @@ Current CCRP partners are as follows. All CCRP platforms are at different stages
 * Colouring Hobart - University of South Australia 
 * [Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
 * Swinburne University 
-
 * [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
+
 * Colouring Australia [CCRP information page](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ***
 
 > ### COLOURING BAHRAIN
 * Academic lead: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
-Colouring Bahrain national platform currently under development. Live link due 2023 
-Colouring Bahrain [CCRP information page](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
+* **National academic partners & live platform links**:
+* Colouring Bahrain national platform currently under development. Live link due 2023 
+
+* Colouring Bahrain [CCRP information page](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 ***
 
 > [COLOURING BRITAIN 
+https://colouringlondon.org/
 
 * **Academic lead**: [The Alan Turing Institute](https://www.turing.ac.uk/)
 * **National academic partners & live platform links**:
 
-[Colouring London](CCRP prototype platform [https://colouringlondon.org/](https://colouringlondon.org/)
+- [Colouring London - CCRP prototype platform [https://colouringlondon.org/](https://colouringlondon.org/)
 
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 Colouring Britain [CCRP information page](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN):
