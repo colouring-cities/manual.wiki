@@ -121,7 +121,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 
 ***
 
-COLOURING LEBANON
+### COLOURING LEBANON
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
 
 **Academic leads**
@@ -135,7 +135,7 @@ COLOURING LEBANON
 
 ***
 
-> COLOURING SWEDEN
+### COLOURING SWEDEN
 
 **Academic leads**
 * [Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås](https://www.mdu.se/)
