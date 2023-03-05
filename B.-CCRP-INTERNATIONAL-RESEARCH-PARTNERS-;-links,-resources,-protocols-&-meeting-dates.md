@@ -29,7 +29,7 @@ National academic partners & additional live platform links**:
 ***
 
 > ### COLOURING BAHRAIN
-* Academic lead: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
+**Academic lead**: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
 
 **Demonstration platform**
 * Colouring Bahrain national platform currently under development. Live link due 2023 
