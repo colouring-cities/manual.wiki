@@ -26,7 +26,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 * Swinburne University 
 * [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.colouringaustralia.org/)
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+**Colouring Australia academic team information page**[link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 
 ***
 
