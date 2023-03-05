@@ -64,11 +64,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 **Demonstration platform link**
 Colouring Bogotá link coming shortly 
 
-**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
-
-***
-
-(https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA): 
+**CCRP information page**[link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA) )
 
 ***
 <img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
