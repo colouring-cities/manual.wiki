@@ -22,7 +22,7 @@ This section provides information on methods used to engage citizens and other s
 CONSULTATION 1.
 
 **Consultation date and lead**
-*  The National Technical University Athens. Academci lead: Athina Vlachou. 2021 
+*  The National Technical University Athens. Academic lead: Athina Vlachou. 2021 - Vasiliki Charalampidou. 2022
 
 **Consultation method**
 * Targeted online questionnaire
