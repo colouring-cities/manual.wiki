@@ -3,12 +3,16 @@ This section provides information on methods used to engage citizens and other s
 
 ### COLOURING GERMANY: Colouring Dresden
 
-* Consultation date
+* Consultation date and lead/s
+* Consultation method**
 * Stakeholder type
+* Stakeholders consulted
+* Number of participants
 * Purpose
 * Key methods
 * Key findings
 * Images
+* Other
 
 
 ***
@@ -21,7 +25,7 @@ CONSULTATION 1.
  The National Technical University Athens. Academci lead: Athina Vlachou. 2021 
 
 **Consultation method**
-Targetted online questionnaire
+Targeted online questionnaire
 
 **Stakeholder type**
 Specialist institutions and NTUA departments
@@ -38,7 +42,7 @@ Specialist institutions and NTUA departments
 * WWF Greece
 * Hellenic Society for the Environment and Cultural Heritage
 
-**Number of responses received**
+**Number of participants**
 * 540 responses were received within within 1 month from:
 * Undergraduate or postgraduate students (41%)
 * Doctoral students and researchers (18%)
@@ -47,7 +51,7 @@ Specialist institutions and NTUA departments
 * Employees of non-governmental organizations (2%) 
 
 **Information on consultation**
-* Questionanire contents:
+* Questionnaire contents:
 
 **Question 1**: For which of the following elements that characterise the buildings of the city would you like the Colouring Athens platform to collect
 data?
@@ -96,32 +100,21 @@ Other comments:
 * It is important to keep the data updated in order to make people feel that the database is reliable.
 * How do you ensure the quality and accuracy of the data? The data should be checked for their validity.
 
-Summary findings
+**Summary findings**
 Please add
 
-
-CONSULTATION 1.
-* Consultation date and lead
-
-* Stakeholder type
-
-* Purpose
-
-* Key methods
-
-* Key findings
-
-* Images
-
-
+**Images**
 
 ***
 
-
 ### Colouring Indonesia 
-* Consultation date
+* Consultation date and lead/s
+* Consultation method**
 * Stakeholder type
+* Stakeholders consulted
+* Number of participants
 * Purpose
 * Key methods
 * Key findings
 * Images
+* Other
