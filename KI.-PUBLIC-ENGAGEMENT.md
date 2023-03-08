@@ -1,7 +1,7 @@
 ## Introduction
 This section provides information on methods used to engage citizens and other stakeholders in the Colouring Cities Research Programme. It also provides images and links to events carried out by CCRP international partners, and publishes summary findings. The aim is to support CCRP partners in their engagement programmes, and to maximise the efficiency and effectiveness of these events, and to provide information of potential relevance to others involved in built environment public consultation work. 
 
-### COLOURING GERNMANY
+### COLOURING GERMANY
 **Colouring Dresden**
 * Consultation date
 * Stakeholder type
@@ -13,16 +13,15 @@ This section provides information on methods used to engage citizens and other s
 
 ***
 
-### COLOURING GREECE
+### COLOURING GREECE: Colouring Athens
 
-**Colouring Athens ** carried out by The National Technical University Athens 
+CONSULTATION 1.
 
-CONSULTATION 1
-**Consultation date**
-* 2021 (please confirm)
+**Consultation date and lead**
+ The National Technical University Athens. Academci lead: Athina Vlachou. 2021 
 
-**Consultation type**
-Questionnaire
+**Consultation method**
+Targetted online questionnaire
 
 **Stakeholder type**
 Specialist institutions and NTUA departments
@@ -39,14 +38,16 @@ Specialist institutions and NTUA departments
 * WWF Greece
 * Hellenic Society for the Environment and Cultural Heritage
 
-**Number of responses **We received 540 responses within 1 month from:
+**Number of responses received**
+* 540 responses were received within within 1 month from:
 * Undergraduate or postgraduate students (41%)
 * Doctoral students and researchers (18%)
 * Employees in urban planning/design and architecture firms (14%)
 * Employees of municipalities (4%) and other public organizations (4%)
 * Employees of non-governmental organizations (2%) 
 
-**Questionnaire**
+**Information on consultation**
+* Questionanire contents:
 
 **Question 1**: For which of the following elements that characterise the buildings of the city would you like the Colouring Athens platform to collect
 data?
@@ -94,6 +95,24 @@ Other comments:
 * It is important that the project gets a lot of publicity in order make people participate.
 * It is important to keep the data updated in order to make people feel that the database is reliable.
 * How do you ensure the quality and accuracy of the data? The data should be checked for their validity.
+
+Summary findings
+Please add
+
+
+CONSULTATION 1.
+* Consultation date and lead
+
+* Stakeholder type
+
+* Purpose
+
+* Key methods
+
+* Key findings
+
+* Images
+
 
 
 ***
