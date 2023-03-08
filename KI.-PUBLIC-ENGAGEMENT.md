@@ -22,13 +22,13 @@ This section provides information on methods used to engage citizens and other s
 CONSULTATION 1.
 
 **Consultation date and lead**
- The National Technical University Athens. Academci lead: Athina Vlachou. 2021 
+*  The National Technical University Athens. Academci lead: Athina Vlachou. 2021 
 
 **Consultation method**
-Targeted online questionnaire
+* Targeted online questionnaire
 
 **Stakeholder type**
-Specialist institutions and NTUA departments
+* Specialist institutions and NTUA departments
 
 **Stakeholders consulted**
 * School of Architectural Engineering, NTUA
