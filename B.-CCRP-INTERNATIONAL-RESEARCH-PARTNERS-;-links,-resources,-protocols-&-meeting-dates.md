@@ -161,7 +161,7 @@ As the number of countries involved in the CCRP expands, Global Region Hubs. Hub
 ## **CCRP Quality control and platform interoperability**
 CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository. 
 
-CCRP research partners can be identified by their exclusive use of the Colouring Cities logo, and their inclusion on this page, on the [Alan Turing Institute CCRP webpage](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme).  No other applications of Colouring Cities code, interface design or logo are endorsed by the Alan Turing Institute. CCRP resources by Turing and protocols are discussed below.
+CCRP research partners can be identified by their exclusive use of the Colouring Cities logo, and their inclusion on this page, on the [Alan Turing Institute CCRP webpage](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme).  No other applications of Colouring Cities code, interface design or logo are endorsed by the Alan Turing Institute. CCRP resources provided by Turing and are listed below. See here for CCRP Protocols, which academic partners sign up to, and co-develop- 
 
 ***
 
@@ -239,7 +239,7 @@ CCRP partners sign up to the following protocols. Protocols enable academic team
 
 **Justification**: An exit strategy minimising knowledge/data loss is required for CCRP partners wishing to withdraw from the programme for any reason. The Alan Turing Institute looks to maximise quality  of the overall research programme through various mechanisms, though responsibility for individual platform quality lies with individual academic partners. To help maintain quality mechanisms are needed to allow for the removal of partners if protocols are breached or ignored. The CCRP also needs to target CCRP resources at active and future partners working collectively towards common goals, to ensure that the quality of the Colouring Cities brand is upheld, and to ensure that inactive Colouring Cities platforms do not exist in name only.
 
-## **5. CCRP Meeting dates 2022**
+## **CCRP Meeting dates 2023**
 Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. Longer meetings will be held twice a year for CCRP members, from 2023, to which guest speakers will also invited.
 
 
@@ -250,7 +250,7 @@ Scheduled meeting dates 2023:
 | 30 March      | 7-8am GMT | PIs
 
 
-2022
+Previous: 2022
 
 | Date          | Time      | Audience
 |---------------|-----------|----------------------
