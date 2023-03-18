@@ -29,7 +29,6 @@ Collaborative work on quality and standards in relation to CCRP platforms will b
 
 ## **Data architecture and category selection**
 
-## **Data divisions**
 Building data captured by the CCRP sits within the wider domain of physical infrastructure data. Three divisions of building data are collected. These relate to i) the current composition of the stock, ii) its quality and performance, and iii) its short-term and long-term dynamic behaviour. All divisions have been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
 
 * **Division 1**: Data on the **Current composition of the stock** 
