@@ -32,19 +32,19 @@ Division 2 comprises data on how well these buildings work in socio-cultural, ec
 
 * **Division 3**: Data on the **Dynamic behaviour of typologies and sites**.
 Division 3 comprises data on historical change in stocks to enable current change to be more easily tracked (What? Where? How much? How fast?),  and cycles, patterns and constraints/opportunities for the the future to be better understood. Of critical importance is to understand the operation of the stock as a system and underlying rules of change in relation to its component parts to improve long-term strategies, and to provide both data and rules for stock forecasting models that are as accurate as possible.  Data collected includes short-term dynamics data, under planning, on new builds and demolitions, designation data (indicating locations with development constraints/where churn in the stock is consciously slowed), and long-term dynamics data on lifespans of all demolished buildings on sites (involving the capture from historians of construction and demolition dates, and location information, for all demolished buildings ever built), from which typology/building survival rates and reasons for resilience/vulnerability can be assessed. Information on dynamic characteristics (and anticipated future dynamic behaviour) of the urban tissue (i.e. the type of building-plot-street network configuration is also captured.
-.
+
+<img width="456" alt="Screenshot 2023-03-16 at 09 01 38" src="https://user-images.githubusercontent.com/42236514/226099307-bbcb754b-feb2-46f3-9e90-868ebb53404d.png">
+
 * **Main data categories within Divisions**
-Data relating to these three Division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Use', 'Type', 'Age', 'Size', 'Construction', 'Streetscape', 'Team','Planning','Sustainability', 'Dynamics' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Each main category is discussed individually in Sections UI-U12. 
+Data relating to these three Division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Land Use', 'Typology', 'Age & History', 'Size', 'Construction', 'Street Context', 'Team','Planning','Energy Performance', 'Resilience' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Though subject titles have remained relatively constant since project conception in 2016, increased international CCRP partner discussion has resulted in edits being made. The most significant has been the merging of Age and Lifespan data collection under 'Age and History' (as recommended by Colouring Australia/UNSW; the creation of two dedicated categories exploring sustainability and resilience - 'Energy Performance' and 'Resilience' (as recommended by Colouring Germany/IOER), and the reverting to 'Street Context' over 'Streetscape'(as recommended by Colouring Indonesia/King's College).
 
 ## **Choice of main subject categories**
 The selecting and structuring of the main data categories has been the most complex aspect of content design. 12 main subject categories have been selected into which all data subcategories, relating to each of the three divisions, can be easily stored. 
 
 The distribution of data relating to each of the three Divisions across 12 main categories is as follows:
-* Current stock composition: 'Location', 'Use', 'Type', 'Age', 'Size', 'Construction' & 'Streetscape'
-* Building performance, state & quality: 'Team', 'Sustainability' & 'Community'
-* Dynamic behaviour: 'Planning' and 'Dynamics.
-
-![categories](https://user-images.githubusercontent.com/42236514/159125360-ba810b98-2e12-4942-a9e6-ede3c4004985.JPG)
+* Current stock composition: 'Location', 'Land Use', 'Typology', 'Age and History', 'Size', 'Construction' & 'Street Context'
+* Building performance, state & quality: 'Team', 'Energy Performance', 'Resilience' & 'Community'
+* Dynamic behaviour: 'Planning' and 'Age and History.
 
 Categories are limited in number, to maximise ease of access for all stakeholders, and highly flexible, to allow ongoing adjustments promoted by incremental testing and stakeholder feedback. They have been selected and structured in such a way as to meet the following requirements identified over the 6 year research programme:
 1. To provide data on the current stock and its performance and dynamics in a way relevant and accessible to all stakeholders, including residents.
