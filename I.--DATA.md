@@ -16,12 +16,9 @@ CCRP platforms:
 * use consistent validation rules (i.e. the data type needs to be a date, text, integer, part of a list, etc.) and consistent metrics and formats 
 * looks for the smallest number of data categories required to be captured across countries, to support research goals
 * explore the relationships between attributes and how known attributes can to be used to infer others
-* do not collect personal data, and prioritise the well-being and security of platform users and building occupiers in data collection
-* 
+* do not collect personal data, avoid free text entries, and prioritise the well-being and security of platform users and building occupiers in data collection
 
-They also follow https://www.gov.uk/government/news/meet-the-data-quality-dimensions 
-
-
+The CCRP prototype, Colouring London, follows UK data quality [guidelines](https://www.gov.uk/government/news/meet-the-data-quality-dimensions) and uses six data quality dimensions  - Accuracy, Completeness, Uniqueness, Consistency, Timeliness and Validity - as the characteristics against which quality is measured to maximise trustworthiness and suitability for purpose. Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
 
 
 ## **Data divisions**
