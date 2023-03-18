@@ -5,17 +5,23 @@
 
 The Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solving. 
 
-The process of data capture and classification within CCRP platforms collation is designed to produce a network of international platforms containing databases where data categories and formats are standardised to allow for comparative analysis of data across countries. One of the key aims of the CCRP is to produce volume data to support the use of AI in gaining insights into cthe stock as a complex dynamic system and into cycles, patterns and rules of behaviour. 
+The process of data capture and classification within CCRP platforms collation is designed to produce a network of international platforms containing databases in which data categories and formats are standardised to allow for comparative analysis  across countries. One of the key aims of the CCRP is to produce volume data to support the use of AI in gaining insights into the stock as a complex dynamic system and into cycles, patterns and rules of behaviour. 
 
 CCRP platforms:
 * use a common language
-* share information consistently across systems
+* share information consistently across the CCRP system
 * make combining information simple and more streamlined 
 * promote a shared vision
-* test feedback methods between data capture methods to improve data accuracy
-* Use consistent validation rules (i.e. the data type needs to be a date, text, integer, part of a list, etc.) and consistent metrics and formats 
-* Looks for the smallest number of data categories required to be captured across countries, to support the CCRP's aims?
-* Explores the relationships between attributes and how known attributes can to be used to infer others
+* test feedback methods between data capture methods to improve data accuracy and maximise stakeholder engagement 
+* use consistent validation rules (i.e. the data type needs to be a date, text, integer, part of a list, etc.) and consistent metrics and formats 
+* looks for the smallest number of data categories required to be captured across countries, to support research goals
+* explore the relationships between attributes and how known attributes can to be used to infer others
+* do not collect personal data, and prioritise the well-being and security of platform users and building occupiers in data collection
+* 
+
+They also follow https://www.gov.uk/government/news/meet-the-data-quality-dimensions 
+
+
 
 
 ## **Data divisions**
