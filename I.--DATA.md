@@ -1,7 +1,7 @@
 **Live** Editor polly64. 
 
 
-## **Introduction. Data consistency**
+## **Introduction and data quality**
 
 The Colouring Cities Research Programme (CCRP), explores the value of public databases and data capture platforms that facilitate the collection and collation of comprehensive, high quality spatial data on national building stocks. The prototype tests a sustainable, collaborative maintenance model, and academic research initiative, that collates, visualises and releases open spatial data supplied by diverse stakeholders - in academia, industry, government, the third sector, and the public- using a number of data capture methods. It also explores whether such platforms can be used, simultaneously to improve stock efficiency, drive up building quality, and support a whole-of-society approach to urban sustainability and complex problem solving. 
 
@@ -14,12 +14,13 @@ CCRP platforms:
 * promote a shared vision
 * test feedback methods between data capture methods to improve data accuracy and maximise stakeholder engagement 
 * use consistent validation rules (i.e. the data type needs to be a date, text, integer, part of a list, etc.) and consistent metrics and formats 
-* looks for the smallest number of data categories required to be captured across countries, to support research goals
+* looks for the smallest number of data categories required to be captured across countries,to support research goals
 * explore the relationships between attributes and how known attributes can to be used to infer others
 * do not collect personal data, avoid free text entries, and prioritise the well-being and security of platform users and building occupiers in data collection
 
-The CCRP prototype, Colouring London, uses six data quality dimensions, as recommended by the UK government [guidelines] (https://www.gov.uk/government/news/meet-the-data-quality-dimensions) as the characteristics against which quality is measured, in order to maximise trustworthiness and suitability for purpose. These are Accuracy, Completeness, Uniqueness, Consistency, Timeliness and Validity - Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
+The CCRP prototype, Colouring London, uses six data quality dimensions, as recommended by the UK government [guidelines](https://www.gov.uk/government/news/meet-the-data-quality-dimensions) as the characteristics against which quality is measured, in order to maximise trustworthiness and suitability for purpose. These are Accuracy, Completeness, Uniqueness, Consistency, Timeliness and Validity - Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
 
+## **Data architecture and category selection**
 
 ## **Data divisions**
 Building data captured by the CCRP sits within the wider domain of physical infrastructure data. Three divisions of building data are collected. These relate to i) the current composition of the stock, ii) its quality and performance, and iii) its short-term and long-term dynamic behaviour. All divisions have been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
@@ -36,7 +37,7 @@ Division 3 comprises data on historical change in stocks to enable current chang
 <img width="456" alt="Screenshot 2023-03-16 at 09 01 38" src="https://user-images.githubusercontent.com/42236514/226099307-bbcb754b-feb2-46f3-9e90-868ebb53404d.png">
 
 * **Main data categories within Divisions**
-Data relating to these three Division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Land Use', 'Typology', 'Age & History', 'Size', 'Construction', 'Street Context', 'Team','Planning','Energy Performance', 'Resilience' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category. Though subject titles have remained relatively constant since project conception in 2016, increased international CCRP partner discussion has resulted in edits being made. The most significant has been the merging of Age and Lifespan data collection under 'Age and History' (as recommended by Colouring Australia/UNSW; the creation of two dedicated categories exploring sustainability and resilience - 'Energy Performance' and 'Resilience' (as recommended by Colouring Germany/IOER), and the reverting to 'Street Context' over 'Streetscape'(as recommended by Colouring Indonesia/King's College).
+Data relating to these three Division are distributed across 12 subject areas which represent the main data categories. These are described as building Location', 'Land Use', 'Typology', 'Age & History', 'Size', 'Construction', 'Street Context', 'Team','Planning','Energy Performance', 'Resilience' and 'Community'. The are structured visually in a 3 x 4 grid as shown below. Each is designed to provide quick access to a specific type of information considered significant enough to warrant its own category.
 
 ## **Choice of main subject categories**
 The selecting and structuring of the main data categories has been the most complex aspect of content design. 12 main subject categories have been selected into which all data subcategories, relating to each of the three divisions, can be easily stored. 
@@ -53,7 +54,9 @@ Categories are limited in number, to maximise ease of access for all stakeholder
 5. To increase understanding of the stock as a complex dynamic system to improve long-term forecasting of sustainability, resilience and risk
 6. To, using simple graphic representation not only to maximise accessibility, but also to begin unravel the underlying relationships between building characteristics, understand potential constraints to sustainable trajectories, and to explore the logic of the stock.
 
-Category selection has been result of six years of research, which continues today, undertaken in the following stages: a) assessment of existing UK public mapping platforms providing data on the building stock; b) a review of over 300 academic papers and documents produced with the context of urban science, sustainability science, urban morphology, urban theory, planning, building conservation, urban history and UK building data classification; c) consultation with over 60 stakeholders including two public exhibition and a community testing programme; d) in-house platform category testing and adjustment since 2018, and e) discussion with CCRP international partners, and national and international organisations/agencies 2018-21. 
+Category selection has been result of six years of research, which continues today, undertaken in the following stages: a) assessment of existing UK public mapping platforms providing data on the building stock; b) a review of over 300 academic papers and documents produced with the context of urban science, sustainability science, urban morphology, urban theory, planning, building conservation, urban history and UK building data classification; c) consultation with over 60 stakeholders including two public exhibition and a community testing programme; d) in-house platform category testing and adjustment since 2018, and e) discussion with CCRP international partners, and national and international organisations/agencies 2018-21.  
+
+Though subject titles have remained relatively constant since project conception in 2016, increased international CCRP partner discussion has resulted in adjustments being made. The most significant has been merging of 'Age' and 'Dynamics' under 'Age and History' (as recommended by Colouring Australia/UNSW); tsplitting of 'Sustainability' section into 'Energy Performance' and 'Resilience' (as recommended by Colouring Germany/IOER), and reverting to 'Street Context' over 'Streetscape'(as recommended by Colouring Indonesia/King's College).
 
 Within the 12 subject categories, over fifty subcategories of spatial data are collected at building level. These are at various stages of activation. These include quantitative data captured across, for example 'Size', 'Streetscape' and 'Dynamics' categories (e.g. building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years)); categorical data captured across, for example 'Location', 'Use' and 'Team' categories (e.g. building name, builder's or architect's name, land use), and qualitative data (non-narrative/statistical only) captured within the 'Community section' on how well people think a building or typology works- here using dropdowns or Yes/No options.  Data subcategories are discussed detail within on individual category/subject area pages in Sections U1-12.
 
@@ -80,7 +83,7 @@ Specific research questions of interest in relation to the capture of location d
 ![location](https://user-images.githubusercontent.com/42236514/160887702-42d58bde-9c96-4996-98c8-abd79b93eb41.JPG)
 
 
-### **2. Current Use** 
+### **2. Land Use** 
 
 **https://colouringlondon.org/view/use**
 
@@ -94,11 +97,11 @@ Specific research questions of interest include:  How much land is used up for s
 ![current use](https://user-images.githubusercontent.com/42236514/160889373-1751297e-a825-41b8-9cf1-3fc96c42c5dd.JPG)
 
 
-### **3. Type** 
+### **3. Typology** 
 
 **https://colouringlondon.org/view/type**
 
-Current Type data subcategories:
+Current Typology data subcategories:
 * **Base type; Local typology; Original building use; Roof type; Adjacency/position; 3D open procedural model link**
 
 The type of activities and number of people a building was originally designed to hold, as well as social and technical changes occurring within its period of construction period will affect its size, 3D form, construction system, materials and room layout. Geolocated data on building typology description (such as 'Victorian terraced house') can allow the stock not only to be quickly divided according to similar characteristics, and for 3D form, rough dimensions/volumes, relationship to adjacent buildings, roof shape, materials and methods of construction to all be inferred. This allows for computational approaches to be applied relatively easily to accelerate data coverage especially when footprint and age data are also available. Typology data is also particularly valuable when combined with lifespan data (see 'Dynamics') in allowing both vulnerable and resilient typologies to be geolocated, for the depletion of finite typology reserves to be more easily monitored, for appropriate methods of retrofit (and retrofit budgets) to be more precisely targeted, and for the potential for buildings to adapt and extend their lifespan over long time period to be assessed. The development of typology 'rules' as part of this process is particularly relevant to the generation of 3D and 4D rule-based open simulation models designed to test planning and energy scenarios (see also Section U.3 and Section x). The typology section currently looks to integrate a range of typology descriptions in order to allow for typology classification across countries, and at also local level. These are mainly drawn from urban morphology and are discussed further in section x. Further information on the development of the Colouring London Type category, and issues relating to access to open Type data in the UK can be found in Appendix 4(3).
@@ -106,18 +109,37 @@ The type of activities and number of people a building was originally designed t
 ![Type](https://user-images.githubusercontent.com/42236514/160890085-9c3ead20-92e1-4237-9b54-1a854fdfb890.JPG)
 
 
-### **4. Age** 
+### **4. Age and History 
 
 **https://colouringlondon.org/view/age**
 
-Current Age data subcategories:
-* **Main construction date; Earliest and latest construction dates; Extension dates; Facade date; Cladding data (if applicable); Last retrofit date; Historical source links** 
+Age and history is split into 3 sections:
+* Building age: which includes Main construction date; Earliest and latest construction dates; Extension dates; Facade date; Cladding data (if applicable); Last retrofit date and  Historical source links
+* Lifespan data: which captures pairs of demolition and construction dates of all building ever built on a site, as well as links to historical information 
+* Survival data: which compares current and historical building footprints to allow capture of information on number of buildings serving from specific time points.
 
-Age data forms one of the most important datasets in the Colouring Cities platform and is the data type, along with building footprint data, on which most time has been set during prototype development. In Colouring Cities core construction date is the main type of data captured, though facade date, cladding date and main extension date are all also sought. Importantly age is collected by individual year (with uncertainty accommodated through capturing earliest and latest possible date). This has been found to extremely important in addressing current issues with lack of interoperability of age data owing to frequent capture using different date intervals (i.e. morphological periods, by building regulation dates etc) which is essential when analysing age within, and across, countries, and inferring building characteristics.
+Building Age: Age data forms one of the most important datasets in the Colouring Cities platform and is the data type, along with building footprint data, on which most time has been set during prototype development. In Colouring Cities core construction date is the main type of data captured, though facade date, cladding date and main extension date are all also sought. Importantly age is collected by individual year (with uncertainty accommodated through capturing earliest and latest possible date). This has been found to extremely important in addressing current issues with lack of interoperability of age data owing to frequent capture using different date intervals (i.e. morphological periods, by building regulation dates etc) which is essential when analysing age within, and across, countries, and inferring building characteristics.
 
 Capturing data by year significantly increases the usefulness of the data. The more precise the dating the more accurate other inferred information about the building is likely to be. Along with footprint data, spatial age data captured by year can be used to generate 3D typology information, and indicate materials, construction methods and standards, building dimensions, original interior layouts, roof shapes and even original internal and external detailing with greater precision than by interval or using typology descriptions alone. A Victorian terraced house in Britain built in 1837 or 1901 will for example have a different range of possible detail and 3D form. Age data can also infer protection/designation constraints, and potential for lifespan extension/adaptation within plots. It also provides essential baseline data from which lifespans of both extant and demolished buildings, and vulnerabilities and survival and urban metabolism rates can be calculated. Age data has many other applications, ranging from the geolocation of potential health hazards in housing (e.g. toxic materials, damp, steepness of stairs). the development of resilience to demolition in stocks (see also Section U.4 and Section x for further discussion) and risk assessment re earthquake damage (ref GEM). Facade data when mapped against core construction date can also indicate the extent of coring out/rapid energy and waste flows occurring in historic centres (through facade-only retention), unable to be  discerned at street level. Age data collected within Colouring London has been evaluated in academic papers in the context of 3D procedural model generation (https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142 (NB produce open version) and energy analysis (https://journal-buildingscities.org/articles/10.5334/bc.52/print/). Methods of inferring building age using historical street network data, and the crowdsourcing of building age in collaboration with the historic environment sector are also discussed in Sections x and x. Further information on the development of the Colouring London Age category, and issues relating to access to open Age data in the UK can be found in Appendix 4(4).
 
 ![age top](https://user-images.githubusercontent.com/42236514/160891308-6c767be9-99bb-479c-943d-a04f99a92924.JPG)
+
+Lifespan data: Lifespan data is extremely difficult to capture. It is however extremely important in understanding typology resilience and  in the calculation and prediction of material energy flows (see Section B). In Colouring Cities platforms construction and demolition dates are collected at building level from those with historical knowledge of buildings and localities.  with a view to data capture for all demolished buildings ever constructed on each site. Lifespans are automatically calculated once construction and demolition date are entered. Uncertainty measures (i.e. earliest and latest possible dates) are included. Weblinks provide further (generally) text/image based information about each site. Users are also asked to state whether demolished buildings were completely contained within the present-day plot boundary, and if not then to suggest approximately how much of it would have been contained, as earlier buildings would sometimes have spanned multiple contemporary plots. Lifespan data can be used to update the life expectancy information for typologies/age cohorts within the 'Sustainability' to allow less resilient typologies and locations to be identified. NB Typology/historical land use subcategory also needs to be added. This category is also designed to engage and celebrate the vast body of knowledge on stocks and their history held by historians and the community and to sue this to inform scientific research. 
+
+![dynamics 2](https://user-images.githubusercontent.com/42236514/160894490-d7f24239-4802-47b9-a894-9896068c4dcf.JPG)
+
+* **Survival data** 
+As well as collecting geolocated lifespan data, additional data are sought to support the analysis of survival/mortality rates in relation to original stock reserves (e.g. number of Victorian buildings (1837-1901) surviving compared to all Victorian buildings ever built)  to inform  resilience strategies and identify areas of vulnerability and wastage within stocks. Spatial data are sought on percentage survival of original age/typology cohorts, and on their exact location. This section provides an option for users to overlay current polygons onto historical maps (raster format initially) and for surviving/matching buildings to be colour coded. This can be done manually by amateur or professional historians checking if age of buildings from plan shape and current streetview images. Plans to use Computer Vision to generate vectorised footprints (and road networks) from historical maps, currently being discussed within the Turing Computer Vision and Digital Heritage Special Interest Group and Turing;'s Living with Machines programme (https://livingwithmachines.ac.uk/computer-vision-for-digital-heritage/), would allow for rapid matching and counting of footprints/buildings and checking by historians of polygons where matches could not be found or where errors were thought by historians to have occurred- this feedback loop would also help improvecomputational methods. 3 colours will be used for these maps, for i) 'survivals/footprints that match', 'footprints that don't match/demolitions' and 'not sure'. Below (top) is an example of current footprints over laid onto an historical map but with coloured dots, rather than coloured polygons as proposed, used to show matching so matching/non-matching of polygons. Below this is an example of current footprints coloured in by polygon, with purple here denoting buildings demolished since 1960, and grey surviving buildings. 
+
+![image](https://user-images.githubusercontent.com/42236514/160598095-b5370185-5cad-4b71-b8f1-898e75b6beb1.png)
+
+* **Dynamic tissue classification** 
+The third type of data collected relates to types of 'Dynamic tissue'. The classification builds on Brenda Case Scheer's work in urban morphology associating specific attributes and dynamic qualities with specific configurations of street, plot and building, though tissue types are renamed (see Section x). They are seen as having great potential to allow relative rates of change between specific, easily locatable, types of urban tissue types to be predicted to improve accuracy of forecasting models and simulations. 
+
+The three dynamic tissue types for which data collected are: i) 'Old street network' tissue, represented by the oldest/preindustrial streetnetworks along which footfall/trade has passed for the greatest number of years, and where in cities such as London the bulk of commercial and mixed use lie (image top); ii)'Street infill' tissue, represented by, mainly, domestic buildings (which comprise the bulk of the stock) and which fill in the gaps formed by the 'old street network' routes (image middle); and iii) 'large parcel' tissue represented by large land parcels (e.g. >5,000m2) which often contain their own access routes, as used by industrial estates, housing estates, hospitals, large schools, airports, depots, universities etc.. These have also been shown in Colouring London research (and by Stailov and Batty, Whitehand and others), to have different locations, and rhythms of change/demolition, depending on their land use (image bottom).An example of  the location of 'Old street network' tissue for London is shown below. 
+
+![elstic tissue](https://user-images.githubusercontent.com/42236514/160619598-4983f00c-f444-4ef9-b40f-1aa8bc5a8184.JPG)
+Further information on the development of the Colouring London Dynamics category, and issues relating to access to open Dynamics data in the UK can be found in Appendix 4(11).
 
 
 ### **5. Construction**
@@ -144,7 +166,7 @@ In the Size category, data collected (metres) includes building height (apex and
 ![size](https://user-images.githubusercontent.com/42236514/160893649-7b596fee-4d96-44cc-98bb-6f12eddc62d9.JPG)
 
 
-### **7. Streetscape**
+### **7. Street Context**
 
 https://colouringlondon.org/view/streetscape
 
@@ -179,47 +201,24 @@ https://colouringlondon.org/view/planning
 Current Planning data subcategories:
 * **Planning portal link; Planning status (live? recently approved? or work complete?); P planned for demolition?; In a protected area?; On a protected building list? (Grade/rank; ID number; risk list ID; official weblink); World Heritage list ID; Regional historic environment record ID; In other area of architectural/historic/scientific importance?; Listed as of local importance (+link)**
 
-'Planning' is designed to provide direct links for each building to regulatory information on current planning applications, proposed demolitions, statutory protections and designations imposing potential constraints on development, and to historical planning applications. These data are, other than demolition data, often the only data on building stock released by local authority planning departments at building level and, in some cases, visualised as part of their public GIS interfaces. However spatial data on the live status of all planning applications is not currently available, where data can be accessed status is not currently easy to extract. This means that communities and developers have little idea of what change exactly is being proposed in their local area, region or in the country as a whole, nor what stage of approval the application is at. The Colouring London planning section will test a live planning visualisation/traffic tool which streams planning data and visualises application status. It will also allow communities to upload data on where they think/know development is planned to occur, before it is formally announced, to allow time for detailed challenges to be prepared if required. Further information on the development of the Colouring London Planning category, and issues relating to access to open Planning data in the UK can be found in Appendix 4(9).
+'Planning' is designed to provide direct links for each building to regulatory information on current planning applications, proposed demolitions, statutory protections and designations imposing potential constraints on development, and to historical planning applications. These data are, other than demolition data, often the only data on building stock released by local authority planning departments at building level and, in some cases, visualised as part of their public GIS interfaces. However spatial data on the live status of all planning applications is not currently available, where data can be accessed status is not currently easy to extract. This means that communities and developers have little idea of what change exactly is being proposed in their local area, region or in the country as a whole, nor what stage of approval the application is at. The Colouring London planning section tests a live planning visualisation/traffic tool which streams planning data and visualises application status. It also allows communities to upload data on where they think/know development is planned to occur, before it is formally announced, to allow time for detailed challenges to be prepared if required. Further information on the development of the Colouring London Planning category, and issues relating to access to open Planning data in the UK can be found in Appendix 4(9).
 
 ![planning](https://user-images.githubusercontent.com/42236514/160893814-ac6c7b44-5439-4a0a-941d-d69500964665.JPG)
 
-### **10. Sustainability**
+### **10. Energy Performance'**
  
 https://colouringlondon.org/view/sustainability (possible name change to 'Resilience')
 
 Current sustainability data subcategories:
 * **Building Sustainability approved rating; Energy performance approved rating (domestic/non-domestic); Date of last significant retrofit (link to 'Age' only); Expected lifespan for type; Repairability rating for type; Adaptability potential within plot**
 
-Though all of the 12 main categories capture data to support sustainable development goals a dedicated category has been included for the following reasons. Firstly to bring together indicators currently used to track energy and building sustainability, i.e. those measuring energy performance in terms of energy performance certificates and sustainable construction certification. Secondly, to introduce new types of rating considered necessary to forecast sustainable performance (using data captured in the categories) e.g. ‘a repairability rating’, ‘an adaptability rating’ and information in  ‘typology life expectancy’, with 'max, min and average lifespans for typologies also included. These are currently included as unactivated subcategories to stimulate discussion. A diversity rating for street blocks, in terms of range of age and land use included within blocks is also proposed owing to the identified relationship, described by Jane Jacobs in the 1960s, between building age diversity and resilience (see Section x). The category will also include an emergency planning feature designed to capture data on structural stability/building state in emergency situations. Further information on the development of the Colouring London Sustainability category, and issues relating to access to open Sustainability data in the UK can be found in Appendix 4(10).
+This brings together data on energy performance including energy performance certificates and sustainable construction certification. 
 
-### **11. Dynamics**
+### **11. Resilience**
 
 https://colouringlondon.org/view/dynamics
 
-Current Dynamics data subcategories:
-* **Lifespans of demolished buildings; Cohort survival rates; Dynamic tissue classification**
-
-The Dynamics category offers some of the most difficult to access access data of all the twelve categories. It is strongly influenced by research undertaken in Switzerland, Germany and Japan, within sustainability science, into building mortality rates (see Section B). Three types of data on long-term dynamic behaviour are collected, these are:
-*  **Lifespan data for demolished buildings** involving the capture of pairs of construction and demolition dates for demolished buildings on current building locations
-*  **Survival data** capturing the location and number of buildings surviving between specific time points
-*  **Dynamic tissue classifications** indicate demolition rhythms to be expected for building specific to one of three dynamic urban tissue types.
-* **Lifespan data for demolished buildings** 
-Here construction and demolition dates are collected by historians, with a view to data capture for all demolished buildings ever constructed on each site. Lifespans are automatically calculated once construction and demolition date are entered. Uncertainty measures (i.e. earliest and latest possible dates) are included. Weblinks provide further (generally) text/image based information about each site. Users are also asked to state whether demolished buildings were completely contained within the present-day plot boundary, and if not then to suggest approximately how much of it would have been contained, as earlier buildings would sometimes have spanned multiple contemporary plots. Lifespan data can be used to update the life expectancy information for typologies/age cohorts within the 'Sustainability' to allow less resilient typologies and locations to be identified. NB Typology/historical land use subcategory also needs to be added. This and the following 'Dynamics subcategory' are also one of a number designed to engage and celebrate the vast body of knowledge on stocks and their history held by historians and the community,  now vital to research into urban sustainability.
-
-![dynamics 2](https://user-images.githubusercontent.com/42236514/160894490-d7f24239-4802-47b9-a894-9896068c4dcf.JPG)
-
-* **Survival data** 
-As well as collecting geolocated lifespan data, additional data are sought to support the analysis of survival/mortality rates in relation to original stock reserves (e.g. number of Victorian buildings (1837-1901) surviving compared to all Victorian buildings ever built)  to inform  resilience strategies and identify areas of vulnerability and wastage within stocks. Spatial data are sought on percentage survival of original age/typology cohorts, and on their exact location. This section provides an option for users to overlay current polygons onto historical maps (raster format initially) and for surviving/matching buildings to be colour coded. This can be done manually by amateur or professional historians checking if age of buildings from plan shape and current streetview images. Plans to use Computer Vision to generate vectorised footprints (and road networks) from historical maps, currently being discussed within the Turing Computer Vision and Digital Heritage Special Interest Group and Turing;'s Living with Machines programme (https://livingwithmachines.ac.uk/computer-vision-for-digital-heritage/), would allow for rapid matching and counting of footprints/buildings and checking by historians of polygons where matches could not be found or where errors were thought by historians to have occurred- this feedback loop would also help improvecomputational methods. 3 colours will be used for these maps, for i) 'survivals/footprints that match', 'footprints that don't match/demolitions' and 'not sure'. Below (top) is an example of current footprints over laid onto an historical map but with coloured dots, rather than coloured polygons as proposed, used to show matching so matching/non-matching of polygons. Below this is an example of current footprints coloured in by polygon, with purple here denoting buildings demolished since 1960, and grey surviving buildings. 
-
-![image](https://user-images.githubusercontent.com/42236514/160598095-b5370185-5cad-4b71-b8f1-898e75b6beb1.png)
-
-* **Dynamic tissue classification** 
-The third type of data collected relates to types of 'Dynamic tissue'. The classification builds on Brenda Case Scheer's work in urban morphology associating specific attributes and dynamic qualities with specific configurations of street, plot and building, though tissue types are renamed (see Section x). They are seen as having great potential to allow relative rates of change between specific, easily locatable, types of urban tissue types to be predicted to improve accuracy of forecasting models and simulations. 
-
-The three dynamic tissue types for which data collected are: i) 'Old street network' tissue, represented by the oldest/preindustrial streetnetworks along which footfall/trade has passed for the greatest number of years, and where in cities such as London the bulk of commercial and mixed use lie (image top); ii)'Street infill' tissue, represented by, mainly, domestic buildings (which comprise the bulk of the stock) and which fill in the gaps formed by the 'old street network' routes (image middle); and iii) 'large parcel' tissue represented by large land parcels (e.g. >5,000m2) which often contain their own access routes, as used by industrial estates, housing estates, hospitals, large schools, airports, depots, universities etc.. These have also been shown in Colouring London research (and by Stailov and Batty, Whitehand and others), to have different locations, and rhythms of change/demolition, depending on their land use (image bottom).An example of  the location of 'Old street network' tissue for London is shown below. 
-
-![elstic tissue](https://user-images.githubusercontent.com/42236514/160619598-4983f00c-f444-4ef9-b40f-1aa8bc5a8184.JPG)
-Further information on the development of the Colouring London Dynamics category, and issues relating to access to open Dynamics data in the UK can be found in Appendix 4(11).
+Though all of the 12 main categories capture data to support sustainable development goals a dedicated category has been included for 'resilience'. As well as collating data captured within other main categories and adding to these it is also introduced to introduce new types of rating considered necessary to forecast sustainable and resilient performance  e.g. ‘a repairability rating’, ‘an adaptability rating’ and information in ‘typology life expectancy’, with 'max, min and average lifespans for typologies also included. These are currently included as unactivated subcategories to stimulate discussion. A diversity rating for street blocks, in terms of range of age and land use included within blocks is also proposed owing to the identified relationship, described by Jane Jacobs in the 1960s, between building age diversity and resilience (see Section x). The category will also include an emergency planning feature designed to capture data on structural stability/building state in emergency situations. Further information on the development of the Colouring London Sustainability category, and issues relating to access to open Sustainability data in the UK can be found in Appendix 4(10).
 
 ### **12. Community**
 
@@ -244,15 +243,7 @@ The 12-category-grid is also designed to be able to be nested within more compre
 ![big picture 2](https://user-images.githubusercontent.com/42236514/159223163-27c06e4b-daa7-4fe5-9910-188b16786aab.JPG)
 
 
-
-
-
-
-
-
-
-
-
+## Method & History
 
 ### **Steps 1 and 2: Drawing from the Building Exploratory prototype, and assessing relevant public GIS platforms**
 Draft data categories for the Colouring London prototype were first based on those selected by her for the Building Exploratory's public GIS system, in 1998,  to provide free information London Borough of Hackney's building stock.  Here data relating to the three divisions discussed above were collated: on current composition (e.g. Ordnance Survey landline footprint, English heritage designation data, ownership data for housing association and local authority stock); on state/performance/quality (e.g. streetview images of state of housing association stock available when footprints were clicked); and on dynamics (e.g. historical footprints for multiple temporal intervals from late 19th century onwards purchased by all local authorities  for contamination mapping). Background mapping information e.g. roads/greenspaces/streetnames was also included with raster images of microspatial colour-coded bomb damage maps from the 1940s layered at a second stage. 
@@ -312,7 +303,7 @@ Of key importance to this iterative process of data selection within the prototy
 
 The current method used in relation to category adjustment and alterations building on learning from the above stages  through the 'Discussion' forum,   and GitHub issues with have since been implemented. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author. 
 Methods of better recording and crediting contributor design input through the platform’s feedback system, as well as through GitHub are currently being looked at. Not all subcategories have been released. This is largely as a result of the significant cost of lack of enough software engineering time for implementation. The amount of engineering time required to select, design, build, consult on and release data subcategories was initially significantly underestimated by the author.
-#Other All main categories, other than 'Team' and 'Sustainability' had at least some level of activation, and data upload by September 2021. UPDATE
+
 
 
 
