@@ -110,6 +110,11 @@
 ## [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE)
 ### Articles, academic papers, online interviews and presentations
 
+INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'
+Institute of Geography and Spatial Planning,
+University of Lisbon, Portugal & International Journal of E-Planning Research
+Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
+
 ### Citations
 
 ***
