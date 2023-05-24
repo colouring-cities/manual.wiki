@@ -89,48 +89,7 @@ Current privacy-related policies are as follows and may be adjusted and added to
 
 Below the_Colouring London Privacy and Security Policy_is replicated in full:
 
-_This privacy policy explains how Colouring London uses the personal data we collect from you when you use our website. Colouring London is registered for data protection purposes with The Alan Turing Institute data protection office._
 
-_What personal data do we collect?: Colouring London collects a username and email address if you wish to edit. We also collect your password, which is stored as a cryptographic hash unique to Colouring London. To protect your privacy recommend you do not use your individual name for your username. _
-
-_How do we collect your data?: You provide Colouring London with a minimal amount of personal data when you register with the website and accepts the terms and conditions including this privacy policy._
-
-_For what purposes do we use your data?: You don’t need to give your email to edit at present, and you can view all our data without signing up. Where an email is supplied Colouring London uses this personal data to enable you to login to access and contribute to the Colouring London project to edit, reset your pasword, and to provide a personalised user experience when you are logged in. We will not share your personal data (such as your email address) with any other parties or use your personal data for any purposes other than the Colouring London project. If you request a password reset, an automated email will be sent using [Mailgun](https://www.mailgun.com/), which processes the email in order to deliver it to your email address. Mailgun retain personal data they process on behalf of Colouring London for as long as is needed to provide email services. Mailgun will retain the personal information as necessary to comply with their legal obligations, resolve disputes, and enforce their agreements._
-
-_What is the legal basis for processing your data?: UK Data protection laws (GDPR) require us to meet certain conditions before we are allowed to use your data in the manner described in this notice, including having a ‘legal basis’ for the processing. Colouring London, as a research project, is processing your personal data in pursuance of its legitimate interests._
-
-_How do we store your data?: Colouring London stores your data at The Alan Turing Institute in London behind the organisation’s firewall in a secure database using industry standard practices and is not shared. Passwords are encrypted, hashed and salted and we use standard password hashing functions. 
-
-_How do we use cookies?: Colouring London only uses cookies to improve the experience of users of the website, for example we use cookies to keep you signed in. We do not use cookies for marketing or advertising purposes._
-
-_What are your data protection rights?. Under the General Data Protection Regulation (GDPR), you have certain individual rights in relation to the personal information we hold about you. For the purposes of research where such individual rights would seriously impair research outcomes, such rights are limited. However, subject to certain conditions, you have the following rights in relation to your personal data:_
-
-    _A right to access personal data held by us about you._
-    _A right to require us to rectify any inaccurate personal data held by us about you._
-    _A right to require us to erase personal data held by us about you. This right will only apply where, for example, we no longer need to use the personal data to achieve the purpose we collected it for._
-    _A right to restrict our processing of personal data held by us about you. This right will only apply where, for example, you dispute the accuracy of the personal data held by us; or where you would have the right to require us to erase the personal data but would prefer that our processing is restricted instead; or where we no longer need to use the personal data to achieve the purpose we collected it for, but we require the data for the purposes of dealing with legal claims._
-    _A right to receive personal data, which you have provided to us, in a structured, commonly used and machine-readable format. You also have the right to require us to transfer this personal data to another organisation._
-    _A right to object to our processing of personal data held by us about you._
-    _A right to withdraw your consent, where we are relying on it to use your personal data._
-    _A right to ask us not to use information about you in a way that allows computers to make decisions about you and ask us to stop._
-
-_It is important to understand that the extent to which these rights apply to research will vary and that in some circumstances your rights may be restricted. If you notify us (using the contact details set out below) that you wish to exercise any of the above rights and it is considered necessary to refuse to comply with any of your individual rights, you will be informed of the decision within one month and you also have the right to complain about our decision to the Information Commissioner’s Office._
-
-_Please also note that we can only comply with a request to exercise your rights during the period for which we hold personal information about you. If that information has been irreversibly anonymised and has become part of the research data set, it will no longer be possible for us to access your personal information._
-
-_Changes to this privacy policy_ Changes to this privacy policy will be notified via the Colouring London website. This privacy policy was last updated on 16th April 2023. (Previous updates: 4th November 2021, 2nd October 2019)._
-_Who do I contact with questions?_
-
-_If you wish to complain about our use of your personal data or exercise any of your rights, please contact the Turing's Data Protection Officer: [dataprotection@turing.ac.uk](https://colouringlondon.org/dataprotection@turing.ac.uk) or Data Protection Officer, The Alan Turing Institute, 96 Euston Road, London NW1 2DB._
-
-_If we are unable to adequately address any concerns you may have about the way in which we use your data, you have the right to lodge a formal complaint with the UK Information Commissioner's Office. Full details may be accessed on the complaints section of the Information Commissioner's Office website._
-_Further information on privacy and security_
-
-_Please also note when you make a contribution to Colouring London, you are creating a permanent, public record of all data added, removed, or changed by you. The database records the username and ID of the user making the edit, along with the time and date of the change. All of this information is also made publicly available through the website and through bulk downloads of the edit history. User names of contributors providing the highest number of edits are also included in our Leaderboards._
-
-_Please also note that when you contribute to Colouring London, you make your contributions available as open data for anyone to copy, distribute, transmit and adapt in line with the licence, and to use as they see fit. Though we rigorously assess each data type, to help protect building occupiers' privacy and security we welcome any ideas for improvements._
-
-_Progress on Colouring London features specifically designed to address ethical issues, including these relating to security and privacy, can be tracked and commented on using our GitHub site, at [#687](https://github.com/colouring-cities/colouring-london/issues/687). If you have any immediate concerns regarding security or privacy please contact Turing's data protection team at [dataprotection@turing.ac.uk](https://colouringlondon.org/dataprotection@turing.ac.uk)._
 
 **POLICY 10**: **Data category risk assessment** 
 Aa discussed in the CCRP's 'Privacy' Policy the CCRP works to mitigate risks relating to the capture and release of all data categories in relation to the security and or privacy of platform users, and the security and privacy of building occupiers and owners. Mitigation of risks attached to CCRP platform sustainability are also documented under [CCRP Governance]`9https://github.com/colouring-cities/manual/wiki/F.-CCRP-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding#main-governance-risks-and-risk-mitigation-strategies). Mitigation of risks to CCRP hosts in terms of risks of data misuse are addressed by requirements for all CCRP contributors to sign up to the 'Code of Conduct','the Contributor Agreement' and 'Privacy policy', and for platform users to read the ['Data Accuracy agreement'](https://colouringlondon.org/data-accuracy.html.)**. All categories should be assessed for risks by individual CCRP international partners in line with government and university data ethics policies and legal frameworks. Where risks have been identified all CCRP partners must be notified immediately and mitigation strategies developed. Where risks cannot be eliminated, or reduced sufficiently, data may not be openly released on CCRP platforms, regardless of whether these have been released by data owners into the public domain. 
