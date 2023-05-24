@@ -335,7 +335,7 @@ Promoting:
 * Research integrity
 * Publication of negative results
 
-For detailed information on protocols, the contributor code of conduct and data agreement, and the privacy statement please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols)
+For additional information on CCRP protocols and contributor agreements please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols)
 
 
 
