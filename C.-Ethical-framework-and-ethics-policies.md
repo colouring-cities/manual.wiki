@@ -76,7 +76,7 @@ The CCRP prioritises citizen security, privacy and well-being of building occupi
 
 Though in the UK, building attribute datasets currently collected and released by the CCRP, using Colouring Cities' ['colouring-core code](https://github.com/colouring-cities/colouring-core),   on private homes do not, under UK General Data Protection Regulations, constitute personal data, the Alan Turing Institute considers that all categories of location data collected by Colouring Cities platforms, in particular data relating to private homes should be carefully assessed before release and potential privacy and security breaches addressed and shared with CCRP partners (See also 'Risk management' below). 
 
-Current privacy-related policies are as follows and are likely to be adjusted and added to in future:
+Current privacy-related policies are as follows and may be adjusted and added to in future:
 * Freetext descriptions of attributes _are not_ collected in relation to building locations. Colouring Cities platforms only collect numerical data or data captured through controlled options such as dropdown menus, Yes/No answers and hyperlinks. Monitoring of data is also maximised through multi-sector expert stakeholder engagement.;
 * All information on the interior of private homes is treated as personal data; 
 * Images or plans of the interior of private homes _are not_ captured or released; 
