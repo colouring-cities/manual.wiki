@@ -4,7 +4,7 @@ Editor polly64.
 
 Developing an ethical framework that provides clear information on the purpose, values and principles, of the Colouring Cities Research Programme (CCRP), and related policies is one of the most important areas of of CCRP work, and considered integral to the development of a responsible, sustainable and effective research programme. 
 
-The CCRP's ethical framework provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values & core moral principles. The framework also aids the development and implementation of new policies necessary to help Colouring Cities platforms meet high ethical standards resulting from shared learning. All CCRP academic partners commit to this framework and to associated CCRP partner protocols. For detailed information on protocols, the contributor code of conduct and data agreement, and the privacy statement please [click](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols)here. CCRP partners, and individual contributors to Colouring Cities platforms, must sign up to the CCRP's Contributor Code of Conduct and to its Contributor Data Agreement prior to adding data, and must to adhere to conditions of the CCRP's open licences.
+The CCRP's ethical framework provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values & core moral principles. The framework also aids the development and implementation of new policies necessary to help Colouring Cities platforms meet high ethical standards resulting from shared learning. All CCRP academic partners commit to this framework and to associated CCRP partner protocols. For detailed information on protocols, the contributor code of conduct and data agreement, and the privacy statement please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). CCRP partners, and individual contributors to Colouring Cities platforms, must sign up to the CCRP's Contributor Code of Conduct and to its Contributor Data Agreement prior to adding data, and must to adhere to conditions of the CCRP's open licences.
 
 Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided at the end of this page. 
 
@@ -334,6 +334,8 @@ Promoting:
 * Open data 
 * Research integrity
 * Publication of negative results
+
+For detailed information on protocols, the contributor code of conduct and data agreement, and the privacy statement please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols)
 
 
 
