@@ -29,7 +29,15 @@ The CCRP prototype, Colouring London, uses six data quality dimensions, as recom
 - Validity - the extent to which the data conforms to the expected format, type and range e.g email addresses having an @ symbol.
 Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
 
+## **Ethical collection assessment**
+
+Each new category of data proposed for collection by CCRP platforms is assessed against the Open Data Institute's Data Ethics canvas, shown below, to identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.  
+
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
+
+
+
+
 
 
 ## **Data architecture and category selection**
