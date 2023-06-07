@@ -18,6 +18,8 @@ CCRP platforms:
 * explore the relationships between attributes and how known attributes can to be used to infer others
 * do not collect personal data, avoid free text entries, and prioritise the well-being and security of platform users and building occupiers in data collection
 
+## **Data quality and suitability**
+
 The CCRP prototype, Colouring London, uses six data quality dimensions, as recommended by the UK government [guidelines](https://www.gov.uk/government/news/meet-the-data-quality-dimensions) as the characteristics against which quality is measured, in order to maximise trustworthiness and suitability for purpose. These are:
 - Accuracy: when data reflects reality e.g. correct names/addresses that are up-to-date;
 - Completeness- when all data for a particular use is present and able to be used;
@@ -26,6 +28,9 @@ The CCRP prototype, Colouring London, uses six data quality dimensions, as recom
 - Timeliness - when data are available when expected and needed;
 - Validity - the extent to which the data conforms to the expected format, type and range e.g email addresses having an @ symbol.
 Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
+
+<img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
+
 
 ## **Data architecture and category selection**
 
