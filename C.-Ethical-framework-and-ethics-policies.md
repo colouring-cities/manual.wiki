@@ -94,44 +94,43 @@ Privacy and security issues relating to building occupants are also prioritised 
 
 Though information collected using CCRP core code are classified under UK General Data Protection Regulations as constituting personal data, the Alan Turing Institute considers that **all** categories of spatial data collected by Colouring Cities platforms, in particular data relating to private homes, should be assessed by academic partners prior release to check for potential privacy and security concerns. Where concerns exist, either for the network as a whole or for specific partners, data must not be collected or released regardless of their value to supporting sustainable development goals. (See also 'Risk management' above). 
 
-A number of privacy-related issues have been identified since work began on the Colouring Cities initiative in 2016.  To address these issues the following policies are now in place in relation to private homes and to freetext information: 
+A number of privacy-related issues have been identified since work began on the Colouring Cities initiative in 2016.  To address these issues the following collection restrictions are now in place. These relate mainly to use of free text boxes and to data collection relating to the interior of private homes: 
 
-* Monitoring of data must be maximised wherever possible and features developed that support multi-sector expert stakeholder engagement and collaborative maintenance;
+* **Collaborative  maintenance**: Monitoring of data must be maximised wherever possible and features developed that support multi-sector expert stakeholder engagement and maximise eyes on the data;
 
-* Freetext descriptions of attributes _may not_ be collected by CCRP platforms. Colouring Cities platforms may only collect numerical data or data captured through controlled options e.g. dropdown menus, Yes/No answers and hyperlinks. 
+* **Freetext descriptions**: Freetext  _may not_ be collected by CCRP platforms. Colouring Cities platforms may only collect numerical data or data captured through controlled options e.g. dropdown menus, Yes/No answers and hyperlinks. 
 
-* All CCRP datasets must be assessed using the Open Data Institute's Data Ethics Canvas before release https://theodi.github.io/interactive-data-ethics-canvas/ and results posted on the CCRP Open Manual 'Data' page
+* **Dataset risk assessment**: All CCRP datasets must be assessed using the Open Data Institute's Data Ethics Canvas before release https://theodi.github.io/interactive-data-ethics-canvas/ and results posted on the CCRP Open Manual 'Data' page
 
-* Information relating to the interior of private homes must be treated as personal data for assessment purposes. The following policies must be observed in CCRP platforms; 
+* **Data on exterior of domestic and non-domestic buildings**: Data relating to the exterior of homes, already released in the public domain and visible from the street or air _may be captured/released_ providing it does not derive from restricted sources. 
 
-i) **Current images or plans of the interior of private homes**. These _may not_ be captured or released; 
+* **Data on interior non-domestic buildings**: Data relating to the interior of non-domestic buildings _may be captured/released_ providing it does not derive from restricted sources. 
 
-ii) **Streetview image info**: Information on private homes derived from streetview images already in the public domain -such as building age, style, number of windows, rooftype _may _be captured; 
+* **Data on interior of domestic buildings**: Data relating to the interior of private homes is considered as personal data for assessment purposes. The following policies set out whether certain types of data on private homes may or may not be permitted for capture/release : 
 
-iii) **Aerial imagery**: Information on private homes derived from aerial imagery already in the public domain (e.g. Google, Bing etc), such as building footprints, solar panels, plots size, estimate % of green or hard outdoor space within gardens, _may_ be captured; 
+i) **Current images or plans of the interior of private homes**_may not_ be captured or released; 
 
-iv) **Floor space**: Total floor space and floor space per floor _may_ be captured;
+ii) **Streetview image info on private homes** derived from streetview images already in the public domain -such as building age, style, number of windows, rooftype _may_ be captured where no otehr erstrictions exist; 
 
-v) **Number of bedrooms** per building: These _may_ be captured and visualised where this information is already released through government channels;
+iii) **Aerial imagery of private homes** derived from aerial imagery already in the public domain such as building footprints, solar panels, plots size, estimate % of green or hard outdoor space within gardens, _may_ be captured where no other restrictions exist; 
+
+iv) **Floor space** (total floor space and floor space per floor) _may_ be captured;
+
+v) **Number of bedrooms** per building _may_ be captured and visualised where this information is already released through government channels;
  
-vi) **Additional internal physical characteristics**: Additional attributes such as steepness of stairs, may possibly be captured where a) these are necessary to  support CCRP objectives _and_ b) cannot alone, or in combination with other data, reveal personal information about the occupant. 
+vi) **Additional internal physical characteristics** such as steepness of stairs, may  be captured where a) these are necessary to  support CCRP objectives _and_ b) cannot alone, or in combination with other data, reveal personal information about the occupant. 
  
-vii) **Energy performance data** visualisation for private homes recorded at building/property level should be treated with care as this may infringe privacy regardless of whether government datasets are in the public domain. Visualisation at streetblock level is recommended; 
+* **Building materials and construction systems**: Though these data categories have important applications in the context of sustainability and resilience including as indicators of vulnerability earthquake or flood damage, potential risks have been identified by international partners in terms of increased precision of targeting of weapons in areas of political contact, and targeting of vulnerable communities with regard to building control fines. Approaches to release are therefore likely to vary from country to country. International academic hosts will therefore determine policy at national level in consultation with relevant stakeholders. 
 
-* **Building materials and construction systems**: Though these data categories have important applications in the context of sustainability and resilience including as indicators of vulnerability earthquake or flood damage, potential risks have been identified by international partners in terms of increased precision of targeting of weapons in areas of political contact, and targetting of vulnerable communities with regard to building control fines. Mitigation: Building materials and construction system data may be restricted in areas/countries at the discretion of national academic hosts. 
+* **Land uses**: Specific relating to defence and infrastructure_: Security issues may arise the release of specific types of land use including  defence and major infrastructure/utilities  when colour-coded at building level. Approaches to release are therefore likely to vary from country to country. International academic hosts will therefore determine policy at national level in consultation with relevant stakeholders. 
 
-* **Land uses**: Specific relating to defence and infrastructure_: Security issues may arise the release of specific types of land use including  defence and major infrastructure/utilities  when colour-coded at building level.
-Mitigation:  Approaches to release are therefore likely to vary from country to country. International academic hosts will therefore determine policy at national level in consultation with relevant stakeholders. 
+* **Land ownership**: Sensitivities may exist where individuals' names are released in relation to land ownership though the level of sensitivity is likely to vary between countries.  Names of individuals owning properties are therefore not collected, only that the property is owned by an individual. Dropdown menus are instead used to identify 'type' of ownership. Where ownership is selected as 'government' owned, 'company', or 'non-profit' an option to provide a link to publicly available information is provided. No link is made available if individual ownership option has been chosen.
 
-* **Land ownership**: Sensitivities may exist where individuals' names are released in relation to land ownership though the level of sensitivity is likely to vary between countries.  
-Mitigation: Names of individuals owning properties are not collected, only that the property is owned by an individual. Dropdown menus are used to identify 'type' of ownership. Where ownership is selected as 'government' owned, 'company', or 'non-profit' an option to provide a link to publicly available information is provided. 
-
-*  **Energy Performance**: Though the release of energy performance data is important within CCRP platforms, and visualisation of these data  helpful in driving behavioural change, sensitivities may exist in terms of public visualisation at building level of individual's energy usage, especially where data may be incorrect/low quality. 
-Mitigation: Response to visualisation is likely to vary considerably from country to country. Public released ratings may be included within the database at building  but aggregation at block level is recommended for visualisation. Consultation  with relevant stakeholders, controlled sample release, and testing options for aggregation of data at street level. 
+*  **Energy Performance**: Though the release of energy performance data is important within CCRP platforms, and visualisation of these data  helpful in driving behavioural change, sensitivities may exist in terms of public visualisation at building level of individual's energy usage, especially where data may be incorrect/low quality.  Response to visualisation is likely to vary considerably from country to country. Public released ratings may be included within the database at building  but aggregation at block level is recommended for visualisation. Consultation  with relevant stakeholders, controlled sample release, and testing options for aggregation of data at street level. 
 
 * **Liked Buildings**: Under 'Community' citizens can provide statistical data on whether they think the building operates well. Risk however is attached to the to visualisation of such data for domestic buildings. Some homes in a street may be colour-coded with multiple likes whilst others have none, leading to householders and particularly young people feeling excluded. Substantial work has been undertaken by the CCRP in this area. Initially 'typology' likes were requested rather than 'likes' for specific homes and users asked whether the typology contributes to the city. Though helped anonymise the building - making the question less emotionally charged, and encouraging users to see the submission of statistical data on typologies as a way of contributing to the bigger sustainability picture- it was not considered to sufficiently reduce risks. CCRP core code currently only permits 'Likes' for non-domestic buildings.  Consulation is ongoing.
  
-**POLICY 11**: **Data quality, accuracy and reliability**
+**POLICY 14**: **Data quality, accuracy and reliability**
 The CCRP works to maximise data accuracy. However it can only indicate reliability. This is stated in the [Data acccuracy](https://colouringlondon.org/data-accuracy.html) section of platform menus. Explicit emphasis is made here on the need for users to make their own assessment of the suitability of data for specific contexts e.g. school  project, academic paper, policy document.Features/methods used to indicate reliability are as follows:  
 - Visible Date of last edit
 - Editor name/edit  history (e.g. OpenStreetMap)
@@ -146,10 +145,10 @@ The CCRP works to maximise data accuracy. However it can only indicate reliabili
 
 CCRP platforms are designed to collaboratively maintained Coleman et al. (Coleman et al.,2009) differentiate between ‘constructive’ motivations in crowdsourcing geographic data – including legitimate new content, constructive amendments, validation and repair, minor edits, and format changes,  and ‘damaging’ motivations, which are summarised as mischief, bias, and malice or criminal intent. Interventions to address these issues include agreement to the contributor code of conduct on sign up, conscious omission of free text boxes, and the limiting of copying and pasting of data to buildings one-by-one. Having as many eyes on the platform as possible, and good feedback mechanisms, is generally considered by CCRP software engineers as the best way to prevent malicious behaviour and further work to increase the number of committed contributors and improve feedback mechanisms is required in a way manageable within the CCRP academic governance model.    
 
-**POLICY 12**. **Ethical applications**.
-Though a Showcase section showing applications of data is included the CCRP cannot take responsibility for the way in which data are used. A disclaimer must therefore be included CCRP platforms to protect academic hosts and show users that responsibility lies with users regarding ethical applications of data collected, and that no responsibility can be taken for application of inaccurate data. EDIT 
+**POLICY 15**. **Ethical applications**.
+The CCRP cannot take responsibility for the way in which in which data downloaded from CCRP open data platforms are used. A disclaimer must therefore be included CCRP platforms to protect academic hosts and show users that responsibility lies with users regarding ethical applications of data collected, and that no responsibility can be taken for application of inaccurate data. EDIT 
 
-**POLICY 13**. **Interoperability** 
+**POLICY 16**. **Interoperability** 
 CCRP platforms are designed to be interoperable
 *  Release data under an ODBl open licence, specifically designed to promote data interoperability
 *  Work with CCRP partners to maximise interoperability across countries
