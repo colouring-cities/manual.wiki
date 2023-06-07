@@ -31,9 +31,39 @@ Collaborative work on quality and standards in relation to CCRP platforms will b
 
 ## **Ethical collection assessment**
 
-Each new category of data proposed for collection by CCRP platforms is assessed against the Open Data Institute's Data Ethics canvas, shown below, to identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.  
+Each new category of data proposed for collection by CCRP platforms is assessed against the Open Data Institute's Data Ethics canvas, shown below, to identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.   
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
+
+Answers to ODI Data Ethics Canvas questions relevant to all platforms: 
+
+* **Data Sources**: The CCRP collects data from multiple sources including 3rd parties.  Information on source types and source links are sought, and presented where available, for all data entries;
+
+* **Rights around data sources**: CCRP contributors also agree on sign-up to the CCRP Code of Conduct which states that upload of data from restricted or illegal sources is not permitted; 
+* **Limitations in data sources**: There are currently no limitations to data sources that could influence project outcomes that are not considered surmountable;
+
+* **Ethical and legislative context**: In the European context the only specific relevant legislation is GDPR- General Data Protection Regulation. However the CCRP's ethical framework is strongly influenced by data collection principles developed by a number of bodies ADD link
+
+* **Ongoing implementation/Reviews and iterations**: Ideas and thoughts from CCRP academic partners are sought on an ongoing basis. All ethics agreements will in future be integrated into the core code base so that additions to these can be easily consulted on, and quickly integrated into all international platforms;
+
+* **Reasons for using the data**: CCRP data collection is limited to where data categories have been identified by the research programme as being necessary for research, practice or education relating to improvement of the quality, efficiency, sustainability and resilience of national building stocks.
+
+* **Positive effects on people**: CCRP data is designed to support multiple sectors and disciplines as well as ctiizens in meeting net zero goals, and in collectively building, retrofitting and working towards improving the quality, efficiency, sustainability and resilience of national building stocks;
+
+* **Negative effects on people**: Constant vigilance is required when dealing with of geolocated data relating to individual's homes particularly as homes comprise the vast majority of buildings within national stocks (in the UK over 93% of properties are dwellings). All datasets are assessed to ensure personal information relating to individual's homes cannot be uploaded or released. Data on the interior of homes are not released other than general information on floor space and number of bedrooms commonly publicly released in energy assessment data.  For further information on data the CCRP does not collect see ADD link
+
+* **Minimising negative effects**: Steps taken to minimise harm include prioritisation of the safety and security of platform users, and building occupiers in all design decisions; risk assessment for all categories of data collected, and clear protocols, codes of conduct and data accuracy and use agreements;
+ 
+* **Engagement with people**:the CCRP is a collaborative maintenance initiative built in collaboration with diverse contributors. A range of data capture methods as well as specific features have been designed and integrated to support diverse audience participation. the CCRP academic network model is designed to support public feedback and consultation at regional and local level. Platform users may also feedback via CCRP Discussion fora; 
+
+* **Communicating purpose & Openness and Transparency**: All information on the CCRP's objectives and methods, and partners are published in its Open Manual under an open MIT licence;
+
+* **Sharing data with others**:All CCRP data are open and released under an ODbL licence. All CCRP code are also open. 
+
+Answers to ODI Data Ethics Canvas questions relevant to specific data sets: 
+
+
+
 
 
 
