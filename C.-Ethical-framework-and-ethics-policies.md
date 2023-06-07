@@ -156,16 +156,16 @@ CCRP platforms are designed to be interoperable
 *  Provide raw data at building level
 *  Provide the OpenStreetMap ID for each building location so that Colouring Cities data can be easily integrated into OSM
 
-**POLICY 10**: **Sustainability**
-CCRP partners commit to creating efficient, reproducible, adaptable, platforms providing data on composition, performance and dynamic behaviour of stocks. (Demand for high quality, granular data on stocks is likely to increase from those working in planning, housing, heritage and climate change mitigation).  The CCRP also advances a platform governance system where as many resources as possible are shared and which aims to be as efficient as possible in terms of skills and knowledge sharing, energy and physical resources and use of research funding. Platform features are also all designed to support public interest in engagement in the sustainable development of building stocks.
+**POLICY 17**: **Sustainability**
+The CCRP is committed to creating efficient, reproducible, adaptable, platforms providing data on composition, performance and dynamic behaviour of stocks. (Demand for high quality, granular data on stocks is likely to increase from those working in planning, housing, heritage and climate change mitigation).  The CCRP also advances a platform governance system where as many resources as possible are shared and which aims to be as efficient as possible in terms of skills and knowledge sharing, energy and physical resources and use of research funding. Platform features are also all designed to support public interest in engagement in the sustainable development of building stocks.
 
-**POLICY 14**: __Broader discussion of data ethics issues_: Discussion relating to data ethics in relation to geospatial data and in particularly the use of AI and of domestic building attribute data needs to be widened, and updated on an ongoing basis. This should involve as many specialist data providers and citizen groups as possible within and across countries . This will help the CCRP to anticipate and address issues at the earliest possible stage. Ongoing improvements in feedback mechanismsare also required.
+**POLICY 18**: **Widening debate **: 
+The CCRP is commited to discussion relating to data ethics in relation to geospatial data relating to the building stock and to the responsible use of AI in data generation and application.
 
 ## PROTOCOLS
-Protocol for CCRP international partners, national-level academic network partners, and data contributors can be found [here](https://github.com/colouring-cities/manual/wiki/B2.-CCRP-Partner-Protocols-&-Contributors'-Code-of-Conduct).
+For all protocols, codes of conduct and data use agreements [see our Protocols] page (https://github.com/colouring-cities/manual/wiki/B2.-CCRP-Partner-Protocols-&-Contributors'-Code-of-Conduct).
 
 ## RELEVANT ETHICAL FRAMEWORKS
-
 ### **General Protection Data Regulation (GDPR)** 
 **Subject area**: Personal data
 Oversight: (UK) **The Information Commissioner's Office (ICO)** 
@@ -306,8 +306,6 @@ Promoting:
 * Open data 
 * Research integrity
 * Publication of negative results
-
-For additional information on CCRP protocols and contributor agreements please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols)
 
 
 
