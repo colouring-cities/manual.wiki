@@ -43,7 +43,8 @@ CCRP platforms set out
 * to use and test distributed academic governance model;
 * to use and test a collaborative database maintenance model;
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
-* to advance excellence in research and in sustainable and resilient building practice.
+* to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
+* to advance excellence in sustainable and resilient building practice.
 
 
 ## CCRP Data Ethics Policies  
