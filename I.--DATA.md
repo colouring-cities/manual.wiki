@@ -27,7 +27,8 @@ The CCRP prototype, Colouring London, uses six data quality dimensions, as recom
 - Consistency- when data values do not conflict with other values within a record or across datasets;
 - Timeliness - when data are available when expected and needed;
 - Validity - the extent to which the data conforms to the expected format, type and range e.g email addresses having an @ symbol.
-Collaborative work on quality and standards in relation to CCRP platforms will be undertaken by CCRP international partners during 2023.
+
+Collaborative work on quality and standardisation of data categories and formats across in CCRP platforms by CCRP international partners is ongoing.
 
 ## **Ethical collection assessment**
 
