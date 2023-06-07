@@ -55,7 +55,7 @@ Answers to ODI Data Ethics Canvas questions relevant to all platforms:
 
 * **Minimising negative effects**: Steps taken to minimise harm include prioritisation of the safety and security of platform users, and building occupiers in all design decisions; risk assessment for all categories of data collected, and clear protocols, codes of conduct and data accuracy and use agreements;
  
-* **Engagement with people**:the CCRP is a collaborative maintenance initiative built in collaboration with diverse contributors. A range of data capture methods as well as specific features have been designed and integrated to support diverse audience participation. the CCRP academic network model is designed to support public feedback and consultation at regional and local level. Platform users may also feedback via CCRP Discussion fora; 
+* **Engagement with people**: The CCRP is a collaborative maintenance initiative built in collaboration with diverse contributors. A range of data capture methods as well as specific features have been designed and integrated to support diverse audience participation. the CCRP academic network model is designed to support public feedback and consultation at regional and local level. Platform users may also feedback via CCRP Discussion fora; 
 
 * **Communicating purpose & Openness and Transparency**: All information on the CCRP's objectives and methods, and partners are published in its Open Manual under an open MIT licence;
 
