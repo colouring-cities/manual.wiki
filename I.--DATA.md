@@ -60,15 +60,13 @@ Answers to ODI Data Ethics Canvas questions relevant to all platforms:
 
 * **Sharing data with others**:All CCRP data are open and released under an ODbL licence. All CCRP code are also open. 
 
-Answers to ODI Data Ethics Canvas questions relevant to specific data sets: 
+Answers to the four following ODI Data Ethics Canvas questions are also required in relation to each of the 130+ datasets currently handled by CCRP platforms.
+* Reasons for using the data (What is the primary purpose for collection?)
+* Positive effects (Who can positively benefit from data collection and how?)
+* Negative effects (Who could be negatively effected and how?)
+* Minimising negative effects (What steps can be taken to minimise harm? 
 
-
-
-
-
-
-
-
+Further information on dataset assessment is included in each of 12 main data categories discussed below. 
 
 ## **Data architecture and category selection**
 
