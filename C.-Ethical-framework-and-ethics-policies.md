@@ -57,7 +57,7 @@ Below are specific actionable CCRP policies emerging from CCRP values and princi
 
 **POLICY 4**: **Lawfulness**.  All CCRP contributors, and CCRP academic platform hosts, must work within the legal frameworks of participating countries and within international law. Data may not be accepted from restricted sources as stated in the [Contributor Data Agreement](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#contributor-data-agreement). Where inclusion of restricted sources is identified, data must be removed by CCRP platform hosts as quickly as possible. Contributors are also requested to provide data source links, and information on source types to aid verification. 
 
-**POLICY 5**: **Data collection limitation**. CCRP partners platforms only handle data that can be clearly justified as necessary to support research and practice relating to the improvement of the quality, efficiency, sustainability and/or resilience of national building stocks. also Justification for dataset collection 
+**POLICY 5**: **Data collection limitation**. CCRP partners platforms only handle data that can be clearly justified as necessary to support research and practice relating to the improvement of the quality, efficiency, sustainability and/or resilience of national building stocks. Justification for collection of each dataset at https://github.com/colouring-cities/manual/wiki/I.--DATA
 
 **POLICY 6**: **Openness and transparency**. The CCRP publishes all code, data, and information within its manual - including funding sources- under open licences. CCRP academic partners also commit to maximising/advancing open knowledge exchange within and across countries. 
 
