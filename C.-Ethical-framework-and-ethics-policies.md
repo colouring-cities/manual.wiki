@@ -46,13 +46,13 @@ CCRP platforms set out
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
 * to advance excellence in sustainable and resilient building practice.
 
-## **Ethical collection assessment**
+## **Ethical data collection and use of the Open Data Institute's Data Ethics Canvas**
 
-Each new category of data proposed for collection by CCRP platforms is assessed against the Open Data Institute's Data Ethics canvas, shown below, to identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.   
+Approaches to data collection, as well as types of data collected by CCRP platforms, are assessed against the Open Data Institute's Data Ethics canvas identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.   
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
-Answers to ODI Data Ethics Canvas questions relevant to all platforms: 
+Answers to the above ODI Data Ethics Canvas questions, relating to CCRP approaches to data collection are provided below: 
 
 * **Data Sources**: The CCRP collects data from multiple sources including 3rd parties.  Information on source types and source links are sought, and presented where available, for all data entries;
 
@@ -77,21 +77,21 @@ Answers to ODI Data Ethics Canvas questions relevant to all platforms:
 
 * **Sharing data with others**:All CCRP data are open and released under an ODbL licence. All CCRP code are also open. 
 
-Answers to the four following ODI Data Ethics Canvas questions are also required in relation to each of the 130+ datasets currently handled by CCRP platforms.
+All 130 data categories currently handled by CCRP platforms are also assessed against the following ODI questions:
 * Reasons for using the data (What is the primary purpose for collection?)
 * Positive effects (Who can positively benefit from data collection and how?)
 * Negative effects (Who could be negatively effected and how?)
-* Minimising negative effects (What steps can be taken to minimise harm? 
+* Methods of minimising negative effects (What steps can be taken to minimise harm?) 
 
-Further information on dataset assessment is included in each of 12 main data categories discussed below. 
+Assessments for all individual data categories for which open code is provided within the CCRP's Colouring Core repository are provided here [Data section](https://github.com/colouring-cities/manual/wiki/I.--DATA). 
 
 
 ## CCRP Data Ethics Policies  
 Below are specific actionable CCRP policies emerging from CCRP values and principles. These have developed since 2016 in consultation with international academic partners and other CCRP stakeholders. Ethics policies set parameters to help academic hosts in specific areas of ethical decision-making and support them in reaching CCRP objectives to create sustainable, well-governed, ethical, inclusive, low maintenance and effective open building attribute data platforms. CCRP policies are designed to evolve incrementally as the project grows.
 
-**POLICY 1**:  **Leadership/trusted governance**. The CCRP develops and tests an academic governance model/trusted framework for open building attribute data platforms. These are designed to improve the quality, efficiency, sustainability and resilience of national building stocks in line wit UN Sustainble Development Goals, while undertaking research to identify and address data issues with potential impact on the privacy and security of platforms users and of building occupiers. The CCRP  is run by the Alan Turing Institute from the UK. CCRP academic partners are all registered research institutions with existing ethical frameworks relating to research integrity and data collection in place. All CCRP academic partners must sign up to the CCRP ethical framework and CCRP academic partner [Protocols](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#ccrp-protocols-for-international-academic-partners).(Non contractual types of responsibility relate to specific types of contributor - from international platform hosts to individual citizens - and are set out within the [Governance](https://github.com/colouring-cities/manual/wiki/F.-CCRP-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding) section.  
+**POLICY 1**:  **Leadership/trusted governance**. The CCRP develops and tests an academic governance model/trusted framework for open building attribute data platforms. These are designed to improve the quality, efficiency, sustainability and resilience of national building stocks in line wit UN Sustainble Development Goals, while undertaking research to identify and address data issues with potential impact on the privacy and security of platforms users and of building occupiers. CCRP academic partners are all registered research institutions with existing ethical frameworks relating to research integrity and data collection in place. All CCRP academic partners must sign up to the CCRP ethical framework and CCRP academic partner [Protocols](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#ccrp-protocols-for-international-academic-partners).(Non contractual types of responsibility relate to specific types of contributor - from international platform hosts to individual citizens - and are set out within the [Governance](https://github.com/colouring-cities/manual/wiki/F.-CCRP-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding) section.  
 
-**POLICY 2**:  **Accountability**. The CCRP is a research initiative managed by The Alan Turing Institute, the UK's National Institute for Data Science and AI. the Alan Turing Institute provides  oversight and free resources for an international network of academic institutions testing CCRP open code platforms. Each CCRP academic partner takes full legal and management responsibility for individual CCRP platforms set up at country level using CCRP open code. CCRP users agree to use CCRP open code and data only for constructive, legal purposes, and to work within CCRP open licence terms. 
+**POLICY 2**:  **Accountability**. The CCRP is a research initiative managed by The Alan Turing Institute, the UK's National Institute for Data Science and AI. the Alan Turing Institute provides free resources for an informal international network of academic institutions testing CCRP open code. Each CCRP academic partner takes full legal and management responsibility for individual CCRP platforms set up at country level using CCRP open code. CCRP users agree, within the  to use CCRP open code and data only for constructive, legal, purposes, and to work within CCRP open licence terms. 
 
 **POLICY 3**: **Research integrity and excellence**. CCRP academic partners work to advance the highest standards of research integrity and research excellence, and undertake ongoing collaborative research to improve platforms features, to facilitate collection of the highest quality data possible and to identify and verify data sources.
 
