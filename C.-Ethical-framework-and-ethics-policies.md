@@ -200,7 +200,7 @@ The CCRP is committed to creating efficient, reproducible, adaptable, platforms 
 The CCRP is commited to discussion relating to data ethics in relation to geospatial data relating to the building stock and to the responsible use of AI in data generation and application.
 
 ## PROTOCOLS
-For all protocols, codes of conduct and data use agreements [see our Protocols] page (https://github.com/colouring-cities/manual/wiki/B2.-CCRP-Partner-Protocols-&-Contributors'-Code-of-Conduct).
+For protocols, codes of conduct and data use agreements [see here] (https://github.com/colouring-cities/manual/wiki/B2.-CCRP-Partner-Protocols-&-Contributors'-Code-of-Conduct).
 
 ## RELEVANT ETHICAL FRAMEWORKS
 ### **General Protection Data Regulation (GDPR)** 
