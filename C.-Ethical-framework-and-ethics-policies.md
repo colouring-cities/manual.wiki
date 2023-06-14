@@ -2,14 +2,14 @@ Editor polly64.
 
 ## Introduction
 
-Developing an ethical framework that provides clear information on the purpose, values and principles, of the Colouring Cities Research Programme (CCRP), and related policies is one of the most important areas of of CCRP work, and considered integral to the development of a responsible, sustainable and effective research programme. 
+Developing an ethical framework that provides clear information on the purpose, values and principles, of the Colouring Cities Research Programme (CCRP) is a main area of CCRP work, and considered key to the development of a global network of responsible, sustainable research-led open data platforms on national building stocks that operate for the public good. 
 
-The CCRP's ethical framework provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values & core moral principles. The framework also aids the development and implementation of new policies necessary to help Colouring Cities platforms meet high ethical standards resulting from shared learning. All CCRP academic partners commit to this framework and to associated CCRP partner protocols. For detailed information on protocols, the contributor code of conduct and data agreement, and the privacy statement please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). CCRP partners, and individual contributors to Colouring Cities platforms, must sign up to the CCRP's Contributor Code of Conduct and to its Contributor Data Agreement prior to adding data, and must to adhere to conditions of the CCRP's open licences.
+The CCRP's ethical framework provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values & core principles. The framework also aids the development and implementation of protocols and policies. All CCRP academic partners commit to the framework. For detailed information on protocols, code of conduct, and data sharing and privacy agreements please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). CCRP partners, and all CCRP platform contributors must sign up to the CCRP's Contributor Code of Conduct and to its Contributor Data Agreement prior to adding or downloading data, and must also to adhere to conditions of CCRP's open licences.
 
-Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided at the end of this page. 
+Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided at the end of this section. 
 
-## CCRP Purpose:
-The purpose of the Colouring Cities Research Programme is to support the development of open-source code for use in the development of networked, web-based, visualisation platforms that provide access to open spatial data, at building level, on national building stocks across countries. The overarching aim is to benefit society by providing the data necessary to improve the quality, efficiency sustainable and resilient of building stocks in line with United Nation's Sustainable Development Goals. 
+## CCRP purpose:
+The purpose of the Colouring Cities Research Programme is to support the development of open-source code for use in the development of networked, web-based, visualisation platforms providing access to open spatial data, at building level, on national building stocks. The overarching aim of the CCRP is to benefit society by providing the data necessary to improve the quality, efficiency sustainable and resilient of building stocks in line with United Nation's Sustainable Development Goals. 
 
 ## CCRP Values:
 CCRP values are those of The Alan Turing Institute:
@@ -23,9 +23,8 @@ CCRP values are those of The Alan Turing Institute:
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
 ## CCRP Principles
-The Alan Turing Institute's values inform the CCRP's principles. These rules of design and operation, which apply to all Colouring Cities platforms, are as follows: 
+The Alan Turing Institute's values inform the CCRP's principles of design and platform operation which are:
 
-CCRP platforms set out
 * to collate, verify, visualise and release building attribute data for the public good;
 * to improve access to building attribute data to support the United Nations' Sustainable Development Goals;
 * to provide data, code and methods that is free to access and released under open licences;
@@ -34,32 +33,34 @@ CCRP platforms set out
 * to provide fairness of attribution;
 * to help provide the highest quality and most accurate data possible;
 * to prioritise the security and privacy of platform users and building occupiers over data release;
+* to assist platform users in assessing data reliability and fitness for purpose;
+* to provide standardised data across countries & facilitate collection of additional data of local relevance; 
 * to operate within the law;
 * to be easily reproducible;
 * to be adaptable and sustainable;
 * to be apolitical and to address bias;
 * to be interoperable;
-* to provide standardised data across countries & facilitate collection of additional data of local relevance; 
-* to use and test distributed academic governance model;
-* to use and test a collaborative database maintenance model;
+* to test a distributed academic governance model;
+* to test a collaborative maintenance model for CCRP databases;
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
 * to advance excellence in sustainable and resilient building practice.
 
-## **Ethical data collection and use of the Open Data Institute's Data Ethics Canvas**
+## **Use of the Open Data Institute's Data Ethics Canvas**
 
-Approaches to data collection, as well as types of data collected by CCRP platforms, are assessed against the Open Data Institute's Data Ethics canvas identify any potential ethical issues. Data categories are also scrutinized by the CCRP international group.   
+Justification for data collection has been been assessed against the Open Data Institute's Data Ethics canvas. The canvas also helps highlight any potential ethical issues arising. Assessments are also made for all data category collection for which open code is provided. These can be found within the [CCRP 'Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA).  
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
-Answers to the above ODI Data Ethics Canvas questions, relating to CCRP approaches to data collection are provided below: 
+Answers to the ODI Data Ethics Canvas questions shown above are provided below: 
 
-* **Data Sources**: The CCRP collects data from multiple sources including 3rd parties.  Information on source types and source links are sought, and presented where available, for all data entries;
+* **Data Sources**: The CCRP collects data from multiple sources including 3rd parties.  Information on source types and source links are is collected and presented wherever possible;
 
-* **Rights around data sources**: CCRP contributors also agree on sign-up to the CCRP Code of Conduct which states that upload of data from restricted or illegal sources is not permitted; 
-* **Limitations in data sources**: There are currently no limitations to data sources that could influence project outcomes that are not considered surmountable;
+* **Rights around data sources**: CCRP contributors agree on sign-up to the CCRP Code of Conduct which states that upload of data from restricted or illegal sources is not permitted; 
 
-* **Ethical and legislative context**: In the European context the only specific relevant legislation is GDPR- General Data Protection Regulation. However the CCRP's ethical framework is strongly influenced by data collection principles developed by a number of bodies ADD link
+* **Limitations in data sources**: The main limitation to data sources that could influence overall project outcomes relates to the absence of annually updated open footprints for countries where open national mapping agency footprints are not available. It is hoped that the Microsoft Bing, Google and others providing open building footprints will begin annual updating in the near future. This issue does not prevent data collection but will affect the quality and accuracy of datasets and trust in platforms;
+
+* **Ethical and legislative context**: In the European context the only specific relevant legislation is General Data Protection Regulation (GDPR). However the CCRP's ethical framework is strongly influenced by data collection principles developed by a number of bodies ADD link
 
 * **Ongoing implementation/Reviews and iterations**: Ideas and thoughts from CCRP academic partners are sought on an ongoing basis. All ethics agreements will in future be integrated into the core code base so that additions to these can be easily consulted on, and quickly integrated into all international platforms;
 
@@ -83,7 +84,7 @@ All 130 data categories currently handled by CCRP platforms are also assessed ag
 * Negative effects (Who could be negatively effected and how?)
 * Methods of minimising negative effects (What steps can be taken to minimise harm?) 
 
-Assessments for all individual data categories for which open code is provided within the CCRP's Colouring Core repository are provided here [Data section](https://github.com/colouring-cities/manual/wiki/I.--DATA). 
+
 
 
 ## CCRP Data Ethics Policies  
