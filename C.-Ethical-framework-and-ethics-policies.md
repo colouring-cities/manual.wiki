@@ -59,11 +59,7 @@ Answers to the ODI Data Ethics Canvas questions shown above are provided below:
 
 * **Limitations in data sources**: The main limitation to data sources that could influence overall project outcomes relates to the absence of annually updated open footprints for countries where open national mapping agency footprints are not available. It is hoped that the Microsoft Bing, Google and others providing open building footprints will begin annual updating in the near future. This issue does not prevent data collection but will affect the quality and accuracy of datasets and trust in platforms;
 
-* **Ethical and legislative context**: In the European context the only specific relevant legislation is General Data Protection Regulation (GDPR). However the CCRP's ethical framework is strongly influenced by data collection principles shown [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
-
-* to prioritise the security and privacy of platform users and building occupiers over data release;
-* to assist platform users in assessing data reliability and fitness for purpose;
-* to provide standardised data across countries & facilitate collection of additional data of local relevance; 
+* **Ethical and legislative context**: In the European context specific relevant legislation relates only to the General Data Protection Regulation (GDPR). Clear government guidelines regarding release and visualisation of geospatial data relating to individuals homes is required. The CCRP works to support the development of such guidelines through its 'Ethical framework' and 'Protocol' pages. The CCRP's framework is influenced by data collection principles listed [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). The CCRP prioritises the security and privacy of platform users and building occupiers over data release and provides features that assist platform users in assessing data reliability and fitness for purpose;
 
 * **Ongoing implementation/Reviews and iterations**: Ideas and thoughts from CCRP academic partners are sought on an ongoing basis. All ethics agreements will in future be integrated into the core code base so that additions to these can be easily consulted on, and quickly integrated into all international platforms;
 
