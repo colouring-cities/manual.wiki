@@ -131,7 +131,7 @@ Though information collected using CCRP core code are classified under UK Genera
 
 A number of privacy-related issues have been identified since work began on the Colouring Cities initiative in 2016.  To address these issues the following collection restrictions are now in place. These relate mainly to use of free text boxes and to data collection relating to the interior of private homes: 
 
-* **Collaborative  maintenance**: Monitoring of data must be maximised wherever possible and features developed that support multi-sector expert stakeholder engagement and maximise eyes on the data;
+* **Collaborative  maintenance**: Monitoring of data must be maximised wherever possible and features developed that support multi-sector expert stakeholder engagement and increase eyes on the data;
 
 * **Freetext descriptions**: Freetext  _may not_ be collected by CCRP platforms. Colouring Cities platforms may only collect numerical data or data captured through controlled options e.g. dropdown menus, Yes/No answers and hyperlinks. 
 
