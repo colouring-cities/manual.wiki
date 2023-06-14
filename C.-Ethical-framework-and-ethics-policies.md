@@ -47,7 +47,7 @@ The Alan Turing Institute's values inform the CCRP's principles of design and pl
 
 ## **Use of the Open Data Institute's Data Ethics Canvas**
 
-Justification for data collection has been been assessed against the Open Data Institute's Data Ethics canvas. The canvas also helps highlight any potential ethical issues arising. Assessments are also made for all data category collection for which open code is provided. These can be found within the [CCRP 'Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA).  
+Justification for data collection has been been assessed against the [Open Data Institute's Data Ethics canvas](https://www.theodi.org/article/the-data-ethics-canvas-2021/). The canvas also helps highlight any potential ethical issues arising. Assessments are also made for all data category collection for which open code is provided. These can be found within the [CCRP 'Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA).  
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
