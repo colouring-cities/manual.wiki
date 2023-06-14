@@ -61,29 +61,21 @@ Answers to the ODI Data Ethics Canvas questions shown above are provided below:
 
 * **Ethical and legislative context**: In the European context specific relevant legislation relates only to the General Data Protection Regulation (GDPR). Clear government guidelines regarding release and visualisation of geospatial data relating to individuals homes is required. The CCRP works to support the development of such guidelines through its 'Ethical framework' and 'Protocol' pages. The CCRP's framework is influenced by data collection principles listed [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). The CCRP prioritises the security and privacy of platform users and building occupiers over data release and provides features that assist platform users in assessing data reliability and fitness for purpose;
 
-* **Ongoing implementation/Reviews and iterations**: Ideas and thoughts from CCRP academic partners are sought on an ongoing basis. All ethics agreements will in future be integrated into the core code base so that additions to these can be easily consulted on, and quickly integrated into all international platforms;
+* **Ongoing implementation/Reviews and iterations**: CCRP platforms are permanent resource designed to develop organically over time. Improvements to core code are co-worked on by CCRP academic partners and are informed by stakeholder testing at country level. All protocols and agreements will in future be integrated into the core code base so that additions to these can be easily consulted on, and quickly integrated into international platforms;
 
-* **Reasons for using the data**: CCRP data collection is limited to where data categories have been identified by the research programme as being necessary for research, practice or education relating to improvement of the quality, efficiency, sustainability and resilience of national building stocks.
+* **Reasons for using the data**: CCRP data collection is limited to where data categories have been identified by the CCRP as being necessary for research, practice and/or education purposes relating to improvement of the quality, efficiency, sustainability and resilience of national building stocks.
 
-* **Positive effects on people**: CCRP data is designed to support multiple sectors and disciplines as well as ctiizens in meeting net zero goals, and in collectively building, retrofitting and working towards improving the quality, efficiency, sustainability and resilience of national building stocks;
+* **Positive effects on people**: CCRP data is designed to support multiple sectors and disciplines as well as local communities in meeting net zero goals, and in collectively improving the quality, efficiency, sustainability and resilience of national building stocks;
 
-* **Negative effects on people**: Constant vigilance is required when dealing with of geolocated data relating to individual's homes particularly as homes comprise the vast majority of buildings within national stocks (in the UK over 93% of properties are dwellings). All datasets are assessed to ensure personal information relating to individual's homes cannot be uploaded or released. Data on the interior of homes are not released other than general information on floor space and number of bedrooms commonly publicly released in energy assessment data.  For further information on data the CCRP does not collect see ADD link
+* **Negative effects on people**: Constant vigilance is required when dealing with geolocated data relating to individual's homes - with these comprising the vast majority of buildings within national stocks (e.g. in the UK over 93% of properties are dwellings). Platforms are designed so that personal information relating to individuals or to the private spaces within homes, cannot be uploaded or released. Data on the interiors of homes are not released other than general information on floor space and number of bedrooms which are today commonly publicly released within open energy related datasets.  For further information see Policies below.
 
-* **Minimising negative effects**: Steps taken to minimise harm include prioritisation of the safety and security of platform users, and building occupiers in all design decisions; risk assessment for all categories of data collected, and clear protocols, codes of conduct and data accuracy and use agreements;
+* **Minimising negative effects**: Steps taken to minimise harm include prioritisation of the safety and security of platform users and building occupiers in all design decisions; risk assessment for all categories of data collected, and required signing of clear protocols, codes of conduct and/or data accuracy and use agreements prior to platform use;
  
-* **Engagement with people**: The CCRP is a collaborative maintenance initiative built in collaboration with diverse contributors. A range of data capture methods as well as specific features have been designed and integrated to support diverse audience participation. the CCRP academic network model is designed to support public feedback and consultation at regional and local level. Platform users may also feedback via CCRP Discussion fora; 
+* **Engagement with people**: The CCRP is a collaborative maintenance initiative built and maintained with the specialist stakeholders and residents. A range of data capture methods and features have been integrated to support diverse audience participation. The CCRP academic network model is also designed to enable ongoing public feedback and consultation to improve platforms at national, regional and local level.; 
 
 * **Communicating purpose & Openness and Transparency**: All information on the CCRP's objectives and methods, and partners are published in its Open Manual under an open MIT licence;
 
-* **Sharing data with others**:All CCRP data are open and released under an ODbL licence. All CCRP code are also open. 
-
-All 130 data categories currently handled by CCRP platforms are also assessed against the following ODI questions:
-* Reasons for using the data (What is the primary purpose for collection?)
-* Positive effects (Who can positively benefit from data collection and how?)
-* Negative effects (Who could be negatively effected and how?)
-* Methods of minimising negative effects (What steps can be taken to minimise harm?) 
-
-
+* **Sharing data with others**: All CCRP code and data are open and released under an open licences.
 
 
 ## CCRP Data Ethics Policies  
@@ -125,6 +117,12 @@ The CCRP prioritises citizen security, privacy and well-being over data collecti
 CCRP platforms must adhere to [GDPR regulations](https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/) which relate to the principles, rights and obligations relating to personal data. GDPR principles are as follows: Lawfulness, fairness and transparency, Purpose limitation, Data minimisation, Accuracy, Storage limitation, Integrity and confidentiality (security), Accountability.
 
 The CCRP actively discourages personal data collection. Personal data are not required for platform operation other than emails where users wish to reset passwords. Sign up information explicitly state that users names will be visible to other viewing the platform or downloading data, and that users should only enter essential information, and clearly signposting on the platform how data are [stored and used](https://colouringlondon.org/privacy-policy.html) sends a clear message to users that their well-being is of the highest priority and helps engender trust. It also send a wider message that efficient working platforms providing data on built environment do not require personal data. A possible future addition may be a dropdown of choice of sectors from which users come to enable CCRP academic partners gather information on under represented user groups.
+
+All data categories currently handled by CCRP platforms must be assessed against the following ODI questions with results recorded in the Open Manual 'Data' section:
+* Reasons for using the data (What is the primary purpose for collection?)
+* Positive effects (Who can positively benefit from data collection and how?)
+* Negative effects (Who could be negatively effected and how?)
+* Methods of minimising negative effects (What steps can be taken to minimise harm?) 
 
 **POLICY 13**: **Privacy and Security of building occupiers**
 Privacy and security issues relating to building occupants are also prioritised owing to the fact that CCRP platforms collect and visualise geolocated data using building footprints. Though OpenStreetMap as well as other public and commercial initiatives use point or polygon data to capture, release and/or visualise data linked to location, the CCRP considers that additional checks are needed to maximise occupier privacy and safety. 
