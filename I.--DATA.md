@@ -31,7 +31,6 @@ The CCRP prototype, Colouring London, uses six data quality dimensions, as recom
 Collaborative work on quality and standardisation of data categories and formats across in CCRP platforms by CCRP international partners is ongoing.
 
 
-
 ## **Data architecture and category selection**
 
 Building data captured by the CCRP sits within the wider domain of physical infrastructure data. Three divisions of building data are collected. These relate to i) the current composition of the stock, ii) its quality and performance, and iii) its short-term and long-term dynamic behaviour. All divisions have been identified in CCRP research as necessary to answer the following questions: What type of buildings currently exist in the stock? How well do they perform? How are likely to perform in future based on current attributes and past behaviour? and how can we, as a community of stakeholders, maximise their efficiency, quality, resilience and sustainable performance, now and for the future?   
@@ -75,10 +74,18 @@ Category selection has been result of six years of research, which continues tod
 
 Though subject titles have remained relatively constant since project conception in 2016,CCRP partner discussion has resulted in  some adjustments being made. The most significant has been merging of 'Age' and 'Dynamics' under 'Age and History' (recommended by Colouring Australia/UNSW); the splitting of 'Sustainability' section into 'Energy Performance' and 'Resilience' (recommended by Colouring Germany/IOER), and reverting to 'Streetscape' from 'Street Context' (as recommended by Colouring Indonesia/King's College).
 
-Within the 12 subject categories, over 130 subcategories of spatial data are collected at building level. These are at various stages of activation. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years); categorical data such as building name, builder's or architect's name, and land use, and qualitative data (non-narrative/statistical only) on how well people think a typology works- here using dropdowns or Yes/No options.  D
+Within the 12 subject categories, over 130 subcategories of spatial data are collected at building level. These are at various stages of activation. These include quantitative data such as building height (m), storeys (no. storeys), footprint area (m2),(road width (m)) lifespan (no.years); categorical data such as building name, builder's or architect's name, and land use, and qualitative data (non-narrative/statistical only) on how well people think a typology works- here using dropdowns or Yes/No options.  
+
+## **CCRP datasets and Risk mitigation in data catpture **
+<img width="483" alt="Screenshot 2023-06-15 at 16 39 55" src="https://github.com/colouring-cities/manual/assets/42236514/6ecc1112-50f2-4865-8689-3022ca0b3a92">
+
+<img width="486" alt="Screenshot 2023-06-15 at 16 40 34" src="https://github.com/colouring-cities/manual/assets/42236514/7c04a388-5517-4958-aa08-017efe3ed545">
+
+<img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/b761cc83-1cef-4d25-b06b-fc20bd4c367e">
 
 ## **Single function categories**
 The initial seven categories in the data-category-grid represent single function data types describing specific building and street attributes. Location data are placed first as they geolocate all other attribute data, and as building footprint geometries function form the main building blocks for Colouring Cities platforms - without which they cannot be built. Placed 2nd in the grid comes current use,  noted during UK prototype development to be the most commonly used building attribute data type. Use is followed by building Typology and then Age, both predicted to rise rapidly in value owing to their importance in the grouping of characteristics necessary to infer 3D form, volume and detail, for use in energy and urban analysis and in 3D and 4D rule-based simulation models (see Section x). The construction and materials category follows, with the Size category fleshing out the detail of each building's physical form. Finally 'Streetscape' provides data on the relationship between the building, plot and street. Each of these categories is described briefly below:  
+
 
 ### **1. Location** 
 
