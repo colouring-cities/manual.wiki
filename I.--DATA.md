@@ -80,9 +80,10 @@ Within the 12 subject categories, over 130 subcategories of spatial data are col
 
 Below are all categories of data currently collected. Data on type of source, source link/s and number of verifications are also each collected for all datasets. Information on data formatting is also presented. Formatting is used to mitigate potential security and risks associated with geospatial data, and to capture data in a way that allows it to be be. easily analysed across countries. 
 
-<img width="483" alt="Screenshot 2023-06-15 at 16 39 55" src="https://github.com/colouring-cities/manual/assets/42236514/6ecc1112-50f2-4865-8689-3022ca0b3a92">
+<img width="483" alt="Screenshot 2023-06-15 at 16 39 55" src="https://github.com/colouring-cities/manual/assets/42236514/6ecc
 
-<img width="484" alt="Screenshot 2023-06-15 at 17 06 12" src="https://github.com/colouring-cities/manual/assets/42236514/d4bde26f-f775-46ee-a4af-6f294bbb4c25">
+<img width="543" alt="Screenshot 2023-06-15 at 17 16 16" src="https://github.com/colouring-cities/manual/assets/42236514/1e55915b-343f-4d99-82a6-616d3f5d5aba">
+1112-50f2-4865-8689-3022ca0b3a92">
 
 <img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/b761cc83-1cef-4d25-b06b-fc20bd4c367e">
 
