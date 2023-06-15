@@ -80,14 +80,13 @@ only) on how well people think a typology works- here using dropdowns or Yes/No 
 
 ## **CCRP datasets and risk mitigation in data capture**
 
-Below are all categories of data currently collected. Data on type of source, source link/s and number of verifications are also each collected for all datasets. Information on data formatting is also presented. Formatting is used to mitigate potential security and risks associated with geospatial data, and to capture data in a way that allows it to be be. easily analysed across countries. 
+Below are all categories of data currently collected. Data on type of source, source link/s and number of verifications are also each collected for all datasets. Information on data formatting is also presented. Formatting is used to mitigate potential security and risks associated with geospatial data, and to capture data in a way that allows for easy analysis across countries. 
 
 <img width="483" alt="Screenshot 2023-06-15 at 16 39 55" src="https://github.com/colouring-cities/manual/assets/42236514/3c14515c-6231-4545-aa43-c7ab8c8084b0">
 
 <img width="543" alt="Screenshot 2023-06-15 at 17 16 16" src="https://github.com/colouring-cities/manual/assets/42236514/4b9c07d9-db94-4062-9f36-f5a520f93f8e">
 
 <img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/3871ec97-3ff5-4151-9f19-243bd42f1535">
-
 
 ## **Single function categories**
 The initial seven categories in the data-category-grid represent single function data types describing specific building and street attributes. Location data are placed first as they geolocate all other attribute data, and as building footprint geometries function form the main building blocks for Colouring Cities platforms - without which they cannot be built. Placed 2nd in the grid comes current use,  noted during UK prototype development to be the most commonly used building attribute data type. Use is followed by building Typology and then Age, both predicted to rise rapidly in value owing to their importance in the grouping of characteristics necessary to infer 3D form, volume and detail, for use in energy and urban analysis and in 3D and 4D rule-based simulation models (see Section x). The construction and materials category follows, with the Size category fleshing out the detail of each building's physical form. Finally 'Streetscape' provides data on the relationship between the building, plot and street. Each of these categories is described briefly below:  
