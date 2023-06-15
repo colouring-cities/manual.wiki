@@ -84,7 +84,7 @@ Below are all categories of data currently collected. Data on type of source, so
 
 <img width="483" alt="Screenshot 2023-06-15 at 16 39 55" src="https://github.com/colouring-cities/manual/assets/42236514/3c14515c-6231-4545-aa43-c7ab8c8084b0">
 
-<img width="543" alt="Screenshot 2023-06-15 at 17 16 16" src="https://github.com/colouring-cities/manual/assets/42236514/4b9c07d9-db94-4062-9f36-f5a520f93f8e">
+<img width="481" alt="Screenshot 2023-06-15 at 17 25 30" src="https://github.com/colouring-cities/manual/assets/42236514/877e80e0-1086-462f-a7c8-4d63b66d30f3">
 
 <img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/3871ec97-3ff5-4151-9f19-243bd42f1535">
 
