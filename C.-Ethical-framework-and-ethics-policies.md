@@ -176,7 +176,7 @@ CCRP platforms are designed to be interoperable. All use CCRP core code and prod
 **POLICY 18**: **Sustainability**
 The CCRP is committed to creating efficient, reproducible, adaptable, platforms providing data on composition, performance and dynamic behaviour of stocks. These also need to be sustainable, with demand for high quality, granular data on stocks only likely to increase from those working in sustainable planning, housing, heritage and climate change mitigation).  The CCRP  advances a highly efficient platform governance system where as many resources as possible are shared and where energy use is minimised. Platform features are also all designed to support public interest in engagement in the sustainable development of building stocks.
 
-**POLICY 19**: **Widening debate **: 
+**POLICY 19**: **Widening debate**: 
 The CCRP is committed to widening discussion on data ethics relating to geospatial data relating to the building stock.
 
 ## PROTOCOLS
