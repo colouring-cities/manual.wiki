@@ -11,6 +11,8 @@ The CCRP is a branded academic programme that enables researchers, from across c
 <img width="1343" alt="Screenshot 2023-02-14 at 09 01 39" src="https://user-images.githubusercontent.com/42236514/219424230-6f010850-8324-47e5-b3d7-53c625e0c5fb.png">
 
 
+***
+
 Colouring Cities platforms use digitised building footprints (of the highest quality, openness and geographic coverage available) as their basic building block. These, when combined with Colouring Cities open code, act as mini filing cabinets, allowing information on individual buildings to be easily captured, collated, verified and visualised. Live co-creation of maps through the colouring-in of footprints forms a key feature of platform design. Four data capture methods are experimented with: bulk upload of open public datasets, crowdsourcing at building level, live streaming of official data, and computational approaches. Through this process issues relating to data fragmentation, incompleteness, inaccessibility, aggregation, inconsistency, security and privacy are explored and data accuracy is maximised through feedback loops between data capture methods, and the use of verification tools.  
 
 the CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets. These are grouped into 12 subject areas, as shown below and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
