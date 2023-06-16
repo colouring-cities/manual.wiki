@@ -8,6 +8,10 @@ The CCRP drives capture, collation, verification and open release of building at
 
 The CCRP is a branded academic programme that enables researchers, from across continents, involved and/or interested in open data and building stock research, to pool knowledge, and co-develop the Colouring Cities network. Each CCRP platform is managed and funded independently by CCRP academic partners, at country level, and each follows an agreed set of [protocols](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates) drafted by the Alan Turing Institute. The CCRP releases all core code, and additional country specific code, via GitHub. Its standardised open building attribute datasets are accessible via its international platform network under an ODbL licence. The CCRP also publishes all its methods within its Open Manual and promotes [The Turing Way](https://the-turing-way.netlify.app/welcome.htmlsupport) which looks to advance ethical, reproducible, and collaborative data science 
 
+
+***
+
+
 <img width="1343" alt="Screenshot 2023-02-14 at 09 01 39" src="https://user-images.githubusercontent.com/42236514/219424230-6f010850-8324-47e5-b3d7-53c625e0c5fb.png">
 
 
