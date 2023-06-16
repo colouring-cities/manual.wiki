@@ -85,8 +85,11 @@ Academic institutions currently testing Colouring Cities platform code are as fo
 * **Colouring Lebanon**: The American University of Beirut (Urban Lab) 
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
+***
 
 ![Colouring Sydney](https://github.com/colouring-cities/manual/blob/main/Screenshot%202022-04-28%20185341.jpg)
+
+***
 
 ## **Operational model & strategy**
 
