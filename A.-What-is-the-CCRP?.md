@@ -17,12 +17,12 @@ The CCRP is a branded academic programme that enables researchers, from across c
 <img width="1343" alt="Screenshot 2023-02-14 at 09 01 39" src="https://user-images.githubusercontent.com/42236514/219424230-6f010850-8324-47e5-b3d7-53c625e0c5fb.png">
 
 
-***
-
-Colouring Cities platforms use digitised building footprints (of the highest quality, openness and geographic coverage available) as their basic building blocks. These, when combined with Colouring Cities open code, act as mini filing cabinets, allowing information on individual buildings to be easily captured, collated, verified, visualised and released. Live co-creation of maps through the colouring-in of footprints forms a key feature of platform design. (Data collection at building level is critical to understand how the physical 'cells' of a city work, and how to make them work better and last longer). Four data capture methods are experimented with: bulk upload of open public datasets, crowdsourcing at building level, live streaming of official data, and computational generation, as well as feedback loops between these. Through this process issues relating to data fragmentation, incompleteness, inaccessibility, aggregation, inconsistency, security and accuracy are gradually addressed.  
+*** 
 
 
 ## **Type of data collected**
+
+Colouring Cities platforms use digitised building footprints (of the highest quality, openness and geographic coverage available) as their basic building blocks. These, when combined with Colouring Cities open code, act as mini filing cabinets, allowing information on individual buildings to be easily captured, collated, verified, visualised and released. Live co-creation of maps through the colouring-in of footprints forms a key feature of platform design. (Data collection at building level is critical to understand how the physical 'cells' of a city work, and how to make them work better and last longer). Four data capture methods are experimented with: bulk upload of open public datasets, crowdsourcing at building level, live streaming of official data, and computational generation, as well as feedback loops between these. Through this process issues relating to data fragmentation, incompleteness, inaccessibility, aggregation, inconsistency, security and accuracy are gradually addressed. 
 
 The CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets shown below. These are grouped into 12 subject areas and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, risk assessment, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
 
