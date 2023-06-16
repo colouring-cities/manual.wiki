@@ -2,7 +2,7 @@
 ## **Overview**
 
 
-The Colouring Cities Research Programme (CCRP) is an open data initiative, run by [The Alan Turing Institute](https://www.turing.ac.uk/about-us), set up to help improve the quality, efficiency, sustainability and resilience of national building stocks. The CCRP develops open code for open data platforms that release high quality open data on the composition, operation and dynamic behaviour of stocks, for everyone to use. The project was initiated at University College London in 2016 and the research programme launched at the Turing in 2020.
+The Colouring Cities Research Programme (CCRP) is an open data initiative, run by [The Alan Turing Institute](https://www.turing.ac.uk/about-us), set up to help improve the quality, efficiency, sustainability and resilience of national building stocks. The CCRP develops open code for open data platforms that release high quality data on the composition, operation and dynamic behaviour of stocks, for everyone to use. The project was initiated at University College London in 2016 and the research programme launched at the Turing in 2020.
 
 The CCRP drives the capture, collation and open release of building attribute data though an international network of open databases/data visualisation platforms managed by its academic partners. It works to support the [United Nations' [Sustainable Development Goals](https://sdgs.un.org/goals) and [New Urban Agenda](https://habitat3.org/the-new-urban-agenda/), to effect a step-change in the scale and quality of spatial building attribute data available for use in research and practice across countries, and to accelerate insights into the stock as a dynamic system using AI and machine learning.
 
