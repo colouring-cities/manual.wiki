@@ -2,11 +2,15 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Selected articles and events 
+### Selected Events and Articles
 
-* Due April 2023 [_Women in Data Science (WiDS) Conference, American University of Beirut_](https://www.aub.edu.lb/osb/wids/Pages/Speakers.aspx). Talk. 
+* Map Reader/Computer Vision and Digital Heritage Conference. Alan Turing Institute. June 2023 
 
-* Due March 2023 [AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science) Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023, London.
+* London Festival of Architecture - Virtual as Vilnius, University College London, June 2023 
+
+* _Women in Data Science (WiDS) Conference, American University of Beirut_](https://www.aub.edu.lb/osb/wids/Pages/Speakers.aspx). Talk. April 2023 [
+
+* [AI UK 2023]_(https://ai-uk.turing.ac.uk/exhibitions/#City-Science) Exhibitor. One of 50 projects selected by the Alan Turing Institute for the UK's national annual showcase for AI and data science, March 2023, London.
 
 * [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
 
@@ -45,6 +49,9 @@
 * [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
 
 ### Academic papers 
+
+*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M ["1COLOURING AUSTRALIA: A PARTICIPATORY OPEN DATA PLATFORM"](https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/]
+[Researchgate link here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
