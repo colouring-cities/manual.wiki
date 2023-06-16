@@ -4,21 +4,21 @@
 
 ### Selected Events and Articles
 
-* _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute, London. June 2023 
+* _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
-* _London Festival of Architecture_ - Virtual as Vilnius, University College London, June 2023 
+* _London Festival of Architecture_ - Virtual as Vilnius, University College. June 2023, London 
 
-* _[Women in Data Science (WiDS) Conference, American University of Beirut](https://www.aub.edu.lb/osb/wids/Pages/Speakers.aspx)_. Talk. April 2023
+* _[Women in Data Science (WiDS) Conference](https://www.aub.edu.lb/osb/wids/Pages/Speakers.aspx)_. Talk. American University of Beirut. April 2023, Beirut.
 
 * _[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science). Exhibitor. One of 50 UK projects selected by the Alan Turing Institute for the national annual showcase for AI and data science, March 2023, London.
 
 * [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
 
-* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten) Tagesspiegel newspaper. Berlin, January 2023. Author: Madeleine Londene.
+* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten)  Author: Madeleine Londene. Tagesspiegel newspaper. Berlin, January 2023.
 
-* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022
+* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022, London.
 
-* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022; 
+* [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022, Sydney. 
 
 * [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
 
@@ -26,7 +26,7 @@
 
 * [_Made at University College London_](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
 
-* _The Medical Society of London_, 2022 lecture series, London. Talk, 2022;   
+* _The Medical Society of London_, 2022 lecture series. Talk. 2022, London.   
 
 * [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
