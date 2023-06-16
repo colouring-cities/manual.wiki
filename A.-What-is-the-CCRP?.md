@@ -61,6 +61,7 @@ The Colouring Cities Research Programme
 •	raises awareness of the need to prioritise platform users and building occupiers well-being when releasing spatial
         building attribute data; works to increase debate on data ethics within this field.  
 
+***
 
 ## **International participants**
 The CCRP is made up of international public research institutions, involved in building stock research, interested in developing and managing Colouring Cities platforms to support common research goals.  
