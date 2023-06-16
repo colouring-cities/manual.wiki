@@ -26,6 +26,9 @@ The CCRP's core open code repository on GitHub currently allows for the capture 
 
 
 <img width="465" alt="Screenshot 2023-02-16 at 12 46 24" src="https://user-images.githubusercontent.com/42236514/219368623-5129b306-f6f3-4d39-be9b-b86170ce6f14.png">
+
+***
+
 <img width="479" alt="Screenshot 2023-06-15 at 17 27 18" src="https://github.com/colouring-cities/manual/assets/42236514/c477d1e0-7bfd-4a24-b212-b97ece4ce7d4">
 <img width="481" alt="Screenshot 2023-06-15 at 17 25 30" src="https://github.com/colouring-cities/manual/assets/42236514/27bc9b34-7451-47fa-8612-158e9cf68adb">
 <img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/5a878762-fb68-4508-95dd-94ab62929082">
