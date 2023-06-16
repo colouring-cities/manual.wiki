@@ -63,8 +63,6 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Citations
 
-* See 'Colouring Australia: Roper, Hudson, Peterson, Pettit, Russell, Ng, 2022;
-
 * See Colouring Australia: Ng and Pettit, 2021;
 
 * See Colouring Lebanon: Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem, 2021; 
