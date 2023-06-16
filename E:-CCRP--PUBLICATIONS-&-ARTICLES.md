@@ -26,7 +26,7 @@
 
 * [_Made at University College London_](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
 
-* The Medical Society of London, 2022 lecture series, London. Talk, 2022;   
+* _The Medical Society of London_, 2022 lecture series, London. Talk, 2022;   
 
 * [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
