@@ -50,7 +50,7 @@
 
 ### Academic papers 
 
-*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M [Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0), 2022.
+*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0)_, 2022.
 Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
 
 * Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
