@@ -21,10 +21,16 @@ Colouring Cities platforms use digitised building footprints (of the highest qua
 
 The CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets. These are grouped into 12 subject areas,shown below and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, risk assessment, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
 
+
+***
+
+
 <img width="465" alt="Screenshot 2023-02-16 at 12 46 24" src="https://user-images.githubusercontent.com/42236514/219368623-5129b306-f6f3-4d39-be9b-b86170ce6f14.png">
 <img width="479" alt="Screenshot 2023-06-15 at 17 27 18" src="https://github.com/colouring-cities/manual/assets/42236514/c477d1e0-7bfd-4a24-b212-b97ece4ce7d4">
 <img width="481" alt="Screenshot 2023-06-15 at 17 25 30" src="https://github.com/colouring-cities/manual/assets/42236514/27bc9b34-7451-47fa-8612-158e9cf68adb">
 <img width="484" alt="Screenshot 2023-06-15 at 16 40 46" src="https://github.com/colouring-cities/manual/assets/42236514/5a878762-fb68-4508-95dd-94ab62929082">
+
+***
 
 [Alan Turing](https://www.turing.ac.uk/blog/what-alan-turing-means-us) argued that "_the isolated individual does not develop any intellectual power  …The search for new techniques must be regarded as carried out by the human community as a whole, rather than by individuals_".  The CCRP programme brings together collaborators from across sectors, communities and countries, and from science &  technology, the humanities and the arts to help solve complex problems relating to cities and to building stocks. It looks to capture information from - and provide data for - as many individuals and organisations as possible: from government, industry, and the third sector involved in the practical design, construction, management, monitoring, conservation, retrofitting of buildings; from academic bodies and others involved in building/city related research, and from citizens themselves who hold substantial knowledge of how well buildings and local areas 'work'. The project brings together an international group of researchers with expertise in multiple areas of research including: data science, computer science and software engineering, artificial intelligence & machine learning, urban science, industrial ecology, urban morphology, physics, environmental science, material science, building construction, civil engineering, geomatic engineering, GIS and cartography, conservation, housing, planning and regeneration, architecture, history, architectural history, graphic design, data ethics, computer vision, procedural modelling, the mathematics of cities, open data and colour theory. 
 
@@ -54,7 +60,11 @@ The Colouring Cities Research Programme
 ## **International participants**
 The CCRP is made up of international public research institutions, involved in building stock research, interested in developing and managing Colouring Cities platforms to support common research goals.  
 
+***
+
 <img width="377" alt="Screenshot 2023-02-16 at 13 09 44" src="https://user-images.githubusercontent.com/42236514/219373993-028f09aa-aba7-4ba7-92a7-07cf323e5896.png">
+
+***
 
 Colouring Cities Research Programme platforms are currently being built across nine countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
 
@@ -87,7 +97,7 @@ Each Colouring Cities platform is currently at a different stage of development.
 Since 2016 over £1,000,000 of research funding has been secured by participating countries for Colouring Cities research. Help-in-kind of a similar value has also been provided during the same period by academic partners and stakeholders. (In the UK for example Ordnance Survey has given access to resources valued c£50,000 a year since 2016 for Colouring London prototype research). Individual grants secured by countries are recorded and updated on dedicated CCRP partner pages within the Open Manual. At the start of 2023 over 45 academics and software engineers over nine countries were contributing directly to the project.
 
 
-## Highlights October 2022-Jan 2023:
+## Highlights October 2022-June 2023:
 
 *   Launch of Colouring Australia in Sydney at the 7th Smart Data Smart Cities & 17th 3D GeoInfo Conference (Oct 2022)
 
