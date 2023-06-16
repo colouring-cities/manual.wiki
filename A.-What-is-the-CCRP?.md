@@ -22,7 +22,7 @@ Colouring Cities platforms use digitised building footprints (of the highest qua
 
 ## **Type of data collected**
 
-The CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets sown below. These are grouped into 12 subject areas and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, risk assessment, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
+The CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets shown below. These are grouped into 12 subject areas and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, risk assessment, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
 
 
 ***
