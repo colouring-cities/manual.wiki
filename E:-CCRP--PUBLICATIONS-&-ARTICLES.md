@@ -4,9 +4,9 @@
 
 ### Selected Events and Articles
 
-* Map Reader/Computer Vision and Digital Heritage Conference. Alan Turing Institute. June 2023 
+* _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute, London. June 2023 
 
-* London Festival of Architecture - Virtual as Vilnius, University College London, June 2023 
+* _London Festival of Architecture_ - Virtual as Vilnius, University College London, June 2023 
 
 * _Women in Data Science (WiDS) Conference, American University of Beirut_](https://www.aub.edu.lb/osb/wids/Pages/Speakers.aspx). Talk. April 2023 [
 
