@@ -17,7 +17,7 @@ The CCRP is run in line with The Alan Turing Institute's values of:
 * **Leadership** 
 * **Integrity** 
 
-These, and the three overarching principles of **Transparency, Accountability, Fairness** set out within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
+These, and the three overarching principles of **Transparency, Accountability, Fairness**, set out within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
@@ -25,23 +25,21 @@ These, and the three overarching principles of **Transparency, Accountability, F
 ## CCRP Overall Purpose:
 The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of research-led, networked, open databases/data visualisation platforms, collaboratively built and managed with citizens and stakeholders from academia, government, industry and the third sector.
 
-The CCRP has been set up:
+The CCRP is designed:
 * to collate, verify, visualise and release building attribute data to support the United Nations' Sustainable Development Goals;
-* to provide data, code and methods that is free to access for everyone, and released under open licences;
-* to help provide the highest quality and most accurate data possible;
-* to prioritise the security and privacy of platform users and building occupiers over data release;
-* to assist platform users in assessing data reliability and fitness for purpose;
-* to provide standardised data across countries & facilitate collection of additional data of local relevance; 
-* to maintain fairness of access to CCRP data and code;
-* to help engage diverse stakeholders; 
+* to maximise transparency and openness by releasing all data, code and methods under open licences so as accessible to everyone;
+* to maximise ethical governance of building attribute data by demonstrating/using a research-led academic governance model combined  with collaborative approach to database management as used in OpenStreetMap and Wikipedia;
+* to find ways of providing the highest quality and most accurate data possible by engaging as many stakeholders as possible in data upload, enrichment and verification;
+* to test and showcase ways in which to maximise the security and privacy of platform users and building occupiers over data release and to promote the importance of prioritisation of occupier privacy and security over data release;
+* to create features that assist CCRP platform users in assessing data reliability and fitness for purpose through CCRP interface features;
+* to be interoperable and to create features that assist the development of standardised data across countries & the collection of additional data of local relevance; 
+* to maintain fairness of access to CCRP data and code through platform features and open licences;
+* to help engage diverse stakeholders in adding and checking data through the provision of features that facilitate knowledge exchange; 
 * to provide fairness of attribution;
 * to operate within the law;
-* to provide an easily reproducible and low cost model;
+* to test an easily reproducible,low cost management model for use by academic institutions;
 * to be adaptable and sustainable;
 * to be apolitical and to address bias;
-* to be interoperable;
-* to test a distributed academic governance model;
-* to test a collaborative maintenance model for CCRP databases;
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
 * to advance excellence in sustainable and resilient building practice.
