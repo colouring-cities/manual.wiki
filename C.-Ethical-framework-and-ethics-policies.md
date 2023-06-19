@@ -9,7 +9,7 @@ The CCRP's ethical framework provides a roadmap for good decision making, and a 
 Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
 ## Values and Principles
-CCRP values building on The Alan Turing Institute's values of:
+The CCRP is run in line with The Alan Turing Institute's values of:
 * **Trust** 
 * **Respect** 
 * **Transparency**
@@ -17,10 +17,7 @@ CCRP values building on The Alan Turing Institute's values of:
 * **Leadership** 
 * **Integrity** 
 
-and the UK Government's Data Ethics Framework's overarching principles of:
-* Transparency
-* Accountability
-* Fairness
+These, and the three overarching principles of Transparency, Accountability, Fairness within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
