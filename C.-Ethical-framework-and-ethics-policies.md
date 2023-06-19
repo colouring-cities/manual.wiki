@@ -17,13 +17,13 @@ The CCRP is run in line with The Alan Turing Institute's values of:
 * **Leadership** 
 * **Integrity** 
 
-These, and the three overarching principles of Transparency, Accountability, Fairness within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
+These, and the three overarching principles of **Transparency, Accountability, Fairness** set out within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
 
 ## CCRP Overall Purpose:
-The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of research-led, networked, open databases/data visualisation platforms collaboratively managed with citizens and stakeholders from academia, government, industry and the third sector.
+The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of research-led, networked, open databases/data visualisation platforms, collaboratively built and managed with citizens and stakeholders from academia, government, industry and the third sector.
 
 The CCRP has been set up:
 * to collate, verify, visualise and release building attribute data to support the United Nations' Sustainable Development Goals;
@@ -45,6 +45,10 @@ The CCRP has been set up:
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
 * to advance excellence in sustainable and resilient building practice.
+
+
+
+
 
 ## **Use of the Open Data Institute's Data Ethics Canvas**
 
