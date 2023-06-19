@@ -203,10 +203,10 @@ GDPR data principles relate to:
 **Subject area**: Open data and personal data
 Oversight: **UK Government, Central Digital and Data OfficeThe Open Data Institute** 
 Link: https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020
-The framework is split into overarching principles and specific actions. Overarching principles are applicable throughout the entire process and underpin all actions and all aspects of the project. Specific actions guide framework users through different stages of their project and provide practical considerations.
-
-In addition, the framework provides specific actions you can take at each stage of the project to advance transparency, accountability, and fairness. These are marked within each section.
-
+The framework is split into overarching principles and specific actions allowing users to score their project. Overarching principles are applicable throughout the entire process and underpin all actions and all aspects of the project. Specific actions guide framework users through different stages of their project and provide practical considerations. In addition, the framework provides specific actions to advance transparency, accountability, and fairness. Overarching Prrinciples:
+* Transparency
+* Accountability
+* Fairness
  
 ### **The Open Data Institute** 
 **Subject area**: Open data and personal data
