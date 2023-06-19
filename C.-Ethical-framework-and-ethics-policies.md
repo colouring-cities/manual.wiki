@@ -8,8 +8,8 @@ The CCRP's ethical framework provides a roadmap for good decision making, and a 
 
 Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
-## Values and Principles
-The CCRP is run in line with The Alan Turing Institute's values of:
+## Values and Principles 
+The Alan Turing Institute's values underpin all actions and aspects of the project:
 * **Trust** 
 * **Respect** 
 * **Transparency**
@@ -17,35 +17,29 @@ The CCRP is run in line with The Alan Turing Institute's values of:
 * **Leadership** 
 * **Integrity** 
 
-These, and the three overarching principles of **Transparency, Accountability, Fairness**, set out within the UK Government's [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020), underpin all actions and all aspects of the CCRP. 
-
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
 
 ## CCRP Overall Purpose:
-The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of research-led, networked, open databases/data visualisation platforms, collaboratively built and managed with citizens and stakeholders from academia, government, industry and the third sector.
+The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of networked, open databases/open code platforms, run by academic institutions within countries, and collaboratively built and managed with citizens and stakeholders from academia, government, industry and the third sector.
 
 The CCRP is designed:
 * to collate, verify, visualise and release building attribute data to support the United Nations' Sustainable Development Goals;
-* to maximise transparency and openness by releasing all data, code and methods under open licences so as accessible to everyone;
-* to maximise ethical governance of building attribute data by demonstrating/using a research-led academic governance model combined  with collaborative approach to database management as used in OpenStreetMap and Wikipedia;
-* to find ways of providing the highest quality and most accurate data possible by engaging as many stakeholders as possible in data upload, enrichment and verification;
-* to test and showcase ways in which to maximise the security and privacy of platform users and building occupiers over data release and to promote the importance of prioritisation of occupier privacy and security over data release;
-* to create features that assist CCRP platform users in assessing data reliability and fitness for purpose through CCRP interface features;
-* to be interoperable and to create features that assist the development of standardised data across countries & the collection of additional data of local relevance; 
+* to maximise transparency and openness by releasing all CCRP data, code and methods under open licences ;
+* to maximise ethical governance of building attribute data by testing a research-led academic governance model, combined  with a model for collaborative maintenance of databases (as used in OpenStreetMap and Wikipedia);
+* to test ways of providing the highest quality and most accurate data possible by engaging as many stakeholders as possible in data upload, enrichment and verification;
+* to test an easily reproducible,low cost management model for use by academic institutions to create networked platforms that support standardised open datasets development across countries (and collection of data of local relevance);
+* to create features that assist CCRP platform users in assessing of whether to consider building attribute data to be sufficiently reliable, and fit for the intended purpose;
+* to test and showcase ways in which to maximise the security and privacy of platform users and building occupiers over data release, and to highlight the importance of prioritising occupier privacy and security over data release;
 * to maintain fairness of access to CCRP data and code through platform features and open licences;
 * to help engage diverse stakeholders in adding and checking data through the provision of features that facilitate knowledge exchange; 
-* to provide fairness of attribution;
+* to provide fairness of attribution, and to acknowledge all contibutors;
 * to operate within the law;
-* to test an easily reproducible,low cost management model for use by academic institutions;
 * to be adaptable and sustainable;
 * to be apolitical and to address bias;
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
 * to advance excellence in sustainable and resilient building practice.
-
-
-
 
 
 ## **Use of the Open Data Institute's Data Ethics Canvas**
