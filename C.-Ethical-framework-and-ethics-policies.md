@@ -19,7 +19,7 @@ The Alan Turing Institute's values underpin all actions and aspects of the proje
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
-The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html), its handbook to reproducible, ethical and collaborative data science which is an open source, open collaboration project that is community-driven.
+The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html), The Alan Turing Institute's handbook to reproducible, ethical and collaborative data science which is an open source, open collaboration project that is community-driven.
 
 
 ## CCRP Overall Purpose:
