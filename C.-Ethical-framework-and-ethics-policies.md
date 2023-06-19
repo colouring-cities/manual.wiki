@@ -19,6 +19,8 @@ The Alan Turing Institute's values underpin all actions and aspects of the proje
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
+The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html), its handbook to reproducible, ethical and collaborative data science which is an open source, open collaboration project that is community-driven.
+
 
 ## CCRP Overall Purpose:
 The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of building attribute data at national level. It does this by supporting the development of networked, open databases/open code platforms, run by academic institutions within countries, and collaboratively built and managed with citizens and stakeholders from academia, government, industry and the third sector.
