@@ -32,7 +32,7 @@ The CCRP is designed:
 * to test an easily reproducible,low cost management model for use by academic institutions to create networked platforms that support standardised open datasets development across countries (and collection of data of local relevance);
 * to create features that assist CCRP platform users in assessing of whether to consider building attribute data to be sufficiently reliable, and fit for the intended purpose;
 * to test and showcase ways in which to maximise the security and privacy of platform users and building occupiers over data release, and to highlight the importance of prioritising occupier privacy and security over data release;
-* to maintain fairness of access to CCRP data and code through platform features and open licences;
+* to maintain fairness of access to CCRP data and code for all through platform features supporting diverse audiences and open licences;
 * to help engage diverse stakeholders in adding and checking data through the provision of features and a variety of data capture that facilitate knowledge exchange; 
 * to provide fairness of attribution, and to acknowledge all contributors;
 * to operate within the law;
@@ -40,7 +40,8 @@ The CCRP is designed:
 * to be apolitical and to address bias;
 * to promote multidisciplinary database design and management and cross-sector collaboration; 
 * to advance excellence in research and research integrity, and demonstrate the value of academic checks and balances;
-* to advance excellence in sustainable and resilient building practice.
+* to advance excellence in sustainable and resilient building practice;
+* to minimise greenhouse gas emissions resulting from the development and management of CCRP platforms, and by a creating permanent, low cost, sustainable platforms that are highly efficient and that 
 
 
 ## **Use of the Open Data Institute's Data Ethics Canvas in CCRP ethical assessment**
