@@ -42,7 +42,7 @@ The CCRP is designed:
 
 ## **The Gemini Principles & the ODI Data Ethics Canvas in CCRP ethical assessment**
 
-The CCRP follows the [Gemini Principles](https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/; https://digitaltwinhub.co.uk/about/the-gemini-papers/)for information management on built environment systems as shown below:
+The CCRP follows the [Gemini Principles](https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/; https://digitaltwinhub.co.uk/about/the-gemini-papers/) for information management on built environment systems as shown below:
 
 ![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG)
 
