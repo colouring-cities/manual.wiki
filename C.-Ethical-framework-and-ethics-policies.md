@@ -2,9 +2,9 @@ Editor polly64.
 
 ## Introduction
 
-The Colouring Cities Research Programme's ethical framework provides information on the programme's purpose, values and principles,  a roadmap for good decision making, and a tool for reasoning whether decisions made provide outcomes in line with CCRP values & principles. All protocols, codes of conduct and data sharing agreements forming part of the CCRP ethical framework can be accessed [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). All 
+The Colouring Cities Research Programme's ethical framework provides information on the programme's purpose, values and principles,  a roadmap for good decision making, and a tool for reasoning whether decisions made provide outcomes in line with CCRP values & principles. All protocols, codes of conduct and data sharing agreements forming part of the CCRP ethical framework can be accessed [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). 
 
-Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
+Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights, and The Turing Way. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
 ## Values 
 The Alan Turing Institute's values underpin all actions and aspects of the CCRP. These are:
@@ -16,8 +16,6 @@ The Alan Turing Institute's values underpin all actions and aspects of the CCRP.
 * **Integrity** 
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
-
-The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html), an open source, community driven, open collaboration project that provides guidelines for reproducible, ethical and collaborative data science.
 
 ## CCRP Overall Purpose and principles of data collection
 The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks, in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of relevant building attribute data at national level, and works to addresses issues of data fragmentation, cost and restriction, omissions and coverage, and inaccuracy and bias. It does this by providing free resources that support the set-up and management of networked, open databases/open code platforms run by international academic institutions, and collaboratively built with citizens and stakeholders from academia, government, industry and the third sector.
@@ -42,9 +40,13 @@ The CCRP is designed:
 * to minimise greenhouse gas emission through efficiency of design. 
 
 
-## **Use of the Open Data Institute's Data Ethics Canvas in CCRP ethical assessment**
+## **The Gemini Principles & the ODI Data Ethics Canvas in CCRP ethical assessment**
 
-Justification for data collection has been been assessed using [Open Data Institute's Data Ethics canvas](https://www.theodi.org/article/the-data-ethics-canvas-2021/). (Individual assessments for each CCRP data category are also available in the ['Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA).  
+The CCRP follows the Gemini Principles for information management on built environment systems as set out below:
+
+![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/; https://digitaltwinhub.co.uk/about/the-gemini-papers/
+
+Justification for data collection is assessed using the [Open Data Institute's Data Ethics canvas](https://www.theodi.org/article/the-data-ethics-canvas-2021/). (Individual assessments for each CCRP data category are also available in the ['Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA).  
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
@@ -76,7 +78,7 @@ Answers to the ODI Data Ethics Canvas questions (shown above) are provided below
 
 
 ## CCRP Data Ethics Policies  
-Below are specific actionable CCRP policies emerging from the CCRP's values and principles. These policies have been adjusted, improved and  added to since 2016 in consultation with international academic partners and many other CCRP stakeholders. The policies also set down parameters to help academic hosts in specific areas of ethical decision-making and in creating sustainable, trusted, well-governed, ethical, inclusive open building attribute data platforms. CCRP policies will continue to be built on as the CCRP grows.
+Below are specific actionable CCRP policies emerging from the CCRP's values and principles. The policies also set down parameters to help academic hosts in specific areas of ethical decision-making and in creating sustainable, trusted, well-governed, ethical, inclusive open building attribute data platforms.
 
 **POLICY 1**:  **Leadership/trusted governance**. The CCRP develops and tests an academic governance model that provides a trusted framework for open building attribute data platforms. Platforms are designed to improve the quality, efficiency, sustainability and resilience of national building stocks in line with UN Sustainable Development Goals, while prioritising the privacy and security of platforms users _and_ building occupiers. CCRP academic partners are registered academic research institutions with existing ethical frameworks. All CCRP academic partners  sign up to the framework and partner [Protocols](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#ccrp-protocols-for-international-academic-partners).See also [Governance](https://github.com/colouring-cities/manual/wiki/F.-CCRP-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding).  
 
@@ -263,7 +265,7 @@ Link:  https://opendefinition.org/od/2.1/en/
 The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
 
 ### **The Gemini Principles** 
-**Subject area**: Building environment information systems/data & data ethics
+**Subject area**: Built environment information systems/data & data ethics
 Oversight: **The Centre for Digital Britain (University of Cambridge): 
 Link: https://www.cdbb.cam.ac.uk/DFTG/GeminiPrinciples. 
 The CCRP looks to advance the Gemini Principles, developed by the Centre for Digital Britain at the University of Cambridge (2019) to provide a 'conscience' for the framework for information management systems on the built environment/infrastructure, and for national digital twins, and to ensure these remain focused on the public good.
@@ -277,7 +279,6 @@ These relate to:
 - Federation
 - Curation
 - Evolution 
-![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG) (https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/; https://digitaltwinhub.co.uk/about/the-gemini-papers/
 
 ### **The Locus Charter**
 **Subject area**: Geospatial data
