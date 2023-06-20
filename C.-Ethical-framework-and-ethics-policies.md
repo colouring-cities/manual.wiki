@@ -40,7 +40,7 @@ The CCRP is designed:
 * to minimise greenhouse gas emission through efficiency of design. 
 
 
-## **The Gemini Principles & the ODI Data Ethics Canvas in CCRP ethical assessment**
+## **The Gemini Principles & use of the ODI Data Ethics Canvas**
 
 The CCRP follows the [Gemini Principles](https://digitaltwinhub.co.uk/files/file/100-digital-twins-ethics-and-the-gemini-principles/) for information management on built environment systems as shown below:
 
