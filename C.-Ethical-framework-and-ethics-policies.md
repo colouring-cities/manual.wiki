@@ -64,9 +64,9 @@ Answers to ODI Data Ethics Canvas questions (shown above) are provided below:
 
 * **Reasons for using the data**: CCRP data collection is limited to data that has been identified by the CCRP as being necessary for research, practice and/or education purposes relating to improvement of the quality, efficiency, sustainability and resilience of national building stocks and/or that support UN Sustainable Development Goals. This includes use in areas such planning, housing, energy reduction, heritage and health.
 
-* **Positive effects on people**: CCRP data is designed to support multiple sectors and disciplines as well as local communities in meeting net zero goals, and in collectively improving the quality, efficiency, sustainability and resilience of individual buildings and local areas and stocks as a whole;
+* **Positive effects on people**: CCRP data is designed to support multiple sectors and disciplines as well as local communities in meeting net zero goals, and in collectively improving the quality, efficiency, sustainability and resilience of individual buildings and local areas and stocks as a whole. Positive effects are currently measured by number of academic institutions reproducing CCRP code to support research in the above areas. A showcase section is also being built to aid tracking of data applications and their impact;
 
-* **Negative effects on people**: Constant vigilance is required when dealing with geolocated data relating to individual's homes - with these comprising in the UK for example over 93% of properties). Platforms are designed so that personal information relating to individuals or to the private spaces within homes, cannot be uploaded or released. Data on the interiors of homes are not released other than non-personal information such as floor space and number of bedrooms which are publicly released within government datasets.  CCRP platforms are managed only by academic institutions, where checks are in place to ensure high  standards of ethical behaviour. For further information see 'Policies' below.
+* **Negative effects on people**: Constant vigilance is required when dealing with geolocated data relating to individual's homes - with these comprising in the UK for example over 93% of properties). Platforms are designed so that personal information relating to individuals or to the private spaces within homes, cannot be uploaded or released. Data on the interiors of homes are not released other than non-personal information such as floor space and number of bedrooms which are publicly released within government datasets.  CCRP platforms are managed only by academic institutions, where checks are in place to ensure high standards of ethical behaviour. For further information see 'Policies' below.
 
 * **Minimising negative effects**: Steps taken to minimise harm include: prioritisation of the safety and security of platform users and building occupiers in all design decisions; inclusion of features to control type of data uploaded; risk assessment for all categories of data collected; maximising multi-stakeholder input and eyes on datasets through diversity of data capture methods; co-development of platforms with international academic partners; moderating bulk uploads through national academic networks; required signing of clear protocols, codes of conduct and/or data accuracy and use agreements, by participants, prior to platform use;
  
@@ -210,7 +210,8 @@ The framework is split into overarching principles and specific actions allowing
 - Define and understand public benefit and user need (included unintended consequences & human right considerations)
 - Involve diverse expertise- within team and externally
 - Comply with the law
-- Review the quality and limitations of the data.
+- Review the quality and limitations of the data
+- Evaluate and consider wider policy implications
  
 ### **The Open Data Institute** 
 **Subject area**: Open data and personal data
