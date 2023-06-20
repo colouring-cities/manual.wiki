@@ -50,7 +50,7 @@ Justification for data collection is assessed using the [Open Data Institute's D
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
-Answers to the ODI Data Ethics Canvas questions (shown above) are provided below: 
+Answers to ODI Data Ethics Canvas questions (shown above) are provided below: 
 
 * **Data Sources**: The CCRP collects data from multiple sources including 3rd parties.  Information on the source/s of data are sought from contributors and collected and presented wherever possible;
 
