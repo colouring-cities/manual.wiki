@@ -2,14 +2,12 @@ Editor polly64.
 
 ## Introduction
 
-Developing an ethical framework that provides clear information on the purpose, values and principles of the Colouring Cities Research Programme (CCRP) is a key area of CCRP work, and considered central to the development of a network of responsible, sustainable research-led open data platforms on national building stocks that operate for the public good. 
-
-The CCRP's ethical framework provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values & core principles. The framework also aids the development and implementation of CCRP protocols and policies. All CCRP academic partners commit to the framework. For detailed information on protocols, code of conduct, and data sharing and privacy agreements please see [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). CCRP partners, and all CCRP platform contributors must sign up to the CCRP's Contributor Code of Conduct and to its Contributor Data Agreement prior to adding or downloading data, and must also to adhere to conditions of CCRP's open licences.
+The Colouring Cities Research Programme's ethical framework sets out information on the programme's purpose, values and principles. It provides a roadmap for good decision making, and a tool for reasoning whether decisions made in relation to the CCRP programme provide outcomes in line with its values &  principles. All protocols, codes of conduct and data sharing agreements that form part of the ethical framework are set out separately [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). All 
 
 Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights. Further information on each is provided [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
 ## Values and Principles 
-The Alan Turing Institute's values underpin all actions and aspects of the project:
+The Alan Turing Institute's values underpin all actions and aspects of the CCRP. These are:
 * **Trust** 
 * **Respect** 
 * **Transparency**
@@ -19,7 +17,7 @@ The Alan Turing Institute's values underpin all actions and aspects of the proje
 
 ![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
-The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html), The Alan Turing Institute's handbook to reproducible, ethical and collaborative data science. The Turing Way is is an open source, open collaboration project that is community-driven.
+The CCRP also promotes [The Turing Way](https://the-turing-way.netlify.app/index.html).  The Turing Way is is an open source, community driven, open collaboration project that provides guidelines for reproducible, ethical and collaborative data science.
 
 ## CCRP Overall Purpose and principles of data collection
 The purpose of the Colouring Cities Research Programme is to benefit society by providing open data necessary to improve the quality, efficiency, sustainability and resilience of building stocks in line with United Nation's Sustainable Development Goals. The CCRP promotes responsible and ethical collection, visualisation and release of relevant building attribute data at national level, and works to addresses issues of data fragmentation, cost and restriction, omissions and coverage, and inaccuracy and bias. It does this by providing free resources that support the set-up and management of networked, open databases/open code platforms, run by international academic institutions, and collaboratively built and managed by citizens and stakeholders from academia, government, industry and the third sector.
