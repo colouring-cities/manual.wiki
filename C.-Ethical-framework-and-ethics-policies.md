@@ -22,10 +22,10 @@ The purpose of the Colouring Cities Research Programme is to benefit society by 
 
 The CCRP is designed:
 * to collate, verify, visualise and release building attribute data to support the United Nations' Sustainable Development Goals;
+* to test an reproducible, sustainable, ethical low cost model for research-led platforms that support open building attribute sharing within and across countries and combine academic governance with a collaborative maintenance model;
 * to maximise transparency and openness of building attribute data platforms by releasing all data, code and methods under open licences ;
-* to advance ethical, high quality governance of building attribute data by testing a combined academic governance & collaborative maintenance model;
-* to test an easily reproducible, sustainable, low cost model for research=led platforms that support open building attribute sharing within and across countries;
 * to test ways of providing the highest quality and most accurate data possible through the engagement of diverse stakeholders and use of diverse data capture methods;
+* to minimise personal data collection, advance discussion on data ethics, and develop and demonstrate methods of maximising the safety and privacy of users, and building occupiers, when dealing with open building attribute release and visualisation;
 * to highlight user responsibility for assessment of building attribute data reliability, accuracy and fitness for purposes, and application of data, and to provide as many platform features as possible to aid this process;
 * to identify and mitigate risks to platform users, and building occupiers, with regard to building attribute data release;
 * to maintain fairness of access to data and code;
