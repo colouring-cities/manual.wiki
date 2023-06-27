@@ -4,7 +4,7 @@ Editor polly64.
 
 The Colouring Cities Research Programme's ethical framework provides information on the programme's purpose, values and principles,  a roadmap for good decision making, and a tool for reasoning whether decisions made provide outcomes in line with CCRP values & principles. All protocols, codes of conduct and data sharing agreements forming part of the CCRP ethical framework can be accessed [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). 
 
-Relevant ethical frameworks consulted in the preparation of this document include:  The General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights, and The Turing Way. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
+Relevant ethical frameworks consulted in the preparation of this document include:  The UK General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights, and The Turing Way. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
 ## Values 
 The Alan Turing Institute's values underpin all actions and aspects of the CCRP. These are:
@@ -23,10 +23,10 @@ The purpose of the Colouring Cities Research Programme is to benefit society by 
 The CCRP is designed:
 * to collate, verify, visualise and release building attribute data to support the United Nations' Sustainable Development Goals;
 * to maximise transparency and openness of building attribute data platforms by releasing all data, code and methods under open licences ;
-* to maximise ethical governance of building attribute data by testing a combined academic governance & collaborative maintenance model;
+* to advance ethical, high quality governance of building attribute data by testing a combined academic governance & collaborative maintenance model;
 * to test an easily reproducible, sustainable, low cost model for research=led platforms that support open building attribute sharing within and across countries;
 * to test ways of providing the highest quality and most accurate data possible through the engagement of diverse stakeholders and use of diverse data capture methods;
-* to create features that facilitate assessment building attribute data reliability, and fitness for purpose;
+* to highlight user responsibility for assessment of building attribute data reliability, accuracy and fitness for purposes, and application of data, and to provide as many platform features as possible to aid this process;
 * to identify and mitigate risks to platform users, and building occupiers, with regard to building attribute data release;
 * to maintain fairness of access to data and code;
 * to engage diverse stakeholders and to facilitate knowledge exchange; 
