@@ -149,7 +149,7 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 ***
 
 ## **CCRP Global Region Hubs**
-As the number of countries involved in the CCRP expands, Global Region Hubs are being set upto bring together and support discussion between academic institutions testing Colouring Cities platforms, and to help to encourage use of CCRP data in socio-cultural, economic and environmental research. 
+As the number of countries involved in the CCRP expands, Global Region Hubs are being set up to facilitate discussion between academic institutions within global regions on national building stocks, to increase the number of countries testing of Colouring Cities platform code, and to help to encourage use of CCRP data in socio-cultural, economic and environmental research. 
 
 <img width="908" alt="Screenshot 2023-06-26 at 11 03 21" src="https://github.com/colouring-cities/manual/assets/42236514/7b1dd152-a8f3-4beb-8560-1ca9bc24b391">
 
