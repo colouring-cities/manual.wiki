@@ -74,7 +74,7 @@ Answers to ODI Data Ethics Canvas questions (shown above) are provided below:
 
 * **Communicating purpose & Openness and Transparency**: All information on the CCRP's objectives and methods, and partners are published in its Open Manual under an open MIT licence;
 
-* **Sharing data with others**: All CCRP code, data and methods are released under an [open licences](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#open-licences).
+* **Sharing data with others**: All CCRP code, data and methods are released under [open licences](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#open-licences).
 
 
 ## CCRP Data Ethics Policies  
