@@ -148,13 +148,10 @@ All CCRP platforms are at different stages of development. Current CCRP partner 
 
 ***
 
-As the number of countries involved in the CCRP expands, Global Region Hubs. Hubs are being designed to bring together and support discussion between academic institutions testing Colouring Cities platforms, and to help to encourage use of CCRP data ib socio-economic and environmental research. Three hubs, operating within similar time zones, are proposed:
-* Asia & Australasia
-* Europe & the Middle East
-* North, Central & South America
+## **CCRP Global Region Hubs**
+As the number of countries involved in the CCRP expands, Global Region Hubs are being set upto bring together and support discussion between academic institutions testing Colouring Cities platforms, and to help to encourage use of CCRP data in socio-cultural, economic and environmental research. 
 
-[Map source](https://upload.wikimedia.org/wikipedia/commons/8/88/World_Time_Zones_Map.png]
-<img width="1335" alt="Screenshot 2023-03-04 at 09 53 33" src="https://user-images.githubusercontent.com/42236514/222893483-84f9206d-ae08-4116-ba25-5034eec667d3.png">
+<img width="908" alt="Screenshot 2023-06-26 at 11 03 21" src="https://github.com/colouring-cities/manual/assets/42236514/7b1dd152-a8f3-4beb-8560-1ca9bc24b391">
 
 ***
 
