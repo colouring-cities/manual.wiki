@@ -46,7 +46,7 @@ The CCRP follows the [Gemini Principles](https://digitaltwinhub.co.uk/files/file
 
 ![gemini principles](https://user-images.githubusercontent.com/42236514/138590107-b71bae9e-da6c-4f19-b76f-864a40dfeaa4.JPG)
 
-Justification for data collection is assessed using the [Open Data Institute's Data Ethics canvas](https://www.theodi.org/article/the-data-ethics-canvas-2021/). (Individual assessments for each CCRP data category are also available in the ['Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA) of the Open Manual.  
+Justification for data collection is assessed using the [Open Data Institute's Data Ethics canvas](https://www.theodi.org/article/the-data-ethics-canvas-2021/). Individual assessments for each CCRP data category are also available in the ['Data' section](https://github.com/colouring-cities/manual/wiki/I.--DATA) of the Open Manual.  
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
