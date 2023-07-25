@@ -2,7 +2,7 @@
 
 ## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
 
-### Selected Events and Articles
+### Selected Talks and Articles
 
 * _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23)
 
