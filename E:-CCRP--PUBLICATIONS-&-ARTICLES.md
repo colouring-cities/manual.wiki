@@ -4,6 +4,8 @@
 
 ### Selected Events and Articles
 
+* _Alan Turing Institute Top 10 Research Highlights 2022-23_. [Alan Turing Institute Annual Report 2022-23]. (https://www.turing.ac.uk/about-us/annual-report-2022-23)
+
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
 * _London Festival of Architecture_ - Virtual as Vilnius, University College. June 2023, London 
