@@ -250,6 +250,12 @@ The ODI's data infrastructure principles are:
 - Design to adapt
 - Encourage open innovation
 
+### **The Open Knowledge Foundation's Open Definition 2.1**
+**Subject area**: Open Knowledge
+Oversight:  **The Open Knowledge Foundation** 
+Link:  https://opendefinition.org/od/2.1/en/
+The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
+
 ### **The Open Data Charter** 
 **Subject area: Open data/Open Knowledge**
 Oversight:  **The Open Data Charter** 
@@ -261,13 +267,6 @@ Principles of openness promoted by the CCRP:
 - Comparable and Interoperable
 - For improved governance and citizen engagement
 - For inclusive development and innovation
-
-### **The Open Knowledge Foundation's Open Definition 2.1**
-**Subject area**: Open Knowledge
-Oversight:  **The Open Knowledge Foundation** 
-Link:  https://opendefinition.org/od/2.1/en/
-
-The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
 
 
 ### **The Gemini Principles** 
