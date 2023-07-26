@@ -4,7 +4,7 @@ Editor polly64.
 
 The Colouring Cities Research Programme's ethical framework provides information on the programme's purpose, values and principles,  a roadmap for good decision making, and a tool for reasoning whether decisions made provide outcomes in line with CCRP values & principles. All protocols, codes of conduct and data sharing agreements forming part of the CCRP ethical framework can be accessed [here](https://github.com/colouring-cities/manual/wiki/C1.-Protocols,-code-of-conduct-&-open-data-sharing-agreement#international-ccrp-partner-protocols). 
 
-Relevant ethical frameworks consulted in the preparation of this document include:  The UK General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Data Charter, The Open Knowledge Foundation's Open Definition 2.1 and Open Data Charter, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights, and The Turing Way. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
+Relevant ethical frameworks consulted in the preparation of this document include:  The UK General Protection Data Regulation, UK Government Data Ethics Framework for public bodies, The Open Data Institute's (ODI's) Data Principles,  The ODI's Infrastructure Principles, The Open Knowledge Foundation's Open Definition 2.1 and The Open Data Charter, The Gemini principles, The Locus Charter, Fair Guiding Principles, The United Nations New Urban Agenda, and The Declaration of Human Rights, and The Turing Way. Further information on each framework is available [here](https://github.com/colouring-cities/manual/wiki/C.-Ethical-framework-and-ethics-policies#relevant-ethical-frameworks). 
 
 ## Values 
 The Alan Turing Institute's values underpin all actions and aspects of the CCRP. These are:
@@ -266,7 +266,9 @@ Principles of openness promoted by the CCRP:
 **Subject area**: Open Knowledge
 Oversight:  **The Open Knowledge Foundation** 
 Link:  https://opendefinition.org/od/2.1/en/
+
 The CCRP promotes open knowledge: The OKF defines knowledge as 'open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness'.
+
 
 ### **The Gemini Principles** 
 **Subject area**: Built environment information systems/data & data ethics
