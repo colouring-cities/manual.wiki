@@ -1,5 +1,5 @@
  
-The Colouring Cities Research Programme (CCRP) is committed to providing access building attribute data in line United Nations Sustainable Development Goals and in doing so help support the fair distribution of resources, wealth, opportunities and privileges in society, and promote democratic principles.
+The Colouring Cities Research Programme (CCRP) is committed to providing access building attribute data in line United Nations Sustainable Development Goals and in doing so help support social justice in relation to the fair distribution of resources, wealth, opportunities and privileges in society, and the promotion of democratic principles.
 
 CCRP open source platforms are designed to provide support in the following ways:
 
