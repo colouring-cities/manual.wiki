@@ -77,6 +77,17 @@ CCRP platforms are currently being developed with academic partners in Australia
 
 ***
 
+### COLOURING CANADA
+
+**Academic lead** 
+* Concordia University
+
+**Demonstration platform link**
+TBC
+
+**CCRP information**
+TBC
+
 ### COLOURING GERMANY
 <img width="1391" alt="Screenshot 2023-03-05 at 12 22 09" src="https://user-images.githubusercontent.com/42236514/222960329-0183a3be-005c-4903-b000-38babc227a26.png">
 
