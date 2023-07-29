@@ -19,7 +19,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Selected articles and weblinks
 
-* Global Infrastructure Hub article. [Behind the case study how open capture of data will help improve buildings in line with the sdgs](https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/);
+* [Behind the case study how open capture of data will help improve buildings in line with the sdgs](https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/), Global Infrastructure Hub article, July 2023;
 
 * _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23); 
 
