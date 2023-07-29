@@ -1,10 +1,46 @@
 
 
-## [Colouring Cities Research Programme & Colouring London prototype](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme) 
+## Colouring Cities Research Programme/Colouring London/Britain papers, publications and events 
 
-### Selected Talks and Articles
+### Academic papers 
 
-* _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23)
+* [Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
+
+*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0)_, 2022.
+Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
+
+* Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
+
+* Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
+
+* Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
+
+* Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
+
+### Selected articles and weblinks
+
+[https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gihub.org%2Farticles%2Fbehind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C5b0707fafbd94ebbc47908db7c561a49%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638240482548386486%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XMJQxCpMUKyg3vs8T3qD5xVCEeljqjjOXTnS%2FmSw3Yw%3D&reserved=0)
+
+* _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23). 
+
+* [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
+
+* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten)  Author: Madeleine Londene. Tagesspiegel newspaper. Berlin, January 2023.
+
+* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022, London.
+
+* [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
+
+* [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
+
+* [_Made at University College London_](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
+
+* [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
+
+* [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
+
+
+### CCRP Conference Talks
 
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
@@ -14,29 +50,13 @@
 
 * _[AI UK 2023](https://ai-uk.turing.ac.uk/exhibitions/#City-Science). Exhibitor. One of 50 UK projects selected by the Alan Turing Institute for the national annual showcase for AI and data science, March 2023, London.
 
-* [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
-
-* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten)  Author: Madeleine Londene. Tagesspiegel newspaper. Berlin, January 2023.
-
-* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022, London.
-
 * [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022, Sydney. 
 
-* [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
-
-* [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
-
-* [_Made at University College London_](https://open.spotify.com/episode/7y90pjNywZrfhaI4KZvwlU?si=95044ed9b0f84d36&nd=1). Spotify interview, August 2022;
-
 * _The Medical Society of London_, 2022 lecture series. Talk. 2022, London.   
-
-* [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
 * [_The Association for Geographic Information, Annual Conference 2021, Scotland_](https://www.agi.org.uk/component/civicrm/?task=civicrm/event/info&Itemid=238&reset=1&id=1166). Talk, 2020; 
 
 * [_3D Geo Conference September 2020, London_](https://www.ucl.ac.uk/3dgeoinfo/3d-geoinfo-2020-keynotes). Keynote, 2020;
-
-* [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
 
 * [_Networked Complexity – COVID 19. American University of Beirut_](https://www.aub.edu.lb/cams/Pages/Covid19.aspx). Talk and panel, 2019; 
 
@@ -49,19 +69,6 @@
 * [_International Land Use Symposium (ILUS), Dresden_](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
 * [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
-
-### Academic papers 
-
-*  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0)_, 2022.
-Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
-
-* Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
-
-* Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
-
-* Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
-
-* Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
 
 ### Citations
 
