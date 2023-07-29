@@ -58,8 +58,9 @@ The Colouring Cities Research Programme
 
 •.      promotes a model for informal, non-competitive, inclusive, international research collaborations that allow knowledge on stocks to be easily pooled from different disciplines and sectors, and shared across cities and countries; 
 
-•	raises awareness of the need to prioritise platform users and building occupiers well-being when releasing spatial
-        building attribute data; works to increase debate on data ethics within this field.  
+•	provides longitudinal data to support use of AI and machine learning able to identify underlying patterns and cycles occurring within cities and across geographies and temporal periods
+
+•	raises awareness of the need to prioritise platform users and building occupiers well-being when releasing spatial building attribute data; works to increase debate on data ethics within this field.  
 
 ***
 
