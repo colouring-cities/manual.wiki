@@ -4,7 +4,7 @@
 
 ### Academic papers 
 
-* [Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
+* [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
 *  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0)_, 2022.
 Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
