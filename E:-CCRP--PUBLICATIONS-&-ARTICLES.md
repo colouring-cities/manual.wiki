@@ -19,17 +19,17 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Selected articles and weblinks
 
-[https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gihub.org%2Farticles%2Fbehind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C5b0707fafbd94ebbc47908db7c561a49%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638240482548386486%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XMJQxCpMUKyg3vs8T3qD5xVCEeljqjjOXTnS%2FmSw3Yw%3D&reserved=0)
+* Global Infrastructure Hub article. [Behind the case study how open capture of data will help improve buildings in line with the sdgs] ([https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gihub.org%2Farticles%2Fbehind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs%2F&)data=05%7C01%7Cphudson%40turing.ac.uk%7C5b0707fafbd94ebbc47908db7c561a49%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638240482548386486%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XMJQxCpMUKyg3vs8T3qD5xVCEeljqjjOXTnS%2FmSw3Yw%3D&reserved=0);
 
-* _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23). 
+* _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23); 
 
-* [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023
+* [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023;
 
-* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten)  Author: Madeleine Londene. Tagesspiegel newspaper. Berlin, January 2023.
+* [_Tagesspiegel Background Smart City & Verwaltung: Best Practice. Colouring London_](https://background.tagesspiegel.de/smart-city/london-plattform-sammelt-gebaeude-daten)  Author: Madeleine Londene. Tagesspiegel newspaper. Berlin, January 2023;
 
-* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022, London.
+* [_Open minds how open source tools are broadening-horizons-data-science_](https://www.turing.ac.uk/research/impact-stories/open-minds-how-open-source-tools-are-broadening-horizons-data-science) Alan Turing Institute, October 2022, London;
 
-* [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022
+* [_Open data platforms enable access to high quality national building footprint data_](https://infratech.gihub.org/infratech-case-studies/open-data-platforms-enable-access-to-high-quality-national-building-footprint-data/) G20 Global Infrastructure Hub Infratech case study, October 2022;
 
 * [_Harnessing the power of spatial data_](https://www.buildingsandcities.org/insights/research-pathways/harnessing-spatial-data.html). Research pathway essay for Buildings and Cities, August 2022;
 
@@ -37,7 +37,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
-* [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019;
+* [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019.
 
 
 ### CCRP Conference Talks
@@ -72,9 +72,9 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Citations
 
-* See Colouring Australia: Ng and Pettit, 2021;
+* Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
 
-* See Colouring Lebanon: Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem, 2021; 
+* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
 
 * Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
 
