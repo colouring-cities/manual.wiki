@@ -4,24 +4,22 @@
 
 ### Academic papers and book chapters
 
-* Hecht, Robert, Tabea Danke, Hendrik-Herold, Polly Hudson, Martin Munke & Theodor Rieche [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
+* Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
 *  Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[Colouring Australia: A participatory open platform]( https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/X-4-W3-2022/229/2022/0)_, 2022.
 Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
 
-* Hudson, Polly. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
+* Hudson, P. [_Urban Characterisation; Expanding Applications for and New Approaches to Building Attribute Data Capture_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1542776) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 306–3270;
 
-* Roumpani, Flora, Polly Hudson, and Andrew Hudson-Smith. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
+* Roumpani, F; Hudson,P and Hudson-Smith, A. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
 
-* Hudson, Polly, Adam Dennett, Thomas Russell, and Duncan Smith. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
-
-* Hudson, Polly. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Conservation Bulletin 75 (March 16, 2016): 8–12.
+* Hudson, P; Dennett,A; Russell,T,  and Smith, D. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
 
 ### Selected articles and weblinks
 
 * [_Behind the case study how open capture of data will help improve buildings in line with the sdgs_](https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/), Global Infrastructure Hub article, July 2023;
 
-* _Alan Turing Institute Top 10 Research Highlights 2022-23_. Alan Turing Institute [Annual Report 2022-23](https://www.turing.ac.uk/about-us/annual-report-2022-23); 
+* _Alan Turing Institute Top 10 Research Highlights 2022-23_. [Alan Turing Institute website and Annual Report 2022-23](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme); 
 
 * [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023;
 
@@ -38,6 +36,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 * [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019.
+
+* Hudson, P. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Historic England. Conservation Bulletin 75 (March 16, 2016): 8–12.
 
 
 ### CCRP Conference Talks
@@ -121,18 +121,10 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ***
 
-## [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE)
-### Articles, academic papers, online interviews and presentations
-
-* INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
-
-### Citations
-
-***
-
 ## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
 ### Articles, academic papers, online interviews and presentations
 
+* Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 * [Colouring Dresden Project website (in german), IÖR, Dresden](http://ioer.de/projekte/colouring-dresden ). Website, 2022;
 * [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
 * [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
@@ -142,6 +134,15 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 ### Citations
 
 * [Blog article: Baukultur und klimagerechte Architektur in Dresden](https://saxorum.hypotheses.org/7933);
+
+***
+
+## [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE)
+### Articles, academic papers, online interviews and presentations
+
+* INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
+
+### Citations
 
 ***
 
