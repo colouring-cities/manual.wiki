@@ -35,6 +35,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * [_Case study for the Centre for Digital Built Britain, University of Cambridge, Gemini Principles - Colouring London_](https://www.cdbb.cam.ac.uk/news/case-study-gemini-principles-colouring-london)_. January 2021;
 
+* [Open Data Institute case study for successful collaborative maintenance projects](https://theodi.org/article/insights-from-successful-collaborative-maintenance-projects/)
+
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019.
 
 * Hudson, P. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Historic England. Conservation Bulletin 75 (March 16, 2016): 8–12.
