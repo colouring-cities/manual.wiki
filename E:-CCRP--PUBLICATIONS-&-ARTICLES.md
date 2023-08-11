@@ -100,6 +100,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Citations
 
+### Events
+Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veranstaltungen)
 
 ***
 
