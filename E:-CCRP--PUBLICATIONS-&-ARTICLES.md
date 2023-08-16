@@ -123,6 +123,9 @@ Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veran
 
 ### Citations
 
+### Events
+[Colouring Bogotá launch event](https://www.youtube.com/watch?v=-I0E38hPW5M), Bogotá, August 2023
+
 ***
 
 ## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
