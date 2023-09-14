@@ -20,13 +20,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 * Ensuring that high ethical standards are maintained across platforms, that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code, and that the security, privacy and well-being of platform users, building occupiers, and those involved in CCRP development, is always prioritised; 
 * Minimising risks (see below) through platform design, through ongoing consultation, risk assessment, mitigation and monitoring.
 
-## Current Governance overview  
-
-
-
-
-
-
+## Governance overview  
 
 <img width="614" alt="Screenshot 2023-09-14 at 10 19 07" src="https://github.com/colouring-cities/manual/assets/42236514/57eb1a9f-b92e-47ce-80f8-31a2e95eeaa9">
 <img width="925" alt="Screenshot 2023-09-14 at 10 18 39" src="https://github.com/colouring-cities/manual/assets/42236514/3256d303-b6cd-4327-9004-1cea022c8608">
