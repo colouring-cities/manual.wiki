@@ -22,8 +22,9 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
-***
+
 Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
+
 * [The Alan Turing Institute](https://www.turing.ac.uk/) set up the CCRP Programme in 2020 and currently oversees development. Research has been funded at the Turing by UK Research and Innovation, and by the Engineering and Physical Sciences Research Council's AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). The Institute also oversees the development of core Colouring Cities code, academic papers, and provides free resources and meeting coordination for CCRP international academic partners. 
 
 Between 2023 and 2025 the CCRP will move towards to a more collaborative governance model. This will involve greater shared responsibility for CCRP management from interested academic partners, and the set up of global region hubs to support platform rollout and data standardisation across platforms; 
