@@ -21,19 +21,8 @@ Governance challenges for the CCRP, as identified during the development and tes
 * Minimising risks (see below) through platform design, through ongoing consultation, risk assessment, mitigation and monitoring.
 
 ## Governance overview  
-<img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/73a4c1f6-f312-4f0c-8f05-b275ccfca015">
+<img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/73a4c1f6-f312-4f0c-8f05-b275ccfca015"
 
-
-<img width="925" alt="Screenshot 2023-09-14 at 10 18 39" src="https://github.com/colouring-cities/manual/assets/42236514/3256d303-b6cd-4327-9004-1cea022c8608">
-<img width="885" alt="Screenshot 2023-09-14 at 10 18 15" src="https://github.com/colouring-cities/manual/assets/42236514/cc66f7c1-1e95-46c4-b87f-6c53058fa713">
-<img width="917" alt="Screenshot 2023-09-14 at 10 17 39" src="https://github.com/colouring-cities/manual/assets/42236514/d4632de5-3787-4791-b24a-932351c59d0f">
-
-
-
-
-
-
-## Summary description of current CRRP governance model.
 Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
 * [The Alan Turing Institute](https://www.turing.ac.uk/) currently directs the CCRP prototype Colouring London/Britain, and provides free oversight and resources for the CCRP international research programme. (CCRP research at the Turing has been funded by UK Research and Innovation, and the Engineering and Physical Sciences Research Council's, AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg) since 2020). Between 2023 and 2025 the CCRP will move towards to a more collaborative governance model. This will involve the set up of an academic group for leads representing global regions to support strategic decision making; 
 * [CCRP international academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates)and global region hubs. Academic partners test platform code and contribute ideas as part of existing research programmes within individual countries. Each is responsible for setting up, funding, developing and maintaining, and having legal oversight for Colouring Cities open platforms at country level, to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and to provide data for use in international comparison. Partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network and in testing CCRP platform code.
