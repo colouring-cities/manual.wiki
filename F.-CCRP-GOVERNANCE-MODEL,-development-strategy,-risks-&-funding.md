@@ -2,23 +2,43 @@ Under construction. Editing in progress by @polly64.
 
 ## Introduction
 
-This section explains why an academic governance model has been chosen for the Colouring Cities Research Programme and why a collaborative maintenance model is integrated, and sets out strategies to address potential risks regarding data collection platform sustainability.
+This section explains why an academic governance model has been chosen for the Colouring Cities Research Programme and why a collaborative maintenance model is integrated. It also sets out strategies being considered to address potential governance risks.
 
-Governance of infrastructure data platforms can be argued to be the most important dimension of data sharing platforms as this 'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services' [Bühler et al. 2021](https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/). The World Economic Forum states that governance offers 'the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour' and reinforces environmental and social sustainability standards for the purpose of reaching common goals (ibid).  Bühler et al. note the importance of protocols that are able to translate governance and design requirements into concrete procedures and source code; clarify and identify the specific roles and tasks of platform participants; explain relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives; operate as a common language for stakeholders; and aid, though non-technical descriptions, user/stakeholder engagement (ibid). 
+Governance of infrastructure data platforms can be argued to be the most important dimension of data sharing platforms as this 'determines rules of operation of the platform, and facilitates and regulates the interaction of participants and the sharing of data and data services' [Bühler et al. 2021](https://www.g20-insights.org/policy_briefs/a-new-vision-for-infratech-governance-and-value-network-integration-through-federated-data-spaces-and-advanced-infrastructure-services-for-a-resilient-and-sustainable-future/). The World Economic Forum states that governance offers 'the possibility of collaboration directed by common principles as well as a space that limits human autonomy, a platform provides the opportunity to restrict unwanted behaviour and enable or incentivise desirable behaviour'. It can also reinforce environmental and social sustainability standards for the purpose of reaching common goals (ibid).  Bühler et al. note the importance of protocols that are able to translate governance and design requirements into concrete procedures and source code; clarify and identify the specific roles and tasks of platform participants; explain relations and decisions associated with specific areas of governance; guide decisions towards shared values and objectives; operate as a common language for stakeholders; and aid, though non-technical descriptions, user/stakeholder engagement (ibid). 
 
 ## Summary of key Colouring Cities Research Programme (CCRP) governance challenges
 Governance challenges for the CCRP, as identified during the development and testing of demonstration Colouring Cities platforms (2016-22) can be summarised as follows:
-* Developing a low maintenance, trustworthy, governance model for CCRP platform rollout, suitable for countries operating in diverse economic and political contexts, and able to create a step change in open access to high quality building attribute data at global level;
-* Transitioning to a more collaborative governance model as more countries come on board;
+
+* Developing a low maintenance, trustworthy, governance model for CCRP platform rollout, suitable for countries operating in diverse economic and political contexts, and able to create a step change in open access to high quality building attribute data at globallevel;
+* Transitioning to a more collaborative governance model as more academic institutions come on board;
 * Producing well documented open-source platform code able to be easily reproduced and co-worked on;
-* Securing the highest quality comprehensive, open building footprint data, across countries, able to be updated on a regular basis as (these are the spatial filing cabinets/basic building blocks that allow data at building level, for stocks as a whole, to be located  captured, collated, visualised and analysed, and from which other attribute may be inferred). Updates to polygons are also required to allow the scale and impact of change/energy and waste flows in the stock to be geolocated and monitored over time; 
+* Producing an Open Manual, able to co-edited, that clearly sets our the CCRP's mission, aims and objectives, protocols, long-term development strategy, and methods;
+* Securing the highest quality comprehensive, open building footprint data, across countries, able to be updated on a regular basis as (these are the spatial filing cabinets/basic building blocks that allow data at building level, for stocks as a whole, to be located  captured, collated, visualised and analysed, and from which other attribute may be inferred). Updates to polygons are also required to allow the scale and impact of change/energy and waste flows in the stock to be geolocated and monitored over time. At the same time to assess security implications for footprint release , and whether building level footprints in CCRP platforms should be retained behind a fire wall; 
 * Maintaining quality across platforms
 * Maximising cooperation between international CCRP research and software engineering teams, and creating a non-competitive, inclusive, multidisciplinary, friendly, experimental and high quality research environment, that attracts and retains like minded research collaborators; 
-* Demonstrating the way platforms can be easily independently managed by academic departments at country level, and developed as collaboratively maintained permanent national resources in collaboration with national academic networks that engage diverse stakeholders in uploading high quality up-to-date data; 
-* Ensuring that high ethical standards are maintained across platforms, that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code, and that the security, privacy and well-being of platform users, building occupiers, and those involved in CCRP development, is of the highest priority; 
-* Minimising risks (see below) through platform design, through ongoing consultation, risk assessment and mitigation, and monitoring.
+* Demonstrating the way platforms can be easily independently managed by academic departments at country level, and developed as collaboratively maintained permanent national resources in conjuction with national academic networks that engage stakeholders from academia, government, industry, the third sector and citizens in uploading high quality up-to-date data;
+* Ensuring that high ethical standards are maintained across platforms, that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code, and that the security, privacy and well-being of platform users, building occupiers, and those involved in CCRP development, is always prioritised; 
+* Minimising risks (see below) through platform design, through ongoing consultation, risk assessment, mitigation and monitoring.
 
-## Summary description of CRRP governance model.
+## Current Governance overview  
+
+
+
+
+
+
+
+<img width="614" alt="Screenshot 2023-09-14 at 10 19 07" src="https://github.com/colouring-cities/manual/assets/42236514/57eb1a9f-b92e-47ce-80f8-31a2e95eeaa9">
+<img width="925" alt="Screenshot 2023-09-14 at 10 18 39" src="https://github.com/colouring-cities/manual/assets/42236514/3256d303-b6cd-4327-9004-1cea022c8608">
+<img width="885" alt="Screenshot 2023-09-14 at 10 18 15" src="https://github.com/colouring-cities/manual/assets/42236514/cc66f7c1-1e95-46c4-b87f-6c53058fa713">
+<img width="917" alt="Screenshot 2023-09-14 at 10 17 39" src="https://github.com/colouring-cities/manual/assets/42236514/d4632de5-3787-4791-b24a-932351c59d0f">
+
+
+
+
+
+
+## Summary description of current CRRP governance model.
 Responsibility for the development of high quality, efficient and useful CCRP platforms/open databases is distributed in four ways:
 * [The Alan Turing Institute](https://www.turing.ac.uk/) currently directs the CCRP prototype Colouring London/Britain, and provides free oversight and resources for the CCRP international research programme. (CCRP research at the Turing has been funded by UK Research and Innovation, and the Engineering and Physical Sciences Research Council's, AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg) since 2020). Between 2023 and 2025 the CCRP will move towards to a more collaborative governance model. This will involve the set up of an academic group for leads representing global regions to support strategic decision making; 
 * [CCRP international academic partners](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates)and global region hubs. Academic partners test platform code and contribute ideas as part of existing research programmes within individual countries. Each is responsible for setting up, funding, developing and maintaining, and having legal oversight for Colouring Cities open platforms at country level, to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and to provide data for use in international comparison. Partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network and in testing CCRP platform code.
