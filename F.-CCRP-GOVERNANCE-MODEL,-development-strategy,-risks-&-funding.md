@@ -22,6 +22,9 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 ## Governance overview  
 
+<img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/20a35b13-8411-4e4a-9d4b-2962b3fd8336">
+
+
 <img width="614" alt="Screenshot 2023-09-14 at 10 19 07" src="https://github.com/colouring-cities/manual/assets/42236514/57eb1a9f-b92e-47ce-80f8-31a2e95eeaa9">
 <img width="925" alt="Screenshot 2023-09-14 at 10 18 39" src="https://github.com/colouring-cities/manual/assets/42236514/3256d303-b6cd-4327-9004-1cea022c8608">
 <img width="885" alt="Screenshot 2023-09-14 at 10 18 15" src="https://github.com/colouring-cities/manual/assets/42236514/cc66f7c1-1e95-46c4-b87f-6c53058fa713">
