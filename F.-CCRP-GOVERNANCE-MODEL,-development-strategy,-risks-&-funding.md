@@ -23,7 +23,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
-### 1. CCRP Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
+### CCRP Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
 
 The CCRP is overseen by [The Alan Turing Institute](https://www.turing.ac.uk/), the UK's national institute for data science and artificial intelligence, and sits within the Urban Analytics Programme. The Turing initiated international CCRP Programme in 2020 and currently oversees strategic development. This built on research undertaken at the Centre for Advanced Spatial Analysis between 2014 and 2019 on the Colouring London prototype. CCRP research at the Turing has been funded by UK Research and Innovation, and by the Engineering and Physical Sciences Research Council's AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). The Institute develops core Colouring Cities code, provides free resources and meeting coordination for CCRP international academic partners, and co-ordinates CCRP academic papers. 
 
@@ -52,12 +52,11 @@ The role of the Alan Turing Institute is summarised below:
 *   Accreditation of international collaborators
 *   CCRP public relations 
 
-### 2. [International CCRP platform set-up and management by academic partners](https://github.com/colouring-cities/manual/wiki/B.-
-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
+### International academic platform hosts
 
 <img width="563" alt="Screenshot 2023-09-15 at 15 40 26" src="https://github.com/colouring-cities/manual/assets/42236514/ac0154a4-69a7-45e7-ac5b-57c9dcd3ef92">
  
-International academic partners host national platform hosts as part of an informal academic network. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale. CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code.
+International academic partners host national platform hosts as part of an informal academic network and sign up to CCRP protocols. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale.CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code. 
 
 CCRP platforms also offer opportunities for individual research institutions to bring staff and students together, from diverse disciplines, to work on a public, visual database designed to bring together knowledge from science and technology, the arts and humanities, and from communities, and to improve stock quality, efficiency, sustainability and resilience and meet net zero goals. CCRP building databases are relevant to many areas of academic research from planning, housing, transport, health, economic regeneration, retrofit, and risk assessment relating to climate change to the spatial location of deprivation and ill health. 
 
@@ -86,7 +85,7 @@ The role of CCRP international platform hosts is summarised below:
 * Ensuring collaborators are credited and thanked at national level.
 
 
-**3. Regional CCRP academic networks** 
+### Regional CCRP academic networks 
 
 To maximise the quality and quantity of data available within CCRP national platforms. a model for regional academic networks is tested. The idea is to build in academic oversight and involvement in data capture and verification at local level, to encourage academic partners in government, industry and the community to become involved, and to encourage and demonstrate applications of CCRP data in diverse areas of research. Models are currently being tested in Australia (at city scale) and Britain (at regional scale). In these, interested academic institutions sign-up to help drive data upload on a voluntary basis. Involvement is funded through existing research programmes managed by individual institutions, or through new grants that CCRP collaboration may open up access to. 
 
