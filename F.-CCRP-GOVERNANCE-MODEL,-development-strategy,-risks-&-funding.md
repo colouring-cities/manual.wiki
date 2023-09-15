@@ -54,8 +54,7 @@ The role of the Alan Turing Institute is summarised below:
 *   CCRP public relations 
 
 ### 2. International academic platform hosts
-
-<img width="180" alt="Screenshot 2023-09-15 at 16 05 34" src="https://github.com/colouring-cities/manual/assets/42236514/2ac6d1fb-0329-4f6f-81fa-c97c9d708081">
+<img width="228" alt="Screenshot 2023-09-15 at 16 08 03" src="https://github.com/colouring-cities/manual/assets/42236514/c955850b-9ef6-4dca-8ded-17a928849ded">
  
 International academic partners host national platform hosts as part of an informal academic network and sign up to CCRP protocols. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale.CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code. 
 
@@ -86,8 +85,7 @@ The role of CCRP international platform hosts is summarised below:
 * Ensuring collaborators are credited and thanked at national level.
 
 ### 3. Regional CCRP academic networks 
-
-<img width="122" alt="Screenshot 2023-09-15 at 16 01 04" src="https://github.com/colouring-cities/manual/assets/42236514/361129e2-f3b7-48e9-93ca-1e6f86c42433">
+<img width="178" alt="Screenshot 2023-09-15 at 16 07 20" src="https://github.com/colouring-cities/manual/assets/42236514/8e11506d-f208-4172-8f19-900f5ae79f4f">
 
 To maximise the quality and quantity of data available within CCRP national platforms. a model for regional academic networks is tested. The idea is to build in academic oversight and involvement in data capture and verification at local level, to encourage academic partners in government, industry and the community to become involved, and to encourage and demonstrate applications of CCRP data in diverse areas of research. Models are currently being tested in Australia (at city scale) and Britain (at regional scale). In these, interested academic institutions sign-up to help drive data upload on a voluntary basis. Involvement is funded through existing research programmes managed by individual institutions, or through new grants that CCRP collaboration may open up access to. 
 
