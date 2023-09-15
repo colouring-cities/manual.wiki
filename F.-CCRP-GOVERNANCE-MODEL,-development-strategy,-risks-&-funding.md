@@ -87,6 +87,8 @@ The role of CCRP international platform hosts is summarised below:
 
 ### 3. Regional CCRP academic networks 
 
+<img width="122" alt="Screenshot 2023-09-15 at 16 01 04" src="https://github.com/colouring-cities/manual/assets/42236514/361129e2-f3b7-48e9-93ca-1e6f86c42433">
+
 To maximise the quality and quantity of data available within CCRP national platforms. a model for regional academic networks is tested. The idea is to build in academic oversight and involvement in data capture and verification at local level, to encourage academic partners in government, industry and the community to become involved, and to encourage and demonstrate applications of CCRP data in diverse areas of research. Models are currently being tested in Australia (at city scale) and Britain (at regional scale). In these, interested academic institutions sign-up to help drive data upload on a voluntary basis. Involvement is funded through existing research programmes managed by individual institutions, or through new grants that CCRP collaboration may open up access to. 
 
 Universities have options to contribute to any of 100 data classes and to test four methods of data capture and feedback loops between these (i.e. Crowdsourcing of data from diverse sectors/communities at building level; streaming of government data; collation, cleaning and upload of existing open bulk datasets, and computational generation, the latter two moderated by academia).
