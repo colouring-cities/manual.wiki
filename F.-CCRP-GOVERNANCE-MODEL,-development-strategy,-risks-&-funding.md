@@ -23,7 +23,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
-### CCRP Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
+### 1. CCRP Programme direction at the Alan Turing Institute and international partner eligibility and self-filtering
 
 The CCRP is overseen by [The Alan Turing Institute](https://www.turing.ac.uk/), the UK's national institute for data science and artificial intelligence, and sits within the Urban Analytics Programme. The Turing initiated international CCRP Programme in 2020 and currently oversees strategic development. This built on research undertaken at the Centre for Advanced Spatial Analysis between 2014 and 2019 on the Colouring London prototype. CCRP research at the Turing has been funded by UK Research and Innovation, and by the Engineering and Physical Sciences Research Council's AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). The Institute develops core Colouring Cities code, provides free resources and meeting coordination for CCRP international academic partners, and co-ordinates CCRP academic papers. 
 
@@ -52,7 +52,7 @@ The role of the Alan Turing Institute is summarised below:
 *   Accreditation of international collaborators
 *   CCRP public relations 
 
-### International academic platform hosts
+### 2. International academic platform hosts
 
 <img width="563" alt="Screenshot 2023-09-15 at 15 40 26" src="https://github.com/colouring-cities/manual/assets/42236514/ac0154a4-69a7-45e7-ac5b-57c9dcd3ef92">
  
