@@ -87,9 +87,9 @@ The role of CCRP international platform hosts is summarised below:
 * Ensuring collaborators are credited and thanked at national level.
 
 
-* **Regional CCRP academic networks** 
+**3. Regional CCRP academic networks** 
 
-To maximise the quality and quantity of data available within CCRP platforms a model for regional academic networks is being developed to support development of CCRP databases. The idea is to also build in academic oversight and involvement at the local level, and to also encourage demonstrate applications of CCRP data in diverse areas of research. Models are currently being tested in Australia (at city scale) and Britain (at regional scale). In these models, interested academic institutions sign-up to help drive data upload on a voluntary basis. Involvement is funded through existing research programmes, and work with stakeholders in government, industry and the community, and/or through new grants. 
+To maximise the quality and quantity of data available within CCRP national platforms. a model for regional academic networks is tested. The idea is to build in academic oversight and involvement in data capture and verification at local level, to encourage academic partners in government, industry and the community to become involved, and to encourage and demonstrate applications of CCRP data in diverse areas of research. Models are currently being tested in Australia (at city scale) and Britain (at regional scale). In these, interested academic institutions sign-up to help drive data upload on a voluntary basis. Involvement is funded through existing research programmes managed by individual institutions, or through new grants that CCRP collaboration may open up access to. 
 
 Universities have options to contribute to any of 100 data classes and to test four methods of data capture and feedback loops between these (i.e. Crowdsourcing of data from diverse sectors/communities at building level; streaming of government data; collation, cleaning and upload of existing open bulk datasets, and computational generation, the latter two moderated by academia).
 
