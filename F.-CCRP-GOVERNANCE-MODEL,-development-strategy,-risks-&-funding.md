@@ -54,8 +54,13 @@ The role of the Alan Turing Institute is summarised below:
 
 ### 2. [International CCRP platform set-up and management by academic partners](https://github.com/colouring-cities/manual/wiki/B.-
 International-research-partners;-links,-resources,-protocols-&-meeting-dates).
+
+<img width="563" alt="Screenshot 2023-09-15 at 15 40 26" src="https://github.com/colouring-cities/manual/assets/42236514/ac0154a4-69a7-45e7-ac5b-57c9dcd3ef92">
+
  
 International academic partners host national platform hosts as part of an informal academic network. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale. CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code.
+
+CCRP platforms also offer opportunities for individual research institutions to bring staff and students together, from diverse disciplines, to work on a public, visual database designed to bring together knowledge from science and technology, the arts and humanities, and from communities, and to improve stock quality, efficiency, sustainability and resilience and meet net zero goals. CCRP building databases are relevant to many areas of academic research from planning, housing, transport, health, economic regeneration, retrofit, and risk assessment relating to climate change to the spatial location of deprivation and ill health. 
 
 The initial task for CCRP academic partners is to set-up, and manage Colouring Cities demonstration platforms - at town, city or country level. The first step in this process involves securing building footprints, ideally from national mapping agencies, which form the basic building blocks. The second is to combine CCRP code with footprints to create the Colouring Cities platform/database. The third is to manage platforms in line with the CCRP protocols and ethical framework. the fourth to begin engage stakeholders from academia, government, inddustry, the third sector, and citizens, in the co-creation of the  national database. The fifth to use showcase applications of data. The sixth to co-work with other in the CCRP international network to enrich CCRP code and to drive multlidisciplinary international research collaborations.
 
