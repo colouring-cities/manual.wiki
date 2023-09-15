@@ -55,7 +55,7 @@ The role of the Alan Turing Institute is summarised below:
 
 ### 2. International academic platform hosts
 
-<img width="563" alt="Screenshot 2023-09-15 at 15 40 26" src="https://github.com/colouring-cities/manual/assets/42236514/ac0154a4-69a7-45e7-ac5b-57c9dcd3ef92">
+<img width="41" alt="Screenshot 2023-09-15 at 16 03 43" src="https://github.com/colouring-cities/manual/assets/42236514/0189f78d-bf94-45f4-b2f5-a6b7100bfb1a">
  
 International academic partners host national platform hosts as part of an informal academic network and sign up to CCRP protocols. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale.CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code. 
 
