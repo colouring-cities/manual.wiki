@@ -32,8 +32,6 @@ Application to become a CCRP platform partner, and to gain access CCRP resources
 
 Turing does not generally approach institutions, unless research programmes of particular relevance are brought to its attention, as the CCRP programme is designed to develop organically and to be self filtering. Active engagement of participating institutions involved in building stock research is required. Academic departments willing to join/interested in joining the CCRP, and signing up to CCRP protocols, need to have capacity and energy to identify funding and software engineering support to set-up demonstration platforms, and begin stakeholder engagement. Institutions willing to make these efforts voluntarily are considered likely to have the drive, imagination, skills and commitment necessary to become effective Colouring Cities platform leads, and to be able to sustain platforms and help drive collaborative research programmes in the longer term. The programme is designed to be very flexible and to allow academic partners to pause and rejoin where issues with continuity of funding/staffing may exist. 
 
-From 2023 the CCRP will begin to move towards to a more collaborative governance model. This will involve greater shared responsibility for CCRP management from a core group of interested international academic partners, and the set up of global region hubs to support platform rollout and standardised building attribute data sharing across countries. 
-
 The role of the Alan Turing Institute is summarised below:
 
 *   Strategic direction
@@ -47,16 +45,19 @@ The role of the Alan Turing Institute is summarised below:
 *   CCRP meeting co-ordination 
 *   CCRP portal set up and maintenance (planned for release 2023)
 *   CCRP Alan Turing Institute webpage maintenance
-*   Co-ordination of joint publications
+*   Co-ordination of publications
 *   Support for joint grant applications
 *   Editing of CCRP GitHub Wiki/open manual
 *   Accreditation of international collaborators
 *   CCRP public relations 
 
+From 2023 the CCRP will begin to move towards to a more collaborative governance model. This will involve greater shared responsibility for CCRP management from a core group of interested international academic partners and the set up of global region hubs to support platform rollout and standardised building attribute data sharing. Information on this transition will be published in this section.
+
+
 ### 2. International academic platform hosts
 <img width="228" alt="Screenshot 2023-09-15 at 16 08 03" src="https://github.com/colouring-cities/manual/assets/42236514/c955850b-9ef6-4dca-8ded-17a928849ded">
  
-International academic partners host national platform hosts as part of an informal academic network and sign up to CCRP protocols. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale.CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code. 
+International academic partners operate as national platform hosts,and together form the CCRP international academic network. Each sign up to CCRP protocols. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and as providing new opportunities for international collaboration. Each works to help increase the sustainability, quality, efficiency and resilience of their national building stocks, and provides standardised data able to be compared across countries to support urban problem solving and net zero targets at the global scale.CCRP partners with platforms operational for over a year are encouraged to become involved in CCRP global region hubs that support academic institutions within global regions in becoming part of the network testing CCRP platform code. 
 
 CCRP platforms also offer opportunities for individual research institutions to bring staff and students together, from diverse disciplines, to work on a public, visual database designed to bring together knowledge from science and technology, the arts and humanities, and from communities, and to improve stock quality, efficiency, sustainability and resilience and meet net zero goals. CCRP building databases are relevant to many areas of academic research from planning, housing, transport, health, economic regeneration, retrofit, and risk assessment relating to climate change to the spatial location of deprivation and ill health. 
 
