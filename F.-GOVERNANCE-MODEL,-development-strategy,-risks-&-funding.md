@@ -22,6 +22,8 @@ Governance challenges for the CCRP, as identified during the development and tes
 * Ensuring that the CCRP is clearly branded and differentiated from other platforms/ programmes using its open-source code, and that the security, privacy and well-being of platform users, building occupiers, and those involved in CCRP development, is always prioritised; 
 * Minimising risks (see below) through system design and ongoing consultation, risk assessment, and monitoring.
 
+***
+
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
@@ -177,6 +179,10 @@ Potential governance risks, identified to date, and risk mitigation strategies a
 * **Risk 12**: Failure to provide adequate information on platform interfaces to protect platform hosts or contributors from liability in terms of issues with data inaccuracy, openness and use.
 * **Risk 12 Mitigation**:* Protocol inclusion that it is the responsibility of academic partners/platform hosts to check potential liabilities relating to platforms with their legal departments; provision of clear disclaimers on platform interfaces stating responsibility for assessment of data accuracy lies with users; checking of any liabilities by individual countries with host academic institution's legal teams.
 
+
+***
+
+
 ## Choice of academic governance model with collaborative maintenance over other governance types
 
 The CCRP governance model has been arrived at following six years of experimentation with the Colouring London prototype platform, first at the Centre for Advanced Spatial Analysis, University College, London, and, since 2020, at The Alan Turing Institute. From 2020 the model has also been influenced by findings from the set-up of international platforms. 
@@ -213,6 +219,7 @@ Much has been, and continues to be learned, from open database foundations and i
 ### Citizen Science governance models
 The closest governance model identified, in relation to CCRP operation, is that used by the citizen science project Zooniverse. Citizen Science involves participation of non-scientists in scientific research with the online crowdsourcing knowledge, skills and data from non-scientists being a popular method of engagement. [Zooniverse](https://www.zooniverse.org/) is a collaboration between the University of Oxford, Chicago’s Adler Planetarium, and the University of Minnesota – Twin Cities (UMN) in which crowdsourcing is used to support a range of areas of scientific research. Zooniverse currently involves over 2 million participants and hundreds of researchers from diverse research teams, and, like the CCRP, brings together expertise in academic and scientific research, public engagement, and web platform design. Similarities also exist in academic oversight, informal involvement of research institutions across countries, harnessing of institutional support, infrastructure and public status, coordination of grant funding, exploitation of user skills and application of data to advance scientific goals. The key difference in the CCRP and Zooniverse models lies in the CCRP's interest in supporting and initiating many types of research relating to the socio-cultural, economic, environmental well-being of cities and urban areas, to meet UN global sustainability goals, by collecting many types of attribute data relating to _a single, specific type of object_; i.e. buildings). The CCRP also requires a governance structure able to support testing of open-source code, and collaborative analysis of captured data by international research collaborators, and to oversee protocols for the rollout and management of permanent international open database/platforms, with high ethical standards, able to be used in scientific, and other types of, research.
 
+***
 
 ## **Funding streams and resilience**
 
@@ -247,7 +254,7 @@ General sources of funding relevant to CCRP platform maintenance and development
 
 ![funding](https://user-images.githubusercontent.com/42236514/169868440-86cf0ece-ce94-4d2c-83be-6f451251d110.JPG)
 
-Additional note: Wikipedia is particularly interesting in terms of the scale of funding secured for its collaboratively maintained open database.  Wikimedia currently has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. In addition to this Wikimedia raised $162 million in 2020/21 and holds total assets for that year of $231 million, which exclude endowment figures, compared to $80,000 for its setup year 2003/4.  Its annual expenditure for 2020/21 was £111 million compared to $23,000 in 2003 (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
+Additional note: Wikipedia is particularly interesting in terms of the scale of funding secured for its collaboratively maintained open database.  Wikimedia has an endowment fund of c$100 million which is used to provide a base level of support for Wikimedia projects 'in perpetuity'. In addition to this Wikimedia raised $162 million in 2020/21 and holds total assets for that year of $231 million, which exclude endowment figures, compared to $80,000 for its setup year 2003/4.  Its annual expenditure for 2020/21 was £111 million compared to $23,000 in 2003 (https://en.wikipedia.org/wiki/Wikipedia: Fundraising_statistics).
 
 
 
