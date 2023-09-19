@@ -106,16 +106,17 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Demonstrate data applications using the planned CCRP Showcase section (see Section I).
 
-### 5. Historic environment input 
+### 5. Historic environment sector
 Input of historic environment sector specialists is of primary importance in the development of CCRP databases. These specialists include building historians, conservationists, urban morphologists, members of national amenity societies, and of local preservation and civic societies. The sector's expertise is unique in that it covers all three areas of interest addressed by CCRP platform i.e. relating to stock composition, building performance and short and long-term stock dynamics. Long-term knock-on effects of change, avoidance of finite resource depletion through repair and reuse, tracking of survival, and the promotion of incremental adaptation to maintain and create diverse, sustainable and resilient urban systems, are all well understood. Many individuals within the sector are also commonly involved with voluntary activities relating to conservation. 
 
-Historic environment specialists and encouraged to:
+Historic environment specialists are encouraged to:
 * Contribute data on building age/construction date, demolition and lifespan data, typology characteristics, original construction team, planning controls and designation, materials and construction systems and typology performance
 * Verify manually contributed datasets
 * Verify datasets generated computationally, especially those relating to building age and typology 
 * Co-work with the CCRP academic network on rules for typology geolocation 
+* Co-work s a sector live on CCRP maps to fill missing data in.
 
-### 6. Commercial organisations 
+### 6. Commercial sector
 
 A significant proportion of building attribute data is held within countries by the commercial sector. In particularly in areas such as building insurance, property development, banking/mortgages, property search/information services etc.  Increasing involvement by commercial companies such as Microsoft and Google in the generation of open building footprints at global level also indicates the increasing interest in commercial opportunities for data capture. 
 
@@ -124,16 +125,17 @@ The CCRP provides the commercial sector with permission for third party use for 
 Commercial logos are only recommended to be included on CCRP platforms on the dedicated commercial sector leaderboard page.
 
 ### 7. Citizens and Schools
+
 Citizens and schools are also encouraged to enrich and verify databases through building level voluntary contributions. Of particular interest is input on building typology performance from the citizen's point of view. Though it is not anticipated that significant amounts of data will be collected from citzen's (other than those involved in historic buildings and building conservation) other than for their homes, opportunities exist for schools to make a considerable impact in specific categories such as land use at local, particularly where data collection can be coordinated as part of a national of regional initiative. Data for the first land use survey in Britain, undertaken in the 1930s by the London School of Economics, was primarily crowdsourced from schools. 
 
-Citizens, Schools and Community Groups are encouraged, where of interest/benefit to them, to:
+Citizens and Schools and Community Groups are encouraged to:
 * Add to and enrich datasets at building level on their homes and local areas
-* Verify data
-* Contribute large-scale open datasets to moderated CCRP data portals
+* Verify local data
 * Assist in colouring in gaps on maps
-* Exploit the platform as a free data canvas on which to co-work on specific datasets with relevant parties
-* Use the platform to engage more improving stock quality and sustainability
-* Download and use data and provide feedback within the 'Showcase' section on how it is being used.
+* Become involved in contributing data able to support net zero goals
+
+
+***
 
 
 ## Main governance risks, and risk mitigation strategies
