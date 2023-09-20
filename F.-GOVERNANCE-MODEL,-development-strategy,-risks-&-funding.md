@@ -43,7 +43,7 @@ Oversight is currently provided by the Alan Turing Institute, though by 2025 sha
 The key roles of the CCRP strategic host organisation are summarised below. 
 
 *   Strategic direction
-*   Core code reprository control for core CCRP platform and release of code via GitHub
+*   Core code repository control for core CCRP platform and release of code via GitHub
 *   Maintenance and development of a national level demonstration platform 
 *   Testing of new features and data capture methods including experimentation with automated approaches
 *   International partner engagement and co-ordination of knowledge/skills sharing
