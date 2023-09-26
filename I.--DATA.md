@@ -138,7 +138,7 @@ The type of activities and number of people a building was originally designed t
 ![Type](https://user-images.githubusercontent.com/42236514/160890085-9c3ead20-92e1-4237-9b54-1a854fdfb890.JPG)
 
 
-### **4. Age and History 
+### 4. Age and History 
 
 **https://colouringlondon.org/view/age**
 
