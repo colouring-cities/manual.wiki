@@ -1,8 +1,5 @@
 
-
-## Colouring Cities Research Programme/Colouring London/Britain papers, publications, events and awards
-
-### Academic papers and book chapters
+### CCRP Academic papers and book chapters
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
