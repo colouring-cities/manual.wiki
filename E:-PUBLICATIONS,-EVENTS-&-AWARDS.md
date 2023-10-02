@@ -19,7 +19,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * [_Behind the case study how open capture of data will help improve buildings in line with the sdgs_](https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/), Global Infrastructure Hub article, July 2023;
 
-* [_Alan Turing Institute Top 10 Research Highlights 2022-23_](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme). Alan Turing Institute website and Annual Report 2022-23
+* [_Alan Turing Institute Top 10 Research Highlights 2022-23_](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme), Alan Turing Institute website and Annual Report 2022-23
 
 * [_Global Infrastructure Hub. Annual Report 2021-22_. ](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.gihub.org%2Fumbraco%2Fmedia%2F5012%2Fgi-hub-annual-report-2021-22-e-version_updated-6-12-2022.pdf%3Futm_source%3Dalert%26utm_medium%3Dwebsite%26utm_campaign%3DAR-2122&data=05%7C01%7Cphudson%40turing.ac.uk%7C6c6c68661d114f83067208db03b815a0%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638107861687666010%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=tpkYSWmE0EEyWVRTUJl%2F8goVaMWk2G8cZbDampqyrCo%3D&reserved=0)Image and Caption. G20 publication, January 2023;
 
