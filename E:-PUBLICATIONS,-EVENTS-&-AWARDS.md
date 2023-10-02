@@ -39,7 +39,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * [_Mapping History_](https://www.ucl.ac.uk/bartlett/about-us/bartlett-review/bartlett-review-2019/long-stories/mapping-history). Article for The Bartlett Review, 2019.
 
-* Hudson, P. [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Historic England. Conservation Bulletin 75 (March 16, 2016): 8–12.
+* [_Using new technologies to analyse and forecast change in the building stock_](https://historicengland.org.uk/images-books/publications/conservation-bulletin-75/) Hudson, P., Historic England. Conservation Bulletin 75 (March 16, 2016): 8–12.
 
 
 ### CCRP Conference Talks
