@@ -118,6 +118,15 @@ Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veran
 
 ***
 
+## [Colouring Canada](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-CANADA)
+### Articles, academic papers, online interviews and presentations
+
+### Citations
+
+### Events
+
+***
+
 ## [Colouring Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA)
 ### Articles, academic papers, online interviews and presentations
 
