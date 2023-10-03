@@ -32,8 +32,8 @@ In this section, a summary is given of the following key influences on the Colou
 * c) Physical and digital urban maps coloured at the microscale, and the classification and visualisation of historical spatial data in urban morphology studies;
 * d) The United Nation's The New Urban Agenda, United Nations' Sustainability Development Goals, and growing demand within sustainability and energy research for comprehensive data on the composition and performance of the building stock,
 * e) Energy studies, resilience and diversity studies, and the need for age data, time series data, and data at the microscale;
-* f) Building lifespan extension and need to slow rates of physical change - Jacobs, the building conservation movement, and industrial ecology principles
-* g) Complexity science, and the use of computational approaches combined with historical data to identify underlying rules of behaviour within, dynamic, urban systems;
+* f) Building lifespan extension and need to slow rates of physical change - Jane Jacobs, the building conservation movement, and industrial ecology principles
+* g) Studies in urban complexity science, and the use of computational approaches combined with historical data to identify underlying rules of behaviour within, dynamic, urban systems, particularly the work of Mike Batty and Kiril Stanilov;
 * h) The open knowledge movement and examples of successful, collaboratively maintained open data platforms, open-source code repositories, and crowdsourcing; 
 * i) AI and machine learning and their potential to create a step change in the volume of data availability through inference, and to rapidly identify patterns and locked in cycles that may facilitate or inhibit sustainable development
 * j) Stakeholder consultation.
