@@ -2,9 +2,9 @@ Under construction
 
 # Introduction
 
-Research into the Colouring London concept and prototype was initially undertaken by Polly Hudson, between 2014 and 2019, at The Centre for Advanced Spatial Analysis (CASA) University College London (UCL), and has, since 2020, continued at the Alan Turing Institute. Colouring London builds on the model for free, multidisciplinary knowledge exchange centres on building stocks- integrating methods developed within science and technology, and the arts and humanities- designed by Hudson and co-built between 1996 and 2001 at the Building Exploratory charitable Trust London, with partners from academia, government, the third sector, industry, and citizens  
+Research into the Colouring London concept and prototype was initially undertaken by Polly Hudson, between 2014 and 2019, at The Centre for Advanced Spatial Analysis (CASA) University College London (UCL), and has, since 2020, continued at the Alan Turing Institute. Colouring London builds on Hudson's design for free local centres, combining digital and physical resources, able to support multidisciplinary knowledge on building stocks. The model, built tested at the Building Exploratory charitable Trust London between 1996 and 2001, was developed in collaboration academia, government, the third sector, industry, and over 700 local residents.  
 
-For further information on specific aspects of Colouring London's development history please see the following CCRP manual links. Information contained in these sections comes from Polly Hudson's unpublished doctoral research, funded by CASA and the Engineering and Physical Sciences Research Council (EPSRC) and through an EPSRC/UCL Innovation and Enterprise Impact Acceleration award. Colouring London's technical development has been overseen since 2016 by Tom Russell (University of Oxford) with core coordination support also provided by Dr Falli Palaiologou (UCL/Loughborough University) since 2017. For information on the Colouring London/Colouring Britain team and partners please see the [Colouring Britain/Colouring London page](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-LONDON_COLOURING-BRITAIN): 
+For further information on specific aspects of Colouring London's development history please see links below. 
 
 * Section X01: [References](https://github.com/colouring-cities/manual/wiki/X01.-London-prototype:-References)
 * Section X02: [Consultees & contributors](https://github.com/colouring-cities/manual/wiki/X02.-London-prototype:-Consultees-&-contributors)
@@ -19,11 +19,13 @@ For further information on specific aspects of Colouring London's development hi
 * Section X11: [Testing automated data capture and extraction](https://github.com/colouring-cities/manual/wiki/X11:-London-prototype:-Testing-automated-data-capture-and-extraction)
 * Section X12: [Testing-live-streaming-of-planning-data-(2022)](https://github.com/colouring-cities/manual/wiki/X12.-London-prototype:-Testing-live-streaming-of-planning-data-(2022))
 * Section X13: [Links-to-relevant-property-tax-visualisations-&-GIS-platforms](https://github.com/colouring-cities/manual/wiki/X13.-London-prototype:-Links-to-relevant-property-tax-visualisations-&-GIS-platforms)
-* Section X14: [Conceptual-age-simulation-model](https://github.com/colouring-cities/manual/wiki/X14.-London-prototype.-Conceptual-age-simulation-model)
+* Section X14: [Conceptual-age-simulation-model](https://github.com/colouring-cities/manual/wiki/X14.-London-prototype.-Conceptual-age-simulation-model).
+
+Information contained in these sections comes from Polly Hudson's unpublished doctoral research, funded by CASA and the Engineering and Physical Sciences Research Council (EPSRC) and an EPSRC/UCL Innovation and Enterprise Impact Acceleration award. Colouring London's technical development has been overseen since 2016 by Tom Russell (University of Oxford) with strategic support provided by Dr Falli Palaiologou (UCL/Loughborough University) since 2017. For information on the Colouring London/Colouring Britain's current team aplease see the [Colouring Britain/Colouring London page](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-LONDON_COLOURING-BRITAIN): 
 
 # Key Influences
 
-In this section, a summary is given of key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London. As well as the U as described in [Section A](https://github.com/colouring-cities/manual/wiki/A.Overview-and-research-questions), the programme and prototype design have been also influenced by:
+In this section, a summary is given of the following key influences on the Colouring Cities Research Programme and on the design of the prototype platform, Colouring London. 
 
 * a) The Building Exploratory - an action research, collaborative development model for local physical/digital open knowledge repositories about building stocks;
 * b) Geographic Information Systems and their use in the visualisation, collation and analysis of digitised spatial data;
