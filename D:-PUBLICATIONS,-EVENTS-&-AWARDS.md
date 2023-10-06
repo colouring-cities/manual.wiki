@@ -71,6 +71,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Citations
 
+* Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), ‘Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock’. In Konstantinos Serraos (ed.), Innovative Urban Planning Approaches, in Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Athens: Sakkoulas Publications. [https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.sakkoulas.gr%2Fen%2Feditions%2Fk-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7Ca76002b07b704e4bf87108dbc6533cd5%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638321833030708261%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bFl9sfaiIAq%2Fd0D52bqbOniQOc1%2B91WDnmgBpNcw38Q%3D&reserved=0)
+
 * Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
@@ -152,6 +154,8 @@ Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veran
 
 ## [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE)
 ### Articles, academic papers, online interviews and presentations
+
+* Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), ‘Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock’. In Konstantinos Serraos (ed.), Innovative Urban Planning Approaches, in Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Athens: Sakkoulas Publications. [https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.sakkoulas.gr%2Fen%2Feditions%2Fk-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7Ca76002b07b704e4bf87108dbc6533cd5%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638321833030708261%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bFl9sfaiIAq%2Fd0D52bqbOniQOc1%2B91WDnmgBpNcw38Q%3D&reserved=0)
 
 * INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
 
