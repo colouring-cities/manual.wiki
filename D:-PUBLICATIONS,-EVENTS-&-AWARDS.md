@@ -1,7 +1,7 @@
 
 ### CCRP Academic papers and book chapters
 
-* Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), [Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock](https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/] Konstantinos Serraos (ed.), Innovative Urban Planning Approaches. Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Athens: Sakkoulas Publications. 
+* Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), [Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock](https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/). Konstantinos Serraos (ed.), Innovative Urban Planning Approaches. Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Athens: Sakkoulas Publications. 
 
 (https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.sakkoulas.gr%2Fen%2Feditions%2Fk-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7Ca76002b07b704e4bf87108dbc6533cd5%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638321833030708261%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bFl9sfaiIAq%2Fd0D52bqbOniQOc1%2B91WDnmgBpNcw38Q%3D&reserved=0).
 
