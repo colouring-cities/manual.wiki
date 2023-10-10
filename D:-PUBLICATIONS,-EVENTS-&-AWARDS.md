@@ -59,7 +59,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Awards
 
-* Shortlisted for the [UK's Royal Institute of Town Planning's Excellence in Digital Planning Practice Award] (https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.rtpi.org.uk%2Fevents-training-and-awards%2Fawards%2Fawards-for-planning-excellence-2023%2Fcategories%2Fexcellence-in-digital-planning-practice%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C3cf19f1f9fac4cec246308dbc96a48f2%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638325230579751172%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eBzZnzdjhDyLouLuoNb9fstHwSpMlkIgjBZy6UiMWt4%3D&reserved=0). Winner be announced November 2023.
+* Shortlisted for the [UK's Royal Institute of Town Planning's Excellence in Digital Planning Practice Award](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.rtpi.org.uk%2Fevents-training-and-awards%2Fawards%2Fawards-for-planning-excellence-2023%2Fcategories%2Fexcellence-in-digital-planning-practice%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C3cf19f1f9fac4cec246308dbc96a48f2%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638325230579751172%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eBzZnzdjhDyLouLuoNb9fstHwSpMlkIgjBZy6UiMWt4%3D&reserved=0). Winner to be announced November 2023.
 
 ### CCRP Selected Conference Talks
 
