@@ -1,6 +1,6 @@
 This section provides information on Colouring Cities Research Programme publications, events and awards:
 
-## [Colouring London concept/Colouring London/Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
+## [Colouring Cities concept/Colouring London/Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
 
 ### Academic papers and book chapters
 
