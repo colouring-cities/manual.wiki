@@ -15,7 +15,21 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * Roumpani, F; Hudson,P and Hudson-Smith, A. [_The Use of Historical Data in Rule-Based Modelling for Scenarios to Improve Resilience within the Building Stock_](https://www.tandfonline.com/doi/full/10.1080/17567505.2018.1517142) The Historic Environment: Policy & Practice 9, nos 3–4 (2018): 328–345;
 
-* Hudson, P; Dennett,A; Russell,T,  and Smith, D. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019;
+* Hudson, P; Dennett,A; Russell,T,  and Smith, D. ‘Colouring London: [_A Crowdsourcing Platform for Geospatial Data Related to London’s Building Stock_](https://www.researchgate.net/publication/333569102_Colouring_London_-A_Crowdsourcing_Platform_for_Geospatial_Data_Related_to_London%27s_Building_Stock_Winner_Best_Paper_GISRUK_2019). Winner of best paper at GISRUK2019.
+
+### Citations
+
+* Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
+
+* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
+
+* Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
+
+* Hecht, Robert, Hendrik Herold, Martin Behnisch, Mathias Jehling. ‘Mapping Long-Term Dynamics of Population and Dwellings Based on a Multi-Temporal Analysis of Urban Morphologies.’ ISPRS Int. J. Geo-Inf. 8, no. 1 (2019): 2;
+
+* Pettit, Liu, Rennie, Goldenfein and Glakin: Understanding the disruptive technology ecosystem in Australian urban and housing contexts: a roadmap, 2018  https://www.researchgate.net/publication,/328492947_Understanding_the_disruptive_technology_ecosystem_in_Australian_urban_and_housing_contexts_A_roadmap
+
+* Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
 
 ### Selected articles and weblinks
 
@@ -47,7 +61,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * Shortlisted for the UK's Royal Institute of Town Planning's [Excellence in Digital Planning Practice] (https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.rtpi.org.uk%2Fevents-training-and-awards%2Fawards%2Fawards-for-planning-excellence-2023%2Fcategories%2Fexcellence-in-digital-planning-practice%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C3cf19f1f9fac4cec246308dbc96a48f2%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638325230579751172%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eBzZnzdjhDyLouLuoNb9fstHwSpMlkIgjBZy6UiMWt4%3D&reserved=0) award. Winner be announced November 2023.
 
-### CCRP Conference Talks
+### CCRP Selected Conference Talks
 
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
@@ -76,23 +90,6 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 * [_International Land Use Symposium (ILUS), Dresden_](http://www.ilus2017.ioer.info/). Talk and panel, 2017;
 
 * [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
-
-### Citations
-
-* Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), ‘Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock’. In Konstantinos Serraos (ed.), Innovative Urban Planning Approaches, in Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Athens: Sakkoulas Publications. [https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.sakkoulas.gr%2Fen%2Feditions%2Fk-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7Ca76002b07b704e4bf87108dbc6533cd5%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638321833030708261%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bFl9sfaiIAq%2Fd0D52bqbOniQOc1%2B91WDnmgBpNcw38Q%3D&reserved=0)
-
-* Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
-
-* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
-
-* Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
-
-* Hecht, Robert, Hendrik Herold, Martin Behnisch, Mathias Jehling. ‘Mapping Long-Term Dynamics of Population and Dwellings Based on a Multi-Temporal Analysis of Urban Morphologies.’ ISPRS Int. J. Geo-Inf. 8, no. 1 (2019): 2;
-
-* Pettit, Liu, Rennie, Goldenfein and Glakin: Understanding the disruptive technology ecosystem in Australian urban and housing contexts: a roadmap, 2018  https://www.researchgate.net/publication,/328492947_Understanding_the_disruptive_technology_ecosystem_in_Australian_urban_and_housing_contexts_A_roadmap
-
-* Evans, Stephen, Rob Liddiard, and Philip Steadman. ‘3DStock: A New Kind of Three-Dimensional Model of the Building Stock of England and Wales, for Use in Energy Analysis.’ Environment and Planning B: Urban Analytics and City Science 44, no. 2 (2017).
-
 
 ***
 
