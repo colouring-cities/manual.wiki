@@ -146,7 +146,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
-### Selected articles and workshop documentation
+### Selected articles and wweblinks
 * [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
 * [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
 * Press release [Citizen science competition - IOER with project proposal in the final](https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition);
