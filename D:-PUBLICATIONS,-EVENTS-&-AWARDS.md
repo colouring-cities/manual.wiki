@@ -1,5 +1,8 @@
+This section provides information of Colouring Cities Research Programme publications, Events and Awards
 
-### CCRP Academic papers and book chapters
+## [Colouring London/Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
+
+### Academic papers and book chapters
 
 * Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), [Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock](https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/). Innovative Urban Planning Approaches. Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Konstantinos Serraos (ed.). Athens: Sakkoulas. Publications. 
 
