@@ -105,7 +105,7 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 ### Citations
 
 ### Events
-Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veranstaltungen)
+
 
 ***
 
@@ -142,13 +142,13 @@ Please see [Colouring Dresden website](https://colouring.dresden.ioer.info/veran
 ***
 
 ## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
-### Articles, academic papers, online interviews and presentations
+### Academic papers
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
-* [Colouring Dresden Project website (in german), IÖR, Dresden](http://ioer.de/projekte/colouring-dresden ). Website, 2022;
+
+### Selected articles and workshop documentation
 * [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
 * [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
-* Twitter account [@colouringdd](https://twitter.com/colouringdd);
 * Press release [Citizen science competition - IOER with project proposal in the final](https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition);
 
 ### Citations
