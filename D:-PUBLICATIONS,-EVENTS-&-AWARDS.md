@@ -157,6 +157,12 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 ### Citations
 
 * [Blog article: Baukultur und klimagerechte Architektur in Dresden](https://saxorum.hypotheses.org/7933);
+* https://www.citizenscience-wettbewerb.de/blog
+* https://www.citizenscience-wettbewerb.de/blog/wie-laeufts-wissenschaftliche-ausrichtung-und-ziele
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-wie-kam-es-dazu
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-der-start-ist-nicht-der-anfang
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-was-steckt-dahinter
+
 
 ***
 
