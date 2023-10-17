@@ -117,7 +117,6 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 ***
 
 ## [Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
-### Articles, academic papers, online interviews and presentations
 (See CCRP and Colouring London above)
 
 ***
