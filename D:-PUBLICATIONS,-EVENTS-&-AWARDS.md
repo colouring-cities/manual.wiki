@@ -146,7 +146,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
-* Hecht, Robert & Rieche, Theodor [_Mit einer Citizen-Science-Plattform Gebäudewissen kartieren, erforschen und vermitteln und dabei klimagerechte Architektur unterstützen_] (https://www.ssoar.info/ssoar/handle/document/85853). gis.Business, 1, 34–36. (2023) https://doi.org/10.26084/pgvc-tx74
+* Hecht, Robert & Rieche, Theodor [_Mit einer Citizen-Science-Plattform Gebäudewissen kartieren, erforschen und vermitteln und dabei klimagerechte Architektur unterstützen_]
+(https://www.ssoar.info/ssoar/handle/document/85853). gis.Business, 1, 34–36. (2023) https://doi.org/10.26084/pgvc-tx74
 
 ### Selected articles and wweblinks
 * [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
