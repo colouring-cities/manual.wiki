@@ -20,7 +20,7 @@ The CCRP is a branded academic programme that enables researchers, from across c
 *** 
 
 
-## **Type of data collected**
+## **Kinds of data collected**
 
 Colouring Cities platforms use digitised building footprints (of the highest quality, openness and geographic coverage available) as their basic building blocks. These, when combined with Colouring Cities open code, act as mini filing cabinets, allowing information on individual buildings to be easily captured, collated, verified, visualised and released. Live co-creation of maps through the colouring-in of footprints forms a key feature of platform design. (Data collection at building level is critical to understand how the physical 'cells' of a city work, and how to make them work better and last longer). Four data capture methods are experimented with: bulk upload of open public datasets, crowdsourcing at building level, live streaming of official data, and computational generation, as well as feedback loops between these. Through this process issues relating to data fragmentation, incompleteness, inaccessibility, aggregation, inconsistency, security and accuracy are gradually addressed. 
 
@@ -73,7 +73,7 @@ The CCRP is made up of international public research institutions, involved in b
 
 ***
 
-Colouring Cities Research Programme platforms are currently being built across nine countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN),  [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
+Colouring Cities Research Programme platforms are currently being built across nine countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN), Canada, [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
 
 Academic institutions currently testing Colouring Cities platform code are as follows:
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
