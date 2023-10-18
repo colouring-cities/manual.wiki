@@ -84,7 +84,7 @@ Academic institutions currently testing Colouring Cities platform code are as fo
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
 * **Colouring Indonesia**: King’s College London (Department of Geography) & Institut Teknologi Bandung (Department of Urban and Regional Planning, Department of Geodesy and Geomatic Engineering, Green Infrastructure Initiative GIZ, Climate Change Center)  
-* **Colouring Lebanon**: The American University of Beirut (Urban Lab) 
+* **Colouring Lebanon**: The American University of Beirut (Urban Lab and Department of Physics) 
 * **Colouring Sweden**: Mälardalen University (School of Business Society and Engineering and Department of Energy, Building and Environment).
 
 ***
