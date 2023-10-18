@@ -77,8 +77,9 @@ Colouring Cities Research Programme platforms are currently being built across n
 
 Academic institutions currently testing Colouring Cities platform code are as follows:
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
-* **Colouring Britain/Colouring London prototype** and CCRP management) The Alan Turing Institute (Urban Analytics Programme) 
 * **Colouring Bahrain**: The University of Bahrain (Urban & Housing Lab, Dept of Architecture)
+* **Colouring Britain/Colouring London prototype** and CCRP management. (The Alan Turing Institute (Urban Analytics Programme) 
+* **Colouring Canada**:Concordia University. Canada Excellence Research Chair in Smart, Sustainable and Resilient Communities and Cities
 * **Colouring Colombia**: The District University of Bogotá - Universidad Distrital Francisco Jose de Caldas (The Department of Cadastral and Geodesy Engineering and the NIDE research group)
 * **Colouring Germany**: The Leibniz Institute for Ecological Urban and Regional Development 
 * **Colouring Greece**: The National Technical University of Athens (Urban Planning Research Lab, School of Architecture, Geochoros Geospatial Analysis and GIS Research Group, School of Rural, Surveying and Geoinformatics Engineering)
