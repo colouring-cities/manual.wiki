@@ -4,7 +4,7 @@ The Colouring Cities Research Programmme (CCRP) is an open knowledge initiative 
 
 ***
 
-## CCRP Open data and Open database licence
+## CCRP Open data/open database licence
 CCRP Open data are licensed under the Open Data Commons [Open Database License](https://opendatacommons.org/licenses/odbl/) by Colouring Cities contributors. Under this licence you are free to copy, distribute, transmit and adapt our data, as long as you credit Colouring Cities and our contributors. If you alter or build upon our data, you may distribute the result only under the same licence. 
 
 Below is a  ODbL human-readable summary of the [ODbL 1.0 license](https://opendatacommons.org/licenses/odbl/1-0/). Please note that this is not a license. It is simply a helpful reference provided by the Open Data Commons for understanding the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This has no legal value, and its contents do not appear in the actual license. Read the [full ODbL 1.0 license text](https://opendatacommons.org/licenses/odbl/1-0/) for the exact terms that apply.
