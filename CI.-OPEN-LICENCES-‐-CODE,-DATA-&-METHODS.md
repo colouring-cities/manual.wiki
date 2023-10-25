@@ -9,9 +9,13 @@ Below is a  ODbL human-readable summary of the [ODbL 1.0 license](https://openda
 
 You are free:
 
-    To share: To copy, distribute and use the database.
-    To create: To produce works from the database.
-    To adapt: To modify, transform and build upon the database.
+To share: To copy, dsitribute and use the database
+To create: To produce works from the database
+To adapt: To modify, transform and building open the database.
+
+As long as you:
+
+Attribute: You must attribute any public use of the database, or works produced from the database, in the manner specified in the ODbL. For any use or redistribution of the database, or works produced from it, you must make clear to others the license of the database and keep intact any notices on the original database
 
 As long as you:
 
