@@ -33,4 +33,4 @@ CCRP open platform code are available under a GNU, General Public Licence (https
 
 ## CCRP Open Manual licence
 
-Our strategy, governance model, methods, protocols and codes of conduct are released within our Open Manual under an [MIT licence](https://github.com/colouring-cities/manual/blob/main/LICENSE). Please feel free to cite text using the following reference: _Hudson, P. (ed) (2023) Colouring Cities Research Programme Open Manual, The Alan Turing Institute, 2023_. Published [on GitHub](https://github.com/colouring-cities/manual/wiki/). This ensures contributors to the open research manual and open programme are properly acknowledged. 
+Our strategy, governance model, methods, protocols and codes of conduct are released within our Open Manual under an [MIT licence](https://github.com/colouring-cities/manual/blob/main/LICENSE). Please feel free to cite text using the following reference: _Hudson, P. (ed) (2023) Colouring Cities Research Programme Open Manual, 2023_. Published [on GitHub](https://github.com/colouring-cities/manual/wiki/). This ensures contributors to the open research manual and open programme are properly acknowledged. 
