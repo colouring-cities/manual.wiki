@@ -1,6 +1,6 @@
 ## **CCRP Open licences**
 
-The Colouring Cities Research Programmme (CCRP) is an open knowledge initiative where all code, data and methods are released openly for everyone subject to open licence terms of use and accreditation.
+The Colouring Cities Research Programmme (CCRP) is an open knowledge initiative where all code, data and methods are released openly for everyone to access, subject to open licence terms of use and accreditation.
 
 ***
 
