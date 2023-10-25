@@ -29,6 +29,7 @@ As long as you:
 
 CCRP open platform code are available under a GNU, General Public Licence (https://www.gnu.org/licenses/gpl-3.0.en.html). If you alter or build upon our open code, you may distribute the result only under the same licence. Terms of the CCRP licence can be found [here](https://github.com/colouring-cities/colouring-london/blob/master/LICENSE).
 
+***
 
 ## CCRP Manual licence
 
