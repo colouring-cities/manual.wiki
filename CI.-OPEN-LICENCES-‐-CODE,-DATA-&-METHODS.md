@@ -24,6 +24,8 @@ As long as you:
 
 CCRP open platform code are available under a GNU, General Public Licence (https://www.gnu.org/licenses/gpl-3.0.en.html). If you alter or build upon our open code, you may distribute the result only under the same licence. 
 
+Both on [gnu.org](https://www.gnu.org/licenses/licenses.html) and [fsf.org](https://www.fsf.org/licensing/), you can find [basic instructions for using the license](https://www.gnu.org/licenses/gpl-howto.html), and a [FAQ addressing common concerns](https://www.gnu.org/licenses/gpl-faq.html) that people have about it. 
+
 
 
 
