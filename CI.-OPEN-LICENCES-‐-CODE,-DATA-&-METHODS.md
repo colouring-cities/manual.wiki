@@ -20,14 +20,11 @@ As long as you:
     **Keep open**: If you redistribute the database, or an adapted version of it, then you may use technological measures that restrict the work (such as DRM) as long as you also redistribute a version without such measures.
 
 
-## CCRP Open source code
+## CCRP Open source code/software licence
 
-CCRP open platform code are available under a GNU, General Public Licence (https://www.gnu.org/licenses/gpl-3.0.en.html). If you alter or build upon our open code, you may distribute the result only under the same licence. 
-
-Both on [gnu.org](https://www.gnu.org/licenses/licenses.html) and [fsf.org](https://www.fsf.org/licensing/), you can find [basic instructions for using the license](https://www.gnu.org/licenses/gpl-howto.html), and a [FAQ addressing common concerns](https://www.gnu.org/licenses/gpl-faq.html) that people have about it. 
+CCRP open platform code are available under a GNU, General Public Licence (https://www.gnu.org/licenses/gpl-3.0.en.html). If you alter or build upon our open code, you may distribute the result only under the same licence. Terms of the CCRP licence can be found [here](https://github.com/colouring-cities/colouring-london/blob/master/LICENSE).
 
 
+## CCRP Open source code/software licence
 
-
-
-Our strategy, methods, protocols and codes of conduct are released within our Open Manual under an [MIT licence](https://github.com/colouring-cities/manual/blob/main/LICENSE).
+Our strategy, governance model, methods, protocols and codes of conduct are released within our Open Manual under an [MIT licence](https://github.com/colouring-cities/manual/blob/main/LICENSE). Please use the following citation    
