@@ -33,6 +33,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Selected articles and weblinks
 
+* [BBC World Service - Business Daily, What is a digital twin city?](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.bbc.co.uk%2Fprogrammes%2Fw3ct4n4r&data=05%7C02%7Cphudson%40turing.ac.uk%7C94da87af4f764a7d108508dc11222e3d%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638404085704487748%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=DO6v9ZvTGcY3lgdmuvGdESrmupyO27gvauu8DOH6qdE%3D&reserved=0) 9th January 2024.
+
 * [_Behind the case study how open capture of data will help improve buildings in line with the sdgs_](https://www.gihub.org/articles/behind-the-case-study-how-open-capture-of-data-will-help-improve-buildings-in-line-with-the-sdgs/), Global Infrastructure Hub article, July 2023;
 
 * [_Alan Turing Institute Top 10 Research Highlights 2022-23_](https://www.turing.ac.uk/research/research-projects/colouring-london-and-colouring-cities-research-programme), Alan Turing Institute website and Annual Report 2022-23
