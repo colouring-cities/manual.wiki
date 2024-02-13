@@ -166,17 +166,23 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 . gis.Business, 1, 34–36. (2023) https://doi.org/10.26084/pgvc-tx74
 
 ### Selected articles and weblinks
-* Zenodo uploads:
-**  [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
-** [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
-** more uploads you can find here: https://zenodo.org/search?q=metadata.subjects.subject%3A%22Colouring%20Dresden%22&l=list&p=1&s=10&sort=mostviewed
-* Press releases
-** [Citizen science competition - IOER with project proposal in the final](https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition);
-** https://www.ioer.de/presse/aktuelles/finalist-ideensprint-auf-die-plaetze
-** https://www.ioer.de/presse/aktuelles/erfolg-bei-ideensprint-auf-die-plaetze
-** https://www.ioer.de/presse/aktuelles/online-plattform-colouring-dresden-startet
-** https://www.ioer.de/presse/aktuelles/colouring-dresden-indoor-mapathon : 59https://www.ioer.de/presse/aktuelles/colouring-dresden-sucht-mitwirkende
-** https://www.ioer.de/presse/aktuelles/colouring-dresden-sagt-danke-1
+Zenodo uploads:
+* [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
+* [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
+* more uploads you can find here: https://zenodo.org/search?q=metadata.subjects.subject%3A%22Colouring%20Dresden%22&l=list&p=1&s=10&sort=mostviewed
+
+Press releases
+* [Citizen science competition - IOER with project proposal in the final](https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition);
+* https://www.ioer.de/presse/aktuelles/finalist-ideensprint-auf-die-plaetze
+* https://www.ioer.de/presse/aktuelles/erfolg-bei-ideensprint-auf-die-plaetze
+* https://www.ioer.de/presse/aktuelles/online-plattform-colouring-dresden-startet
+* https://www.ioer.de/presse/aktuelles/colouring-dresden-indoor-mapathon : 59https://www.ioer.de/presse/aktuelles/colouring-dresden-sucht-mitwirkende
+* https://www.ioer.de/presse/aktuelles/colouring-dresden-sagt-danke-1
+
+### Awards
+* Colouring Dresden is a prize winner of the German Citizen Science competition ["Auf die Plätze - Citizen Science in your City"](https://www.citizenscience-wettbewerb.de/wettbewerb)
+| What the jury says about the project: _"Everyday questions with a high social impact", "Convincing research setting, objectives and participatory involvement", "It promotes co-creative processes and involves stakeholders from different groups", "Impressive how many partner organisations and supporters are involved in the project", "High degree of open science & open source" and "A blueprint for other cities"_
+| You can find more information in this blog article: https://www.citizenscience-wettbewerb.de/blog/herzlichen-glueckwunsch-drei-ausgezeichnete-projekte-gehen-den-start (unfortunately in German)
 
 
 ### Events
@@ -185,12 +191,12 @@ You find the events of the project here: https://colouring.dresden.ioer.info/ver
 
 ### Citations
 
-* Blog articles:
-** https://saxorum.hypotheses.org/7933
-** https://www.citizenscience-wettbewerb.de/blog/wie-laeufts-wissenschaftliche-ausrichtung-und-ziele
-** https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-wie-kam-es-dazu
-** https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-der-start-ist-nicht-der-anfang
-** https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-was-steckt-dahinter
+Blog articles:
+* https://saxorum.hypotheses.org/7933
+* https://www.citizenscience-wettbewerb.de/blog/wie-laeufts-wissenschaftliche-ausrichtung-und-ziele
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-wie-kam-es-dazu
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-der-start-ist-nicht-der-anfang
+* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-was-steckt-dahinter
 
 
 ***
