@@ -34,7 +34,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 <img width="87" alt="Screenshot 2023-09-15 at 16 02 36" src="https://github.com/colouring-cities/manual/assets/42236514/e354a80b-b979-4cf8-90b5-af201bfbd4a2">
 
-**The CCRP management: The Alan Turing Institute and University College London**
+**CCRP management and the Alan Turing Institute
 The Colouring Cities Research Programme was set up in 2020 at [The Alan Turing Institute](https://www.turing.ac.uk/), the UK's national institute for data science and artificial intelligence. The Programme builds on research undertaken on the Colouring London prototype, at the Centre for Advanced Spatial Analysis, University College, between 2014 and 2019. CCRP research at the Turing has been funded by UK Research and Innovation, and by the Engineering and Physical Sciences Research Council's AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). Though oversight is currently provided by the Alan Turing Institute, by 2025 distributed management of the CCRP across countries is is planned. The current role of the Alan Turing Institute is outlined below:
 
 *   Knowledge and data sharing system design and project ethos
