@@ -24,6 +24,9 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 ***
 
+## Maximising CCRP system sustainability and resilience
+
+
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
