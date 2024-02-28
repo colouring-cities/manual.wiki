@@ -29,7 +29,7 @@ Governance challenges for the CCRP, as identified during the development and tes
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
 ## Maximising CCRP system sustainability and resilience
-
+Currently being edited
 The CCRP has been designed from the outset as a sustainability and resilience system that is highly adaptable, efficient and resilient.  It does this: 
 
 * By being a research-led programme, only open to international academic institutions specialising in building stock research to support UN SDGS. By their nature have common ethical and research standards and all work for the public good which acts as a first stage filter and reduces management-  CCRP protocols. 
@@ -51,11 +51,9 @@ The CCRP like Zooniverse is a global open science data collection initiative tha
 
 We are consciously informal. We do not provide letters of support from Turing but letters of support can be organized from Hub members. The project is currently run from Turing but we are transitioning to greater  engagement from partner organisations wishing to help coordinate Global Region Hubs. We have an academic steering group for Hub leads.  The project structure  is now resilient enough for any institution/country to drop out and it to still survive  and to grow organically. 
 
-I have been working on the project since 2014, with platform design first begun to be tested as part of a multidisciplinary knowledge exchange project I ran in the 1990s which was co-built with citizens. We have developed incrementally, at low cost and I strongly feel this is the best way to involve to maximise inclusivity and  diversity of knowledge exchange and to make platforms sustainable. Everyone involved in the programme is a researcher so the pool of current expertise - with nearly 70 researchers, and shared expertised is great and will continue to increase.  I still see the project being at an early stage which has barely shown its huge potential. That it is being co-built and improved by the international consortium – both in platform core design and system oversight  is critical to this process. 
+Platform design first begun to be tested as part of a multidisciplinary knowledge exchange project run in London in the 1990s which was co-built with citizens, with dedicated research beginning in 2014. The CCRP has developed incrementally, at low cost to maximise inclusivity and  diversity of knowledge exchange and to make platforms sustainable. Everyone involved in the programme is a researcher so the pool of current expertise - with nearly 70 researchers, and shared expertised is great and will continue to increase.  The project is still considered to be at an early stage of system design, with an increasing number of applications bring revealed as the system evolves. That it is being co-built and improved by the international consortium – both in platform core design and system oversight  is critical to this process. 
 
-We aim over time to build a very large  international research consortium of the highest quality committed to developing a global network of interoperable  knowledge and data sharing platforms that provide free access to core built and natural environment data necessary to support UN SDGS.
-
-
+We aim over time to build a very large international research consortium of the highest quality committed to developing a global network of interoperable  knowledge and data sharing platforms that provide free access to core built and natural environment data necessary to support UN SDGS.
 
 ### 1. CCRP Programme direction and international partner eligibility and self-filtering
 
