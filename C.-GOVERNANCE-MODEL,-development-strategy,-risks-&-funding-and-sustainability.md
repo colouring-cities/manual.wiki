@@ -24,11 +24,38 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 ***
 
-## Maximising CCRP system sustainability and resilience
-
 
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
+
+## Maximising CCRP system sustainability and resilience
+
+The CCRP has been designed from the outset as a sustainability and resilience system that is highly adaptable, efficient and resilient.  It does this: 
+
+* By being a research-led programme, only open to international academic institutions specialising in building stock research to support UN SDGS. By their nature have common ethical and research standards and all work for the public good which acts as a first stage filter and reduces management-  CCRP protocols. 
+* By developing a programme that cannot ever be controlled by a single institution, or country owing to the fact that all code, data and platform development methods are released under open licences.
+* By developing an international academic programme where platforms are self managing and do require formal agreements  with other partners(see also Zooniverse) and that allows academic partners to work at their own pace in line with their own research needs
+* By building on the success of distributed management systems for data collection projects i.e. Wikipedia and OpenStreetMap but increasing efficiency by combining crowdsourcing with automated collection, collation, generation and verification methods. 
+* By facilitating the pooling of resources and expertise across coumintegrating develop the programme as an open knowledge system, thus s and supporting UN SDGs, existing framework in terms of protocols/research integrity, publications, research funding applications etc.  which applies across countries.
+-      Initial set up only need footprints and CCRP open code and is inexpensive  to do simply requiring in-house engineering time from a RSE. This maximises the number of academic institutions able to join the network and means that RSE input is prioritized.
+
+-      The most important aspect of onboarding is the identification of platform value by the platform lead not only to their departmental/programme’s research and international networking  but also its longer term value as a national public open resource.  Capacity and interest to integrate platform development into an existing funded research programme  is essential. This helps filter out organisations that cannot see direct long term relevance to their research. It is essential that academic partners see the benefits to them of the CCRP engagement as being much greater than the value of the time they put in. This is a critical part of the process as the project is not sustainable if maintenance of these platforms stops just because one grant has been relied on and a grant has finished. Where maintenance of the resource is supported by a department, the academic institution, and a network of institutions across the country it is likely to survive. We focus first on value for academic needs in terms of data capture tools , as these are often relatively consistent across countries. Government policy will obviously vary and reliance on direct government funding is risky ( as opposed to an allocation for core database management across a number of relevant grants) as policy priorities may quickly change.
+ 
+All countries will always find comprehensive collated built work in relation to energy reduction , conservation  and planning stratgies, economic activity plans and disaster management  etc . Many universities will also be looking for standardized data that can be analysed across countries- and big data able to aid  AI and ML in gaining insights into  patterns, cycles and likely trajectories in the context of sustainability and resilience. The platform allows for both standardized datasets and local datasets to be collected as long as they do not involve personal data collection.
+
+All code we produce is open, meaning that anyone can set up a platform. However only academic institutions are permitted to join our network and can freely use the Colouring Cities name and  logo and access our international meetings and workshops, joint papers and funding applications and international engineering group. Current partners see this as advantageous. If a partner wishes to drop out of the project they simply need to notify us and we will simply take them off webpages and off meeting lists. As all data must be released under an open licence another university in the same country may  take over the GitHub repository and reuse collected data. The departing institution will continue to be credited on the Open Manual country specific page for its contribution. However this prevents wastage and one university within a country blocking progress for others. 
+
+We strongly encourage academic consortia to be developed within countries to create a distributed management network. In the Uk we are testing a university network across regions  to support high quality data upload and moderation- (Australia has tested this at city level) . We are currently looking at two universities that would maintain the database together – which they could do as part of their existing funded programmes and through new applications. 
+
+The CCRP like Zooniverse is a global open science data collection initiative that tests a relatively new type of collaboration model within academia which draws from  open data platform distributed management systems developed as part of projects such as Wikipedia and Open Street Map. The main differences is that we are a research led programme which is specifically designed to accelerate research to support Un Sustainability Goals and that focuseds on structuring and verification of specific types of comprehensive, microspatial daa and that uses diverse data capture methods to collect data rather than focusing on just crowdsouring . The system allows for new code can be rapidly deployed across platform, resources, engineering time and expertise can be quickly shared, and new countries can quickly come on board as part of existing research work. In Colombia it is undergraduate engineers who built the platform and who now have applied for their own grants and won these from the national mapping agency to continue their work.
+
+We are consciously informal. We do not provide letters of support from Turing but letters of support can be organized from Hub members. The project is currently run from Turing but we are transitioning to greater  engagement from partner organisations wishing to help coordinate Global Region Hubs. We have an academic steering group for Hub leads.  The project structure  is now resilient enough for any institution/country to drop out and it to still survive  and to grow organically. 
+
+I have been working on the project since 2014, with platform design first begun to be tested as part of a multidisciplinary knowledge exchange project I ran in the 1990s which was co-built with citizens. We have developed incrementally, at low cost and I strongly feel this is the best way to involve to maximise inclusivity and  diversity of knowledge exchange and to make platforms sustainable. Everyone involved in the programme is a researcher so the pool of current expertise - with nearly 70 researchers, and shared expertised is great and will continue to increase.  I still see the project being at an early stage which has barely shown its huge potential. That it is being co-built and improved by the international consortium – both in platform core design and system oversight  is critical to this process. 
+
+We aim over time to build a very large  international research consortium of the highest quality committed to developing a global network of interoperable  knowledge and data sharing platforms that provide free access to core built and natural environment data necessary to support UN SDGS.
+
+
 
 ### 1. CCRP Programme direction and international partner eligibility and self-filtering
 
