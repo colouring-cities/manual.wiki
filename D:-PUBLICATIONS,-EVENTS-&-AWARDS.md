@@ -67,15 +67,16 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 _This project uses the latest technology to continuously engage with stakeholders to deliver an outstanding example of excellence in digital planning practice_.'
 
 
-### Selected Non-Conference Events 
+### Selected Events 
+
+* AIUK 2024 Conference, Physical Exhibition Stand. March 19-20 2024, London
+
+* Cambridge Science Festival 2024
 
 * CCRP European Hub Launch. Online event. 19th January 2024
 
-* AIUK 2023 Conference, Physical Exhibition Stand. March 19-20 2024, London
+* AIUK 2023 Conference, Physical Exhibition Stand. March 2023, London
 
-* AIUK 2023 Conference, Physical Exhibition Stand. March 2024, London
-
-* Colouring London Planning Application Status live streaming data tool, Turing/Loughborough University. Online event. January 2023. (see also Awards above) 
 
 
 ### CCRP selected Conference Talks
