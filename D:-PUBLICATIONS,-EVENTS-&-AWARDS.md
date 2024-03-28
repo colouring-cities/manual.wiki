@@ -81,6 +81,10 @@ _This project uses the latest technology to continuously engage with stakeholder
 
 ### CCRP selected Conference Talks
 
+* _International Smart Cities Network. Advisory project relating to international knowledge transfer on Smart City development and governance 
+   IOER with The Alan Turing Institute. Talk on Crowdsourcing for the German Federal Ministry for Housing, Urban Development and Building.
+   28.3.2024.
+
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
 * _London Festival of Architecture_ - Virtual as Vilnius, University College. June 2023, London 
