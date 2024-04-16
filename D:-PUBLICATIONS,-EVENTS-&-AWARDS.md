@@ -19,6 +19,10 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Citations
 
+* Building Age Classifier (Zero-shot) using GPT-4 & Facade Image in London (FI-London) Dataset
+[Zichao Zeng](https://www.zengzichao.com/en/about/), [June Moh Goo](https://profiles.ucl.ac.uk/96956-june-moh-goo), [Xinglei Wang](https://profiles.ucl.ac.uk/85526-xinglei-wang), [Bin Chi](https://profiles.ucl.ac.uk/58015-bin-chi), [Meihui Wang](https://profiles.ucl.ac.uk/80441-meihui-wang), [Jan Boehm](https://profiles.ucl.ac.uk/27481-jan-boehm)
+University College Londonhttps://zichaozeng.github.io/ba_classifier/
+
 * Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
