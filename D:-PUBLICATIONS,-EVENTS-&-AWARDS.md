@@ -84,7 +84,9 @@ _This project uses the latest technology to continuously engage with stakeholder
 
 * _International Smart Cities Network. Advisory project relating to international knowledge transfer on Smart City development and governance 
    IOER with The Alan Turing Institute. Talk on Crowdsourcing for the German Federal Ministry for Housing, Urban Development and Building.
-   28.3.2024.
+   28.3.2024.bISCN Online Advisory Programme #13: Co-Creating Cities with Citizens - Crowdsourcing Data and Maps
+[https://www.smart-city-dialog.de/en/events/iscn-online-advisory-programme-co-creating-cities-citizens-crowdsourcing-data-and-maps](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.smart-city-dialog.de%2Fen%2Fevents%2Fiscn-online-advisory-programme-co-creating-cities-citizens-crowdsourcing-data-and-maps&data=05%7C02%7Cphudson%40turing.ac.uk%7C9e818c69ec314407875c08dc75be450f%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638514708087038060%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=%2B3DPPYKeSKs0DNb5kLJOgj4Fj%2F2%2BFMtI3Z5PGLQGDZc%3D&reserved=0)
+
 
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
