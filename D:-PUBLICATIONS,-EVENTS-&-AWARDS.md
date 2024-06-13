@@ -216,6 +216,8 @@ Blog articles:
 
 * INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
 
+Panagiotoulos G., Serraos K., Tsigkas E., Vlachou A., 2022. Colouring Athens - A Crowdsourcing Platform for the Collection of Data on Athens', 5th International Conference on “Changing Cities”. Making our Cities Resilient in times of Pandemics, 20-25 June 2022 Corfu Island, Greece
+
 ### Citations
 
 ***
