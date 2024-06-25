@@ -28,6 +28,8 @@ Governance challenges for the CCRP, as identified during the development and tes
 ## Governance overview  
 <img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
+An overview of CCRP Github site governance and admin access is provided here https://github.com/colouring-cities/.github-private/blob/main/profile/organisation-structure.md
+
 ## Maximising CCRP system sustainability and resilience
 Currently being edited
 The CCRP has been designed from the outset as a sustainability and resilience system that is highly adaptable, efficient and resilient.  It does this: 
