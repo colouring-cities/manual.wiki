@@ -7,6 +7,9 @@
 
 The Colouring Cities Research Programme(CCRP)is an academic programme overseen by The Alan Turing Institute (UK) that drives knowledge and data sharing about building stocks, and built and natural infrastructure, within and across countries. The Programme focuses on the co-creation of global open database, providing standardised data, by a voluntarily international network of academic institutions, which manage and develop Colouring Cities open data platforms at country level. Partners co-work on open platform code development, content and data classes and formats, methods for manual and automated data capture, cleaning and verification, and data ethics. 
 
+<img width="801" alt="Screenshot 2024-06-26 at 22 26 28" src="https://github.com/colouring-cities/manual/assets/42236514/958e341f-178f-4c56-921b-a6249dc34b07">
+
+
 Our collective aims include: stimulating a rapid increase in the volume and geographic coverage, variety, accuracy and granularity of open microspatial data essential for environmental and socio-economic and environmental research, at local, national, and global scale; gaining large-scale insights into sustainable and unsustainable patterns and cycles within the data using computational approaches ML and AI, and accelerating the impact of research on the quality, sustainability, efficiency and resilience of the physical and natural environment in line with United Nations' Sustainability Development Goals.
 
 CCRP Global Region Hubs are voluntarily managed by academic consortia and are currently active in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over twenty countries are now involved and we aim to double. All CCRP platforms are at different stages of development with some at city demo stage and others with national coverage. Current CCRP partner details and live platform links where available, are provided below:  
