@@ -16,12 +16,14 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 
 <img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/382c955e-221a-4a78-a683-9acf9158864d">
 
-## 1. The CCRP academic research network
+***
 
-## CCRP EUROPEAN HUB
+## 2. CCRP GLOBAL HUBS, PLATFORMS & ACADEMIC PARTNERS
+
+## CCRP European Hub
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
 
-###  **Colouring Britain **
+###  **Colouring Britain**
 Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
 CCRP Join Date: Loughborough University 2022
 Colouring Platform Link: https://colouringbritain.org/
