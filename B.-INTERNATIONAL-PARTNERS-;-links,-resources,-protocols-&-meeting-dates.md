@@ -34,9 +34,9 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 * Colouring Platform Live link: [Colouring Dresden](https://colouring.dresden.ioer.de)
 
 ###  **Colourng Sweden**
-* Academic lead partner/s:
-* CCRP Join Date: 
-* Colouring Platform Link: Live
+* Academic lead partner/s:[Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås](https://www.mdu.se/)
+* Colouring Platform Link:
+* [CCRP information page](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 
 ###  **Colouring Greece**
 * Academic lead partner/s:
@@ -162,54 +162,16 @@ Colouring Platform Link: Due August 2024
 [Further information](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 
-
-***
-
-
-
-
-
-
-
-
-**Demonstration platform link**
-
-
-***
-
-### COLOURING LEBANON
+### Colouring Lebanon
 ![lebanon](https://user-images.githubusercontent.com/42236514/184538503-f9cb163d-3626-48f4-a563-59b7f5436654.JPG)
-
-**Academic leads**
-* [The American University of Beirut. Urban Lab](https://www.aub.edu.lb/)
-
-**Demonstration platform link**
-* Colouring Beirut relaunch April 2023
-
-**CCRP information page**
+Academic lead partner/s: [The American University of Beirut. Urban Lab](https://www.aub.edu.lb/)
+CCRP Join Date: 
+Colouring Platform Link: 
 * [Colouring Lebanon page link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-LEBANON)
 
-***
-
-### COLOURING SWEDEN
-
-**Academic leads**
-* [Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås](https://www.mdu.se/)
-
-**Demonstration platform link**
-* Colouring Sweden planned launch April 2023
-
-**CCRP information page**
-* [Colouring Sweden page link](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 
 ***
 
-## **CCRP Global Region Hubs**
-As the number of countries involved in the CCRP expands, Global Region Hubs are being set up to facilitate discussion between academic institutions within global regions on national building stocks, to increase the number of countries testing of Colouring Cities platform code, and to help to encourage use of CCRP data in socio-cultural, economic and environmental research. 
-
-<img width="908" alt="Screenshot 2023-06-26 at 11 03 21" src="https://github.com/colouring-cities/manual/assets/42236514/7b1dd152-a8f3-4beb-8560-1ca9bc24b391">
-
-***
 
 ## **CCRP Quality control and platform interoperability**
 CCRP branding is tightly controlled to maintain programme and platform quality, and to maximise user trust. Branding is also important as platform code is open-source, with experimentation by software developers and engineers encouraged. The CCRP provides the necessary space to allow international research partners to co-design and test platforms to the highest standards, to explore the potential value of captured data in many areas of building stock research, and to ensure ethical considerations are prioritised. Clear branding is also necessary to allow the purpose, principles, and quality and of Colouring Cities platforms to be instantly understood regardless of which country a Colouring Cities platform is set up in. Improvements to interface design and content are ongoing and incremental, building on findings from the CCRP group. CCCP partners use identical interfaces and main data category keypads to maximise clarity and interoperability of systems. Where platforms differ is in additional subcategory inclusion relevant to national/regional contexts, open-source code for which is also available within the CCRP GitHub repository. 
@@ -237,31 +199,6 @@ Resources provided by the Alan Turing Institute for CCRP partners - in addition 
 * Opportunities to co-work on international funding bids.
 
 ***
-
-
-
-## **CCRP Meeting dates 2023**
-Meeting dates for 2022 are as follows. Separate 1 hour meetings are held for Colour Cities leads/Principal investigators (PIs), and for software engineering teams, approximately every 8 weeks. Longer meetings will be held twice a year for CCRP members, from 2023, to which guest speakers will also invited.
-
-
-Scheduled meeting dates 2023:
-
-| Date          | Time      | Audience
-|---------------|-----------|----------------------
-| 30 March      | 7-8am GMT | PIs
-
-
-Previous: 2022
-
-| Date          | Time      | Audience
-|---------------|-----------|----------------------
-| 20 April      | 7-8am GMT | Principal and Co-investigators
-| 18 May        | 7-8am GMT | Software Engineers
-| 22 June       | 7-8am GMT | Principal and Co-investigators
-| 10 August     | 7-8am GMT | Principal and Co-investigators
-| 7 September   | 7-8am GMT | Software Engineers
-| 5 October     | 7-8am GMT | Principal and Co-investigators
-| 6 December    | 7-8am GMT | Principal and Co-investigators
 
 
 
