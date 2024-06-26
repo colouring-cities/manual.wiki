@@ -24,46 +24,46 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
 
 ###  **Colouring Britain**
-Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
-CCRP Join Date: Loughborough University 2022
-Colouring Platform Link: https://colouringbritain.org/
-[Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
+* Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
+* CCRP Join Date: Loughborough University 2022
+* Colouring Platform Link: https://colouringbritain.org/
+* [Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
 ###  **Colouring Germany**
-Academic lead partner/s: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
-CCRP Join Date: 2017 discussions
-Colouring Platform Live link: 
+* Academic lead partner/s: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
+* CCRP Join Date: 2017 discussions
+* Colouring Platform Live link: 
 
 ###  **Colourng Sweden**
-Academic lead partner/s:
-CCRP Join Date: 
-Colouring Platform Link: Live
+* Academic lead partner/s:
+* CCRP Join Date: 
+* Colouring Platform Link: Live
 
 ###  **Colouring Greece**
-Academic lead partner/s:
-CCRP Join Date: 
-Colouring Platform Link: Live
+* Academic lead partner/s:
+* CCRP Join Date: 
+* Colouring Platform Link: Live
 
 ###  **Colouring Switzerland**
-Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
-CCRP Join Date: 2024 
-Colouring Platform Link: Currently under development
+* Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
+* CCRP Join Date: 2024 
+* Colouring Platform Link: Currently under development
 
 ###  **Colouring Poland**
-Academic lead partner/s: 
-CCRP Join Date: 2024 
-Colouring Platform Link: Currently under development
+* Academic lead partner/s: 
+* CCRP Join Date: 2024 
+* Colouring Platform Link: Currently under development
 
 ###  **Colouring Austria** (Exploratory)
-Academic lead partner/s:
-CCRP Join Date: n
-Colouring Platform Link:
+* Academic lead partner/s:
+* CCRP Join Date: n
+* Colouring Platform Link:
 
 ###  **Colouring Hungary** (Exploratory)
-Academic lead partner/s:
-CCRP Join Date: n
-Colouring Platform Link:
+* Academic lead partner/s:
+* CCRP Join Date: n
+* Colouring Platform Link:
 
 ***
 
