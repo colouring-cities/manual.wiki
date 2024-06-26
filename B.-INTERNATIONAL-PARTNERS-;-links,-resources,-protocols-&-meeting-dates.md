@@ -27,7 +27,6 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 * CCRP Join Date: Loughborough University 2022
 * Colouring Platform Link: https://colouringbritain.org/
 * [Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
-![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
 ###  **Colouring Germany**
 * Academic lead partner/s: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
