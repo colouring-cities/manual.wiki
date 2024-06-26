@@ -1,15 +1,81 @@
 **Live** Edited @polly64
 
-## 1. The CCRP academic research network. International partners
+## 1. The CCRP academic research network. Introduction
 
 <img width="1132" alt="Screenshot 2024-06-26 at 11 33 02" src="https://github.com/colouring-cities/manual/assets/42236514/82413bb0-0048-46d7-b1b8-25eba851a415">
 
-The Colouring Cities Research Programme (CCRP) is an academic research programme, overseen by the Alan Turing Institute, that facilitate knowledge and data sharing about building stocks across countries and supports the creation of global open database, providing standardised data on building stocks (and built and natural infrastructure) co-built voluntarily, by a network of academic institutions managing interoperable Colouring Cities open data platforms. The collective aim of CCRP academic partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, granularity and of open microspatial data available for environmental and socio-economic and environmental research, to accelerate research impact and international knowledge exchange and to help improve the quality, sustainability, efficiency and resilience of the physical and natural environment to advance United Nations' Sustainability Development Goals.
+The Colouring Cities Research Programme (CCRP)is an academic programme overseen by the Alan Turing Institute that facilitates knowledge and open microspatial data sharing about building stocks, and built and natural infrastructure, across countries. It involves the co-creation of global open database, providing standardised data for these areas, by a voluntarily international network of academic institutions,which each manage interoperable Colouring Cities open data platforms at national level, and co-work on areas such as open platform code development, data taxonomies, manual and automated data collection, cleaning and verification methods and data ethics. The collective aim of CCRP academic partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, granularity and of open microspatial data relevant for environmental and socio-economic and environmental research at local, national, and global scale, and to accelerate the impact of research on the quality, sustainability, efficiency and resilience of the physical and natural environment in line with United Nations' Sustainability Development Goals.
 
-CCRP platforms are currently being developed with academic partners in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over 20 countries are currently involved in the development of the academic network and interoperable open platforms. All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links where available, are provided below:  
+CCRP Global Region Hubs are voluntarily managed by academic consortia and are currently active in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over twenty countries are now involved and we aim to double. All CCRP platforms are at different stages of development with some at city demo stage and others with national coverage. Current CCRP partner details and live platform links where available, are provided below:  
 
-<img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/bef6a179-3d97-45c8-b60c-59833b9b0793">
+<img width="866" alt="Screenshot 2024-06-26 at 11 56 05" src="https://github.com/colouring-cities/manual/assets/42236514/3ab17b30-0ffa-4a00-9309-02bede5aab63">
 
+## 1. The CCRP academic research network. International partners and platforms
+
+## CCRP AFRICA HUB
+Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
+
+# COLOURING KENYA
+Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
+CCRP Join Date: June 2024 
+Colouring Kenya Platform Link: Currently under development
+
+_________________________________________________________________________________________________________________________
+
+## CCRP EUROPEAN HUB
+Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
+
+
+# COLOURING GERMANY
+Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
+CCRP Join Date: 2017 discussions
+Colouring Platform Link: Currently under development
+
+____________________________________________________________________________________________________________________________________________
+
+## CCRP ASIA PACIFIC HUB
+
+
+# COLOURING AUSTRALIA
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+
+# COLOURING INDONESIA
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+
+# COLOURING SINGAPORE
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+
+# COLOURING PHILIPPINES
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+__________________________________________________________________________________________________________________________________________
+
+## CCRP NORTH AMERICA HUB
+
+# COLOURING CANADA
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+# COLOURING US
+Academic lead partner/s: 
+CCRP Join Date: 
+Colouring Platform Link: Currently under development
+
+Europe
+
+, Asia Pacific, Europe, Latin America, The Middle East and North America.
 
 
 ### COLOURING AUSTRALIA 
