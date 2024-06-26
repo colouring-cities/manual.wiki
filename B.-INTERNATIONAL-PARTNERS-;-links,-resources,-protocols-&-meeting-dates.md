@@ -21,7 +21,6 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 ## 2. CCRP GLOBAL HUBS, PLATFORMS & ACADEMIC PARTNERS
 
 ## CCRP European Hub
-Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
 
 ###  **Colouring Britain**
 * Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
