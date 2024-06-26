@@ -13,12 +13,10 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 <img width="866" alt="Screenshot 2024-06-26 at 11 56 05" src="https://github.com/colouring-cities/manual/assets/42236514/3ab17b30-0ffa-4a00-9309-02bede5aab63">
 
 
+## The CCRP academic research network. International partners and Global Hub leads
 
-______________________________________________________________________________________________________________________________________________
 
-## The CCRP academic research network. International partners and platforms
-
-### CCRP AFRICA HUB
+### **CCRP AFRICA HUB**
 Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
 
 **COLOURING KENYA**
@@ -32,60 +30,54 @@ ________________________________________________________________________________
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
 
 
-# COLOURING GERMANY
-Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
+###  COLOURING GERMANY
+Academic lead partner/s: [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
 CCRP Join Date: 2017 discussions
 Colouring Platform Link: Live
 
-# COLOURING SWITZERLAND
+
+###  COLOURING SWITZERLAND
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
 CCRP Join Date: 2024 
 Colouring Platform Link: Currently under development
 
-# COLOURING POLAND
+###  COLOURING POLAND
 Academic lead partner/s: 
 CCRP Join Date: 2024 
 Colouring Platform Link: Currently under development
 
-# COLOURING SWEDEN
+###  COLOURING SWEDEN
 Academic lead partner/s:
 CCRP Join Date: 
 Colouring Platform Link: Live
 
-# COLOURING GREECE
+###  COLOURING GREECE
 Academic lead partner/s:
 CCRP Join Date: 
 Colouring Platform Link: Live
 
-# COLOURING AUSTRIA (Exploratory)
+###  COLOURING AUSTRIA (Exploratory)
 Academic lead partner/s:
 CCRP Join Date: n
 Colouring Platform Link:
 
-# COLOURING HUNGARY (Exploratory)
+###  COLOURING HUNGARY (Exploratory)
 Academic lead partner/s:
 CCRP Join Date: n
 Colouring Platform Link:
 
-# COLOURING Britain 
+###  COLOURING Britain 
 Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
 CCRP Join Date: n
-Colouring Platform Link: 
+Colouring Platform Link: https://colouringbritain.org/
 [Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 ![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
 
-**Academic lead** 
-* [The Alan Turing Institute](https://www.turing.ac.uk/)
-
-**Demonstration platform and CCRP prototype links**
-* [Colouring London, CCRP prototype platform](https://colouringbritain.org/)
-
-
 ___________________________________________________________________________________________________________________________________________
 
-## CCRP ASIA PACIFIC HUB
+## **CCRP ASIA PACIFIC HUB**
 
-# COLOURING AUSTRALIA
+### COLOURING AUSTRALIA
 Academic lead partner/s: [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 CCRP Join Date: 
 Colouring Platform Live link: [Colouring Sydney](https://sydney.colouringaustralia.org/)
@@ -104,54 +96,55 @@ Colouring Platform Live link: [Colouring Sydney](https://sydney.colouringaustral
 
 <img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
-# COLOURING INDONESIA
+###  COLOURING INDONESIA
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-# COLOURING HUNGARY (Exploratory)
+###  COLOURING HUNGARY (Exploratory)
 Academic lead partner/s:
 CCRP Join Date: n
 Colouring Platform Link:
 
-# COLOURING SINGAPORE
+###  COLOURING SINGAPORE
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-# COLOURING PHILIPPINES
+###  COLOURING PHILIPPINES
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
 __________________________________________________________________________________________________________________________________________
 
-## CCRP NORTH AMERICA HUB
+## **CCRP NORTH AMERICA HUB**
 
-# COLOURING CANADA
-Academic lead partner/s: 
+###  COLOURING CANADA
+Academic lead partner/s: [Concordia University. Canada Excellence Research Chair in Smart, Sustainable and Resilient Communities and Cities](https://www.concordia.ca/research/chairs/smart-cities.html)
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-# COLOURING US (EXPLORATORY)
+###  COLOURING US (EXPLORATORY)
 Academic lead partner/s: CUNY
 CCRP Join Date: 
 Colouring Platform Link: 
 
 __________________________________________________________________________________________________________________________________________
 
-## CCRP LATIN AMERICA HUB
+## **CCRP LATIN AMERICA HUB**
 
-# COLOURING COLOMBIA
-Academic lead partner/s: 
+###  COLOURING COLOMBIA
+Academic lead partner/s: [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://www.udistrital.edu.co/inicio)
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
+[Colouring Colombia page link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
 
 _______________________________________________________________________________________________________________________________________
 
 ### CCRP MIDDLE EAST HUB
 
-> ## COLOURING BAHRAIN
+###  COLOURING BAHRAIN
 Academic lead partner/s: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
 CCRP Join Date: 
 Colouring Platform Link: Due August 2024
@@ -163,37 +156,13 @@ ________________________________________________________________________________
 
 
 
-### COLOURING CANADA
 
-**Academic lead** 
-* [Concordia University. Canada Excellence Research Chair in Smart, Sustainable and Resilient Communities and Cities](https://www.concordia.ca/research/chairs/smart-cities.html)
-
-**Demonstration platform link**
-TBC
-
-**CCRP information**
-TBC
-
-***
-
-### COLOURING COLOMBIA
-
-**Academic lead** 
-* [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://www.udistrital.edu.co/inicio)
-
-**Demonstration platform link**
-* Colouring Bogotá link coming shortly 
-
-**CCRP information**
-* [Colouring Colombia page link](https://github.com/colouring-cities/manual/wiki/M4.-COLOURING-COLOMBIA)
-
-***
 
 ### COLOURING GERMANY
 <img width="1391" alt="Screenshot 2023-03-05 at 12 22 09" src="https://user-images.githubusercontent.com/42236514/222960329-0183a3be-005c-4903-b000-38babc227a26.png">
 
 **Academic lead**
-* [Research Area Spatial Information and Modelling. Leibniz Institute of Ecological Urban and Regional Development, Dresden](https://www.ioer.de/en/)
+* 
 
 **Demonstration platform link**
 * [Colouring Dresden](https://colouring.dresden.ioer.de)
