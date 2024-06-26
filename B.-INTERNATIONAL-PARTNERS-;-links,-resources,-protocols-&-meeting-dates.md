@@ -2,15 +2,19 @@
 
 ## 1. The CCRP academic research network. Introduction
 
-<img width="1132" alt="Screenshot 2024-06-26 at 11 33 02" src="https://github.com/colouring-cities/manual/assets/42236514/82413bb0-0048-46d7-b1b8-25eba851a415">
+<img width="855" alt="Screenshot 2024-06-26 at 14 23 13" src="https://github.com/colouring-cities/manual/assets/42236514/753852e0-7402-420e-a747-e1a2223b2cb7">
 
-The Colouring Cities Research Programme (CCRP)is an academic programme overseen by the Alan Turing Institute that facilitates knowledge and open microspatial data sharing about building stocks, and built and natural infrastructure, across countries. It involves the co-creation of global open database, providing standardised data for these areas, by a voluntarily international network of academic institutions,which each manage interoperable Colouring Cities open data platforms at national level, and co-work on areas such as open platform code development, data taxonomies, manual and automated data collection, cleaning and verification methods and data ethics. The collective aim of CCRP academic partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, granularity and of open microspatial data relevant for environmental and socio-economic and environmental research at local, national, and global scale, and to accelerate the impact of research on the quality, sustainability, efficiency and resilience of the physical and natural environment in line with United Nations' Sustainability Development Goals.
+The Colouring Cities Research Programme(CCRP)is an academic programme overseen by The Alan Turing Institute (UK) that drives knowledge and data sharing about building stocks, and built and natural infrastructure, within and across countries. The Programme focuses on the co-creation of global open database, providing standardised data, by a voluntarily international network of academic institutions, which manage and develop Colouring Cities open data platforms at country level. Partners co-work on open platform code development, content and data classes and formats, methods for manual and automated data capture, cleaning and verification, and data ethics. 
+
+Our collective aims include: stimulating a rapid increase in the volume and geographic coverage, variety, accuracy and granularity of open microspatial data essential for environmental and socio-economic and environmental research, at local, national, and global scale; gaining large-scale insights into sustainable and unsustainable patterns and cycles within the data using computational approaches ML and AI, and accelerating the impact of research on the quality, sustainability, efficiency and resilience of the physical and natural environment in line with United Nations' Sustainability Development Goals.
 
 CCRP Global Region Hubs are voluntarily managed by academic consortia and are currently active in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over twenty countries are now involved and we aim to double. All CCRP platforms are at different stages of development with some at city demo stage and others with national coverage. Current CCRP partner details and live platform links where available, are provided below:  
 
 <img width="866" alt="Screenshot 2024-06-26 at 11 56 05" src="https://github.com/colouring-cities/manual/assets/42236514/3ab17b30-0ffa-4a00-9309-02bede5aab63">
 
-## 1. The CCRP academic research network. International partners and platforms
+______________________________________________________________________________________________________________________________________________
+
+### The CCRP academic research network. International partners and platforms
 
 ## CCRP AFRICA HUB
 Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
@@ -29,30 +33,89 @@ Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Deve
 # COLOURING GERMANY
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
 CCRP Join Date: 2017 discussions
+Colouring Platform Link: Live
+
+# COLOURING SWITZERLAND
+Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre. 
+CCRP Join Date: 2024 
 Colouring Platform Link: Currently under development
 
-____________________________________________________________________________________________________________________________________________
+# COLOURING POLAND
+Academic lead partner/s: 
+CCRP Join Date: 2024 
+Colouring Platform Link: Currently under development
+
+# COLOURING SWEDEN
+Academic lead partner/s:
+CCRP Join Date: 
+Colouring Platform Link: Live
+
+# COLOURING GREECE
+Academic lead partner/s:
+CCRP Join Date: 
+Colouring Platform Link: Live
+
+# COLOURING AUSTRIA (Exploratory)
+Academic lead partner/s:
+CCRP Join Date: n
+Colouring Platform Link:
+
+# COLOURING HUNGARY (Exploratory)
+Academic lead partner/s:
+CCRP Join Date: n
+Colouring Platform Link:
+
+# COLOURING Britain 
+Academic lead partner/s:[The Alan Turing Institute](https://www.turing.ac.uk/)Loughborough University
+CCRP Join Date: n
+Colouring Platform Link: 
+[Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
+![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
+
+**Academic lead** 
+* [The Alan Turing Institute](https://www.turing.ac.uk/)
+
+**Demonstration platform and CCRP prototype links**
+* [Colouring London, CCRP prototype platform](https://colouringbritain.org/)
+
+
+___________________________________________________________________________________________________________________________________________
 
 ## CCRP ASIA PACIFIC HUB
 
-
 # COLOURING AUSTRALIA
-Academic lead partner/s: 
+Academic lead partner/s: [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 CCRP Join Date: 
-Colouring Platform Link: Currently under development
+Colouring Platform Live link: [Colouring Sydney](https://sydney.colouringaustralia.org/)
 
+**National academic partners & additional live platform links**
+* [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
+* [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
+* [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
+* Colouring Canberra - University of Canberra
+* Colouring Hobart - University of South Australia 
+* [Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
+* Swinburne University 
+* [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.ahdap.org/)
+
+* [Colouring Australia page link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+
+<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
 
 # COLOURING INDONESIA
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
+# COLOURING HUNGARY (Exploratory)
+Academic lead partner/s:
+CCRP Join Date: n
+Colouring Platform Link:
 
 # COLOURING SINGAPORE
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
-
 
 # COLOURING PHILIPPINES
 Academic lead partner/s: 
@@ -68,72 +131,35 @@ Academic lead partner/s:
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-# COLOURING US
+# COLOURING US (EXPLORATORY)
+Academic lead partner/s: CUNY
+CCRP Join Date: 
+Colouring Platform Link: 
+
+__________________________________________________________________________________________________________________________________________
+
+## CCRP LATIN AMERICA HUB
+
+# COLOURING COLOMBIA
 Academic lead partner/s: 
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-Europe
+_______________________________________________________________________________________________________________________________________
 
-, Asia Pacific, Europe, Latin America, The Middle East and North America.
+### CCRP MIDDLE EAST HUB
+
+> ## COLOURING BAHRAIN
+Academic lead partner/s: [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
+CCRP Join Date: 
+Colouring Platform Link: Due August 2024
+[Further information](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 
 
-### COLOURING AUSTRALIA 
-<img width="1346" alt="Screenshot 2023-03-05 at 07 41 45" src="https://user-images.githubusercontent.com/42236514/222959946-154d46cc-7db6-40be-a85f-0958829954ea.png">
+_______________________________________________________________________________________________________________________________________
 
-**Academic lead** 
-* [The Cities Future Research Centre. University of New South Wales](https://cityfutures.ada.unsw.edu.au)
 
-**Demonstration platform link**
-* [Colouring Sydney](https://sydney.colouringaustralia.org/)
 
-**National academic partners & additional live platform links**
-* [Colouring Perth](https://perth.colouringaustralia.org/) - Curtin University 
-* [Colouring Adelaide](https://adelaide.colouringaustralia.org/) - University of Adelaide
-* [Colouring Brisbane](https://brisbane.colouringaustralia.org/) - University of Queensland
-* Colouring Canberra - University of Canberra
-* Colouring Hobart - University of South Australia 
-* [Colouring Melbourne](https://melbourne.colouringaustralia.org/) - University of Melbourne
-* Swinburne University 
-* [Colouring Australia and the Australian Housing Data Analytics Platform integration](https://www.ahdap.org/)
-
-**CCRP information**
-* [Colouring Australia page link](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
-
-***
-
-> ### COLOURING BAHRAIN
-**Academic lead** 
-* [Urban and Housing Lab. University of Bahrain](https://uhl.center/)
-
-**Demonstration platform link**
-* Colouring Bahrain national platform currently under development. Live link due 2023 
-
-**CCRP information** 
-* [Colouring Bahrain page link](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
-
-***
-
-### COLOURING BRITAIN 
-![col](https://user-images.githubusercontent.com/42236514/164200092-d1f4d61d-f62c-4e2b-ac41-6f07c6d51e28.JPG)
-
-**Academic lead** 
-* [Urban Analytics Programme. The Alan Turing Institute](https://www.turing.ac.uk/)
-
-**Demonstration platform and CCRP prototype links**
-* [Colouring London, CCRP prototype platform](https://colouringlondon.org/)
-* Colouring Britain - to be activated Spring 2023
-
-**National academic partners & additional live platform links**
-* Colouring Loughborough (regional CCRP hub demonstration model) - University of Loughborough - activation due Spring 2023
-* University of Oxford (Research software engineering - strategic support)
-* Newcastle University (Research software Engineering)
-* University College London, Centre for Advanced Spatial Analysis (Colouring London prototype development host 2016-20)
-
-**CCRP information**
-* [Colouring Britain page link](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
-
-***
 
 ### COLOURING CANADA
 
