@@ -14,7 +14,8 @@ Our collective aims include: stimulating a rapid increase in the volume and geog
 
 CCRP Global Region Hubs are voluntarily managed by academic consortia and are currently active in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over twenty countries are now involved and we aim to double. All CCRP platforms are at different stages of development with some at city demo stage and others with national coverage. Current CCRP partner details and live platform links where available, are provided below:  
 
-<img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/06575adc-0548-4649-92cb-e58a873bada6"
+<img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/382c955e-221a-4a78-a683-9acf9158864d">
+
 
 
 ### **CCRP AFRICA HUB**
