@@ -1,6 +1,6 @@
 **Live** Edited @polly64
 
-## **1. The CCRP academic research network. International partners
+## 1. The CCRP academic research network. International partners
 
 <img width="1132" alt="Screenshot 2024-06-26 at 11 33 02" src="https://github.com/colouring-cities/manual/assets/42236514/82413bb0-0048-46d7-b1b8-25eba851a415">
 
