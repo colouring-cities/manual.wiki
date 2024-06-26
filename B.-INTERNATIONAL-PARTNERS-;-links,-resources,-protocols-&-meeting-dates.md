@@ -4,11 +4,12 @@
 
 <img width="1132" alt="Screenshot 2024-06-26 at 11 33 02" src="https://github.com/colouring-cities/manual/assets/42236514/82413bb0-0048-46d7-b1b8-25eba851a415">
 
-The Colouring Cities Research Programme (CCRP) is a an academic research programme, overseen by the Alan Turing Institute in the UK that supports collaboration between international academic partners wishing to test and co-work on Colouring Cities open platform code. The CCRP works to facilitate knowledge and data sharing about building stocks across countries. The collective aim of CCRP partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, granularity and of open spatial data available on stocks, at building level able to be shared and compared across countries and use in socio-economic and environmental research, and to help improve stock quality, sustainability, efficiency and resilience in a way that advances The United Nations' Sustainability Development Goals.
+The Colouring Cities Research Programme (CCRP) is an academic research programme, overseen by the Alan Turing Institute, that facilitate knowledge and data sharing about building stocks across countries and supports the creation of global open database, providing standardised data on building stocks (and built and natural infrastructure) co-built voluntarily, by a network of academic institutions managing interoperable Colouring Cities open data platforms. The collective aim of CCRP academic partners is to stimulate a rapid increase in the volume and geographic coverage, variety, accuracy, granularity and of open microspatial data available for environmental and socio-economic and environmental research, to accelerate research impact and international knowledge exchange and to help improve the quality, sustainability, efficiency and resilience of the physical and natural environment to advance United Nations' Sustainability Development Goals.
 
-CCRP platforms are currently being developed with academic partners in the following global regions: Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over 20 countries are currently involved in the development of the academic network and interoperable open platforms. All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links where available, are provided below:  
+CCRP platforms are currently being developed with academic partners in Africa, Asia Pacific, Europe, Latin America, The Middle East and North America. Over 20 countries are currently involved in the development of the academic network and interoperable open platforms. All CCRP platforms are at different stages of development. Current CCRP partner details and live platform links where available, are provided below:  
 
-<img width="1129" alt="Screenshot 2024-06-26 at 11 34 42" src="https://github.com/colouring-cities/manual/assets/42236514/b8df14b8-d780-45d7-b2f8-8bb7bdc2fd05">
+<img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/bef6a179-3d97-45c8-b60c-59833b9b0793">
+
 
 
 ### COLOURING AUSTRALIA 
