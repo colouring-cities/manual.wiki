@@ -17,19 +17,6 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 <img width="838" alt="Screenshot 2024-06-26 at 11 53 36" src="https://github.com/colouring-cities/manual/assets/42236514/382c955e-221a-4a78-a683-9acf9158864d">
 
 
-
-### **CCRP AFRICA HUB**
-Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
-
-**COLOURING KENYA**
-Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
-CCRP Join Date: June 2024 
-Colouring Kenya Platform Link: Currently under development
-
-
-***
-
-
 ## CCRP EUROPEAN HUB
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
 
@@ -75,7 +62,7 @@ Academic lead partner/s:
 CCRP Join Date: n
 Colouring Platform Link:
 
-___________________________________________________________________________________________________________________________________________
+***
 
 ## **CCRP ASIA PACIFIC HUB**
 
@@ -118,16 +105,28 @@ Academic lead partner/s:
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-__________________________________________________________________________________________________________________________________________
+***
+
+## **CCRP AFRICA HUB**
+Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
+
+### **Colouring Kenya**
+Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
+CCRP Join Date: June 2024 
+Colouring Kenya Platform Link: Currently under development
+
+
+***
+
 
 ## **CCRP NORTH AMERICA HUB**
 
-###  COLOURING CANADA
+###  Colouring Canada
 Academic lead partner/s: [Concordia University. Canada Excellence Research Chair in Smart, Sustainable and Resilient Communities and Cities](https://www.concordia.ca/research/chairs/smart-cities.html)
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
 
-###  COLOURING US (EXPLORATORY)
+###  Colouring America (EXPLORATORY)
 Academic lead partner/s: CUNY
 CCRP Join Date: 
 Colouring Platform Link: 
@@ -136,7 +135,7 @@ ________________________________________________________________________________
 
 ## **CCRP LATIN AMERICA HUB**
 
-###  COLOURING COLOMBIA
+###  Colouring Colombia
 Academic lead partner/s: [The Department of Cadastral and Geodesy Engineering and the NIDE research group (Núcleo de Investigación en Datos Espaciales). The District University of Bogotá -Universidad Distrital - Francisco Jose de Caldas](https://www.udistrital.edu.co/inicio)
 CCRP Join Date: 
 Colouring Platform Link: Currently under development
