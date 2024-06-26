@@ -16,6 +16,9 @@ CCRP Global Region Hubs are voluntarily managed by academic consortia and are cu
 ## The CCRP academic research network. International partners and Global Hub leads
 
 
+***
+
+
 ### **CCRP AFRICA HUB**
 Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Department if Computer Science
 
@@ -24,7 +27,9 @@ Academic lead partner/s: Dedan Kimathi University of Technology in Kenya, Depart
 CCRP Join Date: June 2024 
 Colouring Kenya Platform Link: Currently under development
 
-_________________________________________________________________________________________________________________________
+
+***
+
 
 ## CCRP EUROPEAN HUB
 Academic lead partner/s: Leibniz Institute of Ecological Urban and Regional Development (IOER, Research Data Centre.
