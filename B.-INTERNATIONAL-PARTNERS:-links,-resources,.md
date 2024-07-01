@@ -2,6 +2,8 @@
 
 ## 1. The CCRP academic research network
 
+Currently being edited
+
 <img width="855" alt="Screenshot 2024-06-26 at 14 23 13" src="https://github.com/colouring-cities/manual/assets/42236514/753852e0-7402-420e-a747-e1a2223b2cb7">
 
 
