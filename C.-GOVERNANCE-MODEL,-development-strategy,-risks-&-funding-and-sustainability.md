@@ -59,7 +59,8 @@ We aim over time to build a very large international research consortium of the 
 
 ### 1. CCRP Programme direction and international partner eligibility and self-filtering
 
-<img width="87" alt="Screenshot 2023-09-15 at 16 02 36" src="https://github.com/colouring-cities/manual/assets/42236514/e354a80b-b979-4cf8-90b5-af201bfbd4a2">
+<img width="563" alt="Screenshot 2024-07-09 at 10 43 17" src="https://github.com/colouring-cities/manual/assets/42236514/1c8d5496-ea44-4373-a5d7-4104a99f5118">
+
 
 **CCRP management and the Alan Turing Institute
 The Colouring Cities Research Programme was set up in 2020 at [The Alan Turing Institute](https://www.turing.ac.uk/), the UK's national institute for data science and artificial intelligence. The Programme builds on research undertaken on the Colouring London prototype, at the Centre for Advanced Spatial Analysis, University College, between 2014 and 2019. CCRP research at the Turing has been funded by UK Research and Innovation, and by the Engineering and Physical Sciences Research Council's AI for Science and Government programme [ASG](https://www.turing.ac.uk/research/asg). Though oversight is currently provided by the Alan Turing Institute, by 2025 distributed management of the CCRP across countries is is planned. The current role of the Alan Turing Institute is outlined below:
@@ -82,11 +83,13 @@ The CCRP Steering Group works informally to meet common goals set out within the
 Our aim as an informal academic consortium is to, collectively, produce a sustainable, supported network where institutions see significant benefits to collaboration; where costs of managing the network globally are shared and thus remain very low; and where there is sufficient flexibility to accommodate countries with diverse characteristics and resources to drive a step change in data, innovation and problem solving at national level. At the same time sufficient oversight and rigour to ensure CCRP  global research aims, protocols and the CCRP's ethical framework are adhered to. In 2023 the Group was set up by the Turing to bring together CCRP academic partners interested in contributing voluntary time to leading on CCRP Global Region Hubs. Hubs have been set up to cope with CCRP expansion without grants being required; to address time zone issues impacting on the ability to attend partner meetings; and to enable academics, institutions and countries to work to together on issues common to specific geographic regions.  No formal agreements are used. Platforms are funded through existing departmental/institutional research budgets, and supplemented by grants levered through platform delivery and CCRP networking. The CCRP European Hub was launched in January this year. All other CCRP Hubs, detailed above, are due to be launched by April. Additional Hubs will be set up as new geographic areas are represented.
 
 * Chair UK: Alan Turing Institute
-* Asia Pacific Hub lead - City Futures Research Centre, University of New South Wales, Australia: Professor Chris Pettit and Dr Matthew Ng
-* N. America Hub lead- Canada Excellence Research Chair (CERC) in Smart, Sustainable and Resilient Cities and Communities, Concordia University, Montreal: Professor Ursula Eicker and Dr Oriol Gavalda
+
+* N. American Hub lead- Canada Excellence Research Chair (CERC) in Smart, Sustainable and Resilient Cities and Communities, Concordia University, Montreal: Professor Ursula Eicker and Dr Oriol Gavalda
 * European Hub lead- Leibniz Institute of Ecological Urban and Regional Development Research Data Centre: Professor Martin Behnisch, Dr Robert Hecht and Dr Hendrik Herold 
 * Middle East Hub lead - University of Bahrain, Urban Housing Lab. Dr Wafa Abdulrahman Ahmed Alghatam
+* African Hub Lead - Dedan Kimathi University of Technology, Kenya -Dr George Musumba -
 * Latin American Hub lead - Dr Fernando Benitez, St Andrew's University, UK
+* Asia Pacific Hub lead - City Futures Research Centre, University of New South Wales, Australia: Professor Chris Pettit and Dr Matthew Ng
 
 **CCRP International Academic Partners and Protocols**
 CCRP academic partners voluntarily sign up to common protocols and aims agreed by the Steering Group. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and offering new opportunities for international collaboration, multidisciplinary working, and new funding streams, with CCRP databases relevant to many areas of academic research including planning, housing, transport, economic regeneration, retrofit, and climate risk to understanding the spatiotemporal distribution of deprivation and ill health. All partners are already be involved in research undertaken to help increase the sustainability, quality, efficiency and/or resilience of building stocks, and each sees the value to providing standardised open data across countries to support urban problem solving and net zero targets at the global scale.
@@ -124,14 +127,28 @@ The role of CCRP international platform hosts is summarised below:
 * Co-ordinating upload of large-scale open datasets contributed via CCRP national platform data portals
 * Ensuring collaborators are credited and thanked at national level.
 
-### 3. National/Regional CCRP academic networks 
+### 3. CCRP Data Expert Groups
+The CCRP is developing expert international groups to build on and check data classes within the CCRP's 12 main data categories, to advise on data sources and use of AI and ML in data generation, and generation and upload of impact studies. Each are voluntarily chaired by CCRP academic partners.
+These relate to:
+* 'Location', ID and building footprint data 
+* 'Land Use' and 'Planning' data 
+* 'Typology & Form' and 'Size' data
+* 'Construction' & Materials data and 'Resilience'/Disaster Scenario live data collection
+* 'Age and History' and 'Team' data
+* 'Street Context' data including green context, street, pavement and utility networks etc 
+* 'Energy' Data
+* 'Community' data (including ownership)
+For more information please see here
+
+
+### 4. National/Regional CCRP academic networks 
 <img width="178" alt="Screenshot 2023-09-15 at 16 07 20" src="https://github.com/colouring-cities/manual/assets/42236514/5b7d2639-bf97-427d-bcab-c15e34dc826d">
 
 To maximise the quality and quantity of data available within CCRP national platforms, regional academic input is also required. A model for national academic networks is therefore also being tested, encouraging a university or group universities within a region/city to drive data upload, and moderate data, as part of their research. Moderation of all bulk uploads is required. The idea is to build in academic oversight, and involvement in data capture and verification both at the macro and microscale; to encourage cross sector partners already working with academia (in government, industry and the community) to collaborate on national databases,  and to test and showcase applications of CCRP data in diverse areas of research.  Regional/city academic networks are currently being tested in Australia (at city scale) and Britain (at regional scale). Involvement is designed to be funded initially through existing research programmes managed by lead institutions, later supplemented by new grants available from across sectors that encourage greater access to building attribute data. 
 
 The model allows for all universities within a country to benefit from access to a unique, free, ready-to-use open national platform, to which they can contribute to and access over 100 data building attributes from. It also provides access to a unique system that tests four methods of data capture and feedback loops between these (i.e. Crowdsourcing of data from diverse sectors/communities at building level; streaming of government data; collation, cleaning and upload of existing open bulk datasets); is relevant to many areas of academic research from planning, housing, transport, health, economic regeneration, retrofit, and risk assessment relating to climate change to the spatial location of deprivation and ill health; offers opportunities to bring staff and students together, from diverse disciplines, to work on a public, visual database collating knowledge from science and technology, the arts and humanities, and communities to meet UN Sustainable Development Goals;  and by opening up new research opportunities. For academic leads overseeing data input within regions and cities, grant new opportunities are likely to exist.
 
-### 4. Public institutions, government and third sector contributors
+### 5. Public institutions, government and third sector contributors
 
 Collaboration between public institutions/bodies - whether in research, government or the third sector - and CCRP partners forms a critical component in the development of collaboratively maintained national databases, where responsibilities and costs for database management and quality are shared. Integration of national public datasets is most likely to be managed by international CCRP partners responsible for the technical and strategic development of platforms at national level. Regional academic networks are most likely deal with public data upload at regional level, though may help with national upload for specific datasets lying within their area of expertise. More formal collaborations between CCRP hosts and stakeholders may arise through this process owing to extensive opportunities for the public institutions to improve, integrate and publicly share their datasets within an integrated free public resource, at very little cost. 
 
@@ -144,7 +161,7 @@ Public institutions are encouraged, where of interest/benefit to them, and where
 * Recommend new datasets for inclusion and data formats/standards for specific data types
 * Demonstrate data applications using the planned CCRP Showcase section (see Section I).
 
-### 5. Historic environment sector
+### 6. Historic environment sector
 Input of historic environment sector specialists is of primary importance in the development of CCRP databases. These specialists include building historians, conservationists, urban morphologists, members of national amenity societies, and of local preservation and civic societies. The sector's expertise is unique in that it covers all three areas of interest addressed by CCRP platform i.e. relating to stock composition, building performance and short and long-term stock dynamics. Long-term knock-on effects of change, avoidance of finite resource depletion through repair and reuse, tracking of survival, and the promotion of incremental adaptation to maintain and create diverse, sustainable and resilient urban systems, are all well understood. Many individuals within the sector are also commonly involved with voluntary activities relating to conservation. 
 
 Historic environment specialists are encouraged to:
@@ -154,7 +171,7 @@ Historic environment specialists are encouraged to:
 * Co-work with the CCRP academic network on rules for typology geolocation 
 * Co-work s a sector live on CCRP maps to fill missing data in.
 
-### 6. Commercial sector
+### 7. Commercial sector
 
 A significant proportion of building attribute data is held within countries by the commercial sector. In particularly in areas such as building insurance, property development, banking/mortgages, property search/information services etc.  Increasing involvement by commercial companies such as Microsoft and Google in the generation of open building footprints at global level also indicates the increasing interest in commercial opportunities for data capture. 
 
@@ -162,7 +179,7 @@ The CCRP provides the commercial sector with permission for third party use for 
 
 Commercial logos are only recommended to be included on CCRP platforms on the dedicated commercial sector leaderboard page.
 
-### 7. Citizens and Schools
+### 8. Citizens and Schools
 
 Citizens and schools are also encouraged to enrich and verify databases through building level voluntary contributions. Of particular interest is input on building typology performance from the citizen's point of view. Though it is not anticipated that significant amounts of data will be collected from citzen's (other than those involved in historic buildings and building conservation) other than for their homes, opportunities exist for schools to make a considerable impact in specific categories such as land use at local, particularly where data collection can be coordinated as part of a national of regional initiative. Data for the first land use survey in Britain, undertaken in the 1930s by the London School of Economics, was primarily crowdsourced from schools. 
 
