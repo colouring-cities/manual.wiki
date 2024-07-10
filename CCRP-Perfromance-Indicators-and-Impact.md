@@ -3,7 +3,7 @@
 
 Colouring Cities platforms will have varying key performance indicators depending on the country and institution in which they are set up. The Alan Turing Institute's Key Performance Indicators for the Colouring Cities Research Programme as a whole, for March 2024-2025 are listed below:
 
-* ### Scale of growth of CCRP Global network 
+### Scale of growth of CCRP Global network 
 Metrics: Total number of Countries participating in CCRP global platform network set-up
          Total number of live CCRP platforms (city demos)
          Total number of live CCRP platforms (national platforms)
