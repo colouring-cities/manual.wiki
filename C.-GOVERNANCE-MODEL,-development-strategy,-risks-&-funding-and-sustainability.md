@@ -85,11 +85,11 @@ Our aim as an informal academic consortium is to, collectively, produce a sustai
 * Chair UK: Alan Turing Institute
 
 * N. American Hub lead- Canada Excellence Research Chair (CERC) in Smart, Sustainable and Resilient Cities and Communities, Concordia University, Montreal: Professor Ursula Eicker and Dr Oriol Gavalda
-* European Hub lead- Leibniz Institute of Ecological Urban and Regional Development Research Data Centre: Professor Martin Behnisch, Dr Robert Hecht and Dr Hendrik Herold 
+* European Hub lead- Leibniz Institute of Ecological Urban and Regional Development Research Data Centre: Professor Martin Behnisch and  Dr Robert Hecht
 * Middle East Hub lead - University of Bahrain, Urban Housing Lab. Dr Wafa Abdulrahman Ahmed Alghatam
-* African Hub Lead - Dedan Kimathi University of Technology, Kenya -Dr George Musumba -
+* African Hub Lead - Dedan Kimathi University of Technology, Kenya -Dr George Musumba 
 * Latin American Hub lead - Dr Fernando Benitez, St Andrew's University, UK
-* Asia Pacific Hub lead - City Futures Research Centre, University of New South Wales, Australia: Professor Chris Pettit and Dr Matthew Ng
+* Asia Pacific Hub lead - City Futures Research Centre, tbc
 
 **CCRP International Academic Partners and Protocols**
 CCRP academic partners voluntarily sign up to common protocols and aims agreed by the Steering Group. Each collaborating institution has specific expertise in the built environment and views Colouring Cities as adding value to its long-term research strategy and offering new opportunities for international collaboration, multidisciplinary working, and new funding streams, with CCRP databases relevant to many areas of academic research including planning, housing, transport, economic regeneration, retrofit, and climate risk to understanding the spatiotemporal distribution of deprivation and ill health. All partners are already be involved in research undertaken to help increase the sustainability, quality, efficiency and/or resilience of building stocks, and each sees the value to providing standardised open data across countries to support urban problem solving and net zero targets at the global scale.
