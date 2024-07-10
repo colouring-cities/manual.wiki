@@ -6,6 +6,7 @@ Progress on CCRP Expert Groups set-up:
 ____________________________________________________________________________________________________________________________________
 
 ## Energy Data
+**Set-up date:** May 2024
 
 **Chair:** 
 * Dr Allan Hawas, Malardalen University, Sweden
@@ -32,7 +33,7 @@ ________________________________________________________________________________
 * Dr Falli Palaiologou, Loughborough University
 * Dr Katie McDonough, The Alan Turing Institute/Lancaster University, UK
 
-### **Alumnae:**
+**Alumnae:**
 ____________________________________________________________________________________________________________________________________________
 
 ## Land Use and Planning data 
