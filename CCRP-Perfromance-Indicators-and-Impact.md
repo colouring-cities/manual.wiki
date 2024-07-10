@@ -47,8 +47,3 @@ Metrics: Total number of CCRP publications in academic journals
 
 
 
-
-- Growth of international network (no. of countries onboarding). Target March to Sep = 6 (we already have Poland, Kenya, Switzerland, and we need to also need to translate S.Korea, Hungary  and Spain exploratory status to, development status. 
-Target October to March = 7 (mainly in Middle east as once Bahrain is live in September they think it will be quite easy to bring other GCC countries  onboard – i.e. to a total of over 30 countries by March 2025.
-
-•	- Number of open building attribute data platforms live
