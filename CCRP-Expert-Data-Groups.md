@@ -8,7 +8,7 @@ ________________________________________________________________________________
 
 ## Energy Data
 
-### **Chair:** 
+**Chair:** 
 * Dr Allan Hawas, Malardalen University, Sweden
 
 **Current Group members:**
@@ -24,47 +24,6 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## Location, ID and building footprint data 
-### **Chair:**
-* tbc
-
-### **Current Group members:**
-
-### **Alumnae:**
-
-____________________________________________________________________________________________________________________________________________
-
-## Land Use and Planning data 
-### **Chair/s:**
-* tbc
-
-* **Current Group members:**
-* Polly Hudson
-* Mihyun Kim, Loughborough University
-
-### **Alumnae:**
-
-____________________________________________________________________________________________________________________________________________
-
-## Typology & Form,and Size data
-### **Chair/s:**
-tbc
-
-### Current Group members:
-
-### **Alumnae:**
-
-____________________________________________________________________________________________________________________________________________
-
-## Construction & Materials data and Resilience/Disaster Scenario live data collection
-### **Chair/s:**
-
-### Current Group members:
-
-### **Alumnae:**
-
-____________________________________________________________________________________________________________________________________________
-
 ## Age and History and Team data
 ### **Chair/s:**: Dr Isabella di Leonardo, EPFL Lausanne & Dr Wafa AlGhatam, University of Bahrain
 
@@ -73,24 +32,46 @@ ________________________________________________________________________________
 * Dr Falli Palaiologou, Loughborough University
 * Dr Katie McDonough, The Alan Turing Institute/Lancaster University, UK
 
-### **Alumnae:**
+### **Alumnae:**## Location, ID and building footprint data 
+**Chair:**
+**Current Group members:**
+**Alumnae:**
+____________________________________________________________________________________________________________________________________________
+
+## Land Use and Planning data 
+**Chair/s:**
+* tbc
+
+**Current Group members:**
+* Polly Hudson
+* Mihyun Kim, Loughborough University
+
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
+
+## Typology & Form,and Size data
+**Chair/s:**
+**Current Group members:**
+**Alumnae:**
+____________________________________________________________________________________________________________________________________________
+
+## Construction & Materials data and Resilience/Disaster Scenario live data collection
+**Chair/s:**
+**Current Group members:**
+**Alumnae:**
 
 ____________________________________________________________________________________________________________________________________________
 
 ## Street Context data including green context, street, pavement and utility networks etc 
-### **Chair/s:**
-
-### **Current Group members:**
-
-### **Alumnae:**
-
+**Chair/s:**
+**Current Group members:**
+**Alumnae:**
 ____________________________________________________________________________________________________________________________________________
 
 ## Community data (including ownership type)
-### **Chair/s:**
-
-### **Current Group members:**
-
-### **Alumnae:**
+**Chair/s:**
+**Current Group members:**
+**Alumnae:**
 
 ____________________________________________________________________________________________________________________________________________
