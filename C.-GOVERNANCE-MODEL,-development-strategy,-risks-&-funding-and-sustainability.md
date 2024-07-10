@@ -26,9 +26,12 @@ Governance challenges for the CCRP, as identified during the development and tes
 
 
 ## Governance overview  
-<img width="1006" alt="Screenshot 2023-09-14 at 15 53 02" src="https://github.com/colouring-cities/manual/assets/42236514/7bfe8fbd-dc1c-49cb-84c1-952de2c7f51d">
 
-An overview of CCRP Github site governance and admin access is provided here https://github.com/colouring-cities/.github-private/blob/main/profile/organisation-structure.md
+An overview of CCRP Github site governance is shown below
+
+
+<img width="1300" alt="Screenshot 2024-07-10 at 19 04 03" src="https://github.com/colouring-cities/manual/assets/42236514/09bdfab6-a926-45ec-ba19-7cde72b8de14">
+
 
 ## Maximising CCRP system sustainability and resilience
 Currently being edited
