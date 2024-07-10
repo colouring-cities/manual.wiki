@@ -4,29 +4,82 @@ The CCRP is developing expert international groups to build on and check data cl
 
 Progress on CCRP Expert Groups set-up: 
 
+____________________________________________________________________________________________________________________________________________
+
 ## * 'Energy' Data
-Chair: 
+**Chair:** 
 * Dr Allan Hawas, Malardalen University, Sweden
-Current Group members:
+
+**Current Group members:**
 Dr Oriol Gavalda, Concordia University, Canada
-Dr Robert Hecht, IOER
-Tabea Danke, IOER
-Dr Jaume Salom, IREC
-Cecilia Perez, IREC
+Dr Robert Hecht, IOER, Germany
+Tabea Danke, IOER, Germany
+Dr Jaume Salom, IREC, Spain
+Cecilia Perez, IREC, Spain
+Dr Grant Wilson, Birmingham University, UK
+Dr Joseph Day, Birmingham University, UK
+
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Location', ID and building footprint data 
+Chair:
+**Current Group members:**
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Land Use' and 'Planning' data 
-Chair: Polly Hudson
+**Chair/s:**
+**Current Group members:**
+Polly Hudson
+Mihyun Kim, Loughborough University
 
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Typology & Form' and 'Size' data
+**Chair/s:**
+Current Group members:
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Construction' & Materials data and 'Resilience'/Disaster Scenario live data collection
+**Chair/s:**
+Current Group members:
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Age and History' and 'Team' data
-Co Chairs Dr Isabella di Leonardo, EPFL Lausanne & Dr Wafa AlGhatam, University of Bahrain
+**Chair/s:**: Dr Isabella di Leonardo, EPFL Lausanne & Dr Wafa AlGhatam, University of Bahrain
+
+**Current Group members:**
+Polly Hudson, the Alan Turing Institute
+Dr Falli Palaiologou, Loughborough University
+Dr Katie McDonough, The Alan Turing Institute/Lancaster University, UK
+
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
 
 ## * 'Street Context' data including green context, street, pavement and utility networks etc 
+**Chair/s:**
 
-## * 'Community' data (including ownership)
+**Current Group members:**
+
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
+
+## * 'Community' data (including ownership type)
+**Chair/s:**
+
+**Current Group members:**
+
+**Alumnae:**
+
+____________________________________________________________________________________________________________________________________________
