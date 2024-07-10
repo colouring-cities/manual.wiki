@@ -6,7 +6,7 @@ Progress on CCRP Expert Groups set-up:
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Energy Data
+## Energy Data
 
 ### **Chair:** 
 * Dr Allan Hawas, Malardalen University, Sweden
@@ -24,7 +24,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Location, ID and building footprint data 
+## Location, ID and building footprint data 
 ### **Chair:**
 * tbc
 
@@ -34,7 +34,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Land Use and Planning data 
+## Land Use and Planning data 
 ### **Chair/s:**
 * tbc
 
@@ -46,7 +46,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Typology & Form,and Size data
+## Typology & Form,and Size data
 ### **Chair/s:**
 tbc
 
@@ -56,7 +56,7 @@ tbc
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Construction & Materials data and Resilience/Disaster Scenario live data collection
+## Construction & Materials data and Resilience/Disaster Scenario live data collection
 ### **Chair/s:**
 
 ### Current Group members:
@@ -65,7 +65,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Age and History and Team data
+## Age and History and Team data
 ### **Chair/s:**: Dr Isabella di Leonardo, EPFL Lausanne & Dr Wafa AlGhatam, University of Bahrain
 
 ### **Current Group members:**
@@ -77,7 +77,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Street Context data including green context, street, pavement and utility networks etc 
+## Street Context data including green context, street, pavement and utility networks etc 
 ### **Chair/s:**
 
 ### **Current Group members:**
@@ -86,7 +86,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-## * Community data (including ownership type)
+## Community data (including ownership type)
 ### **Chair/s:**
 
 ### **Current Group members:**
