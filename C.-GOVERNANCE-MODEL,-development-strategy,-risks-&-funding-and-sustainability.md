@@ -142,7 +142,9 @@ For more information please see here
 
 
 ### 4. National/Regional CCRP academic networks 
-<img width="178" alt="Screenshot 2023-09-15 at 16 07 20" src="https://github.com/colouring-cities/manual/assets/42236514/5b7d2639-bf97-427d-bcab-c15e34dc826d">
+
+<img width="274" alt="Screenshot 2024-07-10 at 19 15 35" src="https://github.com/colouring-cities/manual/assets/42236514/2e69e39d-2234-447d-86de-9953e8360660">
+
 
 To maximise the quality and quantity of data available within CCRP national platforms, regional academic input is also required. A model for national academic networks is therefore also being tested, encouraging a university or group universities within a region/city to drive data upload, and moderate data, as part of their research. Moderation of all bulk uploads is required. The idea is to build in academic oversight, and involvement in data capture and verification both at the macro and microscale; to encourage cross sector partners already working with academia (in government, industry and the community) to collaborate on national databases,  and to test and showcase applications of CCRP data in diverse areas of research.  Regional/city academic networks are currently being tested in Australia (at city scale) and Britain (at regional scale). Involvement is designed to be funded initially through existing research programmes managed by lead institutions, later supplemented by new grants available from across sectors that encourage greater access to building attribute data. 
 
@@ -280,8 +282,8 @@ Developing a low maintenance, sustainable governance and management model for th
 
 Key methods tested to minimise costs, and maximise the lifespan, effectiveness and resilience of platforms include:
 
-* Keeping core development management teams small, but research collaboration networks big. 
-* Aiming to attract help-in-kind contributions of time and data at national level of of value at least triple that of core platform running costs. 
+* Keeping core development management teams small, but research collaboration networks and help-in kind of time and data from these big. 
+* Aiming to attract help-in-kind contributions of value at least triple that of core platform running costs. 
 * Setting up and managing low maintenance demonstration platforms within academic departments already involved in building stock research, where platforms are immediately relevant, enabling some overheads to be absorbed;
 * Using demonstration platforms to show the benefits of CCRP platforms to research funders;
 * Sharing software engineering time across countries;
