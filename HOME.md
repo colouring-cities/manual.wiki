@@ -4,7 +4,7 @@ The CCRP Open Manual is released under [MIT licence](https://github.com/colourin
 
 * [About the CCRP](https://github.com/colouring-cities/manual/wiki/A.-ABOUT)
 * [FAQs](https://github.com/colouring-cities/manual/wiki/A1.-FAQs)
-* [research Goals and Methods](https://github.com/colouring-cities/manual/wiki/D.-RESEARCH-GOALS-&-METHODS)
+* [Mission Statement, Research Goals and Methods](https://github.com/colouring-cities/manual/wiki/D.-RESEARCH-GOALS-&-METHODS)
 * [International Partners: links, resources,](https://github.com/colouring-cities/manual/wiki/B.-INTERNATIONAL-PARTNERS:-links,-resources,)
 * [Governance Model, development strategy, risks & funding and sustainability](https://github.com/colouring-cities/manual/wiki/C.-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding-and-sustainability)
 * [Protocols & Codes of Conduct](https://github.com/colouring-cities/manual/wiki/F2.-PROTOCOLS-&-CODES-OF-CONDUCT)
