@@ -53,13 +53,16 @@ and the excel sheet.
 
 ### Key non-academic collaborators
 *
+*** 
 
 ### Additional partners (please also add sector)
 *
+*** 
 
 ### Funding
 * Total number of days of help-in-kind contributed to platform development, networking, data upload, impact study upload etc.
 Please add direct to CCRP communal excel file
+*** 
 
 
 * Total amount in grants to date (Please add details below, and update date and amount on communal excel file)
@@ -77,9 +80,11 @@ Please add direct to CCRP communal excel file
         Amount/Currency: 
         Funder: 
         Purpose: 
+*** 
 
 ### Applications tested
 * Please upload to our showcase section direct: https://colouringcities.org/impact-studies/#/home
+*** 
 
 ### Consultation programmes carried out (links and descriptions)
         Type:(academic, government, citizen, third sector, industry, other)
@@ -87,10 +92,11 @@ Please add direct to CCRP communal excel file
         Audience group: 
         Number participants
         Purpose: 
+*** 
 
 ### What types of expertise would you like to bring to the CCRP academic community? 
 * 
-
+*** 
 
 ### What would you like to gain from joining the Colouring Cities Research Programme and the CCRP academic network?
 * 
@@ -98,6 +104,6 @@ Please add direct to CCRP communal excel file
 
 ### What are likely challenges you anticipate (e.g.lack of software engineering expertise, issues with accessing footprints, or other datasets, permission to share etc). How were these overcome? 
 * 
-
+*** 
 
 
