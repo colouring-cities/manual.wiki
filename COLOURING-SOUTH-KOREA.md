@@ -73,15 +73,13 @@ _Please replace this sentence with a screenshot of the platform once developed _
 
 
 ### Applications tested
-* Please upload to our showcase section direct: https://colouringcities.org/impact-studies/#/home
+* Please upload to our Impact-Studies section direct [here](https://colouringcities.org/impact-studies/#/home)
 
 ### Articles, publications and events links
-* Please add directly to the group publications page[here](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES)
-and the excel sheet.
+* Please add direct to the group publications page [here](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES)
 
 ### Funding
-* Please add help-in-kind and direct grants to your dedicated country sheet on the CCRP communal excel file (part of CCRP Shared Resources)
-and any additional details below 
+* Please add info on help-in-kind and direct grants to your dedicated country sheet accessible via the CCRP communal excel file (part of CCRP Shared Resources). Please also add any additional details below to help the CCRP to record diverse types of national research funding that may be relevant to CCRP partners.
 
 * e.g Grant 1
 Funder Type: 
