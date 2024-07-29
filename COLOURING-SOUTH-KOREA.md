@@ -9,16 +9,16 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Geographic area selected for testing (we recommend adding national scale footprints from the outset, even though the demo may focus on a smaller area)
 * 
 
-### Link for source of building footprints
+### Building footprint source weblink
 *
 
-### Date of live demo launch
+### Platform weblink
 * 
 
 ### Date of live national open platform launch
 *
 
-### Relevant PR/social media links
+### Relevant PR/social media weblinks
 *
 *** 
 
