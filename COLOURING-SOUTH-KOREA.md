@@ -30,7 +30,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Lead institution/s weblink/s
 *
 
-### Academic team (Role, name, date involved from) 
+### Academic team (Role, name, date involved from/to) 
 *
 
 ### Academic alumnae (Role, name, date involved from/to) 
