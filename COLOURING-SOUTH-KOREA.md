@@ -33,8 +33,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Academic team (Role, name, date involved from) 
 *
 
-### Academic alumnae 
-(Role, name, date involved from/to) 
+### Academic alumnae (Role, name, date involved from/to) 
 *
 
 ### Multidisciplinary expertise
@@ -60,7 +59,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *** 
 
 
-### National university partners 
+### National university collaborators 
 * 
 *
 
@@ -68,8 +67,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 *
 
-### Additional partners 
-* Please also add sector
+### Additional partners (Please also add sector and involvement Year/s to/from)
 *
 *** 
 
