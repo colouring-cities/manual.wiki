@@ -32,11 +32,11 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Academic team 
-* (Role, name, date involved from) 
+(Role, name, date involved from) 
 *
 
 ### Academic alumnae 
-* (Role, name, date involved from/to) 
+(Role, name, date involved from/to) 
 *
 
 ### Multidisciplinary expertise
