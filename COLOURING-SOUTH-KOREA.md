@@ -6,8 +6,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Date of joining CCRP (Month/Year)
 * 
 
-### Geographic area selected for testing 
-(We recommend adding national scale footprints from the outset, even though the demo may focus on a smaller area)
+### Geographic area selected for testing (We recommend adding national scale footprints from the outset)
 * 
  
 ### Platform link
@@ -31,8 +30,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Lead institution/s weblink/s
 *
 
-### Academic team 
-(Role, name, date involved from) 
+### Academic team (Role, name, date involved from) 
 *
 
 ### Academic alumnae 
