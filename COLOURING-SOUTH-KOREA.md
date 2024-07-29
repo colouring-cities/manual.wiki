@@ -55,14 +55,16 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Consultation programme info where applicable 
-*Type:(academic, government, citizen, third sector, industry, other)
-Date from/to: 
-Audience:        
-Approx number participants
-Purpose: 
-Links:
+*Sector:(e.g academic, government, citizen, third sector, industry, other)
+* Date from/to: 
+* Audience:        
+* Approx number participants
+* Purpose: 
+* Links:
 
 *** 
+
+
 ### National university partners 
 * 
 *
