@@ -2,42 +2,42 @@ COLOURING SOUTH KOREA
 
 _Please replace this sentence with a screenshot of the platform once developed _
 
-## Date of joining CCRP: (Month/Year)
+### Date of joining CCRP: (Month/Year)
 
 
-## Initial driver/s for joining CCRP
+### Initial driver/s for joining CCRP
 *
 
-## Date of live demo launch:
+### Date of live demo launch:
 *
 
-## Date of live national open plaform launch:
+### Date of live national open plaform launch:
 *
 
-## Lead academic institution (including department) or academic consortium
+### Lead academic institution (including department) or academic consortium
 *
 
-## Lead institution/s link/s
+### Lead institution/s link/s
 *
 
-## Colouring S.Korea, National University Network partners (Please record S.Korea academic collaborators as they come onboard)
+### Colouring S.Korea, National University Network partners (Please record S.Korea academic collaborators as they come onboard)
 * 
 
-## Area selected for testing (we recommend adding national scale footprints from the outset, even though the demo may relate to a smaller area)
+### Area selected for testing (we recommend adding national scale footprints from the outset, even though the demo may relate to a smaller area)
 * 
 
-## Link for Source of building footprints
+### Link for Source of building footprints
 *
 
-## Social media links
+### Social media links
 *
 
-## Articles, publications and events links
+### Articles, publications and events links
 Please add directly to the group publications page[here](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES)
 and the excel sheet.
 
 
-## Academic team (Role, name, date involved from) 
+### Academic team (Role, name, date involved from) 
 
 * 
 *   
@@ -45,19 +45,19 @@ and the excel sheet.
 *     
 *     
 
-## Academic alumnae (Role, name, date involved from/to) 
+### Academic alumnae (Role, name, date involved from/to) 
 *  
 
-## Multidisciplinary expertise
+### Multidisciplinary expertise
 *
 
-## Key non-academic collaborators
+### Key non-academic collaborators
 *
 
-## Additional partners (please also add sector)
+### Additional partners (please also add sector)
 *
 
-## Funding
+### Funding
 * Total number of days of help-in-kind contributed to platform development, networking, data upload, impact study upload etc.
 Please add direct to CCRP communal excel file
 
@@ -78,29 +78,25 @@ Please add direct to CCRP communal excel file
         Funder: 
         Purpose: 
 
-## Applications tested
+### Applications tested
 * Please upload to our showcase section direct: https://colouringcities.org/impact-studies/#/home
 
-## Consultation programmes carried out (links and descriptions)
+### Consultation programmes carried out (links and descriptions)
         Type:(academic, government, citizen, third sector, industry, other)
         Date from/to: 
         Audience group: 
         Number participants
         Purpose: 
 
-## What types of expertise would you like to bring to the CCRP academic community? 
-* 
-* 
-* 
+### What types of expertise would you like to bring to the CCRP academic community? 
 * 
 
-## What would you like to gain from joining the Colouring Cities Research Programme?
-* 
-* 
-* 
-* 
 
-## What are the greatest challenges you anticipate in seeting up your platform (e.g.lack of software engineering expertise, issues with accessing footprints or other datasets?, management etc )
+### What would you like to gain from joining the Colouring Cities Research Programme and the CCRP academic network?
+* 
+*** 
+
+### What are likely challenges you anticipate (e.g.lack of software engineering expertise, issues with accessing footprints, or other datasets, permission to share etc). How were these overcome? 
 * 
 
 
