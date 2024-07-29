@@ -7,7 +7,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 * 
 
 ### Geographic area selected for testing 
-* (We recommend adding national scale footprints from the outset, even though the demo may focus on a smaller area)
+(We recommend adding national scale footprints from the outset, even though the demo may focus on a smaller area)
 * 
  
 ### Platform link
