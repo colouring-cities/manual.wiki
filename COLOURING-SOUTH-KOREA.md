@@ -9,16 +9,17 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Geographic area selected for testing (we recommend adding national scale footprints from the outset, even though the demo may focus on a smaller area)
 * 
 
-### Building footprint source weblink
-*
-
-### Platform weblink
+### Platform link
 * 
 
 ### Date of live national open platform launch
 *
 
-### Relevant PR/social media weblinks
+### Building footprint source link
+*
+
+### Relevant PR/social media links
+*
 *
 *** 
 
@@ -31,18 +32,27 @@ _Please replace this sentence with a screenshot of the platform once developed _
 
 ### Academic team (Role, name, date involved from) 
 *  
+*
+*
 
 ### Academic alumnae (Role, name, date involved from/to) 
 *  
+*
+*
 
 ### Multidisciplinary expertise
+*
+*
 *
 
 ### Driver/s for joining the CCRP
 *
+*
+*
 
 ### Likely challenges anticipated 
 * 
+*
 
 ### Consultation programme info where applicable 
 *Type:(academic, government, citizen, third sector, industry, other)
@@ -55,11 +65,14 @@ Links:
 *** 
 ### National university partners 
 * 
+*
 
 ### Key non-academic collaborators
 *
+*
 
 ### Additional partners (please also add sector)
+*
 *
 *** 
 
@@ -72,17 +85,14 @@ Links:
 and the excel sheet.
 
 ### Funding
-* Total number of days of help-in-kind contributed to platform development, networking, data upload, impact study upload etc.
-* Total amount in grants to date
-Please add direct to your country sheet in the CCRP communal excel file (part of CCRP Shared Resources)
-
-Please add any additional details below for each grant
+* Please add help-in-kind and direct grants to your dedicated country sheet on the CCRP communal excel file (part of CCRP Shared Resources)
+and any additional details below 
 
 * Grant 1
-Type: e.g academic, government etc
+Funder Type: 
+Funder: 
 Date from/to: 
 Amount/Currency: 
-Funder: 
 Purpose: 
 *** 
 
