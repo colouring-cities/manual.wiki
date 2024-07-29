@@ -88,7 +88,7 @@ and the excel sheet.
 * Please add help-in-kind and direct grants to your dedicated country sheet on the CCRP communal excel file (part of CCRP Shared Resources)
 and any additional details below 
 
-* Grant 1
+* e.g Grant 1
 Funder Type: 
 Funder: 
 Date from/to: 
