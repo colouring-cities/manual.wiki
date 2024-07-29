@@ -43,9 +43,8 @@ _Please replace this sentence with a screenshot of the platform once developed _
 
 ### Likely challenges anticipated 
 * 
-*** 
 
-### Consultation programme info 
+### Consultation programme info where applicable 
 *Type:(academic, government, citizen, third sector, industry, other)
 Date from/to: 
 Audience:        
@@ -53,8 +52,8 @@ Approx number participants
 Purpose: 
 Links:
 
-
-### Colouring Platform national university network partners (Please record voluntary academic collaborators as they come onboard)
+*** 
+### National university partners 
 * 
 
 ### Key non-academic collaborators
@@ -65,15 +64,12 @@ Links:
 *** 
 
 
-
 ### Applications tested
 * Please upload to our showcase section direct: https://colouringcities.org/impact-studies/#/home
-*** 
 
 ### Articles, publications and events links
-Please add directly to the group publications page[here](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES)
+* Please add directly to the group publications page[here](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES)
 and the excel sheet.
-*** 
 
 ### Funding
 * Total number of days of help-in-kind contributed to platform development, networking, data upload, impact study upload etc.
@@ -88,6 +84,7 @@ Date from/to:
 Amount/Currency: 
 Funder: 
 Purpose: 
+*** 
 
 
 
