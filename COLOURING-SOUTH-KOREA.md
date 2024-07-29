@@ -1,6 +1,3 @@
-COLOURING SOUTH KOREA
-
-*** 
 
 _Please replace this sentence with a screenshot of the platform once developed _
 
