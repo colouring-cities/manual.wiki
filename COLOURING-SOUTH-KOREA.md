@@ -31,23 +31,19 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Lead institution/s weblink/s
 *
 
-### Academic team (Role, name, date involved from) 
-*  
-*
+### Academic team 
+* (Role, name, date involved from) 
 *
 
-### Academic alumnae (Role, name, date involved from/to) 
-*  
-*
+### Academic alumnae 
+* (Role, name, date involved from/to) 
 *
 
 ### Multidisciplinary expertise
 *
 *
-*
 
 ### Driver/s for joining the CCRP
-*
 *
 *
 
@@ -56,7 +52,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Consultation programme info where applicable 
-*Sector:(e.g academic, government, citizen, third sector, industry, other)
+* Sector:(e.g academic, government, citizen, third sector, industry, other)
 * Date from/to: 
 * Audience:        
 * Approx number participants
@@ -74,8 +70,8 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 *
 
-### Additional partners (please also add sector)
-*
+### Additional partners 
+* Please also add sector
 *
 *** 
 
