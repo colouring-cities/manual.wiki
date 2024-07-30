@@ -27,7 +27,10 @@ _Please replace this sentence with a screenshot of the platform once developed _
 ### Lead academic institution (including department) or academic consortium
 *
 
-### Lead institution/s weblink/s
+### Lead institution/s link/s
+*
+
+### Lead academic institution link to demonstrate academic status 
 *
 
 ### Academic team (Role, name, date involved from/to) 
