@@ -13,9 +13,7 @@ Relevant PR/social media links
 
 Lead academic institution (including department) or academic consortium
 
-Lead institution/s link/s
-
-Lead academic institution link to demonstrate academic status
+Lead institution/s weblink/s
 
 Academic team (Role, name, date involved from/to)
 
