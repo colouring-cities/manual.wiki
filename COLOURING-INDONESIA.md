@@ -1,5 +1,5 @@
 
-<img width="1453" alt="image" src="https://github.com/user-attachments/assets/205bdbe5-6f0e-4253-966a-26ce40f887f8">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/205bdbe5-6f0e-4253-966a-26ce40f887f8">
 
 
 ## **Academic institution/department or consortium**
