@@ -1,5 +1,5 @@
 
-<img width="1455" alt="image" src="https://github.com/user-attachments/assets/ed18927c-3d1d-4b92-8532-df538f6776e2">
+<img width="1453" alt="Screenshot 2024-08-20 at 13 40 29" src="https://github.com/user-attachments/assets/fc2b9a9a-9be1-4da0-92ea-8e72c30bbb0b">
 
 ## **Academic institution/department or academic consortium**
 Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås
