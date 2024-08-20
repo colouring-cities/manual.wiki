@@ -1,4 +1,6 @@
 
+<img width="315" alt="image" src="https://github.com/user-attachments/assets/f747161a-900a-4dc3-86b9-4d92e34a46e0">
+
 ## **Academic institution/department or consortium**
 * Department of Geography, King's College London UK
 * Department of Geodesy and Geomatic Engineering, Institut Teknologi Bandung, Indonesia
