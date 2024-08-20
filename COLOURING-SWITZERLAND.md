@@ -1,10 +1,12 @@
-Academic institution/department or academic consortium
+## Academic institution/department or academic consortium
 
 Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås
-Host institution/department link
+
+## Host institution/department link
 
 [www.mdu.se](http://www.mdu.se/)
-Public research institution verification link
+
+## Public research institution verification link
 
 To be completed
 City/Cities selected for initial testing
