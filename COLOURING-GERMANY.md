@@ -1,3 +1,7 @@
+
+<img width="1463" alt="Screenshot 2024-08-20 at 13 37 18" src="https://github.com/user-attachments/assets/fac47fd3-1f12-497e-815a-bdcf09af1a98">
+
+
 ## **Academic institution/department or academic consortium** 
 Research Area Spatial Information and Modelling, Leibniz Institute of Ecological Urban and Regional Development, Dresden
 
