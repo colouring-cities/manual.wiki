@@ -1,3 +1,20 @@
+Academic institution/department or academic consortium
+
+Department of Sustainable Environment and Construction, School of Business Society and Engineering, Mälardalen University, Västerås
+Host institution/department link
+
+[www.mdu.se](http://www.mdu.se/)
+Public research institution verification link
+
+To be completed
+City/Cities selected for initial testing
+
+The negotiation with the cities will take place very soon.
+Platform links
+
+To be completed
+Social media links
+
 _Please replace this sentence with a screenshot of the platform once developed _
 Date of joining CCRP (Month/Year)
 
