@@ -32,8 +32,8 @@ _Please replace this sentence with a screenshot of the platform once developed _
 
 ### Academic team (Role, name, date involved from/to) 
 * Principal Investigator: Prof. Jae Hong Lee (2024~Current) 
-  Co-Investigator: Prof. Jaewook Lee (2024~Current) 
-  Research Management: Prof. Jihun Lee (2024~Current) 
+* Co-Investigator: Prof. Jaewook Lee (2024~Current) 
+* Research Management: Prof. Jihun Lee (2024~Current) 
 
 ### Academic alumnae (Role, name, date involved from/to) 
 * None
