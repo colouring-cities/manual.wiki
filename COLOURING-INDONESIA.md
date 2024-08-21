@@ -1,5 +1,5 @@
 
-<img width="1000" alt="image" src= "https://github.com/user-attachments/assets/205bdbe5-6f0e-4253-966a-26ce40f887f8">
+<img width="1000" alt="image" src= "https://github.com/zarashabrina/images/blob/main/Screenshot%202024-08-21%20at%2011.20.42.png">
 
 ## **Academic institution/department or consortium**
 Seed Project (2021-2022)
