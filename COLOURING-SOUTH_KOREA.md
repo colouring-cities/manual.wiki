@@ -4,7 +4,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *** 
 
 ### Date of joining CCRP (Month/Year)
-* 
+* August/2024
 
 ### Geographic area selected for testing (We recommend adding national scale footprints from the outset)
 * 
@@ -19,19 +19,20 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Relevant PR/social media links
-*
-*
+* 
+* 
 *** 
 
 
 ### Lead academic institution (including department) or academic consortium
-*
+* Department of Architecture, Gachon University
 
 ### Lead institution/s weblink/s
-*
+* www.gachon.ac.kr
 
 ### Academic team (Role, name, date involved from/to) 
-*
+* Primary Investigator, Jae Hong Lee, 01/Aug/2024 ~ present 
+
 
 ### Academic alumnae (Role, name, date involved from/to) 
 *
