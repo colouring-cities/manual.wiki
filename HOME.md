@@ -4,9 +4,10 @@ The CCRP Open Manual is released under [MIT licence](https://github.com/colourin
 
 * [About the CCRP](https://github.com/colouring-cities/manual/wiki/A.-ABOUT)
 * [FAQs](https://github.com/colouring-cities/manual/wiki/A1.-FAQs)
-* [Mission Statement]
+* [Mission Statement](https://github.com/colouring-cities/manual/wiki/CCRP-MISSION-STATEMENT)
 * [International Partners: links, resources,](https://github.com/colouring-cities/manual/wiki/B.-INTERNATIONAL-PARTNERS:-links,-resources,)
 * [Governance Model, development strategy, risks & funding and sustainability](https://github.com/colouring-cities/manual/wiki/C.-GOVERNANCE-MODEL,-development-strategy,-risks-&-funding-and-sustainability)
+* [Ethical framework and ethics policies](https://github.com/colouring-cities/manual/wiki/F1.-ETHICAL-FRAMEWORK-and-ethics-policies)
 * [Protocols & Codes of Conduct](https://github.com/colouring-cities/manual/wiki/F2.-PROTOCOLS-&-CODES-OF-CONDUCT)
 * [Data categories](https://github.com/colouring-cities/manual/wiki/E1.--DATA)
 * [Data Capture methods and feedback loops](https://github.com/colouring-cities/manual/wiki/E2.-DATA-CAPTURE-METHODS--choice-and-discussion)
@@ -15,7 +16,6 @@ The CCRP Open Manual is released under [MIT licence](https://github.com/colourin
 * [Open Licences](https://github.com/colouring-cities/manual/wiki/CI.-OPEN-LICENCES-%E2%80%90-CODE,-DATA-&-METHODS)
 * [Publications, events and awards](https://github.com/colouring-cities/manual/wiki/D:-PUBLICATIONS,-EVENTS-&-AWARDS)
 * [Data Standards](https://github.com/colouring-cities/manual/wiki/E3.-DATA-STANDARDS)
-* [Ethical framework and ethics policies](https://github.com/colouring-cities/manual/wiki/F1.-ETHICAL-FRAMEWORK-and-ethics-policies)
 * [Building Footprint sources](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES)
 * [How to use platform guides](https://github.com/colouring-cities/manual/wiki/A2.-HOW-TO-GUIDES)
 * [Colouring London prototype influences](https://github.com/colouring-cities/manual/wiki/H.-PROTOTYPE--history-and-influences)
