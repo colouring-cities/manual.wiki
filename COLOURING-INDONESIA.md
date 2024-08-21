@@ -7,7 +7,7 @@ Seed Project (2021-2022)
 * Department of Geodesy and Geomatic Engineering, Institut Teknologi Bandung, Indonesia
 * Department of Urban and Regional Planning, Institut Teknologi Bandung, Indonesia
 
-British Academy Project
+British Academy Project (2024-2026)
 * Department of Geography, King's College London UK
 * Resilience Development Initiative, Indonesia
 
