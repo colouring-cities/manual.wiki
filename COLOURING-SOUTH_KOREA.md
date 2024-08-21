@@ -7,7 +7,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 * August/2024
 
 ### Geographic area selected for testing (We recommend adding national scale footprints from the outset)
-* 
+* Colouring Seoul
  
 ### Platform link
 * 
@@ -31,15 +31,19 @@ _Please replace this sentence with a screenshot of the platform once developed _
 * www.gachon.ac.kr
 
 ### Academic team (Role, name, date involved from/to) 
-* Primary Investigator, Jae Hong Lee, 01/Aug/2024 ~ present 
-
+* Principal Investigator: Prof. Jae Hong Lee (2024~Current) 
+  Co-Investigator: Prof. Jaewook Lee (2024~Current) 
+  Research Management: Prof. Jihun Lee (2024~Current) 
 
 ### Academic alumnae (Role, name, date involved from/to) 
-*
+* None
 
 ### Multidisciplinary expertise
-*
-*
+* Urban Analysis 
+* Spatial Analysis 
+* Architecture 
+* Architectural History 
+* Graphic Design 
 
 ### Driver/s for joining the CCRP
 *
@@ -65,13 +69,12 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Key non-academic collaborators
-*
-*
+* Mr. Jaeuk Im (CEO & Co-founder of Geodikt, 2024~Current, www.geodikt.com) 
+* Mr. Junyoung Jang (CPO & Co-founder of Geodikt, 2024~Current)) 
 
 ### Additional partners (Please also add sector and involvement Year/s to/from)
-*
-*** 
-
+* 
+* 
 
 ### Applications tested
 * Please upload to our Impact-Studies section direct [here](https://colouringcities.org/impact-studies/#/home)
