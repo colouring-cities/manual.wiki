@@ -14,6 +14,7 @@ British Academy Project (2024-2026)
 ## **Host links**
 * (https://www.kcl.ac.uk/geography/contact-us)
 * (https://www.itb.ac.id/)
+* (https://rdi.or.id/)
 
 ## **Public research institution verification links**
 (https://www.universitiesuk.ac.uk/about-us/our-members)
