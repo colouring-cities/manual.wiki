@@ -1,11 +1,15 @@
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/205bdbe5-6f0e-4253-966a-26ce40f887f8">
-
+<img width="1000" alt="image" src= "https://github.com/user-attachments/assets/205bdbe5-6f0e-4253-966a-26ce40f887f8">
 
 ## **Academic institution/department or consortium**
+Seed Project (2021-2022)
 * Department of Geography, King's College London UK
 * Department of Geodesy and Geomatic Engineering, Institut Teknologi Bandung, Indonesia
 * Department of Urban and Regional Planning, Institut Teknologi Bandung, Indonesia
+
+British Academy Project
+* Department of Geography, King's College London UK
+* Resilience Development Initiative, Indonesia
 
 ## **Host links**
 * (https://www.kcl.ac.uk/geography/contact-us)
