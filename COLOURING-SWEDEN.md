@@ -15,7 +15,7 @@ _[Future Energy Center](https://www.mdu.se/en/malardalen-university/research/res
 The negotiation with the cities will take place very soon.
 
 ## **Platform links**
-_To be completed_
+_[Colouring Sweden](https://colouringsweden.se/)_
 
 ## **Social media links**
 _To be completed_
