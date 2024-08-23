@@ -37,11 +37,16 @@ Please add to the group page[here](https://github.com/colouring-cities/manual/wi
 •	Principal Investigators: Dr. Allan Hawas, senior lecturer, MDU
 
 •	Co-Investigators: Dr. Alaa Krayem, postdoc, MDU
+
 •	Department of Sustainable Environment and Construction: Dr. Fredrik Wallin, Head of Department, MDU
+
 •	Mälardalen University: Dr. Peter Rohlin, Research Advisor, Director of RESILIENT competence center
-•	Software engineering: Leo Hatvani
-•	IoT, Machine learning: Auday Aldulaimy
-•	Data scientist: Xiaodan Shi
+
+•	Lecturer in computer science, software engineer: Leo Hatvani
+
+•	IoT, Machine learning: Dr. Auday Aldulaimy
+
+•	Data scientist: Dr. Xiaodan Shi
 
 
 
