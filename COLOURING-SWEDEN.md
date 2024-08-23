@@ -12,7 +12,7 @@ _[Future Energy Center](https://www.mdu.se/en/malardalen-university/research/res
 
 ## **City/Cities selected for initial testing**
 
-The negotiation with the cities will take place very soon.
+The city of Västerås is selected as the first testing city
 
 ## **Platform links**
 _[Colouring Sweden](https://colouringsweden.se/)_
