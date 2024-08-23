@@ -8,7 +8,7 @@ Department of Sustainable Environment and Construction, School of Business Socie
 [www.mdu.se](http://www.mdu.se/)
 
 ## **Public research institution verification link**
-_To be completed_
+_[Future Energy Center](https://www.mdu.se/en/malardalen-university/research/research-specialisations/future-energy-center)_
 
 ## **City/Cities selected for initial testing**
 
