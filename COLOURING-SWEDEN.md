@@ -12,7 +12,7 @@ _[Future Energy Center](https://www.mdu.se/en/malardalen-university/research/res
 
 ## **City/Cities selected for initial testing**
 
-The city of Västerås is selected as the first testing city
+The city of Västerås is selected as the first testing city. Data from Västerås city were provided at the end of 2023.
 
 ## **Platform links**
 _[Colouring Sweden](https://colouringsweden.se/)_
@@ -27,10 +27,9 @@ Please add to the group page[here](https://github.com/colouring-cities/manual/wi
 2022
 
 ## **Anticipated launch date**
-•	Demonstration model: Demo platform to be launched Spring 2023
+•	Demonstration model: Demo platform were launched at the end of 2023
 
-•	National Rollout: A national platform to be launched in 2023
-
+•	National Rollout: Now we are looking to accelerating our data collection.
 
 ## **Academic Team**
 (Please include all significant contributions with to/from date where applicable)
@@ -38,20 +37,20 @@ Please add to the group page[here](https://github.com/colouring-cities/manual/wi
 •	Principal Investigators: Dr. Allan Hawas, senior lecturer, MDU
 
 •	Co-Investigators: Dr. Alaa Krayem, postdoc, MDU
-
 •	Department of Sustainable Environment and Construction: Dr. Fredrik Wallin, Head of Department, MDU
-
 •	Mälardalen University: Dr. Peter Rohlin, Research Advisor, Director of RESILIENT competence center
-
 •	Software engineering: Leo Hatvani
-
 •	IoT, Machine learning: Auday Aldulaimy
+•	Data scientist: Xiaodan Shi
+
+
+
 
 ## **Multidisciplinary expertise**
-_To be completed_
+_We have collaboration with GIS engineers from Västerås city_
 
 ## **Key collaborators**
-_To be completed_
+_We have collaboration with Västerås city and are in process of expanding our collaboration_
 
 ## **Funding**
 
