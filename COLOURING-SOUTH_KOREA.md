@@ -32,7 +32,7 @@
 ### Academic team (Role, name, date involved from/to) 
 * Principal Investigator: Prof. Jae Hong Lee (2024~Current) 
 * Co-Investigator: Prof. Jaewook Lee (2024~Current) 
-* Research Management: Prof. Jihun Lee (2024~Current) 
+* Research Management: Prof. Hosoon Choi & Prof. Jihun Lee (2024~Current) 
 
 ### Academic alumnae (Role, name, date involved from/to) 
 * None
@@ -40,13 +40,13 @@
 ### Multidisciplinary expertise
 * Urban Analysis 
 * Spatial Analysis 
-* Architecture 
-* Architectural History 
-* Graphic Design 
+* Urban and Architectural Histories 
+* Graphic Design for Urban Development Processes, Architectural Stories, and Social Culture
+* Location Selection Criteria
 
 ### Driver/s for joining the CCRP
-*
-*
+* Primary drivers for joining the CCRP is that it is significant opportunities for integrating urban histories including architectural stories and social culture; comparing different global cities in terms of the consistent criteria, scales, and reliable data set; and (ultimately) providing critical thinkings and references about the issues on urban regenerations, new city planning projects, and data-driven location selection criteria for urban infra facilities such as hospitals, museums, and libraries. 
+* 
 
 ### Likely challenges anticipated 
 * The main map of gu(https://gu.land/) is the v-world map, an open platform provided by the Korean government. The v-world map has a disadvantage in that it is only available domestically due to security issues and access from overseas is blocked. Therefore, for the colouring-cities project, the main map will be replaced with OpenStreetMap(OSM).
