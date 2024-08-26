@@ -1,5 +1,5 @@
 
-_Please replace this sentence with a screenshot of the platform once developed _
+![image](https://github.com/user-attachments/assets/d72bc9c1-d1e4-4a1f-b5bd-b2108ec080de)
 
 *** 
 
