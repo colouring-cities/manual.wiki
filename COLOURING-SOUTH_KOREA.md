@@ -10,19 +10,18 @@ _Please replace this sentence with a screenshot of the platform once developed _
 * Colouring Seoul
  
 ### Platform link
-* 
+* https://gu.land/
 
 ### Date of live national open platform launch
-*
+* Demonstration model(commercial-use only): Released February 2024 
+* National rollout : tbc 
 
 ### Building footprint source link
-*
+* Source will be updated in September 2024 
 
 ### Relevant PR/social media links
-* 
-* 
-*** 
-
+* None 
+***
 
 ### Lead academic institution (including department) or academic consortium
 * Department of Architecture, Gachon University
@@ -50,8 +49,7 @@ _Please replace this sentence with a screenshot of the platform once developed _
 *
 
 ### Likely challenges anticipated 
-* 
-*
+* The main map of gu(https://gu.land/) is the v-world map, an open platform provided by the Korean government. The v-world map has a disadvantage in that it is only available domestically due to security issues and access from overseas is blocked. Therefore, for the colouring-cities project, the main map will be replaced with OpenStreetMap(OSM).
 
 ### Consultation programme info where applicable 
 * Sector:(e.g academic, government, citizen, third sector, industry, other)
@@ -65,16 +63,14 @@ _Please replace this sentence with a screenshot of the platform once developed _
 
 
 ### National university collaborators 
-* 
-*
+* None 
 
 ### Key non-academic collaborators
 * Mr. Jaeuk Im (CEO & Co-founder of Geodikt, 2024~Current, www.geodikt.com) 
-* Mr. Junyoung Jang (CPO & Co-founder of Geodikt, 2024~Current)) 
+* Mr. Junyoung Jang (CPO & Co-founder of Geodikt, 2024~Current, www.geodikt.com) 
 
 ### Additional partners (Please also add sector and involvement Year/s to/from)
-* 
-* 
+* None 
 
 ### Applications tested
 * Please upload to our Impact-Studies section direct [here](https://colouringcities.org/impact-studies/#/home)
