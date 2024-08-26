@@ -46,7 +46,6 @@
 
 ### Driver/s for joining the CCRP
 * Primary drivers for joining the CCRP is that it is significant opportunities for integrating urban histories including architectural stories and social culture; comparing different global cities in terms of the consistent criteria, scales, and reliable data set; and (ultimately) providing critical thinkings and references about the issues on urban regenerations, new city planning projects, and data-driven location selection criteria for urban infra facilities such as hospitals, museums, and libraries. 
-* 
 
 ### Likely challenges anticipated 
 * The main map of gu(https://gu.land/) is the v-world map, an open platform provided by the Korean government. The v-world map has a disadvantage in that it is only available domestically due to security issues and access from overseas is blocked. Therefore, for the colouring-cities project, the main map will be replaced with OpenStreetMap(OSM).
