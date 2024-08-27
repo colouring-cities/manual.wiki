@@ -1,6 +1,6 @@
 
 ![image](https://github.com/user-attachments/assets/d72bc9c1-d1e4-4a1f-b5bd-b2108ec080de)
-* This image is gu (geodikt universe) developed and operated by geodikt, Inc. We plan to implement Coloring S.Korea by adding big data based on this SaaS (Software as a Service) engine. It is regenerated in accordance with the report of '2040 Seoul Urban Master Plan': the outer-boundary stands for the administrative one for Seoul, and the inner ones represent three CBDs, seven quasi-global regions, and twelve local areas within Seoul.
+* This image is gu (geodikt universe) developed and operated by geodikt, Inc. We plan to implement Coloring S.Korea by adding big data based on this SaaS (Software as a Service) engine. As a starting for the CCRP project in South Korea, it is regenerated in accordance with the report of '2040 Seoul Urban Master Plan': the outer-boundary stands for the administrative one for Seoul, and the inner ones represent three CBDs, seven quasi-global regions, and twelve local areas within Seoul.
 * This image will be replaced by a new one which is generated and remodeled by following the protocols and using codes in 2024. 
 *** 
 
