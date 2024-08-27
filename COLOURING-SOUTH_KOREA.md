@@ -1,7 +1,7 @@
 
 ![image](https://github.com/user-attachments/assets/d72bc9c1-d1e4-4a1f-b5bd-b2108ec080de)
 * This image is gu (geodikt universe) developed and operated by geodikt, Inc. We plan to implement Coloring S.Korea by adding big data based on this SaaS (Software as a Service) engine. It is regenerated in accordance with the report of '2040 Seoul Urban Master Plan': the outer-boundary stands for the administrative one for Seoul, and the inner ones represent three CBDs, seven quasi-global regions, and twelve local areas within Seoul.
-* It will be remodelled using the criteria in 2024. 
+* This image will be replaced by a new one which is generated and remodeled by following the protocols and using codes in 2024. 
 *** 
 
 ### Date of joining CCRP (Month/Year)
@@ -46,7 +46,7 @@
 * Location Selection Criteria
 
 ### Driver/s for joining the CCRP
-* Primary drivers for joining the CCRP is that it is significant opportunities for integrating urban histories including architectural stories and social culture; comparing different global cities in terms of the consistent criteria, scales, and reliable data set; and (ultimately) providing critical thinkings and references about the issues on urban regenerations, new city planning projects, and data-driven location selection criteria for urban infra facilities such as hospitals, museums, and libraries. 
+* Primary drivers for joining the CCRP is that it is significant opportunities for integrating urban histories including architectural stories and social culture; comparing different global cities in terms of the protocols, codes, scales, and reliable data set; and (ultimately) providing critical thinkings and references about the issues on urban regenerations, new city planning projects, and data-driven location selection criteria for urban infra facilities such as hospitals, museums, and libraries. 
 
 ### Likely challenges anticipated 
 * The main map of gu(https://gu.land/) is the v-world map, an open platform provided by the Korean government. The v-world map has a disadvantage in that it is only available domestically due to security issues and access from overseas is blocked. Therefore, for the colouring-cities project, the main map will be replaced with OpenStreetMap(OSM).
