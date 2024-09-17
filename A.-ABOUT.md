@@ -198,7 +198,7 @@ Problems with incompleteness, fragmentation, aggregation, inconsistency, inaccur
 
 ***
 
-## **the Alan Turing Institute- Promoting collaborative, trustworthy research in the field of data science and AI**
+## **The Alan Turing Institute- Promoting collaborative, trustworthy research in the field of data science and AI**
 
 The CCRP is managed by the Alan Turing Institute, which was set up in 2015 by the UK government as the National Institute of Data Science. In 2017 Artificial Intelligence was added to its remit. The Turing collaborates with 13 UK universities an there are over 500 Turing research fellows working in diverse areas of research.
 
