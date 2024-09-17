@@ -7,8 +7,8 @@ _Can open-source platforms providing open data on the composition, performance a
 The CCRP's main research goals can be summarised as follows: 
 To produce permanent networked platforms that: 
 * Release open geospatial data on building stock, of a type, format and quality able to support research into the improvement of the sustainability, resilience, quality and efficiency of the building stock and the United Nation's New Urban Agenda;
-* Release open data able to improve understanding of the stock as a dynamic system - its stock composition, performance and quality, and (past, present, and predicted) dynamic behaviour; 
-* Release data of a scale and quality able to support the use of AI and machine learning approaches in data analysis, simulation and forecasting;
+* Release open data able to improve understanding of the stock as a dynamic system - its composition, performance and quality, and dynamic behaviour; 
+* Release data of a scale and quality able to support the use of AI and machine learning in data analysis, simulation and forecasting;
 * Maximise accessibility for all stakeholders;
 * Increase opportunities for open knowledge sharing about stocks, and collaborative research between diverse stakeholders at national and international level;
 * Increase opportunities for integrating diverse geospatial data capture methods and testing feedback loops between these;
