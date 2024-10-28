@@ -1,0 +1,12 @@
+1. How-to-use 'Location' Data Category
+2. How-to-use 'Land Use' Data Category
+3. How-to-use 'Typology & Size' Data Category
+4. How-to-use 'Construction & Design' Data Category
+5. How-to-use 'Age & History' Data Category
+6. How-to-use 'Planning & Conservation' Data Category
+7. How-to-use 'Retrofit & Condition' Data Category
+8. How-to-use 'Energy Performance & Systems' Data Category
+9. How-to-use 'Green/Water Infrastructure context' Data Category
+10. How-to-use 'Urban Infrastructure context' Data Category
+11. How-to-use 'Disaster Management' Data Category
+11. How-to-use 'Community' Data Category
