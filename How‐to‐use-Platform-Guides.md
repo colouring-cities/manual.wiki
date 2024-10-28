@@ -1,4 +1,5 @@
-1. How-to-use 'Location' Data Category
+1. [General Introduction to the Colouring Britain Interface] 
+How-to-use 'Location' Data Category
 2. How-to-use 'Land Use' Data Category
 3. How-to-use 'Typology & Size' Data Category
 4. How-to-use 'Construction & Design' Data Category
