@@ -1,4 +1,4 @@
-1. [General Introduction to the Colouring Britain Interface](https://github.com/colouring-cities/manual/wiki/Colouring-Cities-How%E2%80%90to%E2%80%90Use-Platform-Guides:-Age-and-History) 
+1. [General Introduction to the Colouring Britain Interface](https://github.com/colouring-cities/manual/wiki/General-Introduction-to-Colouring-Britain's-interface-and-data-categories) 
 How-to-use 'Location' Data Category
 2. How-to-use 'Land Use' Data Category
 3. How-to-use 'Typology & Size' Data Category
