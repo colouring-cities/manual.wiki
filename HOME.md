@@ -12,7 +12,7 @@ The CCRP Open Manual is released under [MIT licence](https://github.com/colourin
 ## Contents
 
 * [About the CCRP](https://github.com/colouring-cities/manual/wiki/A.-ABOUT)
-* [How-to-use platform guides](https://github.com/colouring-cities/manual/wiki/A2.-HOW-TO-GUIDES)
+* [How-to-use platform guides]()
 * [FAQs](https://github.com/colouring-cities/manual/wiki/A1.-FAQs)
 * [Mission Statement](https://github.com/colouring-cities/manual/wiki/CCRP-MISSION-STATEMENT)
 * [International Partners: links, resources,](https://github.com/colouring-cities/manual/wiki/B.-INTERNATIONAL-PARTNERS:-links,-resources,)
