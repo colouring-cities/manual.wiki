@@ -10,4 +10,4 @@ How-to-use then 'Location' Data Category
 9. How-to-use the 'Green/Water Infrastructure context' Data Category
 10. How-to-use the 'Urban Infrastructure context' Data Category
 11. How-to-use the 'Disaster Management' Data Category
-11. How-to-use the [Community' Data Category](https://github.com/colouring-cities/manual/wiki/How%E2%80%90to%E2%80%90use-)
+11. How-to-use the [Community' Data Category](https://github.com/colouring-cities/manual/wiki/How%E2%80%90to%E2%80%90use-'Community'-Data-Section)
