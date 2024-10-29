@@ -1,6 +1,6 @@
 1. [How-to-use the Colouring Britain Interface](https://github.com/colouring-cities/manual/wiki/General-Introduction-to-Colouring-Britain's-interface-and-data-categories) 
 How-to-use then 'Location' Data Category
-2. How-to-use the 'Land Use' Data Category
+2. How-to-use the ['Land Use' Data Category](https://github.com/colouring-cities/manual/wiki/How%E2%80%90to%E2%80%90use-Land-Use-Data-Category)
 3. How-to-use the 'Typology & Size' Data Category
 4. How-to-use the 'Construction & Design' Data Category
 5. How-to-use the [Age & History Data Category](https://github.com/colouring-cities/manual/wiki/How%E2%80%90to%E2%80%90use-Age-and-History-Data-Category)
