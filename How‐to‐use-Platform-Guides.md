@@ -4,7 +4,7 @@ How-to-use then 'Location' Data Category
 3. How-to-use the 'Typology & Size' Data Category
 4. How-to-use the 'Construction & Design' Data Category
 5. How-to-use the [Age & History Data Category](https://github.com/colouring-cities/manual/wiki/How%E2%80%90to%E2%80%90use-Age-and-History-Data-Category)
-6. How-to-use [Planning & Conservation Data Category](https://github.com/colouring-cities/manual/wiki/CCRP-How%E2%80%90to%E2%80%90use-guides:-'Planning-&-Conservation)
+6. How-to-use [Planning & Conservation Data Category](https://github.com/colouring-cities/manual/wiki/CCRP-How%E2%80%90to%E2%80%90use-guides:-'Planning-&-Conservation'-section)
 7. How-to-use the 'Retrofit & Condition' Data Category
 8. How-to-use the 'Energy Performance & Systems' Data Category
 9. How-to-use the 'Green/Water Infrastructure context' Data Category
