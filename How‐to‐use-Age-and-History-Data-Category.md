@@ -1,5 +1,5 @@
 
-## 6.0. Using the Survival map section 
+## 5.0. Using the Survival map section 
 
 The survival map is verey easy to use and allows you to colour in buildings very quickly by eye depending on whether they match the historical map. 
 
