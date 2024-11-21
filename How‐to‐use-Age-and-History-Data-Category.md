@@ -19,4 +19,4 @@ The survival map is verey easy to use and allows you to colour in buildings very
 
 -
 
-<img width="1212" alt="Screenshot 2023-06-28 at 12 54 21" src="https://github.com/colouring-cities/manual/assets/42236514/819be750-0bfd-44a2-840a-c6f9b8c78406">
+![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
