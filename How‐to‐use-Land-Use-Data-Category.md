@@ -22,6 +22,7 @@ The General Land Use section is user-friendly, enabling you to quickly assign co
 ![image](https://github.com/user-attachments/assets/7255957b-2cea-453a-adb4-978ebc0aed0d)
 ![image](https://github.com/user-attachments/assets/1267a968-a85b-48e5-8a19-5401efa99f42)
 ![image](https://github.com/user-attachments/assets/65033775-8e4f-4289-9882-f9a180a7d0af)
+![image](https://github.com/user-attachments/assets/25daec09-9af7-4d38-867c-7521ba8fe63a)
 
 ***
 ### 2.2.Using the Specific Land Use section
