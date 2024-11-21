@@ -6,15 +6,15 @@ This section shows you how to use the Colouring Britain's Land Use section. The 
 
 The General Land Use section is user-friendly, enabling you to quickly assign colours to buildings based on your personal or professional knowledge, as well as open-source information about their land use.
 
-1) Navigate to the 'Land Use' tab and open the 'General Land Use' section.
+#### Navigate to the 'Land Use' tab and open the 'General Land Use' section.
 
-2) Click on a building outline, highlighted in blue.
+#### Click on a building outline, highlighted in blue.
 
-3) Specify the building's general land use (e.g., house/residential or not).
+#### Specify the building's general land use (e.g., house/residential or not).
 
-4) Select the source type to indicate where the information was obtained.
+#### Select the source type to indicate where the information was obtained.
 
-5) Save your edits, and the building will automatically be coloured based on the assigned land use.
+#### Save your edits, and the building will automatically be coloured based on the assigned land use.
 
 ![image](https://github.com/user-attachments/assets/7255957b-2cea-453a-adb4-978ebc0aed0d)
 ![image](https://github.com/user-attachments/assets/1267a968-a85b-48e5-8a19-5401efa99f42)
