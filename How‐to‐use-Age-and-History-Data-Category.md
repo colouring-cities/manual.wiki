@@ -5,7 +5,7 @@ The survival map is verey easy to use and allows you to colour in buildings very
 
 * Go to the 'Age and History section' and open the 'Survival tracking' section
 
-* Click on the green button to bring up a historical map
+* Click on the blue button to bring up a historical map
 
 * Click on any current building outline, marked in red
 
@@ -15,7 +15,7 @@ The survival map is verey easy to use and allows you to colour in buildings very
 
 
 
-<img width="1268" alt="Screenshot 2023-06-28 at 12 54 30" src="https://github.com/colouring-cities/manual/assets/42236514/fbde3206-89fe-4ab5-8088-122da7cccb36">
+![image](https://github.com/user-attachments/assets/971c8e8b-3e63-4619-a348-0ae2520d3c1a)
 
 -
 
