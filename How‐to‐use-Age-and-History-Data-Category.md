@@ -17,6 +17,4 @@ The survival map is verey easy to use and allows you to colour in buildings very
 
 ![image](https://github.com/user-attachments/assets/971c8e8b-3e63-4619-a348-0ae2520d3c1a)
 
--
-
 ![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
