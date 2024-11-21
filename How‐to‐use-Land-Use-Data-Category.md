@@ -1,6 +1,6 @@
 ## 2.0. Using the Land Use section
 
-This section shows you how to use the Colouring Britain's Land Use section. The Alan Turing Institute designed and produced the land use classification in collaboration with Loughborough University, funded by the Department of Levelling-Up, Housing and Community (2023-2026). 
+This section shows you how to use the Colouring Britain's Land Use section. The Alan Turing Institute designed and produced the land use classification in collaboration with Loughborough University, funded by the Department of Levelling-Up, Housing and Community (as part of the Town Deals initiatives, 2023-2026). 
 
 As part of the Colouring Cities Research Programme (CCRP), a land use key code was developed by integrating several classification systems: the UK & International Industrial Standard Codes (UK SIC & ISIC), the Statistical Classification of Economic Activities in the European Community (NACE), and the UK Special Category Code (SCat) used in National Non-Domestic Rates (NNDR) from the Valuation Office Agency (VOA). This integrated approach provides a robust framework for classifying land use with a focus on economic activity, offering valuable insights for tracking the dynamics of rapidly changing modern societies.
 
