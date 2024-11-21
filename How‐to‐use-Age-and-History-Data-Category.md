@@ -5,7 +5,7 @@ The survival map is verey easy to use and allows you to colour in buildings very
 
 * Go to the 'Age and History section' and open the 'Survival tracking' section
 
-* Click on the blue button to bring up a historical map
+* Click on the green button to bring up a historical map
 
 * Click on any current building outline, marked in red
 
