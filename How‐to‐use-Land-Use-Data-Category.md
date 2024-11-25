@@ -32,15 +32,15 @@ The General Land Use section is designed to be user-friendly, enabling you to qu
 
 ***
 ### 2.2.Using the Specific Land Use section
-The Specific Land Use section allows you to insert colours to non-residential buildings exploring diverse land use sub-categories. 
+The Specific Land Use section allows you to capture data on the diverse types of land use. 
 
 (1) Click on a building outline, highlighted in blue.
 
-(2) Specify the building's specific land use (e.g., office, community service, place of worship).
+(2) Specify the building's land use (e.g. office, community service, place of worship).
 
 (3) Select the source type to indicate where the information was obtained.
 
-(4) Save your edits, and the building will automatically be coloured based on the assigned land use.
+(4) Save your edits, and the building will automatically colour based on the assigned land use.
 
 ![image](https://github.com/user-attachments/assets/86e1785d-f071-4cac-ab41-81c5991903a4)
 ![image](https://github.com/user-attachments/assets/488fa191-e778-4c3a-b984-e2b72fabec9a)
