@@ -1,15 +1,19 @@
 ## 2.0. Using the Land Use section
 
-This section shows you how to use the Colouring Britain's Land Use section. The Alan Turing Institute designed and produced the land use classification in collaboration with Loughborough University, funded by the Department of Levelling-Up, Housing and Community (as part of the Town Deals initiatives, 2023-2026). 
+This section shows you how to use the current Land Use section of the Colouring Cities Research Programme (CCRP). The Alan Turing Institute and Loughborough University are currently working together on a new land use classification system that allows Colouring Cities Platforms to link national land use classification systems with International Industrial Standard Codes (UK SIC & ISIC), the Statistical Classification of Economic Activities in the European Community (NACE). 
 
-As part of the Colouring Cities Research Programme (CCRP), a land use key code was developed by integrating several classification systems: the UK & International Industrial Standard Codes (UK SIC & ISIC), the Statistical Classification of Economic Activities in the European Community (NACE), and the UK Special Category Code (SCat) used in National Non-Domestic Rates (NNDR) from the Valuation Office Agency (VOA). This integrated approach provides a robust framework for classifying land use with a focus on economic activity, offering valuable insights for tracking the dynamics of rapidly changing modern societies.
+This work is being funded at the Alan Turing Institute, by EPSRC, and Loughborough University by the Department of Levelling-Up, Housing and Community (DLUHC), as part of the Town Deals initiatives, 2023-2026.
 
-(Land Use categories/sub-categories in a table will be added shortly.)
+
+
+The CCRP is using the UK case as an initial case study, linking the Valuation Office Agency's Special Category Codes (SCat) used for Non-Domestic tax assessment (NNDR) by the UK Government property tax agency to international classification systems. This integrated approach provides a robust framework for classifying land use with a focus on economic activity, offering valuable insights for tracking land use dynamics.
+
+The updated Land Use categories/sub-categories will be added shortly in early 2025.
 
 ***
 ### 2.1.Using the General Land Use section
 
-The General Land Use section is user-friendly, enabling you to quickly assign colours to buildings based on your personal or professional knowledge, as well as open-source information about their land use.
+The General Land Use section is designed to be user-friendly, enabling you to quickly assign colours to buildings based on your personal or expert knowledge or to create links to relevant open-source databases.
 
 (1) Navigate to the 'Land Use' tab and open the 'General Land Use' section.
 
