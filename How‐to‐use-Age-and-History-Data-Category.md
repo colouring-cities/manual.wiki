@@ -1,4 +1,6 @@
-## 1.0. Using the Architectural Style/Historical Period & Building Age/Construction Date sections
+# 5.0. Age and History Data Category
+
+## 5.1. Using the Architectural Style/Historical Period & Building Age/Construction Date sections
 
 The Architectural Style/Historical Period map is designed to be an easier option for historians to fill in the Building Age/Construction Date section. However, we are looking for the most precise construction date possible therefore, if one is available we would be grateful for this. Where building age is able to be added in it will automatically generate the architectural style, allowing you to fill in two layers at once. 
 
@@ -19,7 +21,7 @@ For Architectural Style/Historical Period data
 ![image](https://github.com/user-attachments/assets/540626aa-c3d7-4a51-bbdc-e1a8202f70ec)
 
 ***
-## 2.0. Using the Cladding, Extensions & Retrofits section
+## 5.2. Using the Cladding, Extensions & Retrofits section
 
 Data on Cladding, Extensions & Retrofits are particularly difficult to collect. This is partly because building footprints are commonly, currently limited in their ability to represent multiple dates. We are working on this at the moment and also on the visualisation of these layers. 
 
@@ -32,7 +34,7 @@ Data on Cladding, Extensions & Retrofits are particularly difficult to collect. 
 ![image](https://github.com/user-attachments/assets/65a88718-a270-44e7-8958-3666c4274edb)
 
 ***
-## 3.0. Lifespan & Site History
+## 5.3. Lifespan & Site History
 
 The Lifespan & Site History section is designed to capture data for all buildings ever built on a single site. This allows us to begin to calculate the average lifespans of buildings and to be able to provide links to historical information about a building's past. 
 
@@ -59,7 +61,7 @@ The Lifespan & Site History section is designed to capture data for all building
 ![image](https://github.com/user-attachments/assets/63815d2e-d5de-415f-96b2-abb03d094326)
 
 ***
-## 4.0. Using the Survival Tracking section 
+## 5.4. Using the Survival Tracking section 
 
 The survival map is very easy to use and allows you to colour in buildings very quickly by eye depending on whether they match the historical map. 
 
@@ -78,11 +80,11 @@ The survival map is very easy to use and allows you to colour in buildings very 
 ![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
 
 ***
-## 5.0. Historical Map Data Options
+## 5.5. Historical Map Data Options
 Where multiple historical maps are available please click on the button we will like to use. 
 
 ***
-## 6.0. Building Footprint Issues
+## 5.6. Building Footprint Issues
 
 Mihyun to write
 ***
