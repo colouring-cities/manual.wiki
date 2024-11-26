@@ -97,6 +97,6 @@ The open building footprint has been generated using EU INSPIRE and Ordnance Sur
 
 * Save your selection, and the building will colour accordingly.
 
-![image](https://github.com/user-attachments/assets/4e214017-4ff8-46cb-93f0-f04c0d0c94b5)
+![image](https://github.com/user-attachments/assets/2f730ec1-63a4-4e86-a3c3-d4c6e0f3e733)
 
 ***
