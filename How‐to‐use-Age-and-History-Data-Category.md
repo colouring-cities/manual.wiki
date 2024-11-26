@@ -84,6 +84,8 @@ The survival map is very easy to use and allows you to colour in buildings very 
 
 Where multiple historical maps are available please click on the button we will like to use. 
 
+![image](https://github.com/user-attachments/assets/dae230cc-b43b-499e-8eec-39994862aa76)
+
 ***
 ## 5.6. Using the Building Footprint Issues section
 
