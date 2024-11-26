@@ -4,20 +4,20 @@ The Architectural Style/Historical Period map is designed to be an easier option
 
 For Building Age/Construction Date data 
 
-* Go to the 'Age and History section' and open the 'Survival tracking' section
+* Go to the 'Age and History section'
 
-* Click on the green button to bring up a historical map
+* Click on the Architectural Style/Historical Period category
 
-* Click on any current building outline, marked in red
+* Click on any current building outline, marked in blue
 
-* Choose from the dropdown options how well the historical building footprint matches the current building footprint
+* Choose from the dropdown options, and insert links if applicable
 
 * Save and the building will colour. It will also automatically colour the Architectural Style/Historical Period layer.    
 
 For Architectural Style/Historical Period data
 
+![image](https://github.com/user-attachments/assets/540626aa-c3d7-4a51-bbdc-e1a8202f70ec)
 
-Images
 ***
 ## 2.0. Using the Cladding, Extensions & Retrofits section
 
@@ -29,7 +29,8 @@ Data on Cladding, Extensions & Retrofits are particularly difficult to collect. 
 
 * Save and the building will colour   
 
-Images
+![image](https://github.com/user-attachments/assets/65a88718-a270-44e7-8958-3666c4274edb)
+
 ***
 ## 3.0. Lifespan & Site History
 
@@ -53,7 +54,10 @@ The Lifespan & Site History section is designed to capture data for all building
 
 * Save your data and the building will colour depending on how many entries for previous buildings existing    
 
-Images
+![image](https://github.com/user-attachments/assets/32f25f6e-a7f6-478e-ab39-0881c8733686)
+
+![image](https://github.com/user-attachments/assets/63815d2e-d5de-415f-96b2-abb03d094326)
+
 ***
 ## 4.0. Using the Survival Tracking section 
 
@@ -69,8 +73,6 @@ The survival map is very easy to use and allows you to colour in buildings very 
 
 * Save and the building will colour   
 
-
-
 ![image](https://github.com/user-attachments/assets/971c8e8b-3e63-4619-a348-0ae2520d3c1a)
 
 ![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
@@ -78,8 +80,6 @@ The survival map is very easy to use and allows you to colour in buildings very 
 ***
 ## 5.0. Historical Map Data Options
 Where multiple historical maps are available please click on the button we will like to use. 
-
-
 
 ***
 ## 6.0. Building Footprint Issues
