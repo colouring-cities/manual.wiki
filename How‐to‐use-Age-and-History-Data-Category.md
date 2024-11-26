@@ -34,7 +34,7 @@ Data on Cladding, Extensions & Retrofits are particularly difficult to collect. 
 ![image](https://github.com/user-attachments/assets/65a88718-a270-44e7-8958-3666c4274edb)
 
 ***
-## 5.3. Lifespan & Site History
+## 5.3. Using the Lifespan & Site History section
 
 The Lifespan & Site History section is designed to capture data for all buildings ever built on a single site. This allows us to begin to calculate the average lifespans of buildings and to be able to provide links to historical information about a building's past. 
 
@@ -80,11 +80,23 @@ The survival map is very easy to use and allows you to colour in buildings very 
 ![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
 
 ***
-## 5.5. Historical Map Data Options
+## 5.5. Using the Historical Map Data Options section
+
 Where multiple historical maps are available please click on the button we will like to use. 
 
 ***
-## 5.6. Building Footprint Issues
+## 5.6. Using the Building Footprint Issues section
 
-Mihyun to write
+The open building footprint has been generated using EU INSPIRE and Ordnance Survey's OpenMap Local. These building footprints have been generalised, and we are working to improve the precision of specific building shapes and outlines. Based on your personal experience or expertise, you can help refine the building footprints for further enhancement.
+
+* Navigate to the 'Building Footprint Issues' section.
+
+* Click on any current building outline, marked in blue.
+
+* From the dropdown menu, select an option indicating how well the building footprint matches the correct outline.
+
+* Save your selection, and the building will colour accordingly.
+
+![image](https://github.com/user-attachments/assets/f8f8786f-f1db-4492-8a63-876eb536fb7f)
+
 ***
