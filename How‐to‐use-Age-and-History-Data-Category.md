@@ -20,7 +20,9 @@ For Architectural Style/Historical Period data
 
 ![image](https://github.com/user-attachments/assets/540626aa-c3d7-4a51-bbdc-e1a8202f70ec)
 
-https://github.com/user-attachments/assets/6a6822a5-2373-4c08-9741-8ba87a5bc6c2
+https://github.com/user-attachments/assets/bb566962-ad69-44a0-99c9-3bc98f4a3e8f
+
+https://github.com/user-attachments/assets/0e1873a8-24a5-4746-83b7-a1dda34f4161
 
 ***
 ## 5.2. Using the Cladding, Extensions & Retrofits section
@@ -80,6 +82,8 @@ The survival map is very easy to use and allows you to colour in buildings very 
 ![image](https://github.com/user-attachments/assets/971c8e8b-3e63-4619-a348-0ae2520d3c1a)
 
 ![image](https://github.com/user-attachments/assets/6479e9f3-1da5-4d88-a638-bbd8da2cb595)
+
+https://github.com/user-attachments/assets/7a2c1822-61b7-4b9b-9251-45b053bd84e4
 
 ***
 ## 5.5. Using the Historical Map Data Options section
