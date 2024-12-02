@@ -20,7 +20,7 @@ For Architectural Style/Historical Period data
 
 ![image](https://github.com/user-attachments/assets/540626aa-c3d7-4a51-bbdc-e1a8202f70ec)
 
-https://github.com/user-attachments/assets/03cca4e4-ca43-4f2d-b92c-50684b490e6e
+https://github.com/user-attachments/assets/6a6822a5-2373-4c08-9741-8ba87a5bc6c2
 
 ***
 ## 5.2. Using the Cladding, Extensions & Retrofits section
