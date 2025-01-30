@@ -51,7 +51,7 @@ Colouring London development began at the Centre for Advanced Spatial Analysis, 
 * Principal Investigator/Originator: Polly Hudson (2016-Current)
 * Co-Investigator: Dr Falli Palaiologou (2017-current- UCL/Loughborough University) 
 * Software engineering: Dr Mike Simpson (2022-25- Newcastle University)
-* Research Management: Urban Analytics, The Alan Turing Institute: Professor Mark Birkin, Kelin Yue, (2020-Current)
+* International Programme Management : Dr Allaine Cerwomka rban Analytics, The Alan Turing Institute
 * Advisors: Tom Russell (Technical Architect, 2016-Current- University of Oxford);
 
 CCRP alumnae at the Turing
@@ -59,6 +59,7 @@ CCRP alumnae at the Turing
 * Ed Chalstrey (Turing REG, 2021-2022- software engineering)
 * Mateusz Konieczny (2021-2022) software engineering)
 * Maciej Ziarkowski (2020-2021- software engineering)
+* Zeynap Ozturk (2023-4)- PhD, voluntary support on platform development)
 
 ## **Academic team Loughborough University- Colouring Britain collaborator** 
 * PI: Dr Taimaz Larimian 
