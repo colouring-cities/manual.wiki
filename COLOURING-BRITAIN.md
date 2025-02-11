@@ -47,25 +47,27 @@ Colouring London development began at the Centre for Advanced Spatial Analysis, 
 * Regional hub testing: Colouring Loughborough planned 2023
 * National rollout: England and Wales planned Spring 2024 ('Colouring Britain' is tested instead of 'Colouring UK' as building footprints are managed separately for Northern Ireland (The United Kingdom is a political term referring to the countries of England, Scotland, Wales and Northern Ireland. 'Great Britain' and 'Britain' refer to the geographic area comprising England, Scotland and Wales only). Changing political circumstances also mean that individual countries in the UK may wish, at some point, to set up separate platforms. Though as a rule as much integration as possible between countries is sought, recognition of the need to accommodate possible future, lawful, changes to geographic boundaries is important, and relevant to all CCRP partners).
 
-## **CCRP Academic team at the Alan Turing Institute**
+## **CCRP UK based academic team at the Alan Turing Institute**
 * Principal Investigator/Originator: Polly Hudson (2016-Current)
 * Co-Investigator: Dr Falli Palaiologou (2017-current- UCL/Loughborough University) 
 * Software engineering: Dr Mike Simpson (2022-25- Newcastle University)
-* International Programme Management : Dr Allaine Cerwomka rban Analytics, The Alan Turing Institute
+* International Programme Management : Dr Allaine Cerwonka rban Analytics, The Alan Turing Institute
 * Advisors: Tom Russell (Technical Architect, 2016-Current- University of Oxford);
+* PhDs: Zeynap Ozturk (2023-5) Urban soundscapes
 
 CCRP alumnae at the Turing
 * Will Taylor (2020-22)
 * Ed Chalstrey (Turing REG, 2021-2022- software engineering)
 * Mateusz Konieczny (2021-2022) software engineering)
 * Maciej Ziarkowski (2020-2021- software engineering)
-* Zeynap Ozturk (2023-4)- PhD, voluntary support on platform development)
 
-## **Academic team Loughborough University- Colouring Britain collaborator** 
-* PI: Dr Taimaz Larimian 
-* Software engineering: Mateusz Konieczny
-* Data Science research: Mihyun Kim
-* Advisors: Dr Falli Palaiologou
+
+## **Colouring Britain Team
+* PI: Dr Taimaz Larimian - Loughborough University
+* Advisors: Polly Hudson & Dr Falli Palaiologou  
+* Software engineering: Mateusz Konieczny - long-term CCRP RSE currently working with Loughborough University
+* Data Science research: Mihyun Kim - Loughborough University
+* Procedural Loughborough Lead Dr Flora Roumpani
 
 ## **Multidisciplinary expertise**
 - Urban analytics
