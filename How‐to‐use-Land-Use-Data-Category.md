@@ -19,16 +19,11 @@ The General Land Use section is designed to be user-friendly, enabling you to qu
 
 (2) Click on a building outline, highlighted in blue.
 
-(3) Specify the building's general land use (e.g., house/residential or not).
+(3) Specify the building's general land use (e.g., residential/non-residential/mixed).
 
 (4) Select the source type to indicate where the information was obtained.
 
 (5) Save your edits.
-
-![image](https://github.com/user-attachments/assets/7255957b-2cea-453a-adb4-978ebc0aed0d)
-![image](https://github.com/user-attachments/assets/1267a968-a85b-48e5-8a19-5401efa99f42)
-![image](https://github.com/user-attachments/assets/65033775-8e4f-4289-9882-f9a180a7d0af)
-
 
 ***
 ### 2.2.Using the Specific Land Use section
@@ -36,13 +31,11 @@ The Specific Land Use section allows you to capture data on the diverse types of
 
 (1) Click on a building outline, highlighted in blue.
 
-(2) Specify the building's land use (e.g. office, community service, place of worship).
+(2) Specify the building's land use (e.g. museum, office, retail).
 
 (3) Select the source type to indicate where the information was obtained.
 
 (4) Save your edits, and the building will automatically colour based on the assigned land use.
 
-![image](https://github.com/user-attachments/assets/86e1785d-f071-4cac-ab41-81c5991903a4)
-![image](https://github.com/user-attachments/assets/488fa191-e778-4c3a-b984-e2b72fabec9a)
-![image](https://github.com/user-attachments/assets/1746e058-a5ab-416a-acde-89833a9fea61)
-![image](https://github.com/user-attachments/assets/25daec09-9af7-4d38-867c-7521ba8fe63a)
+https://github.com/user-attachments/assets/581d9160-5b65-488a-a873-6309013b5760
+
