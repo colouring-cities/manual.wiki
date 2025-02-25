@@ -37,5 +37,7 @@ The Specific Land Use section allows you to capture data on the diverse types of
 
 (4) Save your edits, and the building will automatically colour based on the assigned land use.
 
-https://github.com/user-attachments/assets/581d9160-5b65-488a-a873-6309013b5760
+
+https://github.com/user-attachments/assets/647695bf-aa97-45fd-8015-480c469885c1
+
 
