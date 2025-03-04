@@ -33,7 +33,7 @@
 ### Academic team (Role, name, date involved from/to) 
 * Principal Investigator: Prof. Jae Hong Lee (2024~Current) 
 * Co-Investigator: Prof. Jaewook Lee (2024~Current) 
-* Research Management: Prof. Hosoon Choi & Prof. Jihun Lee (2024~Current) 
+* Research Management: Prof. Jihun Lee (2024~Current) 
 * Data Management: Ms. Ji Hyun Lee (2025~Current) 
 
 ### Academic alumnae (Role, name, date involved from/to) 
