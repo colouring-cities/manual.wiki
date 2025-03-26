@@ -34,6 +34,7 @@
 * Principal Investigator: Prof. Jae Hong Lee (2024~Current) 
 * Co-Investigator: Prof. Jaewook Lee (2024~Current) 
 * Research Management: Prof. Jihun Lee (2024~Current) 
+* Research Assistant : Dr. Jun Young Heo (2025~Current)
 * Data Management: Ms. Ji Hyun Lee (2025~Current) 
 
 ### Academic alumnae (Role, name, date involved from/to) 
