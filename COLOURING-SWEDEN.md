@@ -12,7 +12,7 @@ _[Future Energy Center](https://www.mdu.se/en/malardalen-university/research/res
 
 ## **City/Cities selected for initial testing**
 
-The city of Västerås is selected as the first testing city. Data from Västerås city were provided at the end of 2023.
+The initial data integration for the Colouring Sweden platform began with information provided by the City of Västerås. This first dataset formed the foundation of the platform and included core attributes necessary to describe the city’s building stock: building footprint, construction year (age), floor area (size), and land use classification. These variables were selected because they represent essential, comparable, and spatially explicit characteristics that support both technical development and urban analysis. The Västerås dataset enabled testing of the platform’s data structure, visualization functions, and user interface, serving as a pilot case for establishing data integration workflows and setting the framework for future expansion to other Swedish municipalities.
 
 ## **Platform links**
 _[Colouring Sweden](https://colouringsweden.se/)_
