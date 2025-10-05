@@ -67,6 +67,8 @@ Grant 2:2023:  280 000 SEK, As a part NEEDs project, funded by the Swedish Energ
 
 Grant 3: 2024  85 000 SEK, Future Energy Center, Mälardalen University.
 
+Grant 4: 2025  20% software engineer time
+
 
 ## **Milestones 2023**
 
