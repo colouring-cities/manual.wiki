@@ -61,9 +61,11 @@ _We have collaboration with Västerås city and are in process of expanding our 
 
 ## **Funding**
 
-Grant 1:2022:  68900 SEK, Internal fund, Future Energy Center, Mälardalen University
+Grant 1:2022:  68900 SEK, Internal fund, Future Energy Center, Mälardalen University.
 
-Grant 2:2023:  280 000 SEK, As a part NEEDs project, funded by the Swedish Energy Agency 
+Grant 2:2023:  280 000 SEK, As a part NEEDs project, funded by the Swedish Energy Agency. 
+
+Grant 3: 2024  85 000 SEK, Future Energy Center, Mälardalen University.
 
 
 ## **Milestones 2023**
