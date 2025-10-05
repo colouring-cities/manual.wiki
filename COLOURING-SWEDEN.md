@@ -38,7 +38,7 @@ In: 28th AGILE Conference on Geographic Information Science - Poster Track. Dres
 
 •	Principal Investigators: Dr. Allan Hawas, senior lecturer, MDU
 
-•	Co-Investigators: Dr. Alaa Krayem, postdoc, MDU
+•	Associate lecturer: Dr. Alaa Krayem, postdoc, MDU
 
 •	Department of Sustainable Environment and Construction: Dr. Fredrik Wallin, Head of Department, MDU
 
