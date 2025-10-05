@@ -27,6 +27,10 @@ _To be completed_
 Colouring Cities: A network of open platforms to improve the availability of data on the building stock for research, government and society 
 In: 28th AGILE Conference on Geographic Information Science - Poster Track. Dresden, 2025](https://doi.org/10.5281/zenodo.15336081) 
 
+Workshop Applied Energy Symposium Japan CUE2025 https://applied-energy.org/cue2025/workshop
+
+Workshop Applied Energy Symposium Sweden Resilient2025 https://applied-energy.org/resilient2025/workshop
+
 ## **CCRP membership start date**
 2022
 
