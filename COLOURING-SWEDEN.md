@@ -21,10 +21,9 @@ _[Colouring Sweden](https://colouringsweden.se/)_
 _To be completed_
 
 ## **Articles, publications and events links**
-Please add to the group page[Hecht, Robert; Hudson, Polly; Gavaldà, Oriol; Hawas, Allan; Palaiologou, Falli; Herold, Hendrik; Larimian, Taimaz 
+[Hecht, Robert; Hudson, Polly; Gavaldà, Oriol; Hawas, Allan; Palaiologou, Falli; Herold, Hendrik; Larimian, Taimaz 
 Colouring Cities: A network of open platforms to improve the availability of data on the building stock for research, government and society 
-In: 28th AGILE Conference on Geographic Information Science - Poster Track. Dresden, 2025
-https://doi.org/10.5281/zenodo.15336081 ](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES) 
+In: 28th AGILE Conference on Geographic Information Science - Poster Track. Dresden, 2025](https://github.com/colouring-cities/manual/wiki/E:-CCRP--PUBLICATIONS-&-ARTICLES) 
 
 ## **CCRP membership start date**
 2022
