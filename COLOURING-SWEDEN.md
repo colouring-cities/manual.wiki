@@ -57,7 +57,10 @@ In: 28th AGILE Conference on Geographic Information Science - Poster Track. Dres
 _We have collaboration with GIS engineers from Västerås city_
 
 ## **Key collaborators**
-_We have collaboration with Västerås city and are in process of expanding our collaboration_
+_Västerås City
+Eskilstuna City
+Installations företagen
+Boverket
 
 ## **Funding**
 
