@@ -13,7 +13,7 @@ Relevant ethical frameworks consulted in the preparation of this document includ
 ***
 
 
-## Values 
+## Values
 The following values underpin all actions relating to the the development of the CCRP's research model.   
 
 
