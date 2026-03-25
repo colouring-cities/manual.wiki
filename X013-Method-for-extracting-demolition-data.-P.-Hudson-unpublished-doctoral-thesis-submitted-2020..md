@@ -12,6 +12,11 @@
 London sample areas | Ground floor area (m2) | No. OSMM polygons | Most common typology in sample
 -- | -- | -- | --
 LB Camden, Regent’s Park
+<img width="615" height="843" alt="Screenshot 2026-03-25 at 16 26 18" src="https://github.com/user-attachments/assets/e4bfbc21-e8d6-4bbd-a63d-0098ad6056b7" />
+<img width="587" height="827" alt="Screenshot 2026-03-25 at 16 25 43" src="https://github.com/user-attachments/assets/7b03eebc-ff7c-4d8a-95bb-e6bcf994406b" />
+<img width="510" height="765" alt="Screenshot 2026-03-25 at 16 25 30" src="https://github.com/user-attachments/assets/bb0b0b17-a459-4954-8b1d-8e1df5c43116" />
+<img width="219" height="178" alt="Screenshot 2026-03-25 at 16 25 20" src="https://github.com/user-attachments/assets/648ee74e-4837-47d5-b487-af95ec075c0d" />
+
 2008 (OSMM October Survey) | 801,206 | 8,898 | Terraced house
 2018 (OSMM July Survey) | 844,264 | 8,906
 Difference in footprint area between 2008 and 2018 (including losses to footprint, gains to footprint and unrecorded exact rebuilds on the existing site) | +43,058 | +8
