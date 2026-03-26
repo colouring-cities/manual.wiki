@@ -1,6 +1,6 @@
-<p style="margin: 0.0px 0.0px 18.0px 0.0px; font: 14.0px Arial; color: #000000">8.5 Measuring incremental development within static tissue</p>
-<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000">‘Static tissue’, as discussed in Chapter 4, is characterised by residential plots of similar shape and size in which incremental development may easily occur. In this section, a simple, semi-automated method of measuring and visualising ‘plotsprawl’ in ‘static’ tissue in London (i.e. 2D extension within plots at ground floor level only) is tested, to assess whether OSMM footprints alone could provide insights of value into the scale and speed of material change occurring in London, at plot and city-scale.<span class="Apple-converted-space">&nbsp;</span></p>
-<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000">A method was designed to calculate percentage increase in footprint area within plots between 2008 and 2018, for four random samples of static tissue in Greater London, two from Inner London and two from Outer London. In <span style="color: #b00004"><b><i>Figure&nbsp;8.8</i></b></span>, 2018 OSMM polygons, shown with black borders are shown overlaid onto 2008 polygons. The area coloured dark grey defines the 2008 footprint extent. The red section of the polygons represents the extension to the footprint, recorded by OS as occurring between 2008 and 2018. Extensions can be generated simply by subtracting the 2008 OSMM footprint area from the 2018 OSMM footprint area in ArcGIS. (Polygons highlighted in turquoise represent examples of full or partial footprints demolished between 2008 and 2018, which are addressed within Krenz’ method of demolition tracking).</p>
+<p style="margin: 0.0px 0.0px 18.0px 0.0px; font: 14.0px Arial; color: #000000">8.5 Tracking incremental development within static tissue</p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000">‘Static tissue’, as classified by Case Sheer, and discussed in Chapter 4, is characterised by residential plots of similar shape and size in which incremental development may easily occur. In this section, a simple, semi-automated method of measuring and visualising ‘plotsprawl’ in ‘static’ tissue in London (i.e. 2D extension within plots at ground floor level only) is tested, to assess whether OSMM footprints alone could provide insights of value into the scale and speed of material change occurring in London, at plot and city-scale.<span class="Apple-converted-space">&nbsp;</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000">A method was designed to calculate percentage increase in footprint area within plots between 2008 and 2018, for four random samples of static tissue in Greater London, two from Inner London and two from Outer London. In <span style="color: #b00004"><b><i>Figure&nbsp;8.8</i></b></span>, 2018 OSMM polygons, shown with black borders are shown overlaid onto 2008 polygons. The area coloured dark grey defines the 2008 footprint extent. The red section of the polygons represents the extension to the footprint, recorded by OS as occurring between 2008 and 2018. Extension shape and size is generated  by subtracting the 2008 OSMM footprint area from the 2018 OSMM footprint area in ArcGIS. (Polygons highlighted in turquoise represent examples of full or partial footprints demolished between 2008 and 2018, which are addressed separately within Kimon Krenz’ approach to demolition tracking).</p>
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000"><span style="letter-spacing: 0.1px"><span class="Apple-converted-space">&nbsp;</span></span><span style="font: 10.0px Arial"><b> </b></span>The four samples of ‘static’ tissue were randomly selected from Camden and Wandsworth in Inner London, and Waltham Forest and Croydon in Outer London, as shown in <span style="color: #b00004"><b><i>Figure 8.9</i></b></span><i>.</i> Differences in sample sizes were not seen as significant (three samples covered 800,000m<span style="font: 8.0px Arial"><sup>2</sup></span> and one 350,000m<span style="font: 8.0px Arial"><sup>2</sup></span>). Once sample areas were selected, 2008 and 2018 footprints were downloaded from EDINA Digimap and the 2008 footprints subtracted from the 2018 using the Arc erase tool, and the resulting datasets, representing incremental horizontal growth in plots each sample area between 2008 and 2018, visualised. The total area of 2018 OSMM polygons was then compared, for each sample, to the new ground-floor area added between 2008 and 2018 as shown in <span style="color: #149fec"><b><i>Table 7.4</i></b></span>.<span class="Apple-converted-space">&nbsp;</span></p>
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000"><span style="letter-spacing: 0.1px"><span class="Apple-converted-space">&nbsp;</span></span> In <span style="color: #b00004"><b><i>Figures</i></b><b> </b><b><i>8.10</i></b></span> to <span style="color: #b00004"><b><i>8.13</i></b></span>, the extraordinary scale of plotsprawl occurring in London in just a decade is illustrated. This is so significant that street patterns, as shown in <span style="color: #b00004"><b><i>Figures</i></b><b> </b><b><i>8.11</i></b></span> to <span style="color: #b00004"><b><i>8.13</i></b></span>, can be determined by extensions alone.<span class="Apple-converted-space">&nbsp;</span></p>
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000"><span style="letter-spacing: 0.1px"><span class="Apple-converted-space">&nbsp;</span></span><img src="blob:https://github.com/87fec260-9996-4e0f-a0f6-a8817c921c0c" alt="pastedGraphic.png"><span class="Apple-converted-space">&nbsp;</span></p>
@@ -10,36 +10,17 @@
 <p style="margin: 0.0px 0.0px 10.0px 0.0px; font: 10.5px Arial; color: #000000"><span style="color: #149fec"><b><i>Table 8.4</i></b><i><span class="Apple-converted-space">&nbsp; </span></i></span><i>Percentage increase in footprint area in four samples, between 2008 and 2018</i></p>
 
 London sample areas | Ground floor area (m2) | No. OSMM polygons | Most common typology in sample
+
 -- | -- | -- | --
+<img width="611" height="538" alt="Screenshot 2026-03-26 at 08 30 42" src="https://github.com/user-attachments/assets/d3f31ad1-5f2b-454e-a999-dc8b51abf90d" />
+
 LB Camden, Regent’s Park
 <img width="615" height="843" alt="Screenshot 2026-03-25 at 16 26 18" src="https://github.com/user-attachments/assets/e4bfbc21-e8d6-4bbd-a63d-0098ad6056b7" />
 <img width="587" height="827" alt="Screenshot 2026-03-25 at 16 25 43" src="https://github.com/user-attachments/assets/7b03eebc-ff7c-4d8a-95bb-e6bcf994406b" />
 <img width="510" height="765" alt="Screenshot 2026-03-25 at 16 25 30" src="https://github.com/user-attachments/assets/bb0b0b17-a459-4954-8b1d-8e1df5c43116" />
 <img width="219" height="178" alt="Screenshot 2026-03-25 at 16 25 20" src="https://github.com/user-attachments/assets/648ee74e-4837-47d5-b487-af95ec075c0d" />
-
-2008 (OSMM October Survey) | 801,206 | 8,898 | Terraced house
-2018 (OSMM July Survey) | 844,264 | 8,906
-Difference in footprint area between 2008 and 2018 (including losses to footprint, gains to footprint and unrecorded exact rebuilds on the existing site) | +43,058 | +8
-2008–2018 new extensions/new footprint area only (erase 2008 footprint from 2018) | 60,350 | n/a
-Percentage increase in footprint area in sample area between 2008 and 2018 | +7.53% | n/a
-LB Waltham Forest, Walthamstow
-2008 (OSMM October Survey) | 792,841 | 12,867 | Terraced house
-2018 (OSMM July Survey) | 876,720 | 13,414
-Difference in footprint area between 2008 and 2018 (including losses to footprint, gains to footprint and unrecorded exact rebuilds on the existing site) | +83,879 | +547
-2008–2018 new extensions/new footprint area only (erase 2008 footprint from 2018) | 114,826 | n/a
-Percentage increase in footprint area in sample area between 2008 and 2018 | 10.57 % | n/a
-LB Wandsworth, Clapham Common
-2008 (OSMM October Survey) | 725,899 | 11,620 | Terraced house
-2018 (OSMM July Survey) | 797,189 | 10,570
-Difference in footprint area between 2008 and 2018 (including losses to footprint, gains to footprint and unrecorded exact rebuilds on the existing site) | +71,290 | -1,050
-2008–2018 new extensions/new footprint area only (erase 2008 footprint from 2018) | 87,465 | n/a
-Percentage increase in footprint area in sample area between 2008 and 2018 | +12.0% | n/a
-LB Croydon, Addiscombe
-2008 (OSMM October Survey) | 343,636 | 7,437 | Semi-detached/ detached/ terraced house
-2018 (OSMM July Survey) | 376,388 | 7,921
-Difference in footprint area between 2008 and 2018 (including losses to footprint, gains to footprint and unrecorded exact rebuilds on the existing site) | +32,752 | +484
-2008–2018 new extensions/new footprint area only (erase 2008 footprint from 2018) | 42,350 | n/a
-Percentage increase in footprint area in sample area between 2008 and 2018 | 12.3% |  
+<img width="481" height="746" alt="Screenshot 2026-03-26 at 08 32 29" src="https://github.com/user-attachments/assets/5367cbfc-d436-47e2-a16b-f3239b022bc7" />
+<img width="448" height="393" alt="Screenshot 2026-03-26 at 08 32 44" src="https://github.com/user-attachments/assets/ab194ddd-7392-4785-9df4-df6a153caaba" />
 
 
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #000000">The findings indicate that average percentage increase in footprint over the last decade has been around 10%.</p>
