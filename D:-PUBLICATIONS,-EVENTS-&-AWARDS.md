@@ -40,8 +40,6 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html);
 
-* Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
-
 * Steadman, Philip, Stephen Evans, Rob Liddiard, Daniel Godoy-Shimizu, Paul Ruyssevelt, Dominic Humphrey. ‘Building Stock Energy Modelling in the UK: The 3DStock Method and the London Building Stock Model.’ Buildings and Cities 1, no. 1 (May 20, 2020);
 
 * Hecht, Robert, Hendrik Herold, Martin Behnisch, Mathias Jehling. ‘Mapping Long-Term Dynamics of Population and Dwellings Based on a Multi-Temporal Analysis of Urban Morphologies.’ ISPRS Int. J. Geo-Inf. 8, no. 1 (2019): 2;
