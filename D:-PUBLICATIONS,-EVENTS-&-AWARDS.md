@@ -4,6 +4,11 @@ This section provides information on Colouring Cities Research Programme publica
 
 ### Academic papers and book chapters
 
+* Hecht, Robert & Hudson, Polly & Gavaldà, Oriol & Hawas, Allan & Palaiologou, Falli & Herold, Hendrik & Larimian, Taimaz. (2025). Colouring Cities: A network of open platforms to improve the availability of data on the building stock for research, government and society. 10.5281/zenodo.15336081. 
+
+* Teichmann, S., Hudson, P., Kim, M., Herold, H., and Hecht, R.: Uncertainty in Binned Building Construction Year Data: Comparing EPC and Crowdsourced Datasets, AGILE GIScience Ser., 7, 44, https://doi.org/10.5194/agile-giss-7-44-2026, 2026.https://agile-giss.copernicus.org/articles/7/44/2026/ 
+
+
 * Konstantinos Serraos, Athina Vlachou, Polly Hudson, George Panagiotopoulos, Epaminondas Tsigkas, Tom Russell, Falli Palaiologou, Vasiliki Charalampidou (2023), [Colouring Athens: A crowdsourcing platform for the collection of data on Athens’ building stock](https://www.sakkoulas.gr/en/editions/k-serraos-a-vlachou-p-hudson-innovative-urban-planning-approaches-2023/). Innovative Urban Planning Approaches. Series Publications of the Urban Planning Research Lab NTUA, Vol (12). Konstantinos Serraos (ed.). Athens: Sakkoulas. Publications. 
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
@@ -167,6 +172,8 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ## [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY)
 ### Academic papers
+
+* Danke, T., Hecht, R., & Hutter, G. (2025). Reflecting on the practice of citizen science projects for cities – the case of ‘Colouring Dresden’ in Germany. Urban Research & Practice, 18(1), 142–150. https://doi.org/10.1080/17535069.2024.2424298
 
 * Hecht, R; Danke,T; Hendrik, H; Hudson, P; Hudson; Munke, M & Rieche, T, [_Colouring Cities: A Citizen Science Platform for Knowledge Production on the Building Stock - Potentials for Urban and Architectural History_](https://link.springer.com/chapter/10.1007/978-3-031-38871-2_9). 'Research and Education in Urban History in the Age of Digital Libraries' Third International Workshop, UHDL 2023, Munich, Germany, March 27-28, 2023, Revised Selected Papers.
 
