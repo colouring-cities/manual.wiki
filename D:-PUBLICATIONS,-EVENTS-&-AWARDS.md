@@ -1,8 +1,7 @@
 This section provides information on Colouring Cities Research Programme publications, events and awards:
 
-## [Colouring Cities concept/Colouring London/Colouring Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN)
 
-### Academic papers and book chapters
+### Colouring Cities Papers, Conference papers and book chapters
 
 * Remi Petitpierre, Isabella di Lenardo, Polly Hudson, Hendrik Herold, Katherine McDonough, Robert Hecht, Beatrice Vaienti, Christopher FleetJournal of Open Humanities Data, "A Layer of Late Victorian London: The Building Footprints from the 1:1,056 Ordnance Survey Map (1891-1896)" (accepted June 2026)
 
