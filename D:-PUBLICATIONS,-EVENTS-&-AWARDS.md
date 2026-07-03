@@ -22,8 +22,6 @@ This section provides information on Colouring Cities Research Programme publica
 * Roper, J; Hudson, P; Petersen, H; Pettit, C; Russell, T and Ng, M _[COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM](https://isprs-annals.copernicus.org/articles/X-4-W3-2022/229/2022/)_, 14th October 2022.
 Researchgate link [here](https://www.researchgate.net/publication/364358142_COLOURING_AUSTRALIA_A_PARTICIPATORY_OPEN_DATA_PLATFORM)
 
-* Panagiotoulos G., Serraos K., Tsigkas E., Vlachou A., 2022. Colouring Athens - A Crowdsourcing Platform for the Collection of Data on Athens', 5th International Conference on “Changing Cities”. Making our Cities Resilient in times of Pandemics, 20-25 June 2022 Corfu Island, Greece. INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
-
 *  Ng, Matthew Kok Ming & Pettit, Christopher, 2021. "[Digital Transformations in Planning: An Australian Context](https://ideas.repec.org/p/osf/socarx/5k4sz.html)," [SocArXiv](https://ideas.repec.org/s/osf/socarx.html) 5k4sz, Center for Open Science.https://ideas.repec.org/p/osf/socarx/5k4sz.html)
 
 * Krayem, Alaa, Aram Yeretzian, Ghaleb Faour, and Sara Najem. ‘Machine Learning for Buildings’ Characterization and Power-Law Recovery of Urban Metrics.’ PLOS ONE 16, no. 1 (January 28, 2021): e0246096;
@@ -114,6 +112,8 @@ _This project uses the latest technology to continuously engage with stakeholder
 * [Colouring Bogotá launch event](https://www.youtube.com/watch?v=-I0E38hPW5M), Bogotá, August 2023
 
 * [7th Smart Data Smart Cities & 17th 3D GeoInfo Joint International Conference, Sydney](https://www.sdsc3dgeoinfo.unsw.edu.au/). UNSW/Turing joint seminar and paper presentation and Colouring Australia launch: October 2022, Sydney. 
+
+* Panagiotoulos G., Serraos K., Tsigkas E., Vlachou A., 2022. Colouring Athens - A Crowdsourcing Platform for the Collection of Data on Athens', 5th International Conference on “Changing Cities”. Making our Cities Resilient in times of Pandemics, 20-25 June 2022 Corfu Island, Greece. INTERNATIONAL CONFERENCE 'URBAN E-PLANNING'. Institute of Geography and Spatial Planning, University of Lisbon, Portugal & International Journal of E-Planning Research. Lisbon, 27 - 29 March 2023 [Abstract](https://drive.google.com/file/d/1x6ABLrxLaFR5_0hqjyu6qRyMEQmVeGAL/view)
 
 * _The Medical Society of London_, 2022 lecture series. Talk. 2022, London.   
 
