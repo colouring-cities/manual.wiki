@@ -75,11 +75,10 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 ### Awards
 
-* Winner of the [UK's Royal Institute of Town Planning's Excellence in Digital Planning Practice Award 2023](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.rtpi.org.uk%2Fevents-training-and-awards%2Fawards%2Fawards-for-planning-excellence-2023%2Fcategories%2Fexcellence-in-digital-planning-practice%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C3cf19f1f9fac4cec246308dbc96a48f2%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638325230579751172%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eBzZnzdjhDyLouLuoNb9fstHwSpMlkIgjBZy6UiMWt4%3D&reserved=0).
+* Colouring Britain: Winner of the [UK's Royal Institute of Town Planning's Excellence in Digital Planning Practice Award 2023](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.rtpi.org.uk%2Fevents-training-and-awards%2Fawards%2Fawards-for-planning-excellence-2023%2Fcategories%2Fexcellence-in-digital-planning-practice%2F&data=05%7C01%7Cphudson%40turing.ac.uk%7C3cf19f1f9fac4cec246308dbc96a48f2%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638325230579751172%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eBzZnzdjhDyLouLuoNb9fstHwSpMlkIgjBZy6UiMWt4%3D&reserved=0).'Comments: This project uses the latest technology to continuously engage with stakeholders to deliver an outstanding example of excellence in digital planning practice.'
 
-'The RTPI judges’ comments:
-_This project uses the latest technology to continuously engage with stakeholders to deliver an outstanding example of excellence in digital planning practice_.'
-
+* Colouring Dresden is a prize winner of the German Citizen Science competition ["Auf die Plätze - Citizen Science in your City"](https://www.citizenscience-wettbewerb.de/wettbewerb)
+| What the jury says about the project: _"Everyday questions with a high social impact", "Convincing research setting, objectives and participatory involvement", "It promotes co-creative processes and involves stakeholders from different groups", "Impressive how many partner organisations and supporters are involved in the project", "High degree of open science & open source" and "A blueprint for other cities"_
 
 ### Selected Events 
 
@@ -99,7 +98,6 @@ _This project uses the latest technology to continuously engage with stakeholder
    IOER with The Alan Turing Institute. Talk on Crowdsourcing for the German Federal Ministry for Housing, Urban Development and Building.
    28.3.2024.bISCN Online Advisory Programme #13: Co-Creating Cities with Citizens - Crowdsourcing Data and Maps
 [https://www.smart-city-dialog.de/en/events/iscn-online-advisory-programme-co-creating-cities-citizens-crowdsourcing-data-and-maps](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.smart-city-dialog.de%2Fen%2Fevents%2Fiscn-online-advisory-programme-co-creating-cities-citizens-crowdsourcing-data-and-maps&data=05%7C02%7Cphudson%40turing.ac.uk%7C9e818c69ec314407875c08dc75be450f%7C4395f4a7e4554f958a9f1fbaef6384f9%7C0%7C0%7C638514708087038060%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=%2B3DPPYKeSKs0DNb5kLJOgj4Fj%2F2%2BFMtI3Z5PGLQGDZc%3D&reserved=0)
-
 
 * _Map Reader/Computer Vision and Digital Heritage Conference_. Alan Turing Institute. June 2023, London. 
 
@@ -133,37 +131,8 @@ _This project uses the latest technology to continuously engage with stakeholder
 
 * [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
 
-### Selected articles and weblinks for Colouring Germany
-Zenodo uploads:
-* [Workshop documentation (in german) connecting local stakeholders and collecting and prioritization of topics which will be mapped and studied in the project](https://zenodo.org/record/7101800#.YzvYiUzP3cs);
-* [Workshop report about the ‘idea sprint’ phase of the Citizen Science competition (in german)](https://www.citizenscience-wettbewerb.de/blog/werkstattbericht-baukultur-dresden);
-* more uploads you can find here: https://zenodo.org/search?q=metadata.subjects.subject%3A%22Colouring%20Dresden%22&l=list&p=1&s=10&sort=mostviewed
 
-Press releases
-* [Citizen science competition - IOER with project proposal in the final](https://www.ioer.de/en/press/news/finalist-in-citizen-science-competition);
-* https://www.ioer.de/presse/aktuelles/finalist-ideensprint-auf-die-plaetze
-* https://www.ioer.de/presse/aktuelles/erfolg-bei-ideensprint-auf-die-plaetze
-* https://www.ioer.de/presse/aktuelles/online-plattform-colouring-dresden-startet
-* https://www.ioer.de/presse/aktuelles/colouring-dresden-indoor-mapathon : 59https://www.ioer.de/presse/aktuelles/colouring-dresden-sucht-mitwirkende
-* https://www.ioer.de/presse/aktuelles/colouring-dresden-sagt-danke-1
 
-### Awards
-* Colouring Dresden is a prize winner of the German Citizen Science competition ["Auf die Plätze - Citizen Science in your City"](https://www.citizenscience-wettbewerb.de/wettbewerb)
-| What the jury says about the project: _"Everyday questions with a high social impact", "Convincing research setting, objectives and participatory involvement", "It promotes co-creative processes and involves stakeholders from different groups", "Impressive how many partner organisations and supporters are involved in the project", "High degree of open science & open source" and "A blueprint for other cities"_
-| You can find more information in this blog article: https://www.citizenscience-wettbewerb.de/blog/herzlichen-glueckwunsch-drei-ausgezeichnete-projekte-gehen-den-start (unfortunately in German)
-
-### Events
-
-You find the events of the project here: https://colouring.dresden.ioer.info/veranstaltungsarchiv (all german)
-
-### Citations
-
-Blog articles:
-* https://saxorum.hypotheses.org/7933
-* https://www.citizenscience-wettbewerb.de/blog/wie-laeufts-wissenschaftliche-ausrichtung-und-ziele
-* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-wie-kam-es-dazu
-* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-der-start-ist-nicht-der-anfang
-* https://www.citizenscience-wettbewerb.de/blog/colouring-dresden-was-steckt-dahinter
 
 
 
