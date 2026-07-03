@@ -131,8 +131,3 @@ Researchgate link [here](https://www.researchgate.net/publication/364358142_COLO
 
 * [_Historic Urban Landscape Forum Conference, UCL, London_](http://hulforum.org/participants/). Talk and panel, 2017.
 
-
-
-
-
-
