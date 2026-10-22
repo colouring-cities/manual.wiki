@@ -2,7 +2,7 @@
 ## **Overview**
 
 
-The Colouring Cities Research Programme (CCRP) is an open data initiative, run by [The Alan Turing Institute](https://www.turing.ac.uk/about-us), set up to help improve the quality, efficiency, sustainability and resilience of national building stocks. The CCRP develops open code for open data platforms that release high quality data on the composition, operation and dynamic behaviour of stocks, for everyone to use. The project was initiated at University College London in 2016 with the international research programme launched at the Turing in 2020.
+The Colouring Cities Research Programme (CCRP) is an open data initiative, set up to help improve the quality, efficiency, sustainability and resilience of national building stocks. The CCRP develops open code for open data platforms that release high quality data on the composition, operation and dynamic behaviour of stocks, for everyone to use. The project was initiated at University College London in 2016 with the international research programme launched at the Turing in 2020.
 
 The CCRP drives the capture and open release of building attribute data though an international network of open databases/data visualisation platforms managed by CCRP academic partners. It works to support the [United Nations' Sustainable Development Goals](https://sdgs.un.org/goals) and [New Urban Agenda](https://habitat3.org/the-new-urban-agenda/), to effect a step-change in the scale and quality of spatial building attribute data available for use in research and practice within and across countries, and to accelerate insights into the stock as a dynamic system using AI and machine learning.
 
@@ -26,11 +26,6 @@ Colouring Cities platforms use digitised building footprints (of the highest qua
 
 The CCRP's core open code repository on GitHub currently allows for the capture and collation of around 100 spatial building attribute datasets shown below. These are grouped into 12 subject areas and are added to over time. Selection of datasets is based on analysis of academic papers relating to sustainability science, urban science, resilience analysis and urban complexity, UK stakeholder consultation on the Colouring London prototype (2015-19), international partner consultation, risk assessment, and live platform testing. New types of dataset are included in consultation with CCRP academic partners. 
 
-
-***
-
-
-<img width="465" alt="Screenshot 2023-02-16 at 12 46 24" src="https://user-images.githubusercontent.com/42236514/219368623-5129b306-f6f3-4d39-be9b-b86170ce6f14.png">
 
 ***
 
@@ -65,7 +60,13 @@ The Colouring Cities Research Programme
 ***
 
 ## **International participants**
-The CCRP is made up of international public research institutions, involved in building stock research, interested in developing and managing Colouring Cities platforms to support common research goals.  
+
+The CCRP is made up of international public research institutions, involved in building stock research, interested in developing and managing Colouring Cities platforms to support common research goals. 
+
+The CCRP works to drive international conversation around open source, microspatial open data platforms and particularly their ethical management of such data by academia. This is done through the CCRP platform network and co-working across countries on core open source code, and  through its informal expert research groups.  It looks to have a significant influence on industry, government, regulation, and societal views, and on how data science and artificial intelligence research is undertaken.
+
+The CCRP also provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open database design. Our programme is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, contributor groups and Colouring Cities' audiences. 
+
 
 ***
 
@@ -73,7 +74,7 @@ The CCRP is made up of international public research institutions, involved in b
 
 ***
 
-Colouring Cities Research Programme platforms are currently being built across nine countries, representing four continents (Asia, Oceania, Europe and South America). Participating countries are: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN), Canada, [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
+Colouring Cities Research Programme platforms are operational across over countries, with research institutions from a further 20 countries engaged. These represent the following global regions (Asia-Pacific, South Asia, Africa, Europe, South America and the Middle East). Participating countries include: [Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA), [Bahrain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BAHRAIN), [Britain](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-BRITAIN), Canada, [Colombia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-COLOMBIA), [Greece](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GREECE), [Germany](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-GERMANY), [Lebanon](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-LEBANON),[Indonesia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-INDONESIA) and [Sweden](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SWEDEN). 
 
 Academic institutions currently testing Colouring Cities platform code are as follows:
 * **Colouring Australia**: The University of New South Wales (City Futures Research Centre) 
@@ -95,11 +96,21 @@ Academic institutions currently testing Colouring Cities platform code are as fo
 
 ## **Operational model & strategy**
 
-The CCRP uses a low maintenance [academic governance model](https://github.com/colouring-cities/manual/wiki/D.-Governance,-funding-and-maintenance-model) to maximise platform efficiency, quality and longevity, and to help develop trust amongst users. Data ethics, user well being, and research integrity are prioritised. The diagram below illustrates the current relationship between the Alan Turing Institute, CCRP international partners, and country level stakeholders/data contributors. The Turing currently provides oversight, prototype code and technical support for set-up; CCRP international academic partners set up and manage demonstration models and national Colouring Cities platforms. Stakeholders from academia, government, industry, the third sector, and citizens then use platforms to add and access attribute data for their specific needs whether these be the development of a digital twin, observation of change to the management of a development proposal or a school project.  The collaborative maintenance model and diversity of data capture methods allows data to volunteered by individuals and organisations, at national, regional and local level,  of a kind, at a time, at a scale, and in a way, that suits their needs. As collaborative work increases, responsibility for CCRP oversight and chairing is likely to be shared between academic partners. 
+The CCRP uses a low maintenance [academic governance model](https://github.com/colouring-cities/manual/wiki/D.-Governance,-funding-and-maintenance-model) to maximise platform efficiency, quality and longevity, and to help develop trust amongst users. Data ethics, user well being, and research integrity are prioritised. The diagram below illustrates the current relationship between CCRP international partners, and country level stakeholders/data contributors. The CCRP provides oversight, prototype code and technical support for set-up; CCRP international academic partners set up and manage demonstration models and national Colouring Cities platforms. Stakeholders from academia, government, industry, the third sector, and citizens then use platforms to add and access attribute data for their specific needs whether these be the development of a digital twin, observation of change to the management of a development proposal or a school project.  The collaborative maintenance model and diversity of data capture methods allows data to be volunteered by individuals and organisations, at national, regional and local level,  of a kind, at a time, at a scale, and in a way, that suits their needs. The integration of live streamed official data and of computational inferred data is overseen by academia. As collaborative work increases, responsibility for CCRP technical strategy has become increasingly shared across partners in global regions, with automated process generated wherever possible. 
+
+
+The CCRP funds its work using three core mechanisms:
+
+1) Use of existing research funding held by CCRP academic partners  - pooled to enable co-working on common UNSDG focused place=based problem solving by CCRP partners- to reduce costs and speed up and optimise research.
+
+2) New grants applications applied for by individual CCRP academic partners through their research institutions or by CCRP consortia
+  
+3) Funding from foundations, government commissions, or grants too small to be processed by universities, applied for and processed by The Colouring Cities Research Programme CIC (Community Interest Company). This is a non profit SME which has been set up by founding academics, now based at the University of Cambridge, to address the inefficiency of processing small grants through universities - in terms of speed, approval and overhead costs. 
+
 
 ![governance model](https://user-images.githubusercontent.com/42236514/170485520-93be5055-b2c5-44c7-b6a9-ee9f9f2eeb72.JPG)
 
-Creating effective platforms relies on initial engagement, at country level, with  through detailed consultation. (In the UK, detailed discussions were undertaken with over 60 national, regional and local stakeholders during the initial development of the Colouring Cities prototype, Colouring London. In Greece, over 500 consultation responses and 30 in-depth sector-specific interviews were carried out prior to [Colouring Athens] being launched. 
+Creating effective platforms relies on initial engagement, at country level, with through detailed consultation. (In the UK, detailed discussions have been undertaken with over 60 national, regional and local stakeholders during the initial development of the Colouring Cities prototype, Colouring London. In Greece, over 500 consultation responses and 30 in-depth sector-specific interviews were carried out prior to [Colouring Athens] being launched. 
 
 Each Colouring Cities platform is currently at a different stage of development. We anticipate demonstration platforms to go live for all the above countries this year. Discussions are also being held with academic colleagues in Switzerland, with potential collaboration also being explored in Bangladesh and Vietnam. See here for further information on [CCRP international partners and CCRP platform links](https://github.com/colouring-cities/manual/wiki/B.-International-research-partners;-links,-resources,-protocols-&-meeting-dates).
 
@@ -110,25 +121,11 @@ Since 2016 over £1,000,000 of research funding has been secured by participatin
 
 ***
 
-## Highlights October 2022-June 2023:
-
-*   Launch of Colouring Australia in Sydney at the 7th Smart Data Smart Cities & 17th 3D GeoInfo Conference (Oct 2022)
-
-*   Colouring Dresden awarded 50K euro prize funded by The Federal Ministry of Education and Research (Dec 2022)
-
-*   Colouring Sweden receives seed funding to begin construction of demonstration platform (Jan 2023)
-
-*   Release of open source code by The Alan Turing Institute to test the first streaming of UK planning application data into footprints and colour-coding by progress status (Jan 2023)
-
-*   Reference to the CCRP in the Global Infrastructure Hub's (G20) Annual report (Jan 2023)
-
-***
-
-## **Examples of applications for CCRP data currently being explored by The Alan Turing Institute and CCRP partners**
+## **Examples of applications for CCRP data are explored by CCRP partners**
 
 CCRP data are being collected across countries ready for use in a wide range of applications. These include: Housing stock auditing ; building lifespan calculation; building adaptability and resilience assessment; energy performance visualisation; building morphology and health and health; public engagement in planning; demolition tracking; developer performance tracking; material waste flow simulation across time; building typology classification and geolocation for retrofit; typology rules for procedural simulation models; heritage protection; engagement of communities in assessing building quality; disaster management/reconstruction crowdsourcing; risk assessment; using age diversity in resilience prediction; dynamic tissue classification; location data ethics, and in the development of digital twins.  
 
-Examples of applications in which Colouring London data have been tested as part of research collaborations include: [Procedural London](https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142), visualisation of Greater London Authority Planning data, and commercial 3D city model development(VuCity mobile app). In Australia, Colouring Australia development is being funded as part of the [Australian Housing Data Analytics Platform](https://www.ahdap.org/). In Germany,[Colouring Dresden](https://www-ioer-de.translate.goog/projekte/colouring-dresden?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc)is being experimented with initially as an open citizen science platform supporting climate-friendly architecture. 
+Examples of applications in which Colouring London data have been tested as part of research collaborations include: [Procedural London](https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142), visualisation of Greater London Authority Planning data, and commercial 3D city model development(VuCity mobile app). In Australia, Colouring Australia development is being funded as part of the [Australian Housing Data Analytics Platform](https://www.ahdap.org/). In Germany,[Colouring Dresden](https://www-ioer-de.translate.goog/projekte/colouring-dresden?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc)is being experimented with initially as an open citizen science platform supporting climate-friendly architecture, with work also undertaken with Colouring Britain on uncertainty quantification. 
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
 
@@ -198,23 +195,9 @@ Problems with incompleteness, fragmentation, aggregation, inconsistency, inaccur
 
 ***
 
-## **The Alan Turing Institute- Promoting collaborative, trustworthy research in the field of data science and AI**
 
-The CCRP is managed by the Alan Turing Institute, which was set up in 2015 by the UK government as the National Institute of Data Science. In 2017 Artificial Intelligence was added to its remit. The Turing collaborates with 13 UK universities an there are over 500 Turing research fellows working in diverse areas of research.
 
- Research excellence is the foundation of the Institute. Turing researchers collaborate across disciplines to generate impact, both through theoretical development and application to real-world problems. The Institute is fuelled by the desire to innovate and add value. Its [goals](https://www.turing.ac.uk/about-us) are to:
 
-* Advance world-class research and apply it to real-world problems: innovate and develop world-class research in data science and artificial intelligence that supports next generation theoretical developments and is applied to real-world problems, generating the creation of new businesses, services, and jobs.
-* Train the leaders of the future: train new generations of data science and AI leaders with the necessary breadth and depth of technical and ethical skills to match the UK’s growing industrial and societal needs.
-* Lead the public conversation: through agenda-setting research, public engagement, and expert technical advice, drive new and innovative ideas which have a significant influence on industry, government, regulation, or societal views, or which have an impact on how data science and artificial intelligence research is undertaken.
-
-[The Turing Way](https://the-turing-way.netlify.app/welcome), was set up by The Alan Turing Institute to involve and support a diverse community of contributors in making data science more accessible, comprehensible and effective for everyone. Its principles are promoted by the CCRP, and CCRP partners encouraged to participate in the development of the open handbook.
-
-![turing way](https://user-images.githubusercontent.com/42236514/184396856-d71a488d-a51e-40dd-9769-0cd3432bae71.JPG)
-
-The CCRP provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open database design. Our programme is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, contributor groups and Colouring Cities' audiences. The graphic below shows Turing core values advanced through the CCRP. 
-
-![turing values](https://user-images.githubusercontent.com/42236514/172367359-aac8f048-97f8-4ce1-8c5b-10e45dc5c29f.png)
 
 
 
