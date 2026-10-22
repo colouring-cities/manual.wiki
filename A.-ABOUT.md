@@ -63,7 +63,7 @@ The Colouring Cities Research Programme
 
 The CCRP is made up of international public research institutions, involved in building stock research, interested in developing and managing Colouring Cities platforms to support common research goals. 
 
-The CCRP works to drive international conversation around open source, microspatial open data platforms and particularly their ethical management of such data by academia. This is done through the CCRP platform network and co-working across countries on core open source code, and  through its informal expert research groups.  It looks to have a significant influence on industry, government, regulation, and societal views, and on how data science and artificial intelligence research is undertaken.
+The CCRP works to drive international conversation around open source, microspatial open data platforms and the value of their management by academia, particularly in the context of data ethics, security and reliability. This is done through the CCRP platform network and by co-working across countries on core open source code, and research applications.  The CCRP looks to have a significant influence on industry, government, regulation, and societal views, and on how data science and artificial intelligence research is undertaken. It has been used as a case study by the OECD, the Open Data Institute and the Global Infrastructure Hub.
 
 The CCRP also provides a friendly, inclusive, considerate, informal, creative, non-competitive and experimental space for researchers interested in multidisciplinary problem solving relating to the building stock and its sustainability, and in data ethics and open database design. Our programme is intended to be as welcoming as possible and to encourage and celebrate diversity of skills, gender and cultural background within CCRP teams, contributor groups and Colouring Cities' audiences. 
 
@@ -128,9 +128,6 @@ CCRP data are being collected across countries ready for use in a wide range of 
 Examples of applications in which Colouring London data have been tested as part of research collaborations include: [Procedural London](https://www.tandfonline.com/doi/abs/10.1080/17567505.2018.1517142), visualisation of Greater London Authority Planning data, and commercial 3D city model development(VuCity mobile app). In Australia, Colouring Australia development is being funded as part of the [Australian Housing Data Analytics Platform](https://www.ahdap.org/). In Germany,[Colouring Dresden](https://www-ioer-de.translate.goog/projekte/colouring-dresden?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc)is being experimented with initially as an open citizen science platform supporting climate-friendly architecture, with work also undertaken with Colouring Britain on uncertainty quantification. 
 
 ![impact diagram 2](https://user-images.githubusercontent.com/42236514/184395878-45711e6d-d277-45d2-b90a-fca0f5d14f78.JPG)
-
-***
-
 
 ***
 
